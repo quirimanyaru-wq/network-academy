@@ -1,0 +1,282 @@
+{
+  "lessons": [
+    {
+      "id": "10.1",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Llegamos a los <strong>vehículos de especulación</strong>: las herramientas concretas con las que ejecutar todo lo aprendido. Empezamos por los <strong>futuros</strong>. Un futuro es un contrato que te compromete a comprar o vender un activo (un índice, una materia prima, una divisa) a un precio fijado, en una fecha futura. Lo que los hace tan potentes —y tan peligrosos— es que se operan con <strong>garantías</strong>: no pagas el valor total del contrato, sino una fracción." },
+        { "type": "h2", "text": "Qué es el margen (garantía) y por qué apalanca" },
+        { "type": "p", "html": "Cada futuro tiene un <strong>nominal</strong> (el valor total que controlas) y exige depositar solo una <strong>garantía</strong>, una pequeña parte de ese nominal. Si un contrato controla 100.000 euros de nominal y la garantía es de 5.000, estás moviendo veinte veces tu dinero: eso es <strong>apalancamiento x20</strong>. Tu resultado se calcula sobre el nominal completo, no sobre la garantía. Por eso una variación pequeña del precio se traduce en un porcentaje enorme sobre tu cuenta." },
+        { "type": "h2", "text": "El apalancamiento amplifica en los dos sentidos" },
+        { "type": "ul", "items": [
+          "<strong>Amplifica los aciertos:</strong> un movimiento a favor multiplica tu beneficio respecto al capital arriesgado.",
+          "<strong>Amplifica los errores igual de rápido:</strong> el mismo movimiento en contra multiplica tu pérdida, y puede activar una <em>llamada de garantías</em> (margin call).",
+          "<strong>No perdona la falta de plan:</strong> sin stop, una vela en contra puede llevarse una parte desproporcionada de la cuenta."
+        ]},
+        { "type": "blockquote", "text": "El apalancamiento no es bueno ni malo: es un multiplicador. Multiplica lo que ya hagas, incluida tu indisciplina.", "cite": "— Idea central sobre los futuros" },
+        { "type": "h2", "text": "Para qué brillan los futuros" },
+        { "type": "p", "html": "Los futuros son ideales para operar <strong>índices y materias primas</strong>: son muy <strong>líquidos</strong>, cotizan casi en continuo y tienen horquillas estrechas. Permiten posicionarse <strong>al alza o a la baja con la misma facilidad</strong>, algo clave para aprovechar también las tendencias bajistas. Pero solo tienen sentido si vienen acompañados de lo que llevas todo el curso oyendo: tendencia a favor, momento que confirma y, sobre todo, gestión de riesgo." },
+        { "type": "callout", "title": "Sin stop, no hay futuro (ni para ti)", "html": "El apalancamiento convierte la <strong>gestión de riesgo en innegociable</strong>. Antes de abrir un futuro define: dónde está tu <strong>stop</strong>, cuánto pierdes si salta (en euros y en % de la cuenta) y qué tamaño de posición mantiene esa pérdida en un porcentaje pequeño y soportable. Si no puedes responder a las tres, no abras la operación. <strong>El riesgo del apalancamiento es real: puedes perder más rápido de lo que imaginas.</strong>" },
+        { "type": "prompt", "label": "Prompt · Dimensiona un futuro", "text": "Actúa como mentor de trading formado en el método de José Luis Cava.\nQuiero abrir un futuro sobre [índice/materia prima]. Te doy:\n- Nominal del contrato y garantía exigida: [datos]\n- Tamaño de mi cuenta: [importe]\n- Mi entrada y mi stop: [niveles]\n- Riesgo máximo que acepto por operación: [% de la cuenta]\nAyúdame a calcular cuánto pierdo si salta el stop y si el tamaño respeta mi límite de riesgo. No me des un pronóstico de precio ni me prometas rentabilidad." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Operar con futuros", "desc": "Garantías, apalancamiento y gestión del riesgo según Cava", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: nominal, garantía y apalancamiento", "desc": "Cómo calcular cuánto mueves de verdad", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: dimensionar la posición", "desc": "Stop, riesgo por operación y tamaño del contrato", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es la garantía (margen) en un futuro?",
+          "options": [
+            "El valor total del contrato que debes pagar por adelantado.",
+            "Una fracción del nominal que depositas para controlar la posición completa.",
+            "Una comisión fija del bróker sin relación con el riesgo.",
+            "El beneficio máximo que puedes obtener."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. La garantía es solo una parte del nominal; por eso el futuro está apalancado.",
+            "bad": "No pagas el valor total: depositas una fracción (la garantía), y eso genera el apalancamiento."
+          }
+        },
+        {
+          "q": "¿Sobre qué importe se calcula tu resultado en un futuro?",
+          "options": [
+            "Sobre la garantía depositada.",
+            "Sobre el nominal completo del contrato.",
+            "Sobre la comisión pagada.",
+            "Sobre la mitad de la garantía."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El resultado va sobre el nominal completo, no sobre la garantía: por eso amplifica tanto.",
+            "bad": "El resultado se calcula sobre el nominal completo; la garantía solo es lo que depositas para entrar."
+          }
+        },
+        {
+          "q": "¿Por qué es innegociable la gestión de riesgo al operar futuros?",
+          "options": [
+            "Porque el apalancamiento amplifica también las pérdidas y puede provocar margin call.",
+            "Porque los futuros no se pueden vender en corto.",
+            "Porque los futuros tienen poca liquidez.",
+            "Porque el apalancamiento solo afecta a los beneficios."
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Eso es. El apalancamiento multiplica los errores igual que los aciertos: sin stop, el riesgo es enorme.",
+            "bad": "El apalancamiento amplifica las pérdidas tanto como los beneficios; por eso el stop es obligatorio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "Las <strong>opciones</strong> son el otro gran vehículo derivado, y tienen una virtud que las hace muy atractivas: al comprarlas, tu <strong>riesgo está limitado a la prima</strong> que pagas, mientras que el beneficio potencial queda abierto. Hay dos tipos básicos: la <strong>call</strong> (derecho a comprar a un precio) y la <strong>put</strong> (derecho a vender a un precio)." },
+        { "type": "h2", "text": "El vocabulario imprescindible" },
+        { "type": "ul", "items": [
+          "<strong>Prima:</strong> lo que pagas por la opción. Es tu pérdida máxima si la compras.",
+          "<strong>Strike (precio de ejercicio):</strong> el precio al que tienes derecho a comprar (call) o vender (put).",
+          "<strong>Vencimiento:</strong> la fecha en que expira ese derecho.",
+          "<strong>Valor temporal (theta):</strong> la parte de la prima que se <strong>erosiona con el paso del tiempo</strong>, cada día un poco más, y que se acelera cerca del vencimiento."
+        ]},
+        { "type": "h2", "text": "Comprar opciones en tendencias FUERTES" },
+        { "type": "p", "html": "Aquí está el uso que destaca Cava para la compra de opciones: aprovechar <strong>tendencias fuertes</strong>. Si la tendencia es claramente alcista y con momento que la confirma, comprar <strong>calls</strong> te permite montarte en el movimiento con un riesgo acotado a la prima. Y si la tendencia es bajista fuerte, comprar <strong>puts</strong> te permite beneficiarte de la caída con esa misma ventaja: lo máximo que pierdes es lo que pagaste." },
+        { "type": "blockquote", "text": "Comprando opciones, arriesgas una cantidad conocida y limitada para aprovechar un movimiento que esperas grande. Por eso encajan en tendencias fuertes, no en mercados dormidos.", "cite": "— Sobre la compra de opciones" },
+        { "type": "h2", "text": "El enemigo del comprador: el tiempo" },
+        { "type": "p", "html": "El gran riesgo de comprar opciones no es solo equivocarse de dirección: es <strong>acertar tarde</strong>. Como el valor temporal se erosiona cada día, una tendencia que tarda mucho en arrancar puede dejar tu opción sin valor aunque al final el precio vaya a tu favor. Por eso la compra de opciones quiere <strong>movimientos fuertes y relativamente rápidos</strong>, no laterales eternos. Los <strong>warrants</strong> son una variante muy parecida en su lógica, emitidos por entidades y negociados en bolsa." },
+        { "type": "callout", "title": "Riesgo limitado no es riesgo cero", "html": "Comprar una opción acota la pérdida a la prima, y eso es una gran ventaja frente al futuro. Pero <strong>puedes perder el 100% de esa prima</strong> con facilidad si la tendencia no acompaña a tiempo, porque el valor temporal juega en tu contra cada día. <strong>No metas en primas más de lo que estés dispuesto a perder por completo</strong>, y reserva la compra de opciones para cuando la tendencia y el momento son claros." },
+        { "type": "prompt", "label": "Prompt · ¿Call, put o nada?", "text": "Actúa como mentor de trading formado en el método de José Luis Cava.\nEstoy mirando [activo] y me planteo comprar opciones. Te describo:\n- Tendencia mayor: [alcista/bajista/lateral] y su fuerza\n- Momento (MACD/RSI): [qué está haciendo]\n- Distancia al vencimiento que estoy considerando: [fecha]\nDime si la compra de call, de put o ninguna encaja con el método (comprar en tendencias fuertes), y explícame el papel del valor temporal. No me prometas rentabilidad ni me des una señal de futuro." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Comprar opciones", "desc": "Calls y puts en tendencias fuertes, con riesgo limitado a la prima", "icon": "doc" },
+        { "kind": "doc", "title": "Glosario: prima, strike, vencimiento y theta", "desc": "El vocabulario básico de las opciones", "icon": "list" },
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué derecho otorga comprar una call?",
+          "options": [
+            "El derecho a vender el activo al precio strike.",
+            "El derecho a comprar el activo al precio strike.",
+            "La obligación de comprar el activo siempre.",
+            "El derecho a cobrar dividendos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La call da derecho a comprar al strike; la put da derecho a vender.",
+            "bad": "La call es derecho a comprar al strike. La que da derecho a vender es la put."
+          }
+        },
+        {
+          "q": "Según el método de Cava, ¿cuándo encaja comprar calls o puts?",
+          "options": [
+            "En mercados laterales sin tendencia.",
+            "En tendencias fuertes: calls en alcista fuerte, puts en bajista fuerte.",
+            "Solo el día del vencimiento.",
+            "Cuando no hay momento ni dirección clara."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Comprar opciones busca aprovechar movimientos fuertes con riesgo limitado a la prima.",
+            "bad": "La compra de opciones brilla en tendencias fuertes, no en laterales donde el tiempo te come la prima."
+          }
+        },
+        {
+          "q": "¿Qué efecto tiene el valor temporal (theta) sobre una opción comprada?",
+          "options": [
+            "Aumenta su valor con el paso de los días.",
+            "Erosiona la prima cada día, y se acelera cerca del vencimiento.",
+            "No tiene ningún efecto sobre la prima.",
+            "Solo afecta a quien vende la opción."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El tiempo juega en contra del comprador: por eso quiere movimientos fuertes y rápidos.",
+            "bad": "El valor temporal erosiona la prima del comprador día a día; no la incrementa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "En la lección anterior comprábamos opciones para tendencias fuertes. Pero, ¿qué hacemos cuando el mercado está <strong>lateral, sin tendencia</strong>? Ahí la compra de opciones es una trampa: el valor temporal te va comiendo la prima mientras el precio no se mueve. La respuesta del método es darle la vuelta a la tortilla: en mercados no-tendenciales, en lugar de comprar opciones, se trata de <strong>venderlas</strong> cerca de zonas técnicas para cobrar la prima." },
+        { "type": "h2", "text": "La lógica: cobrar la prima mientras el mercado no se mueve" },
+        { "type": "p", "html": "Si en un lateral el tiempo erosiona la prima, ese desgaste que perjudica al comprador <strong>beneficia al vendedor</strong>. Vendiendo opciones cobras la prima por adelantado y, si el mercado se queda quieto o no llega al strike, el valor temporal trabaja a tu favor. La clave es <strong>dónde vender</strong>: pegado a las zonas técnicas que el precio respeta en un rango." },
+        { "type": "h2", "text": "Dónde y qué vender en un lateral" },
+        { "type": "ul", "items": [
+          "<strong>Vender calls cerca de resistencias:</strong> si el precio anda por la parte alta del rango y no esperas ruptura, vender calls cerca de la resistencia te hace cobrar la prima si el precio no la supera. <strong>Stop por encima de la resistencia.</strong>",
+          "<strong>Vender puts cerca de soportes:</strong> en la parte baja del rango, vender puts cerca del soporte cobra prima si el precio no se hunde. <strong>Stop por debajo del soporte.</strong>",
+          "<strong>Vencimientos cercanos:</strong> se eligen los vencimientos más próximos, porque el valor temporal se erosiona más rápido cerca del vencimiento y juega a favor del vendedor."
+        ]},
+        { "type": "blockquote", "text": "En lateral, el comprador de opciones pelea contra el reloj; el vendedor lo tiene de su lado. Pero a cambio asume un riesgo que solo el stop mantiene a raya.", "cite": "— Sobre la venta de opciones en rango" },
+        { "type": "h2", "text": "El riesgo y cómo se controla" },
+        { "type": "p", "html": "Vender opciones tiene <strong>un riesgo que hay que respetar mucho</strong>: si el mercado rompe la zona técnica con fuerza, la posición vendida puede generar pérdidas crecientes. Por eso esta operativa <strong>solo se hace con stop</strong>: por encima de la resistencia si vendiste calls, por debajo del soporte si vendiste puts. El stop convierte un riesgo en otra cosa <strong>definida y acotada</strong>. Sin stop, vender opciones es un error grave." },
+        { "type": "callout", "title": "Vender opciones SIEMPRE con stop", "html": "Esta es la regla que no se negocia: la venta de opciones <strong>solo es aceptable con un stop colocado al otro lado de la zona técnica</strong>. El stop define tu pérdida máxima y la mantiene controlada si el rango se rompe. Y recuerda lo anterior: esta operativa es <strong>para mercados laterales, no para tendencias</strong>; vender calls contra una tendencia alcista fuerte, o puts contra una bajista, es pelearse con la marea." },
+        { "type": "prompt", "label": "Prompt · ¿Vendo prima en este lateral?", "text": "Actúa como mentor de trading formado en el método de José Luis Cava.\nCreo que [activo] está lateral. Te describo:\n- Soporte y resistencia del rango: [niveles]\n- Posición actual del precio dentro del rango: [dónde]\n- Confirmación de que NO hay tendencia (p. ej. ADX bajo): [dato]\nDime si encaja vender calls cerca de la resistencia o puts cerca del soporte, dónde colocaría el stop y qué vencimiento usaría. Recuérdame el riesgo de vender opciones. No me prometas rentabilidad." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Operar en mercados laterales", "desc": "Vender opciones cerca de zonas técnicas según Cava", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: vender calls en resistencia, puts en soporte", "desc": "Dónde vender, qué vencimiento y dónde poner el stop", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: validar venta de prima en rango", "desc": "Comprobar lateralidad, niveles y stop", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "En un mercado lateral, ¿qué propone el método con las opciones?",
+          "options": [
+            "Comprar calls y puts a la vez.",
+            "Vender opciones cerca de zonas técnicas para cobrar la prima.",
+            "No operar opciones bajo ningún concepto.",
+            "Comprar opciones de vencimiento muy lejano."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. En lateral el tiempo beneficia al vendedor: se vende prima cerca de las zonas técnicas.",
+            "bad": "En lateral el comprador pierde con el tiempo; el método propone vender opciones cerca de zonas técnicas."
+          }
+        },
+        {
+          "q": "¿Dónde se colocaría el stop al vender calls cerca de una resistencia?",
+          "options": [
+            "Por debajo del soporte.",
+            "Por encima de la resistencia.",
+            "No se pone stop al vender opciones.",
+            "Justo en el precio de entrada."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Si vendes calls en resistencia, el stop va por encima de ella para acotar la pérdida si rompe.",
+            "bad": "Al vender calls en resistencia, el stop va por encima de esa resistencia, no en el soporte."
+          }
+        },
+        {
+          "q": "¿Por qué se eligen los vencimientos más cercanos al vender opciones en un lateral?",
+          "options": [
+            "Porque pagan más dividendos.",
+            "Porque el valor temporal se erosiona más rápido cerca del vencimiento y eso favorece al vendedor.",
+            "Porque tienen menos riesgo de ruptura.",
+            "Porque eliminan la necesidad de stop."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El desgaste temporal acelera cerca del vencimiento y trabaja a favor de quien vende la prima.",
+            "bad": "Se eligen vencimientos cercanos porque el valor temporal cae más rápido ahí, favoreciendo al vendedor. El stop sigue siendo obligatorio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "10.4",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Cerramos el módulo con un vehículo más sencillo y muy versátil: los <strong>ETFs</strong> (fondos cotizados). Un ETF es un fondo que <strong>cotiza en bolsa como una acción</strong>, pero que por dentro replica un índice, un sector, un país o una temática completa. Comprar un ETF del sector tecnológico, por ejemplo, es comprar de golpe una cesta de empresas tecnológicas, sin tener que elegir una sola." },
+        { "type": "h2", "text": "Qué replica un ETF" },
+        { "type": "ul", "items": [
+          "<strong>Índices:</strong> S&P 500, Nasdaq, Ibex… exposición al mercado entero en un solo producto.",
+          "<strong>Sectores:</strong> tecnología, banca, energía, salud… apuestas por una parte concreta del mercado.",
+          "<strong>Países y regiones:</strong> un ETF de un país o zona geográfica.",
+          "<strong>Temáticas:</strong> inteligencia artificial, energías limpias, ciberseguridad… tendencias de fondo."
+        ]},
+        { "type": "h2", "text": "La gran ventaja: especular por fuerza relativa" },
+        { "type": "p", "html": "Aquí conecta con todo el curso. Si el mercado está en tendencia alcista, no todos los sectores suben igual: unos tiran con fuerza y otros se quedan rezagados. Los ETFs permiten aplicar la <strong>fuerza relativa</strong>: ir al <strong>sector o temática más fuerte</strong> en lugar de jugártela a un único valor. Y al revés: <strong>evitar (o ponerte corto en) los sectores más débiles</strong>. Especulas sobre la idea correcta —el sector ganador— sin el riesgo específico de acertar la empresa exacta." },
+        { "type": "blockquote", "text": "No tienes que adivinar qué empresa será la mejor: basta con identificar el sector más fuerte y subirte a él con un ETF.", "cite": "— Sobre la fuerza relativa con ETFs" },
+        { "type": "h2", "text": "Diversificación, liquidez y simplicidad" },
+        { "type": "p", "html": "El ETF te da <strong>diversificación instantánea</strong> (una cesta entera en una sola compra), suele ser muy <strong>líquido</strong> y se opera con la sencillez de una acción: sin garantías, sin valor temporal, sin vencimiento. No está apalancado por defecto (cuidado con los ETFs apalancados o inversos, que son productos distintos y de mayor riesgo). Es, por eso, un vehículo cómodo para aplicar el análisis de tendencia a nivel de sectores." },
+        { "type": "callout", "title": "Primero la tendencia del mercado, luego el sector más fuerte", "html": "El ETF no cambia el método, lo aplica a otra escala. <strong>Primero diagnostica la tendencia general</strong>; si es alcista, busca con fuerza relativa el <strong>sector o temática que más tira</strong> y entra ahí. En tendencia bajista, los más débiles son candidatos a evitar o a cortos. <strong>Ojo con los ETFs apalancados/inversos:</strong> multiplican el riesgo y se desgastan en laterales; no son para mantener a la ligera." },
+        { "type": "prompt", "label": "Prompt · Elige sector por fuerza relativa", "text": "Actúa como mentor de trading formado en el método de José Luis Cava.\nQuiero aplicar fuerza relativa con ETFs. Te doy:\n- Tendencia general del mercado: [alcista/bajista/lateral]\n- Comportamiento relativo de varios sectores que observo: [cuáles suben más y cuáles se rezagan]\nAyúdame a razonar qué sector/temática es el más fuerte para ir a favor de la tendencia y cuáles evitaría, según fuerza relativa. No me des un pronóstico de precio ni me prometas rentabilidad." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Fuerza relativa y sectores", "desc": "Cómo usar ETFs para ir al sector más fuerte según Cava", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: tipos de ETF y fuerza relativa", "desc": "Índices, sectores, países y temáticas", "icon": "list" },
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es un ETF?",
+          "options": [
+            "Un contrato apalancado con garantías como el futuro.",
+            "Un fondo que cotiza en bolsa como una acción y replica un índice, sector, país o temática.",
+            "Una opción con strike y vencimiento.",
+            "Un préstamo del bróker para operar con más capital."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El ETF cotiza como una acción y replica una cesta: índice, sector, país o temática.",
+            "bad": "El ETF no es un derivado apalancado: es un fondo cotizado que replica una cesta de activos."
+          }
+        },
+        {
+          "q": "¿Cómo se aplica la fuerza relativa con ETFs en una tendencia alcista?",
+          "options": [
+            "Comprando el sector más rezagado esperando que recupere.",
+            "Yendo al sector o temática más fuerte y evitando los más débiles.",
+            "Comprando un ETF inverso del índice general.",
+            "Repartiendo lo mismo en todos los sectores por igual."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Te subes al sector que más tira y dejas de lado los débiles: fuerza relativa a favor de la tendencia.",
+            "bad": "La fuerza relativa busca el sector más fuerte a favor de la tendencia, no el rezagado ni un reparto uniforme."
+          }
+        },
+        {
+          "q": "¿Qué precaución especial mencionamos sobre los ETFs?",
+          "options": [
+            "Que todos están apalancados por defecto.",
+            "Que los ETFs apalancados o inversos multiplican el riesgo y se desgastan en laterales.",
+            "Que tienen valor temporal que se erosiona como las opciones.",
+            "Que exigen depositar garantías como los futuros."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Los apalancados/inversos son productos distintos, de más riesgo y mal compañeros de los laterales.",
+            "bad": "El ETF normal no está apalancado ni tiene valor temporal; la precaución es con los apalancados e inversos."
+          }
+        }
+      ]
+    }
+  ]
+}

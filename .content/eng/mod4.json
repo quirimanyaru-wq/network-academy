@@ -1,0 +1,279 @@
+{
+  "lessons": [
+    {
+      "id": "4.1",
+      "title": "The: el artículo definido",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "En español tenemos cuatro formas para \"el/la/los/las\". En inglés solo existe <strong>una</strong>: <strong>the</strong>. Esta es una de las mejores noticias para el estudiante hispanohablante, porque no hay que preocuparse por el género ni por el número del sustantivo." },
+        { "type": "h2", "text": "Una sola palabra para todo" },
+        { "type": "p", "html": "La palabra <strong>the</strong> sirve igual para masculino y femenino, y también para singular y plural. No cambia nunca." },
+        { "type": "ul", "items": [
+          "<strong>the boy</strong> — el chico",
+          "<strong>the girl</strong> — la chica",
+          "<strong>the boys</strong> — los chicos",
+          "<strong>the girls</strong> — las chicas",
+          "<strong>the water</strong> — el agua"
+        ] },
+        { "type": "h2", "text": "Cuándo NO se usa the" },
+        { "type": "p", "html": "Usamos <strong>the</strong> para hablar de algo concreto o ya conocido. Pero cuando hablamos de algo <em>en general</em>, el inglés NO usa el artículo, mientras que el español sí lo usa. Este es el contraste más importante de la lección." },
+        { "type": "ul", "items": [
+          "<strong>I like music.</strong> — Me gusta la música. (en general, sin 'the')",
+          "<strong>Dogs are friendly.</strong> — Los perros son amistosos. (en general)",
+          "<strong>The music here is good.</strong> — La música de aquí es buena. (algo concreto, con 'the')"
+        ] },
+        { "type": "callout", "title": "Truco rápido", "html": "Si hablas de algo <strong>en general</strong> (toda la música, todos los perros), quita el <strong>the</strong>. Si hablas de algo <strong>concreto</strong> (esa música, ese perro), pon <strong>the</strong>." },
+        { "type": "blockquote", "html": "\"I like music, but the music in this place is too loud.\" — Me gusta la música, pero la música de este lugar está muy fuerte." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía del artículo the", "desc": "Tabla con ejemplos de cuándo usar y cuándo omitir 'the'.", "icon": "file-text" },
+        { "kind": "doc", "title": "El artículo en Inglés Básico (Ogden/Ghio)", "desc": "Cómo el Basic English simplifica el uso de los artículos a 'a' y 'the'.", "icon": "book" },
+        { "kind": "link", "title": "Práctica interactiva", "desc": "Ejercicios para elegir entre poner 'the' u omitirlo.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice \"las chicas\" en inglés?",
+          "options": ["the girl", "the girls", "thes girls", "las girls"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. 'the' no cambia, y el plural se marca en el sustantivo: girls.", "bad": "Recuerda: 'the' nunca cambia; el plural se marca en el sustantivo (girls)." }
+        },
+        {
+          "q": "\"Me gusta el café\" (en general). ¿Cuál es correcta?",
+          "options": ["I like the coffee.", "I like coffee.", "I like a coffee.", "Me like coffee."],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. Cuando hablamos en general, el inglés NO usa 'the'.", "bad": "Al hablar en general, el inglés omite 'the': I like coffee." }
+        },
+        {
+          "q": "¿En qué frase SÍ se necesita 'the'?",
+          "options": ["I like ___ books.", "___ Dogs are nice.", "Close ___ door, please.", "I drink ___ water every day."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. Es una puerta concreta y conocida: Close the door.", "bad": "Es algo concreto y conocido (esa puerta): Close the door." }
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Would, may y might",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Los <strong>verbos modales</strong> son pequeñas palabras que ponemos antes de otro verbo para expresar cortesía, permiso o posibilidad. En esta lección vemos tres muy útiles: <strong>would</strong>, <strong>may</strong> y <strong>might</strong>." },
+        { "type": "h2", "text": "Regla de oro: van seguidos de infinitivo sin 'to'" },
+        { "type": "p", "html": "Después de un modal, el verbo va en su forma base, <strong>sin to</strong>. Decimos <em>I would like</em>, nunca <em>I would to like</em>." },
+        { "type": "ul", "items": [
+          "<strong>I would go.</strong> — Yo iría. (correcto)",
+          "<strong>I would to go.</strong> — incorrecto",
+          "<strong>May I sit?</strong> — ¿Puedo sentarme? (correcto)"
+        ] },
+        { "type": "h2", "text": "Would: cortesía y condicional" },
+        { "type": "ul", "items": [
+          "<strong>I would like a coffee.</strong> — Me gustaría un café.",
+          "<strong>Would you help me?</strong> — ¿Me ayudarías?",
+          "<strong>I would go, but I am tired.</strong> — Iría, pero estoy cansado."
+        ] },
+        { "type": "h2", "text": "May: permiso y posibilidad" },
+        { "type": "ul", "items": [
+          "<strong>May I come in?</strong> — ¿Puedo pasar? (pedir permiso, formal)",
+          "<strong>It may rain today.</strong> — Puede que llueva hoy. (posibilidad)"
+        ] },
+        { "type": "h2", "text": "Might: posibilidad menor" },
+        { "type": "ul", "items": [
+          "<strong>It might rain.</strong> — Quizá llueva. (menos seguro que 'may')",
+          "<strong>She might come later.</strong> — Quizá ella venga más tarde."
+        ] },
+        { "type": "callout", "title": "May vs. Might", "html": "Usa <strong>may</strong> cuando ves la posibilidad como bastante real; usa <strong>might</strong> cuando la ves más dudosa o lejana. ¡Pero ambas son correctas para hablar de posibilidad!" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Los modales would, may, might", "desc": "Resumen con usos y ejemplos traducidos.", "icon": "file-text" },
+        { "kind": "doc", "title": "Modales en Inglés Básico (Ogden/Ghio)", "desc": "El papel de 'may' y 'will/would' entre las 850 palabras del Basic English.", "icon": "book" },
+        { "kind": "spark", "title": "Diálogo de cortesía", "desc": "Audio corto pidiendo cosas con 'would' y 'may'.", "icon": "zap" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la forma correcta para pedir un café con cortesía?",
+          "options": ["I would to like a coffee.", "I would like a coffee.", "I like would a coffee.", "I would liked a coffee."],
+          "correct": 1,
+          "feedback": { "good": "Perfecto. Tras un modal, el verbo va sin 'to': would like.", "bad": "Tras un modal el verbo va en forma base sin 'to': I would like a coffee." }
+        },
+        {
+          "q": "Para pedir permiso de forma formal, ¿qué dirías?",
+          "options": ["May I come in?", "I may come in?", "Come in I may?", "May to come in?"],
+          "correct": 0,
+          "feedback": { "good": "Correcto. 'May I...?' es la forma cortés de pedir permiso.", "bad": "La forma correcta es 'May I come in?' para pedir permiso." }
+        },
+        {
+          "q": "\"Quizá llueva (pero no es muy probable)\". ¿Cuál encaja mejor?",
+          "options": ["It would rain.", "It might rain.", "It like rain.", "It to rain."],
+          "correct": 1,
+          "feedback": { "good": "Bien. 'Might' expresa una posibilidad menor o más dudosa.", "bad": "Para una posibilidad menor usamos 'might': It might rain." }
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "El plural de los sustantivos",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "Formar el plural en inglés es muy sencillo: en la gran mayoría de los casos solo añadimos una <strong>-s</strong> al final del sustantivo. Veamos la regla general y una pequeña excepción." },
+        { "type": "h2", "text": "Regla general: + s" },
+        { "type": "ul", "items": [
+          "<strong>book → books</strong> — libro → libros",
+          "<strong>cat → cats</strong> — gato → gatos",
+          "<strong>car → cars</strong> — coche → coches",
+          "<strong>house → houses</strong> — casa → casas"
+        ] },
+        { "type": "h2", "text": "Tras s, x, ch, sh: + es" },
+        { "type": "p", "html": "Cuando el sustantivo termina en sonidos como <strong>s, x, ch o sh</strong>, añadimos <strong>-es</strong> para poder pronunciarlo." },
+        { "type": "ul", "items": [
+          "<strong>box → boxes</strong> — caja → cajas",
+          "<strong>bus → buses</strong> — autobús → autobuses",
+          "<strong>watch → watches</strong> — reloj → relojes",
+          "<strong>dish → dishes</strong> — plato → platos"
+        ] },
+        { "type": "h2", "text": "Ojo: el adjetivo NO se pluraliza" },
+        { "type": "p", "html": "Este es un error típico del hispanohablante. En español decimos \"coches rojos\", pero en inglés el adjetivo <strong>nunca</strong> lleva -s. Solo el sustantivo cambia." },
+        { "type": "ul", "items": [
+          "<strong>red cars</strong> — coches rojos (NO 'reds cars')",
+          "<strong>big houses</strong> — casas grandes (NO 'bigs houses')"
+        ] },
+        { "type": "callout", "title": "Recuerda", "html": "El plural se marca solo en el <strong>sustantivo</strong>. El adjetivo queda igual: <em>two big dogs</em> = dos perros grandes." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Reglas del plural", "desc": "Tabla con +s y +es y muchos ejemplos.", "icon": "file-text" },
+        { "kind": "doc", "title": "El plural en Inglés Básico (Ogden/Ghio)", "desc": "Cómo el Basic English forma el plural de sus sustantivos.", "icon": "book" },
+        { "kind": "link", "title": "Ejercicios de plurales", "desc": "Practica eligiendo entre -s y -es.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el plural de \"box\"?",
+          "options": ["boxs", "boxes", "boxies", "box"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Tras -x añadimos -es: boxes.", "bad": "Tras s, x, ch o sh se añade -es: boxes." }
+        },
+        {
+          "q": "¿Cómo se dice \"coches rojos\"?",
+          "options": ["reds cars", "red cars", "reds car", "red car"],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. El adjetivo nunca se pluraliza: red cars.", "bad": "El adjetivo no lleva -s en inglés: red cars." }
+        },
+        {
+          "q": "¿Cuál de estos plurales está bien formado?",
+          "options": ["dishs", "watchs", "dishes", "busses simples"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. 'dish' termina en -sh, así que el plural es dishes.", "bad": "Tras -sh se añade -es: dish → dishes." }
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "Los números",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "Saber los números es esencial para hablar de <strong>precios, edades y cantidades</strong>. Vamos a aprender los números cardinales del 1 al 100 y un patrón clave que evita confusiones." },
+        { "type": "h2", "text": "Del 1 al 12" },
+        { "type": "ul", "items": [
+          "<strong>one, two, three, four</strong> — uno, dos, tres, cuatro",
+          "<strong>five, six, seven, eight</strong> — cinco, seis, siete, ocho",
+          "<strong>nine, ten, eleven, twelve</strong> — nueve, diez, once, doce"
+        ] },
+        { "type": "h2", "text": "El patrón -teen vs -ty" },
+        { "type": "p", "html": "Aquí está el truco más importante. La terminación <strong>-teen</strong> es para los números del 13 al 19. La terminación <strong>-ty</strong> es para las decenas (20, 30, 40...). ¡No los confundas!" },
+        { "type": "ul", "items": [
+          "<strong>thirteen</strong> — trece (13) vs. <strong>thirty</strong> — treinta (30)",
+          "<strong>fourteen</strong> — catorce (14) vs. <strong>forty</strong> — cuarenta (40)",
+          "<strong>fifteen</strong> — quince (15) vs. <strong>fifty</strong> — cincuenta (50)"
+        ] },
+        { "type": "h2", "text": "Las decenas y el cien" },
+        { "type": "ul", "items": [
+          "<strong>twenty, thirty, forty, fifty</strong> — veinte, treinta, cuarenta, cincuenta",
+          "<strong>sixty, seventy, eighty, ninety</strong> — sesenta, setenta, ochenta, noventa",
+          "<strong>twenty-one, forty-five</strong> — veintiuno, cuarenta y cinco",
+          "<strong>one hundred</strong> — cien (100)"
+        ] },
+        { "type": "h2", "text": "Usar los números en la vida real" },
+        { "type": "ul", "items": [
+          "<strong>It costs ten dollars.</strong> — Cuesta diez dólares. (precio)",
+          "<strong>I am thirty years old.</strong> — Tengo treinta años. (edad)",
+          "<strong>I have two children.</strong> — Tengo dos hijos. (cantidad)"
+        ] },
+        { "type": "callout", "title": "Escucha el final", "html": "La diferencia entre <strong>thirteen</strong> (13) y <strong>thirty</strong> (30) está en el final: <em>-teen</em> suena más largo y acentuado al final. ¡Presta atención al hablar de precios!" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Números del 1 al 100", "desc": "Lista completa con escritura y pronunciación.", "icon": "file-text" },
+        { "kind": "doc", "title": "Números en Inglés Básico (Ogden/Ghio)", "desc": "Los números dentro del vocabulario de 850 palabras.", "icon": "book" },
+        { "kind": "spark", "title": "Audio de los números", "desc": "Escucha el contraste -teen vs -ty.", "icon": "zap" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se escribe el número 30?",
+          "options": ["thirteen", "thirty", "threety", "thirtteen"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Las decenas usan -ty: thirty.", "bad": "30 es 'thirty' (-ty para decenas); 'thirteen' es 13." }
+        },
+        {
+          "q": "\"Tengo cuarenta años.\" ¿Cuál es correcta?",
+          "options": ["I am fourteen years old.", "I have forty years.", "I am forty years old.", "I am forty year old."],
+          "correct": 2,
+          "feedback": { "good": "Muy bien. La edad se dice con 'be': I am forty years old.", "bad": "La edad usa el verbo 'be': I am forty years old." }
+        },
+        {
+          "q": "¿Cuál par muestra correctamente 15 y 50?",
+          "options": ["fifteen / fifty", "fifty / fifteen", "fiveteen / fivety", "fifteen / fiftteen"],
+          "correct": 0,
+          "feedback": { "good": "Exacto. 15 = fifteen (-teen), 50 = fifty (-ty).", "bad": "15 es fifteen (-teen) y 50 es fifty (-ty)." }
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": "La terminación -ly y las palabras compuestas",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El inglés tiene dos herramientas geniales para crear palabras nuevas a partir de las que ya conoces: la terminación <strong>-ly</strong> para formar adverbios, y las <strong>palabras compuestas</strong>, que unen dos palabras básicas en una sola." },
+        { "type": "h2", "text": "Formar adverbios con -ly" },
+        { "type": "p", "html": "Un adverbio dice <em>cómo</em> se hace algo. En español terminan en <strong>-mente</strong>; en inglés terminan en <strong>-ly</strong>. La fórmula es: adjetivo + ly." },
+        { "type": "ul", "items": [
+          "<strong>quick → quickly</strong> — rápido → rápidamente",
+          "<strong>slow → slowly</strong> — lento → lentamente",
+          "<strong>bad → badly</strong> — malo → mal",
+          "<strong>glad → gladly</strong> — contento → con gusto"
+        ] },
+        { "type": "blockquote", "html": "\"Please speak slowly.\" — Por favor, habla despacio." },
+        { "type": "h2", "text": "Palabras compuestas del Basic English" },
+        { "type": "p", "html": "El Basic English crea muchas palabras uniendo dos básicas. Si conoces las partes, entiendes el todo. ¡Es como un rompecabezas!" },
+        { "type": "ul", "items": [
+          "<strong>some + thing = something</strong> — algo",
+          "<strong>any + body = anybody</strong> — cualquiera / alguien",
+          "<strong>sun + light = sunlight</strong> — luz del sol",
+          "<strong>no + body = nobody</strong> — nadie",
+          "<strong>after + noon = afternoon</strong> — tarde"
+        ] },
+        { "type": "callout", "title": "El poder de combinar", "html": "Con las 850 palabras del Basic English puedes formar cientos de palabras compuestas. Aprende las piezas básicas y multiplicarás tu vocabulario sin memorizar listas nuevas." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Adverbios en -ly y compuestos", "desc": "Listas de adjetivos transformados y palabras compuestas comunes.", "icon": "file-text" },
+        { "kind": "doc", "title": "Palabras compuestas en Inglés Básico (Ogden/Ghio)", "desc": "Cómo el Basic English combina palabras para ampliar el vocabulario.", "icon": "book" },
+        { "kind": "link", "title": "Práctica de adverbios", "desc": "Convierte adjetivos en adverbios con -ly.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el adverbio de \"slow\" (lento)?",
+          "options": ["slowy", "slowly", "slowness", "slower"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Adjetivo + ly = slowly (lentamente).", "bad": "Se forma con adjetivo + ly: slow → slowly." }
+        },
+        {
+          "q": "¿Qué dos palabras forman \"sunlight\"?",
+          "options": ["sun + night", "son + light", "sun + light", "sunny + light"],
+          "correct": 2,
+          "feedback": { "good": "Muy bien. sun (sol) + light (luz) = sunlight (luz del sol).", "bad": "Es sun (sol) + light (luz) = sunlight." }
+        },
+        {
+          "q": "\"Cualquiera puede hacerlo.\" ¿Qué palabra compuesta significa \"cualquiera\"?",
+          "options": ["nobody", "somebody", "anybody", "everything"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. any + body = anybody (cualquiera).", "bad": "any + body = anybody significa 'cualquiera'." }
+        }
+      ]
+    }
+  ]
+}

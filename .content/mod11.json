@@ -1,0 +1,185 @@
+{
+  "lessons": [
+    {
+      "id": "11.1",
+      "title": "Un sistema simple: cruce de medias en 5 min",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "En este módulo bajamos a la operativa real de intradía con el <strong>enfoque práctico de Alex Ruiz</strong>: sistemas sencillos, repetibles y aplicados con disciplina. El primer ladrillo es un sistema que cualquiera puede entender en cinco minutos: el <strong>cruce de medias móviles en temporalidad de 5 minutos</strong>." },
+        { "type": "p", "html": "La idea de fondo conecta directamente con José Luis Cava: <strong>no gana quien tiene el sistema más complejo, sino quien aplica un sistema sencillo con constancia</strong>. La ventaja aquí no está en la fórmula, sino en la repetición mecánica sin saltarse reglas." },
+        { "type": "h2", "text": "Las reglas del sistema" },
+        { "type": "p", "html": "Trabajamos con dos medias móviles sobre el gráfico de 5 minutos (por ejemplo, una rápida y una lenta). Alex Ruiz lo aplica, entre otros activos, sobre el <strong>oro</strong>. Las reglas son intencionadamente cortas:" },
+        { "type": "ul", "items": [
+          "<strong>Entrada:</strong> cuando la media rápida cruza a la lenta a favor del sesgo del día (largos si el sesgo es alcista, cortos si es bajista).",
+          "<strong>Salida:</strong> al cruce contrario de las medias o al alcanzar un objetivo previamente definido.",
+          "<strong>Stop:</strong> técnico y ajustado, por debajo (o encima) del último giro relevante del precio.",
+          "<strong>Filtro:</strong> solo operamos en la dirección del sesgo; ignoramos las señales que van contra él."
+        ]},
+        { "type": "blockquote", "text": "Un sistema sencillo, aplicado con disciplina, supera a un sistema brillante aplicado con desorden.", "cite": "— José Luis Cava (idea recurrente)" },
+        { "type": "callout", "title": "El cruce no es magia", "html": "El cruce de medias <strong>no predice el futuro</strong>: simplemente te da una regla objetiva para entrar y salir. Habrá señales falsas y rachas de pérdidas. Su valor es quitarte la decisión emocional del momento, no acertar siempre." },
+        { "type": "p", "html": "Antes de operarlo con dinero real, conviene <strong>verlo en demo durante semanas</strong> y registrar cada señal. Así interiorizas cómo se comporta en días de tendencia frente a días laterales, donde el cruce genera más ruido." },
+        { "type": "prompt", "label": "Prompt · Definir tu sistema", "text": "Ayúdame a escribir en 5 líneas las reglas exactas de un sistema de cruce de medias en 5 minutos para [activo], incluyendo condición de entrada según sesgo, salida, stop técnico y un filtro para evitar mercados laterales." }
+      ],
+      "resources": [
+        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Operativa intradía real con sistemas simples como referencia práctica.", "icon": "link" },
+        { "kind": "pdf", "title": "Ficha del sistema de cruce de medias", "desc": "Resumen visual de entrada, salida, stop y filtro de sesgo en una sola página.", "icon": "doc" },
+        { "kind": "doc", "title": "Checklist de validación en demo", "desc": "Lista para registrar señales y comportamiento del sistema antes de operar real.", "icon": "list" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la principal virtud del sistema de cruce de medias propuesto?",
+          "options": ["Que predice los giros del mercado", "Su simplicidad y repetición mecánica", "Que garantiza más aciertos que fallos", "Que solo funciona en el oro"],
+          "correct": 1,
+          "feedback": { "good": "Exacto: la fuerza está en la simplicidad y en repetirlo con disciplina, no en acertar siempre.", "bad": "Revisa: ningún sistema predice ni garantiza aciertos; su valor es la simplicidad repetible." }
+        },
+        {
+          "q": "Según las reglas, ¿qué señales debemos ignorar?",
+          "options": ["Las que van a favor del sesgo del día", "Las que aparecen en horario de alta liquidez", "Las que van en contra del sesgo del día", "Todas las del gráfico de 5 minutos"],
+          "correct": 2,
+          "feedback": { "good": "Correcto: el filtro consiste en operar solo a favor del sesgo y descartar las contrarias.", "bad": "Recuerda el filtro: solo operamos a favor del sesgo; las contrarias se ignoran." }
+        },
+        {
+          "q": "¿Qué se recomienda hacer antes de operar el sistema con dinero real?",
+          "options": ["Aumentar el apalancamiento al máximo", "Probarlo en demo y registrar cada señal durante semanas", "Operar en horas de baja liquidez para practicar", "Saltarse el stop para no cortar operaciones"],
+          "correct": 1,
+          "feedback": { "good": "Así es: validarlo en demo y registrar señales te muestra cómo se comporta en distintos días.", "bad": "Lo prudente es validarlo en demo y registrar señales antes de arriesgar capital." }
+        }
+      ]
+    },
+    {
+      "id": "11.2",
+      "title": "La rutina diaria del trader",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Un buen sistema no sirve de nada sin una <strong>rutina que lo sostenga</strong>. La diferencia entre un trader que aguanta en el tiempo y uno que se quema casi nunca está en la señal: está en el trabajo invisible que rodea cada operación." },
+        { "type": "p", "html": "Alex Ruiz insiste en que vivir del trading se parece más a un oficio con horario que a una apuesta. <strong>Misma hora, misma preparación, mismas reglas</strong>, día tras día." },
+        { "type": "h2", "text": "Las fases del día" },
+        { "type": "ul", "items": [
+          "<strong>Preparación previa:</strong> marcar niveles clave, definir el sesgo del día y revisar la agenda macro (noticias que muevan el activo).",
+          "<strong>Franja de operativa:</strong> operar solo en las horas de mayor liquidez, donde el sistema funciona mejor.",
+          "<strong>Ejecución:</strong> aplicar las reglas sin improvisar ni saltarse el stop.",
+          "<strong>Registro:</strong> anotar cada operación en la bitácora (entrada, salida, motivo, emoción).",
+          "<strong>Desconexión:</strong> parar al cumplir el objetivo del día o el tope de pérdida, sin sobreoperar."
+        ]},
+        { "type": "p", "html": "La fase más subestimada es la <strong>desconexión</strong>. Saber parar cuando ya cumpliste tu objetivo —o cuando alcanzaste tu límite de pérdida— protege tanto el capital como la cabeza para el día siguiente." },
+        { "type": "blockquote", "text": "Los resultados son la punta del iceberg; debajo está la rutina que nadie ve.", "cite": "— Enfoque práctico de Alex Ruiz" },
+        { "type": "callout", "title": "El enemigo es sobreoperar", "html": "La mayoría de los malos días no vienen de una mala señal, sino de <strong>seguir operando después de cumplir el plan</strong>: revancha tras una pérdida o codicia tras una ganancia. La regla de parar es parte del sistema, no algo opcional." },
+        { "type": "p", "html": "Operar fuera de la franja de alta liquidez suele añadir ruido y spreads peores. <strong>Menos horas frente a la pantalla, mejor ejecutadas</strong>, casi siempre rinde más que estar pegado al gráfico todo el día." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Plantilla de rutina diaria", "desc": "Estructura por fases: preparación, operativa, ejecución, registro y desconexión.", "icon": "list" },
+        { "kind": "link", "title": "Alex Ruiz en vivo (@AlexRuiiz)", "desc": "Observa cómo estructura preparación y franja horaria un daily trader.", "icon": "link" },
+        { "kind": "pdf", "title": "Guía de bitácora de operaciones", "desc": "Qué anotar en cada trade para revisar tu desempeño con datos.", "icon": "doc" },
+        { "kind": "spark", "title": "Recordatorio: regla de parada", "desc": "Tarjeta con tus topes de objetivo y pérdida diaria a la vista.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué fase de la rutina protege el capital y la mente para el día siguiente?",
+          "options": ["La preparación previa", "La franja de operativa", "La desconexión y la regla de parada", "El aumento de posiciones"],
+          "correct": 2,
+          "feedback": { "good": "Correcto: saber parar al cumplir objetivo o tope evita el daño de sobreoperar.", "bad": "Revisa: es la desconexión, parar al cumplir objetivo o tope de pérdida." }
+        },
+        {
+          "q": "¿Por qué se recomienda operar solo en horas de mayor liquidez?",
+          "options": ["Porque el sistema funciona mejor y hay menos ruido", "Porque garantiza beneficios", "Porque el broker cobra menos comisión por la mañana", "Porque así se puede operar sin stop"],
+          "correct": 0,
+          "feedback": { "good": "Eso es: más liquidez suele significar mejor ejecución y menos ruido.", "bad": "No garantiza beneficios; la razón es mejor ejecución y menos ruido." }
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "title": "Tu plan de trading en una página",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Un plan de trading que ocupa veinte páginas no se cumple. Por eso aquí lo reducimos a lo esencial: <strong>un plan que cabe en una sola página</strong> y que, sobre todo, vas a respetar de verdad." },
+        { "type": "p", "html": "El objetivo no es tener un documento bonito, sino <strong>quitar la improvisación</strong>. Cuando el mercado se mueve rápido, tu plan ya decidió por ti." },
+        { "type": "h2", "text": "Los seis apartados imprescindibles" },
+        { "type": "ul", "items": [
+          "<strong>Qué mercados:</strong> uno o dos activos que conoces bien (no diez a la vez).",
+          "<strong>En qué horario:</strong> tu franja de operativa concreta.",
+          "<strong>Qué sistema:</strong> reglas de entrada, salida y stop (las del cruce de medias, por ejemplo).",
+          "<strong>Cuánto riesgo por operación:</strong> un porcentaje fijo y pequeño del capital.",
+          "<strong>Cuánto riesgo diario:</strong> el tope de pérdida que, alcanzado, cierra el día.",
+          "<strong>Reglas de parada:</strong> objetivo diario y condiciones para dejar de operar."
+        ]},
+        { "type": "p", "html": "Fíjate en que <strong>la gestión del riesgo ocupa la mitad del plan</strong>. No es casualidad: definir cuánto puedes perder importa más que definir cuánto quieres ganar." },
+        { "type": "blockquote", "text": "Plan corto que se cumple, mejor que plan perfecto que se ignora.", "cite": "— Principio de operativa práctica" },
+        { "type": "callout", "title": "Un plan vivo, no un adorno", "html": "El plan solo vale si lo <strong>revisas y lo cumples</strong>. Imprímelo, tenlo al lado de la pantalla y, cada cierto tiempo, ajústalo con lo que aprendas en tu bitácora. Un plan que no se mira es como no tener plan." },
+        { "type": "prompt", "label": "Prompt · Plan en una página", "text": "Redacta mi plan de trading en una sola página con estos seis apartados: mercados, horario, sistema (entrada/salida/stop), riesgo por operación, riesgo diario y reglas de parada. Usa mis datos: [completa aquí]." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Plantilla: plan de trading en 1 página", "desc": "Documento editable con los seis apartados listos para rellenar.", "icon": "doc" },
+        { "kind": "link", "title": "Referencia práctica de Alex Ruiz (@AlexRuiiz)", "desc": "Cómo un daily trader define mercados, horario y gestión de riesgo.", "icon": "link" },
+        { "kind": "list", "title": "Checklist de coherencia del plan", "desc": "Verifica que tu riesgo por operación y diario sean compatibles.", "icon": "list" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la idea central del plan en una página?",
+          "options": ["Que sea muy detallado aunque no se cumpla", "Que sea corto y que de verdad lo respetes", "Que solo incluya el objetivo de beneficio", "Que cambie en cada operación"],
+          "correct": 1,
+          "feedback": { "good": "Exacto: un plan breve que se cumple vale más que uno extenso que se ignora.", "bad": "La clave es que sea corto y, sobre todo, que lo cumplas." }
+        },
+        {
+          "q": "¿Qué parte del plan ocupa aproximadamente la mitad de los apartados?",
+          "options": ["La elección de broker", "La gestión del riesgo", "El análisis fundamental", "La predicción de precios"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: riesgo por operación, riesgo diario y reglas de parada son el núcleo.", "bad": "Revisa: la gestión del riesgo es la que concentra la mitad del plan." }
+        },
+        {
+          "q": "¿Qué se recomienda hacer con el plan una vez escrito?",
+          "options": ["Guardarlo y no volver a mirarlo", "Tenerlo a la vista, cumplirlo y revisarlo con la bitácora", "Cambiarlo cada vez que pierdes una operación", "Compartirlo para recibir señales"],
+          "correct": 1,
+          "feedback": { "good": "Así es: un plan vivo se tiene a la vista, se cumple y se ajusta con datos.", "bad": "Un plan solo sirve si lo tienes a la vista, lo cumples y lo revisas con tu bitácora." }
+        }
+      ]
+    },
+    {
+      "id": "11.4",
+      "title": "Vivir del trading siendo 'una persona normal'",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "El mensaje más honesto de Alex Ruiz es también el más liberador: <strong>no hace falta ser un genio para vivir del trading</strong>. Hace falta consistencia, expectativas realistas y un proceso que se repite. Lo extraordinario no es el talento, es la disciplina sostenida." },
+        { "type": "p", "html": "Esto choca con la fantasía del enriquecimiento rápido. La realidad es más aburrida y más sana: <strong>repetir un proceso correcto</strong>, proteger el capital y crecer poco a poco." },
+        { "type": "h2", "text": "Los pilares de una carrera sostenible" },
+        { "type": "ul", "items": [
+          "<strong>Consistencia:</strong> aplicar el mismo sistema y la misma rutina sin saltos emocionales.",
+          "<strong>Expectativas realistas:</strong> no buscar hacerse rico rápido; aceptar rachas malas como parte del juego.",
+          "<strong>Proteger el capital:</strong> la prioridad número uno es no arruinarse, no ganar mucho.",
+          "<strong>Escalar de forma sostenible:</strong> crecer cuando los resultados lo justifican, no antes."
+        ]},
+        { "type": "p", "html": "Sobre el escalado, una vía que menciona Alex es operar con <strong>cuentas fondeadas</strong> en lugar de arriesgar los ahorros propios: superas una evaluación y operas un capital de la firma bajo sus reglas. No es dinero gratis ni un atajo, pero permite escalar el tamaño <strong>sin poner en riesgo tu colchón personal</strong>." },
+        { "type": "blockquote", "text": "La rentabilidad viene de repetir un proceso, no de un golpe de suerte.", "cite": "— Enfoque de Alex Ruiz" },
+        { "type": "callout", "title": "Expectativas honestas", "html": "Nadie puede prometerte rentabilidades ni garantizar que vivirás del trading. La mayoría de quienes lo intentan no lo consigue. Lo que sí está en tu mano es <strong>el proceso</strong>: sistema simple, rutina, gestión de riesgo y paciencia. Eso no asegura ganar, pero es la única base seria." },
+        { "type": "p", "html": "Conecta todo el método: el sistema simple del módulo (11.1), la rutina (11.2) y el plan en una página (11.3) son las piezas de ese proceso repetible. <strong>Vivir del trading, si llega, es la consecuencia de hacerlo bien muchas veces</strong>, no el objetivo de cada operación." },
+        { "type": "prompt", "label": "Prompt · Expectativas realistas", "text": "Ayúdame a escribir mis objetivos de trading para los próximos 6 meses centrados en el proceso (cumplir reglas, riesgo, rutina) en lugar de en una cifra de beneficio, con expectativas realistas y sin promesas de rentabilidad." }
+      ],
+      "resources": [
+        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "El mensaje de vivir del trading siendo una persona normal, con cuentas fondeadas.", "icon": "link" },
+        { "kind": "doc", "title": "Guía de objetivos por proceso", "desc": "Plantilla para fijar metas centradas en disciplina, no en beneficio.", "icon": "doc" },
+        { "kind": "pdf", "title": "Introducción a las cuentas fondeadas", "desc": "Qué son, cómo funcionan las evaluaciones y sus reglas, sin promesas.", "icon": "doc" },
+        { "kind": "spark", "title": "Mantra: proteger primero", "desc": "Recordatorio de que la prioridad es no arruinarse, no ganar mucho.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "Según el enfoque de Alex Ruiz, ¿de dónde viene la rentabilidad sostenible?",
+          "options": ["De un golpe de suerte puntual", "De repetir un proceso correcto con consistencia", "De usar el sistema más complejo posible", "De aumentar el riesgo en cada operación"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: la consistencia en el proceso es la base, no la suerte.", "bad": "Revisa: viene de repetir un proceso correcto, no de la suerte ni del riesgo alto." }
+        },
+        {
+          "q": "¿Cuál es la prioridad número uno del trader según la lección?",
+          "options": ["Ganar lo máximo posible cada día", "Proteger el capital y no arruinarse", "Operar el mayor número de horas", "Predecir la dirección del mercado"],
+          "correct": 1,
+          "feedback": { "good": "Eso es: proteger el capital está por encima de buscar grandes ganancias.", "bad": "La prioridad es proteger el capital; ganar mucho es secundario." }
+        },
+        {
+          "q": "¿Qué papel tienen las cuentas fondeadas en el escalado?",
+          "options": ["Son dinero gratis sin reglas", "Permiten escalar tamaño sin arriesgar los ahorros propios", "Garantizan vivir del trading", "Eliminan la necesidad de un plan"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: permiten crecer en tamaño protegiendo tu colchón personal, bajo reglas de la firma.", "bad": "No son dinero gratis ni garantizan nada: sirven para escalar sin arriesgar tus ahorros." }
+        }
+      ]
+    }
+  ]
+}

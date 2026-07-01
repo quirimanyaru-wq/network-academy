@@ -1,0 +1,244 @@
+{
+  "lessons": [
+    {
+      "id": "5.1",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Hasta ahora hemos hablado en presente. En esta lección damos un paso enorme: contar cosas que <strong>ya pasaron</strong>. La buena noticia para el hispanohablante es que en inglés casi todos los verbos forman su pasado de la misma manera: agregando la terminación <strong>-ed</strong>. La otra noticia es que hay un grupo de verbos muy usados que son irregulares y conviene memorizar." },
+        { "type": "h2", "text": "Verbos regulares: solo agrega -ed" },
+        { "type": "p", "html": "Un verbo es regular cuando su pasado se forma añadiendo <strong>-ed</strong> al final. Lo mejor de todo: el pasado es <strong>igual para todas las personas</strong> (I, you, he, she, we, they). No cambia." },
+        { "type": "ul", "items": [
+          "<strong>I worked yesterday.</strong> — Trabajé ayer.",
+          "<strong>She played with the dog.</strong> — Ella jugó con el perro.",
+          "<strong>We watched a film.</strong> — Vimos una película.",
+          "<strong>They opened the door.</strong> — Ellos abrieron la puerta."
+        ] },
+        { "type": "p", "html": "Pequeño detalle de ortografía: si el verbo ya termina en <strong>-e</strong>, solo agregas <strong>-d</strong> (live → lived, like → liked)." },
+        { "type": "h2", "text": "La pronunciación de -ed: /t/, /d/ o /id/" },
+        { "type": "p", "html": "Aunque siempre se escribe <strong>-ed</strong>, se pronuncia de tres maneras según el sonido anterior. No te preocupes por memorizar reglas técnicas: con el oído lo irás dominando." },
+        { "type": "ul", "items": [
+          "<strong>/t/</strong> tras sonido sordo: <strong>worked</strong> (suena \"workt\") — trabajé.",
+          "<strong>/d/</strong> tras sonido sonoro: <strong>played</strong> (suena \"playd\") — jugué.",
+          "<strong>/id/</strong> tras t o d: <strong>wanted</strong> (suena \"wanted\") — quise/quería."
+        ] },
+        { "type": "h2", "text": "Verbos irregulares básicos" },
+        { "type": "p", "html": "Estos no usan -ed: cambian de forma. Son de los más usados del idioma, así que vale la pena aprenderlos como vocabulario nuevo." },
+        { "type": "ul", "items": [
+          "<strong>I went home.</strong> (go → went) — Fui a casa.",
+          "<strong>She took the bus.</strong> (take → took) — Ella tomó el autobús.",
+          "<strong>He got a letter.</strong> (get → got) — Él recibió una carta.",
+          "<strong>We made dinner.</strong> (make → made) — Hicimos la cena.",
+          "<strong>They said yes.</strong> (say → said) — Ellos dijeron que sí.",
+          "<strong>I saw you.</strong> (see → saw) — Te vi.",
+          "<strong>She gave me a book.</strong> (give → gave) — Ella me dio un libro.",
+          "<strong>He came late.</strong> (come → came) — Él llegó tarde."
+        ] },
+        { "type": "callout", "title": "Truco de memoria", "html": "El pasado en inglés <strong>no cambia con la persona</strong>: \"I went\", \"she went\", \"they went\". Esto es más fácil que en español, donde el verbo cambia para cada pronombre. Concéntrate solo en aprender la forma del pasado y úsala para todos." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Lista de 20 verbos irregulares esenciales", "desc": "Tabla presente/pasado con traducción y ejemplo para imprimir.", "icon": "file-text" },
+        { "kind": "spark", "title": "Práctica de pronunciación -ed", "desc": "Ejercicio de audio para distinguir /t/, /d/ y /id/.", "icon": "mic" },
+        { "kind": "doc", "title": "El pasado en Inglés Básico (Ogden/Ghio)", "desc": "Cómo el método de 850 palabras introduce los tiempos pasados.", "icon": "book" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el pasado correcto de \"work\"?",
+          "options": ["worken", "worked", "worgit", "wrought"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Es un verbo regular: work → worked.", "bad": "Recuerda: los verbos regulares forman el pasado con -ed. Es \"worked\"." }
+        },
+        {
+          "q": "\"Fui a casa\" se dice...",
+          "options": ["I goed home.", "I go home.", "I went home.", "I gone home."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. \"go\" es irregular: su pasado es \"went\".", "bad": "\"go\" es irregular y no usa -ed. Su pasado es \"went\"." }
+        },
+        {
+          "q": "¿Qué afirmación sobre el pasado en inglés es verdadera?",
+          "options": ["Cambia según la persona, como en español", "Es igual para todas las personas", "Solo existe para \"I\"", "Siempre se pronuncia /id/"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. \"I went\", \"she went\", \"they went\": la forma no cambia.", "bad": "A diferencia del español, el pasado inglés no cambia con la persona." }
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Hay una duda que persigue a casi todo hispanohablante: en español decimos \"hacer\" para todo, pero el inglés tiene <strong>dos verbos</strong> distintos para esa idea: <strong>do</strong> y <strong>make</strong>. Saber cuándo usar cada uno te hará sonar mucho más natural." },
+        { "type": "h2", "text": "Do: realizar acciones, tareas y actividades" },
+        { "type": "p", "html": "Usamos <strong>do</strong> cuando hablamos de <strong>realizar una actividad, un trabajo o una tarea</strong>, sin enfocarnos en un resultado físico nuevo. Piensa en \"ocuparse de algo\"." },
+        { "type": "ul", "items": [
+          "<strong>I do my homework.</strong> — Hago mi tarea.",
+          "<strong>She does the work.</strong> — Ella hace el trabajo.",
+          "<strong>We do the dishes.</strong> — Lavamos los platos.",
+          "<strong>He does business.</strong> — Él hace negocios."
+        ] },
+        { "type": "h2", "text": "Make: crear, producir o fabricar algo" },
+        { "type": "p", "html": "Usamos <strong>make</strong> cuando <strong>creamos o producimos</strong> algo nuevo: un objeto, una comida, una decisión, un sonido. Algo aparece como resultado." },
+        { "type": "ul", "items": [
+          "<strong>I make a cake.</strong> — Hago un pastel.",
+          "<strong>She makes a decision.</strong> — Ella toma una decisión.",
+          "<strong>They make a plan.</strong> — Ellos hacen un plan.",
+          "<strong>He made coffee.</strong> — Él hizo café."
+        ] },
+        { "type": "h2", "text": "Ejemplos contrastados" },
+        { "type": "p", "html": "Compara las dos columnas. Verás que <strong>do</strong> es \"ocuparse / realizar\" y <strong>make</strong> es \"producir / crear\"." },
+        { "type": "ul", "items": [
+          "<strong>do the work</strong> — hacer el trabajo / <strong>make a product</strong> — fabricar un producto",
+          "<strong>do homework</strong> — hacer la tarea / <strong>make dinner</strong> — preparar la cena",
+          "<strong>do a job</strong> — desempeñar un trabajo / <strong>make a mistake</strong> — cometer un error",
+          "<strong>do exercise</strong> — hacer ejercicio / <strong>make a noise</strong> — hacer un ruido"
+        ] },
+        { "type": "blockquote", "html": "Regla práctica: si el resultado es <strong>una actividad que cumples</strong>, usa <em>do</em>. Si el resultado es <strong>una cosa nueva que aparece</strong>, usa <em>make</em>." },
+        { "type": "callout", "title": "Ojo con la traducción", "html": "No traduzcas \"hacer\" automáticamente. \"Hacer la tarea\" es <strong>do</strong> homework, pero \"hacer un pastel\" es <strong>make</strong> a cake. Aprende cada expresión como un bloque fijo y pronto te saldrá solo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Do vs Make: 30 expresiones fijas", "desc": "Las combinaciones más comunes con su traducción al español.", "icon": "file-text" },
+        { "kind": "link", "title": "Quiz interactivo Do/Make", "desc": "Practica eligiendo el verbo correcto en frases reales.", "icon": "link" },
+        { "kind": "doc", "title": "Verbos de acción en Inglés Básico (Ogden/Ghio)", "desc": "El papel de do y make dentro de las 850 palabras del método.", "icon": "book" }
+      ],
+      "quiz": [
+        {
+          "q": "\"Hago mi tarea\" se traduce como...",
+          "options": ["I make my homework.", "I do my homework.", "I have my homework.", "I take my homework."],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La tarea es una actividad que realizas: do homework.", "bad": "Con tareas y actividades usamos \"do\": I do my homework." }
+        },
+        {
+          "q": "Para \"hornear / preparar un pastel\" usamos...",
+          "options": ["do a cake", "make a cake", "have a cake", "play a cake"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Creas algo nuevo, así que es make a cake.", "bad": "Cuando produces algo nuevo se usa make: make a cake." }
+        },
+        {
+          "q": "¿Cuál es la idea general detrás de \"make\"?",
+          "options": ["Ocuparse de una tarea", "Crear o producir algo nuevo", "Tener una posesión", "Ir a un lugar"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Make = crear o producir un resultado nuevo.", "bad": "Make se usa para crear o producir algo nuevo (un objeto, una decisión, un ruido)." }
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El verbo <strong>to have</strong> (tener / haber) es uno de los más importantes del inglés. Lo necesitas para hablar de posesión (\"tengo un coche\") y también funciona como auxiliar en otros tiempos. En esta lección verás su presente, su pasado y sus contracciones." },
+        { "type": "h2", "text": "Presente: have y has" },
+        { "type": "p", "html": "En presente, <strong>to have</strong> tiene dos formas. Casi todas las personas usan <strong>have</strong>; solo la tercera persona del singular (he, she, it) usa <strong>has</strong>." },
+        { "type": "ul", "items": [
+          "<strong>I have a car.</strong> — Tengo un coche.",
+          "<strong>You have a dog.</strong> — Tienes un perro.",
+          "<strong>He has a brother.</strong> — Él tiene un hermano.",
+          "<strong>She has two children.</strong> — Ella tiene dos hijos.",
+          "<strong>We have time.</strong> — Tenemos tiempo."
+        ] },
+        { "type": "h2", "text": "Uso para posesión" },
+        { "type": "p", "html": "El uso más frecuente es indicar que algo te pertenece o forma parte de ti: objetos, familia, características." },
+        { "type": "ul", "items": [
+          "<strong>They have a big house.</strong> — Ellos tienen una casa grande.",
+          "<strong>I have blue eyes.</strong> — Tengo ojos azules.",
+          "<strong>She has a good job.</strong> — Ella tiene un buen trabajo."
+        ] },
+        { "type": "h2", "text": "Pasado: had para todas las personas" },
+        { "type": "p", "html": "En pasado, <strong>to have</strong> es muy fácil: una sola forma, <strong>had</strong>, sirve para todas las personas." },
+        { "type": "ul", "items": [
+          "<strong>I had a car.</strong> — Tenía un coche.",
+          "<strong>He had a dog.</strong> — Él tenía un perro.",
+          "<strong>We had a good time.</strong> — Lo pasamos bien (tuvimos un buen rato)."
+        ] },
+        { "type": "h2", "text": "Contracciones y \"have got\"" },
+        { "type": "p", "html": "En el habla cotidiana usamos contracciones. También es muy común <strong>have got / has got</strong> con el mismo significado de posesión." },
+        { "type": "ul", "items": [
+          "<strong>I've a question.</strong> / <strong>I've got a question.</strong> — Tengo una pregunta.",
+          "<strong>He's got a car.</strong> — Él tiene un coche. (he's = he has aquí)",
+          "<strong>They've got time.</strong> — Ellos tienen tiempo."
+        ] },
+        { "type": "callout", "title": "Cuidado con \"he's\"", "html": "La contracción <strong>he's</strong> puede significar \"he is\" o \"he has\". El contexto lo aclara: en <em>he's got a car</em> es \"he has\"; en <em>he's happy</em> es \"he is\". No las confundas." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Conjugación de to have (presente y pasado)", "desc": "Tabla completa con have/has/had y contracciones.", "icon": "file-text" },
+        { "kind": "spark", "title": "Práctica oral con have got", "desc": "Ejercicio para automatizar I've got, he's got, they've got.", "icon": "mic" },
+        { "kind": "doc", "title": "To have en Inglés Básico (Ogden/Ghio)", "desc": "El verbo have como una de las operaciones clave del método.", "icon": "book" }
+      ],
+      "quiz": [
+        {
+          "q": "Completa: \"She ___ a good job.\"",
+          "options": ["have", "has", "had got", "haves"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Con he/she/it usamos \"has\".", "bad": "La tercera persona del singular (she) usa \"has\": She has a good job." }
+        },
+        {
+          "q": "¿Cuál es el pasado de \"to have\" para \"we\"?",
+          "options": ["We haved.", "We has.", "We had.", "We haded."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. \"had\" sirve para todas las personas.", "bad": "El pasado es \"had\" e igual para todos: We had." }
+        },
+        {
+          "q": "En \"He's got a car\", ¿qué significa \"he's\"?",
+          "options": ["he is", "he has", "he was", "he does"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. En \"he's got\", he's = he has.", "bad": "Aquí he's = he has (he has got a car). El contexto lo indica." }
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "En esta lección cerramos el módulo con dos temas muy prácticos: los <strong>números ordinales</strong> (para ordenar y dar fechas) y un detalle de ortografía del plural cuando la palabra termina en <strong>-y</strong>." },
+        { "type": "h2", "text": "Números ordinales" },
+        { "type": "p", "html": "Los <strong>números ordinales</strong> indican orden o posición (primero, segundo, tercero...). En inglés, la mayoría se forma añadiendo <strong>-th</strong>, pero los tres primeros son especiales." },
+        { "type": "ul", "items": [
+          "<strong>first (1st)</strong> — primero",
+          "<strong>second (2nd)</strong> — segundo",
+          "<strong>third (3rd)</strong> — tercero",
+          "<strong>fourth (4th)</strong> — cuarto",
+          "<strong>fifth (5th)</strong> — quinto",
+          "<strong>tenth (10th)</strong> — décimo"
+        ] },
+        { "type": "h2", "text": "Para fechas y orden" },
+        { "type": "p", "html": "Usamos los ordinales para decir fechas y para indicar la posición de algo en una secuencia." },
+        { "type": "ul", "items": [
+          "<strong>Today is June the sixteenth.</strong> — Hoy es 16 de junio.",
+          "<strong>It is my first day.</strong> — Es mi primer día.",
+          "<strong>She came in second.</strong> — Ella llegó en segundo lugar.",
+          "<strong>The third floor.</strong> — El tercer piso."
+        ] },
+        { "type": "h2", "text": "Plural de palabras terminadas en -y" },
+        { "type": "p", "html": "Aquí hay una regla de ortografía importante. Depende de la letra que esté <strong>antes</strong> de la -y." },
+        { "type": "ul", "items": [
+          "<strong>consonante + y → -ies:</strong> city → <strong>cities</strong> (ciudades), baby → <strong>babies</strong> (bebés)",
+          "<strong>vocal + y → +s:</strong> day → <strong>days</strong> (días), boy → <strong>boys</strong> (chicos)"
+        ] },
+        { "type": "blockquote", "html": "Mira la letra antes de la -y: si es consonante, cambia a <em>-ies</em>; si es vocal (a, e, o, u), solo agregas <em>-s</em>." },
+        { "type": "callout", "title": "No confundas las dos reglas", "html": "El error típico es escribir \"citys\" o \"dayies\". Recuerda: <strong>city → cities</strong> (consonante antes de -y) pero <strong>day → days</strong> (vocal antes de -y). La letra anterior decide todo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Números ordinales del 1 al 31", "desc": "Lista completa con abreviatura y uso en fechas.", "icon": "file-text" },
+        { "kind": "link", "title": "Ejercicio de plurales en -y", "desc": "Practica decidir entre -ies y -s según la letra anterior.", "icon": "link" },
+        { "kind": "doc", "title": "Números y orden en Inglés Básico (Ogden/Ghio)", "desc": "Cómo el método presenta cantidades y secuencias.", "icon": "book" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el ordinal de \"3\"?",
+          "options": ["threeth", "thirth", "third", "threed"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. El tercero es \"third\", una forma irregular.", "bad": "Los tres primeros son especiales: first, second, \"third\"." }
+        },
+        {
+          "q": "El plural de \"city\" es...",
+          "options": ["citys", "cityes", "cities", "cityies"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. Consonante + y cambia a -ies: cities.", "bad": "Como hay consonante antes de la -y, cambia a -ies: cities." }
+        },
+        {
+          "q": "El plural de \"day\" es...",
+          "options": ["daies", "days", "dayes", "dais"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Vocal (a) antes de -y, así que solo se agrega -s: days.", "bad": "Hay una vocal antes de la -y, por eso solo se agrega -s: days." }
+        }
+      ]
+    }
+  ]
+}

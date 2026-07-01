@@ -1,0 +1,247 @@
+{
+  "lessons": [
+    {
+      "id": "3.1",
+      "title": "Cómo gana dinero una empresa",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Antes de mirar un solo número, hay una pregunta que lo cambia todo: <strong>¿cómo gana dinero esta empresa?</strong> Si no puedes responderla en una frase sencilla, todavía no la entiendes lo suficiente para invertir en ella. Este módulo es sobre leer un negocio como si fueras su cliente, no como si fueras contable." },
+        { "type": "h2", "text": "El modelo de negocio en una frase" },
+        { "type": "p", "html": "El <strong>modelo de negocio</strong> es simplemente la forma en que una empresa convierte lo que hace en dinero. Se resume en tres piezas: <strong>qué vende</strong>, <strong>a quién</strong> y <strong>por qué le pagan</strong>. Por ejemplo: \"vende zapatillas cómodas a personas que caminan mucho, y le pagan porque duran más que las baratas\". Si puedes decir eso de una empresa, has entendido su corazón." },
+        { "type": "ul", "items": [
+          "Qué vende: ¿un producto físico, un servicio, un acceso, información?",
+          "A quién: ¿personas comunes, otras empresas, gobiernos?",
+          "Por qué le pagan: ¿precio, comodidad, confianza, ausencia de alternativa?"
+        ]},
+        { "type": "h2", "text": "Tres formas comunes de cobrar" },
+        { "type": "p", "html": "No todas las empresas cobran igual, y la forma de cobrar cambia qué tan estable es su dinero. Estos son los tres patrones más frecuentes:" },
+        { "type": "ul", "items": [
+          "Venta de producto: cobra cada vez que alguien compra algo (una panadería, una fábrica de muebles). Depende de vender de nuevo mañana.",
+          "Suscripción: cobra una cuota periódica por acceso continuo (una app, un gimnasio, un servicio de streaming). Suele ser más predecible.",
+          "Comisión o intermediación: cobra un porcentaje por conectar a dos partes (una plataforma de pagos, un mercado en línea). Gana cuando otros hacen negocio."
+        ]},
+        { "type": "h2", "text": "La prueba del abuelo" },
+        { "type": "p", "html": "Una buena señal de que entiendes un negocio es poder explicárselo a alguien sin experiencia financiera —tu abuela, un amigo— y que asienta. Si necesitas palabras complicadas para justificarlo, muchas veces es porque tú mismo no lo tienes claro. La complejidad no es sofisticación: a menudo es una señal de alarma." },
+        { "type": "blockquote", "text": "Nunca inviertas en un negocio que no puedas entender.", "cite": "Warren Buffett" },
+        { "type": "callout", "title": "No es un consejo de inversión", "html": "Este contenido es educativo. Los ejemplos son ilustrativos y no recomiendan comprar ni vender ninguna empresa. Aprender a leer un negocio es un paso previo, no una garantía de resultados." },
+        { "type": "prompt", "label": "Prompt · Practica con Claude", "text": "Elige una empresa cuyos productos uses en tu día a día. Pídele a Claude: \"Ayúdame a describir el modelo de negocio de [empresa] en una sola frase que incluya qué vende, a quién y por qué le pagan. Luego dime qué partes del negocio todavía no me quedan claras.\"" }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Plantilla: el negocio en una frase", "desc": "Una hoja para escribir qué vende, a quién y por qué le pagan cualquier empresa que analices.", "icon": "doc" },
+        { "kind": "list", "title": "Los 3 modelos de cobro", "desc": "Producto, suscripción y comisión, con ejemplos cotidianos de cada uno.", "icon": "list" },
+        { "kind": "link", "title": "La prueba del abuelo", "desc": "Guía breve para comprobar si de verdad entiendes un negocio antes de invertir.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué tres piezas resumen el modelo de negocio de una empresa?",
+          "options": ["Ingresos, gastos e impuestos", "Qué vende, a quién y por qué le pagan", "Activos, pasivos y patrimonio", "Precio, marketing y logística"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Qué vende, a quién y por qué le pagan resume el corazón de cualquier negocio.", "bad": "Vuelve a la frase clave: qué vende, a quién y por qué le pagan." }
+        },
+        {
+          "q": "Si no puedes explicar un negocio de forma sencilla, lo más prudente es...",
+          "options": ["Invertir igual porque otros lo hacen", "Esperar a entenderlo antes de invertir", "Buscar términos complicados para justificarlo", "Confiar en que el precio subirá"],
+          "correct": 1,
+          "feedback": { "good": "Así es. Si no lo entiendes, todavía no es momento de invertir.", "bad": "La regla es clara: si no lo entiendes en simple, mejor esperar." }
+        },
+        {
+          "q": "Un modelo de suscripción se caracteriza por...",
+          "options": ["Cobrar una comisión por cada operación", "Cobrar una cuota periódica por acceso continuo", "Vender un producto físico una sola vez", "No cobrar nunca al cliente"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La suscripción cobra una cuota periódica y suele ser más predecible.", "bad": "La suscripción es una cuota periódica por acceso continuo, como un gimnasio o una app." }
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "La cuenta de resultados en simple",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "La <strong>cuenta de resultados</strong> (también llamada estado de resultados) es la historia de un año de la empresa contada en dinero: cuánto entró, cuánto costó producirlo y cuánto quedó al final. Suena técnico, pero funciona como el presupuesto de tu casa: primero lo que ganas, luego lo que gastas, y al final lo que sobra." },
+        { "type": "h2", "text": "De arriba hacia abajo, paso a paso" },
+        { "type": "p", "html": "La cuenta de resultados se lee como una escalera que baja. Cada peldaño resta algo:" },
+        { "type": "ul", "items": [
+          "Ingresos (o ventas): todo el dinero que entró por vender. Es la línea de arriba.",
+          "Coste de ventas: lo que costó producir o comprar lo que vendió (materiales, fabricación).",
+          "Margen bruto: lo que queda después del coste de ventas. Muestra si vender es rentable en sí mismo.",
+          "Gastos operativos: sueldos, alquiler, marketing, administración; el costo de mantener la empresa funcionando.",
+          "Margen operativo: lo que queda tras esos gastos. Es una buena medida de la salud del negocio.",
+          "Beneficio neto: lo que sobra al final, ya restando impuestos e intereses. La línea de abajo."
+        ]},
+        { "type": "h2", "text": "Qué mirar: los márgenes" },
+        { "type": "p", "html": "Un <strong>margen</strong> es simplemente cuánto queda por cada peso o dólar que entra, expresado en porcentaje. Si una empresa vende 100 y le quedan 20 de beneficio operativo, su margen operativo es del 20%. Lo interesante no es el número aislado, sino que sea <strong>alto y estable</strong> año tras año. Un margen que se mantiene o crece suele indicar un negocio sólido; uno que se desploma pide explicaciones." },
+        { "type": "h2", "text": "Qué ignorar al empezar" },
+        { "type": "p", "html": "Las cuentas de resultados reales tienen decenas de líneas con nombres intimidantes: \"deterioros\", \"partidas extraordinarias\", \"amortización de intangibles\". Al principio, no te distraigas con ellas. Concéntrate en el recorrido simple: ingresos → márgenes → beneficio. Con el tiempo aprenderás a leer el resto." },
+        { "type": "blockquote", "text": "La contabilidad es el lenguaje de los negocios.", "cite": "Warren Buffett" },
+        { "type": "callout", "title": "Los números de ejemplo son ilustrativos", "html": "Cuando veas cifras en esta lección (como \"vende 100, le quedan 20\"), son inventadas para explicar la idea. Nunca uses ejemplos redondos como si fueran datos reales de una empresa." },
+        { "type": "prompt", "label": "Prompt · Practica con Claude", "text": "Copia la cuenta de resultados de una empresa (o descríbela con palabras) y pídele a Claude: \"Explícame esta cuenta de resultados de arriba hacia abajo en lenguaje sencillo, calcula el margen bruto y el margen operativo, y dime si esos márgenes parecen altos o bajos para su sector.\"" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "La cuenta de resultados, peldaño a peldaño", "desc": "Diagrama de la escalera: ingresos, márgenes y beneficio explicados sin jerga.", "icon": "doc" },
+        { "kind": "list", "title": "Qué mirar y qué ignorar", "desc": "Checklist de lo esencial (márgenes altos y estables) frente a las líneas que puedes dejar para después.", "icon": "list" },
+        { "kind": "spark", "title": "Calcula un margen en 1 minuto", "desc": "Mini ejercicio para practicar el cálculo de márgenes con cifras de ejemplo.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué representa el margen bruto?",
+          "options": ["El dinero total que entró por ventas", "Lo que queda tras restar el coste de ventas a los ingresos", "El beneficio final tras impuestos", "El total de gastos de la empresa"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. El margen bruto es lo que queda de los ingresos tras el coste de ventas.", "bad": "El margen bruto es ingresos menos coste de ventas: muestra si vender es rentable de por sí." }
+        },
+        {
+          "q": "Al analizar márgenes, lo más valioso es que sean...",
+          "options": ["Bajos pero crecientes cada mes", "Altos y estables a lo largo de los años", "Distintos cada año", "Iguales para todas las empresas"],
+          "correct": 1,
+          "feedback": { "good": "Así es. Márgenes altos y estables suelen indicar un negocio sólido.", "bad": "Buscamos márgenes altos y, sobre todo, estables en el tiempo." }
+        },
+        {
+          "q": "¿Cuál es la \"línea de abajo\" de la cuenta de resultados?",
+          "options": ["Los ingresos", "El coste de ventas", "El beneficio neto", "El margen bruto"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. El beneficio neto es lo que sobra al final, tras impuestos e intereses.", "bad": "La línea de abajo es el beneficio neto, lo último que queda después de todo." }
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "La deuda: tu mayor fuente de riesgo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Muchas empresas buenas no quiebran porque su negocio sea malo, sino porque tenían demasiada <strong>deuda</strong> cuando llegó una mala época. La deuda amplifica todo: en los buenos años ayuda a crecer más rápido, pero en los malos puede hundir un barco que, sin ella, habría flotado. Por eso, para un principiante, es la primera fuente de riesgo que conviene vigilar." },
+        { "type": "h2", "text": "Por qué la deuda es peligrosa" },
+        { "type": "p", "html": "La deuda tiene una característica cruel: <strong>hay que pagarla pase lo que pase</strong>. Si las ventas caen, los intereses siguen venciendo cada mes. Una empresa con poca deuda puede resistir un mal año apretándose el cinturón; una muy endeudada puede verse obligada a vender activos, diluir a sus dueños o directamente cerrar. La deuda no crea el problema, pero le quita a la empresa el margen para sobrevivirlo." },
+        { "type": "h2", "text": "Cómo leer el endeudamiento en simple" },
+        { "type": "p", "html": "No necesitas un máster para hacerte una idea. Dos referencias sencillas:" },
+        { "type": "ul", "items": [
+          "Deuda neta: es la deuda total menos el dinero en caja. Si una empresa debe 100 pero tiene 40 en el banco, su deuda neta es 60.",
+          "Deuda neta / EBITDA: compara la deuda con las ganancias antes de gastos contables. El EBITDA es, en simple, cuánto genera el negocio antes de intereses, impuestos y desgaste de activos. Un múltiplo bajo (por ejemplo, menos de 2 o 3 veces) suele indicar deuda manejable; muy por encima, precaución.",
+          "Caja neta: cuando la empresa tiene más dinero que deuda. Es la situación más cómoda: sobrevive casi cualquier tormenta."
+        ]},
+        { "type": "h2", "text": "La preferencia del principiante" },
+        { "type": "p", "html": "Empezando, es razonable inclinarse por negocios <strong>sin deuda o con deuda baja</strong>. No porque la deuda sea siempre mala —empresas sanas la usan con prudencia—, sino porque simplifica el análisis y reduce el riesgo de sorpresas desagradables. Menos deuda significa que puedes equivocarte en otras cosas y aun así dormir tranquilo." },
+        { "type": "blockquote", "text": "Cuando el dinero fácil desaparece, descubres quién estaba nadando desnudo.", "cite": "Warren Buffett" },
+        { "type": "callout", "title": "Deuda baja no es garantía", "html": "Una empresa sin deuda también puede ser una mala inversión si su negocio flojea. La deuda baja reduce un riesgo concreto —la fragilidad financiera—, pero no sustituye al análisis del negocio completo." },
+        { "type": "prompt", "label": "Prompt · Practica con Claude", "text": "Toma una empresa que te interese y pídele a Claude: \"Con estos datos de deuda total, caja y EBITDA, calcula la deuda neta y el múltiplo deuda neta/EBITDA. Explícame en palabras sencillas si su nivel de deuda parece cómodo o arriesgado y por qué.\"" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía de deuda para principiantes", "desc": "Deuda neta, deuda/EBITDA y caja neta explicadas con ejemplos ilustrativos.", "icon": "doc" },
+        { "kind": "list", "title": "Señales de deuda peligrosa", "desc": "Lista de banderas rojas al leer el endeudamiento de una empresa.", "icon": "list" },
+        { "kind": "link", "title": "Por qué la deuda hunde buenas empresas", "desc": "Artículo breve sobre cómo un mal año se vuelve fatal con demasiada deuda.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es la deuda neta?",
+          "options": ["La deuda total sin restar nada", "La deuda total menos el dinero en caja", "Solo los intereses del año", "El beneficio menos la deuda"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Deuda neta es la deuda total menos la caja disponible.", "bad": "Deuda neta = deuda total − dinero en caja. Si debe 100 y tiene 40, su deuda neta es 60." }
+        },
+        {
+          "q": "¿Por qué la deuda es especialmente peligrosa en las malas épocas?",
+          "options": ["Porque desaparece sola", "Porque hay que pagarla aunque caigan las ventas", "Porque siempre reduce los impuestos", "Porque nunca genera intereses"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Los pagos vencen pase lo que pase, y eso quita margen para sobrevivir.", "bad": "El problema es que la deuda hay que pagarla aunque el negocio vaya mal." }
+        },
+        {
+          "q": "Una empresa está en \"caja neta\" cuando...",
+          "options": ["Debe más de lo que tiene", "Tiene más dinero que deuda", "No tiene ingresos", "Paga muchos impuestos"],
+          "correct": 1,
+          "feedback": { "good": "Así es. Caja neta significa que tiene más efectivo que deuda: la posición más cómoda.", "bad": "Caja neta es tener más dinero que deuda, lo que da mucha resistencia ante crisis." }
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "El flujo de caja: el dinero de verdad",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Hay una frase que todo inversor debería tatuarse: <strong>\"el beneficio es una opinión, la caja es un hecho\"</strong>. El beneficio contable se puede maquillar con reglas y estimaciones; el dinero que de verdad entra y sale de la cuenta bancaria, no. Aprender a mirar la caja es aprender a ver la realidad del negocio." },
+        { "type": "h2", "text": "Beneficio no es lo mismo que dinero" },
+        { "type": "p", "html": "Suena raro, pero una empresa puede reportar beneficios y quedarse sin efectivo. ¿Cómo? Porque el beneficio incluye cosas que no son dinero real todavía: ventas a crédito que aún no cobró, o gastos contables como la <strong>amortización</strong> (el desgaste anual de una máquina que ya se pagó hace años). El beneficio cuenta una historia; la caja cuenta lo que realmente pasó por el banco." },
+        { "type": "h2", "text": "El flujo de caja libre" },
+        { "type": "p", "html": "El concepto clave es el <strong>flujo de caja libre</strong> (en inglés, <em>free cash flow</em>). Es el dinero que le sobra a la empresa después de pagar todo lo necesario para operar y para mantener sus instalaciones y equipos. En simple:" },
+        { "type": "ul", "items": [
+          "Empiezas con el dinero que genera la operación del negocio.",
+          "Restas las inversiones necesarias para seguir funcionando (renovar máquinas, locales, tecnología).",
+          "Lo que queda es flujo de caja libre: dinero real disponible para pagar deuda, repartir a los dueños o reinvertir en crecer."
+        ]},
+        { "type": "h2", "text": "Por qué importa más que el beneficio" },
+        { "type": "p", "html": "El flujo de caja libre es difícil de disfrazar. Una empresa que reporta beneficios crecientes pero cuya caja no aparece por ningún lado merece una mirada escéptica. Al contrario, un negocio que genera caja libre de forma constante tiene con qué crecer sin depender de deuda ni de emitir más acciones. Es la prueba de fuego de que el negocio realmente funciona." },
+        { "type": "blockquote", "text": "El efectivo es un hecho, el beneficio es una opinión.", "cite": "Alfred Rappaport" },
+        { "type": "callout", "title": "La caja también puede variar", "html": "El flujo de caja de un solo año puede subir o bajar por motivos puntuales (una gran inversión, un cobro atrasado). Por eso se mira su tendencia a lo largo de varios años, no un dato aislado." },
+        { "type": "prompt", "label": "Prompt · Practica con Claude", "text": "Pídele a Claude: \"Explícame con un ejemplo sencillo e ilustrativo cómo una empresa puede tener beneficio positivo pero flujo de caja libre negativo. Luego dime qué preguntas debería hacerme cuando eso ocurre.\"" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Flujo de caja libre en 5 minutos", "desc": "Qué es, cómo se calcula en simple y por qué manda sobre el beneficio contable.", "icon": "doc" },
+        { "kind": "doc", "title": "Beneficio vs. caja: las diferencias", "desc": "Tabla comparativa de por qué el beneficio y el dinero real no siempre coinciden.", "icon": "doc" },
+        { "kind": "spark", "title": "Detecta el maquillaje contable", "desc": "Señales de que el beneficio brilla pero la caja no aparece.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué significa la frase \"el beneficio es una opinión, la caja es un hecho\"?",
+          "options": ["Que el beneficio siempre es falso", "Que el dinero real es más difícil de maquillar que el beneficio contable", "Que la caja no importa", "Que ambos son lo mismo"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La caja refleja lo que realmente pasó por el banco; el beneficio depende de estimaciones.", "bad": "La idea es que el efectivo es más difícil de disfrazar que el beneficio contable." }
+        },
+        {
+          "q": "El flujo de caja libre es, en simple...",
+          "options": ["El total de ventas del año", "El dinero que sobra tras operar y mantener el negocio", "Los impuestos pagados", "La deuda total de la empresa"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Es el dinero real disponible tras cubrir la operación y las inversiones necesarias.", "bad": "El flujo de caja libre es lo que queda después de operar y de mantener el negocio en marcha." }
+        },
+        {
+          "q": "¿Por qué una empresa puede tener beneficio pero quedarse sin efectivo?",
+          "options": ["Porque nunca cobra nada", "Porque el beneficio incluye ventas a crédito y gastos no monetarios", "Porque no tiene ingresos", "Porque paga demasiados dividendos siempre"],
+          "correct": 1,
+          "feedback": { "good": "Así es. Ventas aún no cobradas y gastos contables separan el beneficio del dinero real.", "bad": "El beneficio incluye cosas que no son dinero todavía, como ventas a crédito y amortizaciones." }
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "ROIC: la huella de un buen negocio",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Si tuvieras que elegir un solo número para juzgar la calidad de un negocio, muchos inversores elegirían el <strong>ROIC</strong>. Sus siglas vienen del inglés <em>Return On Invested Capital</em>, o <strong>retorno sobre el capital invertido</strong>. En cristiano: por cada peso que la empresa mete en su negocio, ¿cuánto beneficio le devuelve? Es la huella que distingue a un gran negocio de uno mediocre." },
+        { "type": "h2", "text": "Qué mide el ROIC" },
+        { "type": "p", "html": "Imagina dos panaderías. Ambas ganan lo mismo al año, pero una necesitó invertir 100 en hornos y locales para lograrlo, y la otra solo 40. La segunda es un negocio mejor: obtiene el mismo resultado usando menos dinero. El ROIC captura justamente eso: la <strong>eficiencia con la que una empresa convierte el capital en ganancias</strong>. Cuanto más alto, mejor usa cada peso invertido." },
+        { "type": "h2", "text": "Crear o destruir valor" },
+        { "type": "p", "html": "El ROIC revela algo profundo. Si una empresa obtiene un retorno mayor que lo que le cuesta conseguir su dinero, <strong>crea valor</strong>: cada peso reinvertido rinde. Si obtiene menos, <strong>destruye valor</strong> aunque parezca que crece. Muchas empresas crecen en ventas mientras destruyen valor por debajo, y eso solo se ve mirando el ROIC." },
+        { "type": "ul", "items": [
+          "ROIC alto y sostenido en el tiempo: señal de un negocio de calidad.",
+          "ROIC que se mantiene durante años: aún mejor, porque sugiere una ventaja duradera.",
+          "ROIC bajo o que cae: precaución; el negocio puede estar quemando capital."
+        ]},
+        { "type": "h2", "text": "La antesala del foso" },
+        { "type": "p", "html": "Un ROIC alto <strong>sostenido durante muchos años</strong> es una pista poderosa. En un mercado normal, la competencia debería erosionar los buenos retornos. Cuando una empresa los mantiene alto año tras año, suele ser porque tiene algo que la protege: una marca, una ventaja de costes, un efecto de red. Eso se llama <strong>ventaja competitiva</strong> o <em>moat</em> (foso), y es justo el tema del próximo módulo." },
+        { "type": "blockquote", "text": "Con el tiempo, un negocio excelente devuelve rendimientos excelentes; uno mediocre, mediocres.", "cite": "Charlie Munger" },
+        { "type": "callout", "title": "El ROIC no es un botón mágico", "html": "Un ROIC alto en un solo año puede deberse a suerte o a una cifra puntual. Lo valioso es la constancia a lo largo del tiempo, y siempre acompañada del resto del análisis del negocio." },
+        { "type": "prompt", "label": "Prompt · Practica con Claude", "text": "Pídele a Claude: \"Explícame el ROIC con una analogía cotidiana y dime, con cifras ilustrativas, cómo dos empresas con el mismo beneficio pueden tener un ROIC muy distinto. Luego conéctalo con la idea de ventaja competitiva.\"" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "ROIC explicado con panaderías", "desc": "El retorno sobre el capital invertido contado con ejemplos sencillos y visuales.", "icon": "doc" },
+        { "kind": "list", "title": "Cómo interpretar el ROIC", "desc": "Qué es alto, qué es bajo y por qué importa más la constancia que un solo año.", "icon": "list" },
+        { "kind": "link", "title": "Del ROIC al moat", "desc": "El puente entre un retorno alto sostenido y la ventaja competitiva del próximo módulo.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué mide el ROIC?",
+          "options": ["El total de ventas de la empresa", "Cuánto beneficio genera por cada peso de capital invertido", "La deuda total", "El número de empleados"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. El ROIC mide la eficiencia con la que la empresa convierte el capital en ganancias.", "bad": "El ROIC mide cuánto retorno obtiene la empresa por cada peso que invierte en su negocio." }
+        },
+        {
+          "q": "Una empresa crea valor cuando su ROIC...",
+          "options": ["Es menor que el coste de su dinero", "Es mayor que lo que le cuesta conseguir su capital", "Es exactamente cero", "No se puede calcular"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Si rinde más de lo que le cuesta el capital, cada peso reinvertido crea valor.", "bad": "Crea valor cuando el ROIC supera el coste de conseguir su dinero; si no, lo destruye." }
+        },
+        {
+          "q": "Un ROIC alto sostenido durante años suele ser señal de...",
+          "options": ["Un negocio a punto de quebrar", "Una posible ventaja competitiva que protege sus retornos", "Falta de ingresos", "Demasiada deuda"],
+          "correct": 1,
+          "feedback": { "good": "Así es. Mantener retornos altos pese a la competencia sugiere una ventaja duradera (un moat).", "bad": "Un ROIC alto sostenido apunta a una ventaja competitiva, el tema del próximo módulo." }
+        }
+      ]
+    }
+  ]
+}

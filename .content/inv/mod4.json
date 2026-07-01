@@ -1,0 +1,610 @@
+{
+  "lessons": [
+    {
+      "id": "4.1",
+      "title": "Qué es un moat y por qué importa",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Imagina que abres el mejor restaurante del barrio. Ganas mucho dinero... hasta que, tres calles más allá, alguien copia tu idea, baja los precios y te quita la mitad de los clientes. En los negocios, <strong>el éxito atrae competencia</strong>, y la competencia erosiona los beneficios. La pregunta que se hace un inversor value no es solo \"¿esta empresa gana dinero hoy?\", sino \"¿podrá seguir ganándolo dentro de diez años?\". La respuesta depende de una sola cosa: su <strong>foso</strong>."
+        },
+        {
+          "type": "h2",
+          "text": "El \"foso económico\" de Warren Buffett"
+        },
+        {
+          "type": "p",
+          "html": "Warren Buffett popularizó una imagen medieval. Piensa en una empresa como un castillo lleno de tesoros (los beneficios). Alrededor del castillo, la competencia quiere entrar a saquearlo. Lo que los mantiene fuera es el <strong>foso</strong> (en inglés, <em>moat</em>): esa ventaja competitiva difícil de copiar que protege los beneficios durante años. Cuanto más ancho y profundo es el foso, más segura está la empresa."
+        },
+        {
+          "type": "h2",
+          "text": "Sin foso, los beneficios se evaporan"
+        },
+        {
+          "type": "p",
+          "html": "Una empresa sin foso puede tener un buen año, incluso dos. Pero en un mercado libre, los altos beneficios funcionan como un imán: aparecen competidores, se copia el producto, se recortan precios y el margen se desploma hasta quedar en lo mínimo para sobrevivir. Es lo que los economistas llaman <em>reversión a la media</em>. Por eso un negocio rentable pero sin protección no es una buena inversión a largo plazo: sus beneficios son prestados, no propios."
+        },
+        {
+          "type": "h2",
+          "text": "La palabra clave: durabilidad"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>No todos los fosos duran igual.</strong> Una moda o un producto \"de temporada\" puede dar un foso frágil que desaparece en dos años.",
+            "<strong>Buscamos ventajas estructurales</strong>, ligadas a la naturaleza del negocio, no a un directivo brillante que puede irse.",
+            "<strong>Un buen foso se ensancha con el tiempo</strong>, no se estrecha. Amazon o Coca-Cola son más difíciles de atacar hoy que hace veinte años.",
+            "<strong>La pregunta correcta:</strong> \"si yo tuviera 1.000 millones y quisiera destruir a esta empresa, ¿podría?\". Si la respuesta es \"muy difícilmente\", hay foso."
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "En los negocios, busco castillos económicos protegidos por fosos infranqueables.",
+          "cite": "Warren Buffett"
+        },
+        {
+          "type": "callout",
+          "title": "Foso no es lo mismo que buen producto",
+          "html": "Cuidado con confundir un <strong>producto excelente</strong> con un <strong>foso</strong>. Muchas empresas fabrican cosas magníficas y aun así compiten sangrientamente porque cualquiera puede fabricar algo igual de bueno. El foso no está en el producto: está en <strong>lo que impide que otros lo copien y te lo arrebaten</strong>. Un móvil puede ser el mejor del mundo; si mañana un rival lanza uno igual y más barato, no había foso."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Detecta el foso con Claude",
+          "text": "Actúa como analista value paciente y honesto, en el estilo de Warren Buffett.\nPiensa en una empresa que yo use en mi día a día: [nombre de la empresa].\nAyúdame a razonar:\n1) ¿Qué protege sus beneficios de la competencia? (o admite si NO hay nada que los proteja)\n2) ¿Ese foso se está ensanchando o estrechando con el tiempo?\n3) Si yo tuviera dinero ilimitado, ¿cómo intentaría destruir a esta empresa? ¿Lo conseguiría?\nSé equilibrado, no me digas lo que quiero oír."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Guía: los 5 fosos económicos",
+          "desc": "Resumen de una página con las fuentes de ventaja competitiva duradera",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "Cartas anuales de Berkshire Hathaway",
+          "desc": "La fuente original del concepto de \"moat\", en palabras de Buffett",
+          "icon": "link"
+        },
+        {
+          "kind": "spark",
+          "title": "Ejercicio: el test del castillo",
+          "desc": "Plantilla para preguntarte si podrías destruir una empresa con dinero ilimitado",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es, en esencia, un \"moat\" o foso económico?",
+          "options": [
+            "El beneficio que una empresa logra en un solo año excepcional.",
+            "Una ventaja competitiva difícil de copiar que protege los beneficios durante años.",
+            "El tamaño total de la empresa medido por su facturación.",
+            "La simpatía del director general con los inversores."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El foso es lo que mantiene a la competencia fuera y protege los beneficios en el tiempo.",
+            "bad": "Un buen año no es un foso. El foso es la ventaja duradera que impide que la competencia erosione los beneficios."
+          }
+        },
+        {
+          "q": "¿Por qué una empresa muy rentable pero SIN foso es peligrosa a largo plazo?",
+          "options": [
+            "Porque paga demasiados impuestos.",
+            "Porque sus altos beneficios atraen competencia que los erosiona (reversión a la media).",
+            "Porque nunca reparte dividendos.",
+            "Porque cotiza siempre demasiado cara."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Los altos beneficios sin protección son un imán para la competencia, y el margen tiende a desplomarse.",
+            "bad": "El problema no son los impuestos ni el dividendo: sin foso, la competencia copia el éxito y erosiona los beneficios."
+          }
+        },
+        {
+          "q": "Un móvil es el mejor del mundo, pero mañana un rival lanza uno igual y más barato. ¿Qué nos dice esto?",
+          "options": [
+            "Que la empresa tiene un foso enorme por su calidad.",
+            "Que un producto excelente no equivale a un foso si es fácil de copiar.",
+            "Que la calidad del producto no importa nunca.",
+            "Que el rival quebrará seguro por vender más barato."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. El foso no está en lo bueno que sea el producto, sino en lo difícil que sea copiarlo y arrebatártelo.",
+            "bad": "La calidad sí importa, pero por sí sola no es un foso: si cualquiera puede replicar el producto, no hay protección."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Tipos de foso: marca, costes, red, regulación",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Ya sabes qué es un foso. Ahora vamos a lo práctico: <strong>¿de dónde nace?</strong>. Los fosos no aparecen por magia. Nacen de unas pocas fuentes concretas de ventaja competitiva. Aprender a reconocerlas te permite mirar cualquier empresa y decir, en un minuto, si está protegida o desnuda. Verás que ya convives con estos fosos todos los días sin saberlo."
+        },
+        {
+          "type": "h2",
+          "text": "Los seis fosos más comunes"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Marca fuerte (activo intangible):</strong> pagas más por una Coca-Cola que por un refresco genérico igual de bueno, solo por la marca. Esa confianza tarda décadas en construirse y no se compra con dinero.",
+            "<strong>Ventaja en costes:</strong> si produces más barato que todos, puedes bajar precios y seguir ganando mientras los rivales pierden. Ejemplo cotidiano: las grandes cadenas de descuento.",
+            "<strong>Efecto red:</strong> el producto vale más cuanto más gente lo usa. Nadie deja WhatsApp porque \"están todos ahí\". Cada usuario nuevo refuerza el foso.",
+            "<strong>Costes de cambio (switching costs):</strong> cambiar de proveedor es tan caro o molesto que te quedas. Piensa en migrar toda la contabilidad de tu empresa a otro software: nadie lo hace a la ligera.",
+            "<strong>Escala:</strong> ser el más grande reparte los costes fijos entre muchas más ventas, algo que un rival pequeño no puede igualar.",
+            "<strong>Licencias y regulación:</strong> cuando la ley limita cuántos pueden operar (concesiones, permisos, patentes), la competencia queda bloqueada por decreto."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Cómo reconocerlos en tu vida diaria"
+        },
+        {
+          "type": "p",
+          "html": "El mejor laboratorio eres tú mismo. ¿Por qué no cambias de banco aunque te quejes de él? Costes de cambio. ¿Por qué usas la misma red social que tus amigos? Efecto red. ¿Por qué compras cierta marca de comida aunque haya opciones más baratas? Marca. Cada hábito de consumo que te cuesta abandonar es, probablemente, el foso de alguna empresa funcionando sobre ti."
+        },
+        {
+          "type": "h2",
+          "text": "Cuidado: los fosos combinados son los más fuertes"
+        },
+        {
+          "type": "p",
+          "html": "Las empresas más difíciles de atacar no tienen un foso, sino <strong>varios a la vez</strong>. Una tienda online gigante puede combinar escala (compra más barato), efecto red (más vendedores atraen más compradores) y marca (confianza). Cuando veas dos o tres fuentes de ventaja reforzándose, estás ante un castillo muy bien defendido."
+        },
+        {
+          "type": "blockquote",
+          "text": "El foso más importante de todos es el poder de fijar precios sin perder clientes.",
+          "cite": "Warren Buffett (idea atribuida, presentada de forma ilustrativa)"
+        },
+        {
+          "type": "callout",
+          "title": "Un truco para no engañarte",
+          "html": "Ante cualquier empresa, hazte la prueba del precio: <strong>¿podría subir sus precios un 10% sin perder a la mayoría de sus clientes?</strong>. Si la respuesta es sí, hay un foso real (marca, costes de cambio o efecto red muy probablemente). Si la respuesta es \"no, los clientes se irían con el competidor\", el foso es débil o inexistente, por muy buena que sea la empresa."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Clasifica el foso con Claude",
+          "text": "Actúa como analista de negocios claro y didáctico.\nTe doy una empresa: [nombre].\nAyúdame a clasificar su foso entre estos tipos: marca, ventaja en costes, efecto red, costes de cambio, escala, licencias/regulación.\nPara cada tipo que apliques:\n1) Explícame por qué crees que existe (con evidencia, no con fe).\n2) Dime si el foso es fuerte, medio o débil.\n3) Aplícale la prueba del precio: ¿podría subir precios un 10% sin perder clientes?\nSé honesto si crees que en realidad NO tiene foso."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Tabla comparativa de los 6 fosos",
+          "desc": "Cada tipo de foso con un ejemplo cotidiano y cómo detectarlo",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "El foso económico — Pat Dorsey (resumen)",
+          "desc": "Síntesis del libro clásico sobre ventajas competitivas duraderas",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Reto: 5 marcas de tu casa",
+          "desc": "Identifica el foso detrás de cinco productos que uses a diario",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "No abandonas cierta red social porque todos tus contactos están ahí. ¿Qué tipo de foso es ese?",
+          "options": [
+            "Ventaja en costes.",
+            "Efecto red.",
+            "Licencias y regulación.",
+            "Marca."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El efecto red: el servicio vale más cuanta más gente lo usa, y eso te retiene.",
+            "bad": "Es efecto red: el valor aumenta con cada usuario nuevo, y por eso a nadie le compensa marcharse solo."
+          }
+        },
+        {
+          "q": "Migrar toda la contabilidad de una empresa a otro software es tan costoso que casi nadie lo hace. ¿Qué foso protege a ese proveedor?",
+          "options": [
+            "Costes de cambio (switching costs).",
+            "Efecto red.",
+            "Escala.",
+            "Marca."
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Eso es. El coste y la molestia de cambiar atrapan al cliente: son los switching costs.",
+            "bad": "Aquí lo determinante es lo caro y molesto que resulta cambiar de proveedor: son los costes de cambio."
+          }
+        },
+        {
+          "q": "¿Qué revela la \"prueba del precio\" (subir precios un 10% sin perder clientes)?",
+          "options": [
+            "Que la empresa está a punto de quebrar.",
+            "Que la empresa tiene un foso real y poder de fijar precios.",
+            "Que la empresa no paga impuestos.",
+            "Que el producto es de mala calidad."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Poder subir precios sin perder clientes es la señal más clara de un foso fuerte.",
+            "bad": "La prueba del precio mide el poder de fijación de precios: si puede subirlos sin perder clientes, hay foso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "Monopolios locales: el puerto y el cemento",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Hay un tipo de foso que a los principiantes se les escapa porque no es glamuroso: el <strong>monopolio local</strong>. No hablamos de tecnología ni de marcas famosas, sino de negocios aburridos, físicos, que dominan un territorio y a los que casi nadie puede hacer competencia. Suelen ser máquinas de generar beneficios muy estables. Veamos dos ejemplos clásicos."
+        },
+        {
+          "type": "h2",
+          "text": "La cementera regional: casi imbatible"
+        },
+        {
+          "type": "p",
+          "html": "El cemento tiene una característica peculiar: es <strong>barato de producir pero carísimo de transportar</strong>. Es pesado y de bajo valor, así que llevarlo lejos se come todo el margen. En la práctica, una cementera solo compite dentro de un radio de unos pocos cientos de kilómetros. Eso significa que quien domina una región tiene una <strong>ventaja de ubicación</strong> que un rival lejano no puede vencer: llevar cemento desde otra provincia saldría más caro que el propio cemento."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Ventaja de ubicación:</strong> el coste del transporte protege el territorio como una muralla natural.",
+            "<strong>Barreras de entrada regulatorias:</strong> abrir una cantera o una planta nueva exige permisos ambientales que hoy casi no se conceden por su impacto.",
+            "<strong>Resultado:</strong> el operador establecido queda protegido por partida doble: geografía y regulación. Un caso ilustrativo del sector es el de las cementeras mediterráneas (por ejemplo, alguna gran cementera griega), que dominan su región durante décadas."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "El puerto clave: un cuasi-monopolio"
+        },
+        {
+          "type": "p",
+          "html": "Un puerto grande y bien situado es uno de los mejores negocios que existen, y por razones parecidas. Hay <strong>ubicaciones únicas</strong> (no puedes construir un puerto natural donde no lo hay), se explotan mediante <strong>concesiones a muy largo plazo</strong> (a menudo de 30 años o más) y <strong>no aparece oferta nueva</strong>: nadie va a construir un segundo gran puerto al lado. El puerto del Pireo, en Grecia, se suele citar como ejemplo ilustrativo de infraestructura estratégica difícil de replicar. El operador de la concesión disfruta, de hecho, de un cuasi-monopolio durante toda la vida del contrato."
+        },
+        {
+          "type": "h2",
+          "text": "El patrón común: oferta que no puede crecer"
+        },
+        {
+          "type": "p",
+          "html": "Fíjate en lo que comparten cemento y puertos: en ambos casos, <strong>la oferta no puede aumentar fácilmente</strong>, ya sea por geografía, por coste de transporte o por regulación. Cuando la oferta está bloqueada y la demanda se mantiene, los beneficios del operador establecido son extraordinariamente estables. Este patrón (activo físico irreproducible + barrera regulatoria) es uno de los fosos más duraderos que existen."
+        },
+        {
+          "type": "blockquote",
+          "text": "Prefiero un negocio maravilloso a un precio razonable antes que un negocio razonable a un precio maravilloso.",
+          "cite": "Warren Buffett"
+        },
+        {
+          "type": "callout",
+          "title": "El lado incómodo de estos fosos",
+          "html": "Seamos honestos: estos monopolios locales también tienen riesgos. Dependen mucho de la <strong>regulación</strong> (un gobierno puede cambiar las reglas, revisar tarifas o no renovar una concesión) y del <strong>ciclo económico</strong> (el cemento se hunde cuando cae la construcción). No son inmunes. Un foso fuerte reduce el riesgo competitivo, pero no elimina el riesgo político ni el cíclico. Tenerlo claro es parte de invertir con la cabeza fría."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Analiza un monopolio local con Claude",
+          "text": "Actúa como analista de infraestructuras value, prudente y honesto.\nQuiero analizar un posible monopolio local: [empresa o tipo de activo: cementera, puerto, autopista de peaje, aeropuerto, etc.].\nAyúdame a evaluar:\n1) ¿Por qué la competencia no puede aumentar la oferta? (geografía, transporte, regulación)\n2) ¿De qué concesiones, licencias o permisos depende? ¿Cuándo vencen?\n3) ¿Qué riesgos NO competitivos tiene? (político/regulatorio, cíclico)\nPreséntame el análisis equilibrado, con los puntos fuertes y los débiles."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Ficha: fosos de ubicación y concesión",
+          "desc": "Cementeras, puertos, autopistas y aeropuertos: por qué son difíciles de atacar",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "El puerto del Pireo (caso ilustrativo)",
+          "desc": "Ejemplo de infraestructura estratégica y concesión a largo plazo",
+          "icon": "link"
+        },
+        {
+          "kind": "spark",
+          "title": "Ejercicio: mapea tu región",
+          "desc": "Busca en tu zona un negocio protegido por geografía o regulación",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué una cementera regional es tan difícil de atacar?",
+          "options": [
+            "Porque su cemento es de mucha mejor calidad que el de la competencia.",
+            "Porque el cemento es caro de transportar y los permisos nuevos casi no se conceden.",
+            "Porque tiene la marca más conocida del país.",
+            "Porque vende también por internet a todo el mundo."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La ventaja de ubicación (transporte caro) más la barrera regulatoria (sin permisos nuevos) la blindan.",
+            "bad": "No es marca ni calidad: es la combinación de coste de transporte y permisos que ya casi no se otorgan."
+          }
+        },
+        {
+          "q": "¿Qué convierte a un gran puerto en un cuasi-monopolio?",
+          "options": [
+            "Que cualquiera puede construir otro puerto al lado fácilmente.",
+            "Su ubicación única, una concesión a muy largo plazo y la ausencia de oferta nueva.",
+            "Que sus precios son siempre los más bajos del mercado.",
+            "Que depende de una moda pasajera."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Ubicación irrepetible + concesión de décadas + nula oferta nueva = cuasi-monopolio.",
+            "bad": "La clave es justo lo contrario: nadie puede construir otro puerto al lado, y la concesión dura décadas."
+          }
+        },
+        {
+          "q": "¿Cuál es un riesgo real de estos monopolios locales, aunque tengan buen foso?",
+          "options": [
+            "Que la competencia baje los precios agresivamente.",
+            "El riesgo regulatorio y el cíclico (cambios de gobierno, caída de la construcción).",
+            "Que su marca deje de estar de moda.",
+            "Que aparezca una app que los sustituya."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. El foso protege de la competencia, pero no del riesgo político ni del ciclo económico.",
+            "bad": "La competencia no es su amenaza principal: lo son la regulación (concesiones, tarifas) y el ciclo económico."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "Sectores con futuro vs sectores en declive",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Un foso protege a una empresa de sus competidores. Pero hay un enemigo contra el que ningún foso sirve: <strong>que todo el sector desaparezca</strong>. El mejor fabricante de máquinas de escribir del mundo, con la marca más fuerte y los costes más bajos, igual quebró. Su foso era real, pero el barco entero se hundía. Por eso, antes de mirar una empresa, conviene mirar el mar en el que navega."
+        },
+        {
+          "type": "h2",
+          "text": "El ejemplo clásico: prensa y TV tradicional"
+        },
+        {
+          "type": "p",
+          "html": "Durante décadas, un periódico local era un negocio maravilloso: monopolio de anuncios clasificados en su ciudad, foso enorme. Hasta que llegó internet y se llevó los anuncios, los lectores y los ingresos. Lo mismo le está pasando a la televisión tradicional frente al <strong>streaming</strong>. No es que estas empresas gestionaran mal: es que el terreno bajo sus pies se movió. Invertir en un negocio así es como comprar un buen coche de caballos justo cuando llega el automóvil."
+        },
+        {
+          "type": "h2",
+          "text": "Cómo distinguir crecimiento estructural de decadencia"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Mira la tendencia de fondo, no el año.</strong> ¿La gente usa cada vez más este producto o cada vez menos? ¿La curva de los últimos diez años sube o baja?",
+            "<strong>Sigue el dinero y el tiempo.</strong> ¿Hacia dónde migra el gasto y la atención de la gente joven? Suele anticipar hacia dónde va el mercado.",
+            "<strong>Pregúntate qué lo puede sustituir.</strong> Si ya existe una tecnología más barata o cómoda haciendo lo mismo, el sector está en riesgo.",
+            "<strong>Distingue coyuntura de estructura.</strong> Una mala racha temporal (una crisis) no es lo mismo que un declive permanente (ser reemplazado para siempre)."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "El error opuesto: las modas sin beneficios"
+        },
+        {
+          "type": "p",
+          "html": "Cuidado, porque el peligro no está solo en lo viejo. También te puedes arruinar en lo nuevo. En cada oleada de entusiasmo aparecen empresas de un sector \"del futuro\" que <strong>nunca han ganado un euro y no tienen un plan claro para ganarlo</strong>. Un sector con futuro no garantiza que <em>esa</em> empresa concreta lo tenga. Lo ideal es un sector en crecimiento estructural <strong>y</strong> una empresa con foso y beneficios reales, no una promesa que solo vive de la ilusión."
+        },
+        {
+          "type": "blockquote",
+          "text": "Cuando un directivo con fama de brillante aborda un negocio con fama de malo, es la reputación del negocio la que queda intacta.",
+          "cite": "Warren Buffett"
+        },
+        {
+          "type": "callout",
+          "title": "Regla práctica para principiantes",
+          "html": "Antes de enamorarte de una empresa, responde en una frase: <strong>\"dentro de diez años, ¿la gente usará este producto/servicio más, igual o menos que hoy?\"</strong>. Si la respuesta honesta es \"menos\", ninguna cifra barata debería tentarte: podría ser una <em>trampa de valor</em> (parece barata porque está muriendo lentamente). Y si es \"más\", asegúrate además de que la empresa gana dinero de verdad, no solo de que el sector está de moda."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Evalúa el sector con Claude",
+          "text": "Actúa como analista sectorial equilibrado, ni optimista ni catastrofista.\nQuiero evaluar el sector de: [sector] y en concreto la empresa: [nombre].\nAyúdame a razonar:\n1) ¿Este sector está en crecimiento estructural, estable o en declive? ¿Por qué?\n2) ¿Qué tecnología o cambio de hábitos podría sustituirlo en 10 años?\n3) Si el sector tiene futuro, ¿esta empresa concreta gana dinero real o es una promesa sin beneficios?\n4) ¿Podría ser una \"trampa de valor\"?\nDame el argumento a favor y el argumento en contra."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Checklist: sector en auge o en declive",
+          "desc": "Preguntas para distinguir crecimiento estructural de decadencia",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Prensa vs streaming: el cambio de era",
+          "desc": "Lectura sobre cómo la tecnología reconfigura sectores enteros",
+          "icon": "link"
+        },
+        {
+          "kind": "spark",
+          "title": "Ejercicio: la pregunta de los 10 años",
+          "desc": "Aplica '¿más, igual o menos?' a tres empresas que conozcas",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué invertir en un periódico local tradicional puede ser mala idea, aunque tenga foso?",
+          "options": [
+            "Porque su marca no es lo bastante conocida.",
+            "Porque el sector entero está en declive estructural (internet se llevó lectores e ingresos).",
+            "Porque no reparte dividendos.",
+            "Porque sus periodistas cobran demasiado."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Ningún foso salva a una empresa si el sector completo se está hundiendo.",
+            "bad": "El problema no es la marca ni el dividendo: es que el sector se contrae de forma permanente."
+          }
+        },
+        {
+          "q": "¿Cuál es la mejor pregunta rápida para juzgar el futuro de un sector?",
+          "options": [
+            "¿La empresa tuvo buenos beneficios el año pasado?",
+            "Dentro de 10 años, ¿se usará este producto más, igual o menos que hoy?",
+            "¿Tiene el logo más bonito del sector?",
+            "¿Ha subido su cotización esta semana?"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La pregunta de los 10 años separa el crecimiento estructural del declive.",
+            "bad": "Un buen año pasado o la cotización de la semana no dicen nada del futuro. La pregunta clave es la de los 10 años."
+          }
+        },
+        {
+          "q": "¿Cuál es el error OPUESTO a comprar sectores en declive?",
+          "options": [
+            "Comprar solo empresas muy antiguas.",
+            "Comprar empresas de un sector 'de moda' que nunca han ganado dinero ni saben cómo hacerlo.",
+            "Comprar empresas con foso y beneficios reales.",
+            "Diversificar entre varios sectores."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Un sector con futuro no garantiza que una empresa sin beneficios lo tenga: cuidado con las modas.",
+            "bad": "El error opuesto es pagar por la ilusión: empresas 'del futuro' que no ganan dinero ni tienen plan para lograrlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": "Quiz: ¿tiene foso esta empresa?",
+      "videoTime": "00:00 / 12:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Es hora de aplicar todo lo aprendido. A continuación tienes cuatro mini-casos de empresas (ficticios pero realistas). Léelos y, antes de mirar el quiz, decide por ti mismo: <strong>¿tiene foso? ¿de qué tipo? ¿es fuerte o débil?</strong>. No hay truco: se trata de reconocer los patrones de los módulos anteriores."
+        },
+        {
+          "type": "h2",
+          "text": "Los cuatro casos"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Caso A — \"CaféExprés\":</strong> una cadena de cafeterías nueva, con buen café y precios normales. En su calle hay otras cinco cafeterías igual de buenas. Los clientes van a la que pilla más cerca.",
+            "<strong>Caso B — \"RedContable\":</strong> un software de contabilidad que usan miles de pymes. Migrar todos los datos a otro programa lleva semanas y da miedo perder información. Casi nadie se cambia.",
+            "<strong>Caso C — \"CementoValle\":</strong> la única cementera de una región montañosa. Traer cemento de otra provincia costaría más que el propio cemento, y no se dan permisos para plantas nuevas.",
+            "<strong>Caso D — \"ModaFlash\":</strong> una marca de ropa que se hizo viral en redes hace un año. Vende muchísimo ahora, pero no tiene tienda propia, fabrica lo mismo que cualquiera y la moda ya empieza a cambiar."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "La forma de razonar"
+        },
+        {
+          "type": "p",
+          "html": "Para cada caso, aplica la <strong>prueba del precio</strong> (¿podría subir precios sin perder clientes?) y busca la <strong>fuente</strong> del foso (marca, costes, red, costes de cambio, escala, regulación/ubicación). Recuerda que buen producto no es igual a foso, y que un éxito reciente no es igual a foso duradero."
+        },
+        {
+          "type": "blockquote",
+          "text": "El riesgo viene de no saber lo que estás haciendo.",
+          "cite": "Warren Buffett"
+        },
+        {
+          "type": "callout",
+          "title": "Antes de responder",
+          "html": "Tómate treinta segundos por caso y escribe tu veredicto: <strong>foso sí/no, tipo y fuerza</strong>. Luego contrasta con el quiz. Si aciertas los cuatro razonando el porqué (no de memoria), estás listo para el siguiente módulo. Si fallas alguno, vuelve a la lección correspondiente: son los cimientos de todo lo que viene."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Corrige tu análisis con Claude",
+          "text": "Actúa como examinador value exigente y justo.\nTe voy a dar cuatro empresas y mi veredicto sobre si cada una tiene foso, de qué tipo y su fuerza. Aquí van mis respuestas: [pega tus cuatro veredictos].\nPara cada una:\n1) Dime si acerté o me equivoqué, y por qué.\n2) Corrige el tipo de foso si lo clasifiqué mal.\n3) Señala si confundí 'buen producto' o 'éxito reciente' con foso real.\nSé estricto: prefiero que me corrijas ahora a equivocarme con dinero real."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "spark",
+          "title": "Plantilla de veredicto de foso",
+          "desc": "Ficha para juzgar cualquier empresa: tipo, fuerza y prueba del precio",
+          "icon": "spark"
+        },
+        {
+          "kind": "doc",
+          "title": "Solucionario razonado de los 4 casos",
+          "desc": "Explicación de por qué cada empresa tiene o no tiene foso",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "Repaso: los 6 tipos de foso",
+          "desc": "Vuelve a la lección 4.2 para refrescar las fuentes de ventaja",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Caso A (CaféExprés): buena cafetería rodeada de otras cinco igual de buenas; los clientes van a la más cercana. ¿Qué diagnóstico es correcto?",
+          "options": [
+            "Tiene un foso de marca muy fuerte.",
+            "No tiene foso: buen producto fácil de replicar y sin poder de fijar precios.",
+            "Tiene efecto red porque va mucha gente.",
+            "Tiene ventaja en costes garantizada."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Producto bueno pero copiable, sin fidelidad ni poder de precios: no hay foso.",
+            "bad": "Recuerda: buen producto no es foso. Si el de al lado hace lo mismo y el cliente elige por cercanía, no hay protección."
+          }
+        },
+        {
+          "q": "Caso B (RedContable): miles de pymes que casi nunca se cambian porque migrar los datos es lento y arriesgado. ¿Qué foso es?",
+          "options": [
+            "Ninguno: solo tiene suerte.",
+            "Costes de cambio (switching costs), un foso fuerte.",
+            "Un monopolio local por ubicación.",
+            "Una marca de moda pasajera."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La dificultad y el riesgo de migrar atrapan al cliente: costes de cambio, y bastante sólidos.",
+            "bad": "El cliente se queda porque cambiar es caro y arriesgado: ese es el foso de costes de cambio."
+          }
+        },
+        {
+          "q": "Caso C (CementoValle): única cementera de una región donde traer cemento de fuera es carísimo y no hay permisos nuevos. ¿Cómo lo clasificas?",
+          "options": [
+            "Foso débil, porque cualquiera puede entrar.",
+            "Monopolio local fuerte: ventaja de ubicación más barrera regulatoria.",
+            "Efecto red, porque todos usan su cemento.",
+            "Sin foso, porque el cemento es un producto genérico."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Transporte prohibitivo (ubicación) más permisos bloqueados (regulación): un foso local muy fuerte.",
+            "bad": "Aunque el cemento sea genérico, la geografía y la regulación impiden que entre competencia: hay monopolio local."
+          }
+        },
+        {
+          "q": "Caso D (ModaFlash): marca viral que hoy vende mucho, pero fabrica lo mismo que todos y la moda ya cambia. ¿Cuál es el juicio prudente?",
+          "options": [
+            "Tiene un foso de marca duradero garantizado.",
+            "Éxito reciente, no foso: producto copiable y ventaja probablemente pasajera.",
+            "Tiene costes de cambio muy altos.",
+            "Es un monopolio local por regulación."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Un boom reciente no es un foso: sin producto diferenciado ni fidelidad, la ventaja puede evaporarse.",
+            "bad": "Cuidado con confundir un éxito viral con un foso. Producto copiable y moda cambiante = ventaja frágil, no duradera."
+          }
+        }
+      ]
+    }
+  ]
+}

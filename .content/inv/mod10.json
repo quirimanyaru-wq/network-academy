@@ -1,0 +1,248 @@
+{
+  "lessons": [
+    {
+      "id": "10.1",
+      "title": "Las emociones, tu peor enemigo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Aquí llegamos a la parte más incómoda y, a la vez, la más importante del curso. Puedes conocer todos los ratios, leer todos los informes y elegir buenas empresas… y aun así perder dinero. ¿Por qué? Porque el mercado rara vez arruina a alguien: <strong>quienes se arruinan lo hacen solos</strong>, empujados por el miedo y la codicia. En esta lección te presentamos a tu verdadero adversario, y no está en la pantalla: eres tú." },
+        { "type": "h2", "text": "El dato que duele: ~2% anual" },
+        { "type": "p", "html": "Estudios como el reporte <em>Guide to the Markets</em> de JP Morgan (basado en datos de Dalbar) muestran algo desconcertante: el <strong>inversor promedio</strong> obtiene rendimientos muy por debajo del propio índice. En muchas ventanas de tiempo el inversor medio ronda cifras cercanas al 2% anual, mientras el mercado, en el mismo periodo, entregó bastante más." },
+        { "type": "ul", "items": [
+          "El índice no cambió: fue el mismo para todos.",
+          "La diferencia no está en el vehículo, sino en el <strong>comportamiento</strong>.",
+          "El promedio compra cuando ya subió (euforia) y vende cuando ya bajó (pánico).",
+          "Esa brecha se llama <em>behavior gap</em>: la distancia entre lo que rinde el mercado y lo que gana la persona."
+        ] },
+        { "type": "h2", "text": "Miedo y codicia: el ciclo que te desangra" },
+        { "type": "p", "html": "La codicia te hace comprar caro: ves que algo sube, sube y sube, y no quieres quedarte fuera. El miedo te hace vender barato: ves rojo, sientes que lo pierdes todo y sales corriendo. Repetido muchas veces, ese ciclo convierte una buena estrategia en malos resultados. <strong>Comprar caro y vender barato</strong> es exactamente lo contrario de lo que buscamos." },
+        { "type": "h2", "text": "El mercado no es tu enemigo" },
+        { "type": "p", "html": "Graham lo decía sin rodeos: el mayor problema del inversor, incluso su peor enemigo, suele ser él mismo. El mercado solo ofrece precios; tú decides si reaccionas con cabeza o con estómago. Reconocer esto no es debilidad: es el primer paso para <strong>ponerte de tu lado</strong>." },
+        { "type": "blockquote", "text": "El principal problema del inversor, e incluso su peor enemigo, probablemente sea él mismo.", "cite": "Benjamin Graham" },
+        { "type": "callout", "title": "No es un defecto tuyo: es humano", "html": "Sentir miedo cuando baja y euforia cuando sube <strong>no significa que seas mal inversor</strong>. Significa que eres una persona normal. La diferencia entre quien gana y quien pierde no es no sentir esas emociones, sino <strong>tener un plan que decida por ti</strong> cuando la emoción quiera tomar el volante." },
+        { "type": "prompt", "label": "Prompt para Claude", "text": "Actúa como un mentor de inversión sereno. Explícame con un ejemplo sencillo cómo el 'behavior gap' hace que el inversor promedio gane mucho menos que el índice, y dame 3 preguntas que pueda hacerme antes de comprar o vender por impulso." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El behavior gap explicado", "desc": "Una hoja que resume por qué el inversor promedio queda tan por debajo del índice, con el ciclo miedo-codicia dibujado paso a paso.", "icon": "doc" },
+        { "kind": "doc", "title": "Notas: el enemigo eres tú (Graham)", "desc": "Apuntes en español sobre la idea de Graham de que el peor enemigo del inversor es su propia conducta.", "icon": "list" },
+        { "kind": "link", "title": "Guide to the Markets (JP Morgan)", "desc": "Reporte donde aparece la comparación entre el rendimiento del inversor promedio y el del mercado.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "Según los datos citados, ¿por qué el inversor promedio gana tan poco frente al índice?",
+          "options": ["Porque el índice está manipulado", "Por su comportamiento: comprar caro y vender barato", "Porque los índices rinden poco", "Porque paga demasiadas comisiones"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. El vehículo es el mismo para todos; la diferencia la marca la conducta.", "bad": "El índice fue el mismo para todos. La brecha viene del comportamiento: comprar en euforia y vender en pánico." }
+        },
+        {
+          "q": "¿Cuál es la frase que mejor resume la lección según Graham?",
+          "options": ["El mercado siempre gana", "Tu peor enemigo suele ser tú mismo", "Nunca inviertas en bolsa", "Solo los expertos ganan"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Reconocerlo es el primer paso para ponerte de tu lado.", "bad": "Graham señala que el peor enemigo del inversor suele ser él mismo, no el mercado." }
+        },
+        {
+          "q": "¿Qué hace la codicia en el ciclo emocional del inversor?",
+          "options": ["Le hace vender barato en pánico", "Le hace comprar caro persiguiendo lo que ya subió", "Le hace ahorrar más", "Le hace leer más informes"],
+          "correct": 1,
+          "feedback": { "good": "Bien. La codicia empuja a comprar caro; el miedo empuja a vender barato.", "bad": "La codicia lleva a comprar caro (persiguiendo la subida). El miedo es el que lleva a vender barato." }
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "title": "La paz mental como filtro de inversión",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Hay una pregunta que vale más que muchos ratios: <strong>¿esta inversión me deja dormir tranquilo?</strong> Si una posición te drena por dentro —no entiendes por qué sube o baja, revisas el precio a cada rato, te quita el sueño—, aunque esté subiendo probablemente <em>no es para ti</em>. En esta lección convertimos la paz mental en una herramienta de decisión." },
+        { "type": "h2", "text": "La tranquilidad no es un lujo: es información" },
+        { "type": "p", "html": "Cuando una inversión te angustia, tu cuerpo te está diciendo algo real: que no la entiendes bien, que arriesgaste de más, o que no encaja con tu forma de ser. Esa señal no es debilidad; es <strong>datos</strong>. Un inversor que duerme mal termina tomando decisiones peores, justo en los peores momentos." },
+        { "type": "h2", "text": "Si no lo entiendes, no es para ti" },
+        { "type": "p", "html": "Buffett insiste en su <em>círculo de competencia</em>: invierte solo en lo que comprendes. La razón no es solo técnica, también es emocional. Si no entiendes por qué una empresa vale lo que vale, cualquier caída te parecerá el fin del mundo y cualquier subida te parecerá magia frágil." },
+        { "type": "ul", "items": [
+          "Si no sabes explicar el negocio en una frase, es difícil aguantarlo en una caída.",
+          "Si el precio manda sobre tu ánimo, no eres dueño de la inversión: ella es dueña de ti.",
+          "Una buena inversión que no puedes sostener años acaba mal vendida.",
+          "La paz mental es lo que hace <strong>sostenible</strong> el largo plazo."
+        ] },
+        { "type": "h2", "text": "El filtro de la almohada" },
+        { "type": "p", "html": "Antes de comprar, imagina que la acción cae un 30% la semana que viene. ¿Dormirías igual, tranquilo porque conoces el negocio? ¿O revisarías el precio a medianoche? Si es lo segundo, quizá arriesgaste de más o no entendiste bien lo que compraste. <strong>Ajusta el tamaño</strong> hasta que puedas dormir." },
+        { "type": "blockquote", "text": "Nunca inviertas en un negocio que no puedas entender.", "cite": "Warren Buffett" },
+        { "type": "callout", "title": "Subir no siempre significa 'para ti'", "html": "Una posición puede estar en verde y aun así <strong>no ser tuya</strong>: si te tiene pegado a la pantalla, ansioso, sin entender qué sostiene el precio, estás pagando con salud mental una ganancia que no controlas. La tranquilidad sostenible a años vale más que un pico de suerte que no puedes repetir." },
+        { "type": "prompt", "label": "Prompt para Claude", "text": "Ayúdame a diseñar mi 'filtro de la almohada'. Hazme 5 preguntas honestas para saber si una inversión concreta me deja dormir tranquilo o me está drenando mentalmente, y sugiéreme cómo ajustar el tamaño de la posición según mi respuesta." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El filtro de la almohada", "desc": "Checklist de una página para decidir si una inversión encaja con tu paz mental antes de comprar.", "icon": "doc" },
+        { "kind": "doc", "title": "Círculo de competencia (Buffett)", "desc": "Notas en español sobre invertir solo en lo que entiendes y por qué eso también protege tu tranquilidad.", "icon": "list" },
+        { "kind": "link", "title": "Sobre gestionar el riesgo emocional", "desc": "Lectura sobre cómo el tamaño de la posición afecta tu capacidad de sostenerla en el tiempo.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "Si una inversión sube pero te quita el sueño y no entiendes por qué se mueve, ¿qué sugiere la lección?",
+          "options": ["Que compres más rápido", "Que probablemente no es para ti", "Que ignores la angustia", "Que es la mejor inversión posible"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Subir no basta: si te drena y no la entiendes, probablemente no es para ti.", "bad": "Aunque suba, si no la entiendes y te quita el sueño, la lección dice que probablemente no es para ti." }
+        },
+        {
+          "q": "¿Por qué la paz mental es útil como filtro de inversión?",
+          "options": ["Porque garantiza ganancias", "Porque hace sostenible el largo plazo", "Porque elimina todo riesgo", "Porque sube el precio de la acción"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La tranquilidad es lo que te permite sostener la inversión durante años.", "bad": "No garantiza ganancias ni elimina el riesgo: hace que puedas sostener la inversión a lo largo de los años." }
+        },
+        {
+          "q": "¿Qué principio de Buffett refuerza esta lección?",
+          "options": ["Comprar lo que esté de moda", "Invertir solo en lo que entiendes", "Vender siempre que baje", "Revisar el precio cada hora"],
+          "correct": 1,
+          "feedback": { "good": "Bien. El círculo de competencia: entender el negocio también protege tu ánimo.", "bad": "Es el círculo de competencia: invertir solo en negocios que entiendes, lo que además te da tranquilidad." }
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "title": "Sesgos: anclaje, FOMO y recuperar pérdidas",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Nuestra mente tiene atajos que fueron útiles para sobrevivir, pero que en la bolsa nos cuestan dinero. Se llaman <strong>sesgos</strong>. En esta lección vemos los tres que más caro le salen al principiante: el <strong>anclaje</strong>, el <strong>FOMO</strong> y el <strong>afán de recuperar lo perdido</strong>. Reconocerlos ya es media batalla ganada." },
+        { "type": "h2", "text": "Anclaje: obsesionarte con tu precio de compra" },
+        { "type": "p", "html": "El <strong>anclaje</strong> es fijarte en el precio al que compraste como si fuera una verdad sagrada. \"No vendo hasta que vuelva a lo que pagué\". Pero al mercado no le importa cuánto pagaste tú: el precio de compra es tu historia, no la de la empresa. La pregunta correcta no es \"¿ya recuperé lo que puse?\" sino <strong>\"¿esto sigue valiendo lo que cuesta hoy?\"</strong>." },
+        { "type": "h2", "text": "FOMO: perseguir lo que ya subió" },
+        { "type": "p", "html": "El <strong>FOMO</strong> (miedo a quedarse fuera) te hace comprar algo <em>porque ya subió mucho</em> y no quieres perderte \"lo que viene\". Es la codicia disfrazada de oportunidad. El problema: entras justo cuando el entusiasmo es máximo y el precio, muchas veces, también. Perseguir la ola suele terminar comprando caro." },
+        { "type": "h2", "text": "Recuperar pérdidas: promediar a la baja sin criterio" },
+        { "type": "p", "html": "Perder duele más que ganar lo mismo alegra; eso empuja a querer \"recuperar\" rápido. Un error típico es <strong>promediar a la baja sin criterio</strong>: comprar más de algo que cae solo para bajar tu precio medio, sin volver a preguntarte si la empresa sigue siendo buena. A veces tiene sentido; muchas veces es echar dinero bueno tras dinero malo." },
+        { "type": "ul", "items": [
+          "<strong>Anclaje:</strong> señal → \"solo pienso en mi precio de compra\".",
+          "<strong>FOMO:</strong> señal → \"lo compro porque todos hablan de eso y ya voló\".",
+          "<strong>Recuperar:</strong> señal → \"compro más solo para no sentir la pérdida\".",
+          "Antídoto común: volver siempre a la <strong>tesis</strong> de por qué compraste."
+        ] },
+        { "type": "blockquote", "text": "El precio es lo que pagas; el valor es lo que recibes.", "cite": "Warren Buffett" },
+        { "type": "callout", "title": "El truco: separar la decisión del sentimiento", "html": "Antes de comprar más o vender, pregúntate: <strong>¿tomaría esta misma decisión si acabara de conocer esta empresa hoy, sin saber a qué precio compré?</strong> Si la respuesta cambia por tu precio de entrada o por las ganas de recuperar, es el sesgo hablando, no tu análisis." },
+        { "type": "prompt", "label": "Prompt para Claude", "text": "Explícame con un ejemplo real y cotidiano cada uno de estos tres sesgos: anclaje, FOMO y afán de recuperar pérdidas. Luego dame una pregunta de autodiagnóstico para detectar cada uno antes de que me haga tomar una mala decisión." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Los tres sesgos del principiante", "desc": "Ficha con anclaje, FOMO y afán de recuperar: cómo se sienten, cómo se reconocen y su antídoto.", "icon": "doc" },
+        { "kind": "doc", "title": "Precio vs valor (Buffett)", "desc": "Notas en español sobre por qué tu precio de compra no dice nada del valor real de la empresa.", "icon": "list" },
+        { "kind": "link", "title": "Introducción a los sesgos cognitivos", "desc": "Lectura accesible sobre los atajos mentales que más afectan a las decisiones de inversión.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es el sesgo de anclaje en inversión?",
+          "options": ["Comprar solo empresas grandes", "Fijarte en tu precio de compra como referencia", "Diversificar demasiado", "Vender en pánico"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. El anclaje te ata a tu precio de compra, que al mercado no le importa.", "bad": "El anclaje es obsesionarte con el precio al que compraste; la pregunta correcta es si hoy sigue valiendo lo que cuesta." }
+        },
+        {
+          "q": "El FOMO te lleva sobre todo a…",
+          "options": ["Comprar algo porque ya subió mucho", "Vender siempre en verde", "Nunca invertir", "Leer más informes"],
+          "correct": 0,
+          "feedback": { "good": "Correcto. El FOMO es codicia disfrazada: perseguir lo que ya voló y comprar caro.", "bad": "El FOMO es el miedo a quedarse fuera: te empuja a comprar algo porque ya subió, entrando caro." }
+        },
+        {
+          "q": "¿Cuál es el antídoto común frente a estos tres sesgos?",
+          "options": ["Mirar el precio cada minuto", "Volver a la tesis: ¿compraría esto hoy sin saber mi precio de entrada?", "Promediar a la baja siempre", "Vender todo cuando baje"],
+          "correct": 1,
+          "feedback": { "good": "Bien. Separar la decisión del sentimiento volviendo a tu análisis original.", "bad": "El antídoto es preguntarte si tomarías la misma decisión hoy, sin el ancla de tu precio ni las ganas de recuperar." }
+        }
+      ]
+    },
+    {
+      "id": "10.4",
+      "title": "Rachas y paciencia: el largo plazo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Toda estrategia, por buena que sea, pasa por <strong>malas rachas</strong>. Les ocurre incluso a los mejores inversores del mundo. Lo peligroso casi nunca es la racha en sí: es <strong>cómo reaccionas a ella</strong>. En esta lección hablamos de la paciencia como habilidad y del error que más cuentas quema: el <em>revenge trading</em>." },
+        { "type": "h2", "text": "Las malas rachas son normales" },
+        { "type": "p", "html": "Hasta los mejores gestores tienen años flojos, periodos en rojo, decisiones que no salen. Es parte del juego. Un buen proceso no elimina las rachas malas: solo hace que, con el tiempo y la paciencia, los buenos periodos pesen más que los malos. Esperar que todo suba siempre no es realismo, es una fantasía que te hará abandonar en el peor momento." },
+        { "type": "h2", "text": "El 'revenge trading': operar por rabia" },
+        { "type": "p", "html": "El <strong>revenge trading</strong> es operar para \"vengarte\" de una pérdida: acabas de perder, sientes rabia, y compras o vendes de golpe para recuperar <em>ya</em>. Es la peor combinación posible: decides desde la emoción, con prisa, saltándote tu plan. Casi siempre convierte una pérdida manejable en un desastre. Muchas cuentas no mueren por una mala inversión, sino por lo que hace la persona <strong>después</strong> de esa mala inversión." },
+        { "type": "h2", "text": "El plan y la paciencia te sacan a flote" },
+        { "type": "p", "html": "La defensa contra la racha no es la intuición: es tener un <strong>plan escrito antes</strong> de que llegue el mal momento. Qué compras, por qué, cuánto arriesgas, cuándo revisas. Cuando la emoción aprieta, el plan decide por ti. Y la paciencia hace el resto: el largo plazo premia a quien se queda sentado, no a quien reacciona a cada sacudida." },
+        { "type": "ul", "items": [
+          "Una mala racha no es una señal para actuar con prisa.",
+          "Operar por rabia (revenge trading) transforma una pérdida en un problema mayor.",
+          "El plan escrito es tu ancla cuando la emoción quiere improvisar.",
+          "La paciencia no es pasividad: es dejar que tu proceso trabaje en el tiempo."
+        ] },
+        { "type": "blockquote", "text": "El mercado es un mecanismo para transferir dinero del impaciente al paciente.", "cite": "Warren Buffett" },
+        { "type": "callout", "title": "Después de perder, no operes en caliente", "html": "La regla más sencilla y más poderosa: <strong>tras una pérdida, no tomes ninguna decisión grande de inmediato</strong>. Cierra la pantalla, respira, deja pasar el día. La rabia es un pésimo asesor. Si tu plan sigue teniendo sentido mañana con la cabeza fría, seguirá teniéndolo; si no, no era el plan quien hablaba, era la emoción." },
+        { "type": "prompt", "label": "Prompt para Claude", "text": "Ayúdame a escribir una 'regla anti-revenge trading' personal: qué haré exactamente después de una pérdida para no operar en caliente. Incluye un pequeño ritual de pausa y 3 preguntas que deba responderme antes de volver a operar." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Sobrevivir a las malas rachas", "desc": "Guía breve sobre por qué las rachas son normales y cómo un plan escrito evita el revenge trading.", "icon": "doc" },
+        { "kind": "doc", "title": "Paciencia e impaciencia (Buffett)", "desc": "Notas en español sobre la idea de que el mercado transfiere dinero del impaciente al paciente.", "icon": "list" },
+        { "kind": "link", "title": "Qué es el revenge trading", "desc": "Lectura sobre el impulso de operar por rabia tras una pérdida y cómo frenarlo.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es lo verdaderamente peligroso de una mala racha?",
+          "options": ["La racha en sí misma", "Cómo reaccionas a ella", "Que dure un día", "Que el índice caiga"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Las rachas son normales; el daño lo hace la reacción impulsiva.", "bad": "La racha es normal e inevitable. Lo peligroso es cómo reaccionas: operar por rabia o abandonar el plan." }
+        },
+        {
+          "q": "¿Qué es el 'revenge trading'?",
+          "options": ["Diversificar tras una pérdida", "Operar por rabia para recuperar lo perdido de inmediato", "Esperar con paciencia", "Vender solo cuando sube"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Decidir desde la rabia y la prisa suele empeorar la pérdida.", "bad": "Es operar 'para vengarse' de una pérdida: desde la emoción y con prisa, saltándote el plan." }
+        },
+        {
+          "q": "¿Qué te saca a flote de una mala racha, según la lección?",
+          "options": ["La intuición del momento", "Un plan escrito y la paciencia", "Operar más rápido", "Ignorar el largo plazo"],
+          "correct": 1,
+          "feedback": { "good": "Bien. El plan decide por ti cuando la emoción aprieta, y la paciencia hace el resto.", "bad": "No es la intuición ni operar más: es tener un plan escrito de antemano y ejercer paciencia." }
+        }
+      ]
+    },
+    {
+      "id": "10.5",
+      "title": "Los errores del principiante",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Cerramos el módulo con una lista práctica. No para asustarte, sino para que puedas <strong>reconocer estos errores en ti mismo</strong> antes de que te cuesten caro. Casi todos son emocionales disfrazados de decisiones \"racionales\". Léelos con honestidad: seguramente te veas en más de uno, y está bien: para eso están." },
+        { "type": "h2", "text": "Errores de estrategia" },
+        { "type": "p", "html": "Los que nacen de no tener claro qué haces o por qué:" },
+        { "type": "ul", "items": [
+          "<strong>Sobre-diversificar sin entender lo que compras:</strong> tener 30 acciones que no conoces no es diversificar, es dispersarte. Es mejor entender bien pocas que \"tener de todo\" a ciegas.",
+          "<strong>Perseguir modas:</strong> comprar lo que está de moda porque todos hablan de ello, sin saber qué hace la empresa.",
+          "<strong>Invertir dinero que necesitas pronto:</strong> el largo plazo necesita tiempo. Si tendrás que retirar ese dinero en meses, no debería estar en bolsa."
+        ] },
+        { "type": "h2", "text": "Errores emocionales" },
+        { "type": "p", "html": "Los que nacen del ego y del apego:" },
+        { "type": "ul", "items": [
+          "<strong>Enamorarse de una acción:</strong> defenderla pase lo que pase, ignorando malas noticias porque \"es tu empresa\". Las empresas no te quieren de vuelta.",
+          "<strong>No vender por orgullo:</strong> aferrarte a un error para no admitir que te equivocaste. Vender una mala decisión no es fracasar; es corregir.",
+          "<strong>Mirar el precio cada minuto:</strong> revisar la cotización sin parar solo alimenta el miedo y la codicia, y empuja a operar de más."
+        ] },
+        { "type": "h2", "text": "El hilo común: la humildad" },
+        { "type": "p", "html": "Fíjate que casi todos estos errores tienen una raíz: falta de humildad. Creer que entiendes lo que no entiendes, que no te vas a equivocar, que tu precio de compra manda sobre la realidad. El buen inversor acepta que se equivocará a veces, y por eso construye reglas que lo protegen <strong>de sí mismo</strong>." },
+        { "type": "blockquote", "text": "El inversor inteligente es un realista que vende a optimistas y compra a pesimistas.", "cite": "Benjamin Graham" },
+        { "type": "callout", "title": "No busques evitar todos los errores: busca reconocerlos", "html": "Vas a cometer varios de estos, y no pasa nada. La meta no es ser perfecto, sino <strong>darte cuenta pronto</strong>. Guarda esta lista y revísala cada vez que estés a punto de comprar o vender por impulso. Muchas veces, solo leerla otra vez te frena a tiempo." },
+        { "type": "prompt", "label": "Prompt para Claude", "text": "Toma esta lista de errores del principiante (sobre-diversificar sin entender, perseguir modas, invertir dinero que necesito pronto, enamorarme de una acción, no vender por orgullo, mirar el precio cada minuto). Hazme un cuestionario honesto de autoevaluación con una pregunta por error, para saber en cuáles caigo más y cómo empezar a corregirlos." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Los errores del principiante (checklist)", "desc": "Lista imprimible con los seis errores más comunes para revisar antes de cada decisión importante.", "icon": "doc" },
+        { "kind": "doc", "title": "Humildad e inversión (Graham)", "desc": "Notas en español sobre por qué aceptar que te equivocarás es la base de un buen proceso.", "icon": "list" },
+        { "kind": "link", "title": "Errores comunes al empezar a invertir", "desc": "Lectura que repasa las trampas más frecuentes del inversor novato y cómo evitarlas.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué 'sobre-diversificar sin entender' es un error?",
+          "options": ["Porque diversificar siempre es malo", "Porque tener muchas acciones que no conoces es dispersarte, no protegerte", "Porque hay que tener una sola acción", "Porque baja las comisiones"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Diversificar bien es entender lo que tienes, no acumular a ciegas.", "bad": "Diversificar no es malo en sí; el error es acumular muchas acciones que no entiendes: eso es dispersión, no protección." }
+        },
+        {
+          "q": "¿Qué significa 'no vender por orgullo'?",
+          "options": ["Vender siempre en ganancias", "Aferrarte a un error para no admitir que te equivocaste", "Comprar más cuando sube", "Diversificar más"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Vender una mala decisión no es fracasar: es corregir a tiempo.", "bad": "Es aferrarte a una posición mala solo para no reconocer el error. Corregir no es fracasar." }
+        },
+        {
+          "q": "¿Cuál es el hilo común de casi todos estos errores?",
+          "options": ["La falta de dinero", "La falta de humildad", "El exceso de información", "Las comisiones altas"],
+          "correct": 1,
+          "feedback": { "good": "Bien. La humildad de aceptar que te equivocarás es lo que te lleva a crear reglas que te protegen.", "bad": "El hilo común es la falta de humildad: creer que no te equivocarás. Por eso conviene tener reglas que te protejan de ti mismo." }
+        }
+      ]
+    }
+  ]
+}

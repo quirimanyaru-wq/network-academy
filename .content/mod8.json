@@ -1,0 +1,194 @@
+{
+  "lessons": [
+    {
+      "id": "8.1",
+      "title": "El ciclo presidencial estadounidense",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "El mercado no se mueve solo por gráficos y velas: por debajo late un <strong>ritmo macro</strong> que conviene conocer. Uno de los más estudiados es el <strong>ciclo presidencial estadounidense</strong>, un patrón de cuatro años ligado al calendario electoral de EE.UU. que Cava considera lectura obligatoria para no remar contra la corriente." },
+        { "type": "h2", "text": "Los cuatro años del mandato" },
+        { "type": "p", "html": "Cada presidente de EE.UU. gobierna durante cuatro años, y la historia muestra que las bolsas tienden a comportarse de forma distinta en cada uno de esos años. La idea de fondo es sencilla: el poder político <strong>intenta llegar a las elecciones con la economía y los mercados fuertes</strong>, así que el estímulo suele concentrarse en la segunda mitad del mandato." },
+        { "type": "ul", "items": [
+          "<strong>Año 1 (post-electoral):</strong> suele ser flojo. Se aplican las medidas impopulares y los ajustes cuando aún quedan tres años por delante.",
+          "<strong>Año 2 (intermedio):</strong> históricamente el más débil y volátil; suele incluir un suelo importante de mercado.",
+          "<strong>Año 3 (pre-electoral):</strong> estadísticamente el MÁS alcista. Estímulos, optimismo y maquillaje de cara a las urnas.",
+          "<strong>Año 4 (electoral):</strong> alcista pero más moderado y con incertidumbre por el resultado."
+        ]},
+        { "type": "h2", "text": "El tercer año: cuando \"regalan el dinero\"" },
+        { "type": "p", "html": "Cava insiste mucho en este punto: el <strong>tercer año del ciclo presidencial</strong> ha sido históricamente el más favorable para las bolsas. Su mensaje es directo: ese es el momento de <strong>no perderse los grandes movimientos al alza</strong>, porque cuando se alinean liquidez, estímulo y optimismo electoral, la tendencia puede ser muy potente." },
+        { "type": "blockquote", "text": "En el tercer año del ciclo presidencial, en muchas ocasiones las bolsas regalan el dinero. No es momento de estar fuera por miedo.", "cite": "— Idea recurrente de José Luis Cava" },
+        { "type": "p", "html": "Ahora bien, hablamos de un <strong>sesgo estadístico</strong>, no de una ley física. Hay terceros años que han sido excelentes y otros que han decepcionado. El ciclo te da el <strong>viento de fondo probable</strong>, pero la decisión operativa final la sigue tomando el precio y tu sistema de tendencia." },
+        { "type": "callout", "title": "Cómo usarlo en la práctica", "html": "El ciclo presidencial es un <strong>filtro de contexto</strong>, no una señal de entrada. Úsalo para ajustar tu predisposición: en un año tercero, dale más cancha a las posiciones alcistas y menos importancia a los sustos; en un año intermedio, sé más selectivo y exige mejor confirmación de tendencia." },
+        { "type": "prompt", "label": "Prompt · Reflexión", "text": "Explícame en qué año del ciclo presidencial estadounidense nos encontraríamos según un mandato de cuatro años, y qué predisposición operativa (más agresiva o más defensiva) tendría sentido según el sesgo histórico de ese año. No me des una predicción de rentabilidad." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "El Arte de Especular (Cava) — capítulo macro y ciclos", "desc": "Referencia base sobre cómo el ciclo presidencial condiciona el clima de las bolsas.", "icon": "doc" },
+        { "kind": "pdf", "title": "Ficha: los 4 años del ciclo presidencial", "desc": "Resumen visual del comportamiento estadístico de cada año del mandato.", "icon": "list" },
+        { "kind": "link", "title": "Calendario electoral de EE.UU.", "desc": "Para situar en qué año del ciclo se encuentra el mercado en cada momento.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "Según el sesgo histórico del ciclo presidencial estadounidense, ¿qué año suele ser el más alcista para las bolsas?",
+          "options": ["El primer año (post-electoral)", "El segundo año (intermedio)", "El tercer año (pre-electoral)", "Ninguno, todos son iguales"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. El tercer año, el pre-electoral, ha sido históricamente el más favorable.", "bad": "Recuerda: es el tercer año, el pre-electoral, el que destaca por su fuerza histórica." }
+        },
+        {
+          "q": "¿Cómo debe interpretarse el ciclo presidencial según el enfoque de Cava?",
+          "options": ["Como una garantía de rentabilidad", "Como un sesgo estadístico y filtro de contexto", "Como una señal exacta de entrada y salida", "Como algo irrelevante para el trading"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Es un sesgo de contexto que ajusta tu predisposición, no una garantía.", "bad": "No es una garantía ni una señal exacta: es un sesgo estadístico que da contexto." }
+        },
+        {
+          "q": "¿Qué año del ciclo suele ser históricamente el más débil y volátil?",
+          "options": ["El cuarto año (electoral)", "El tercer año (pre-electoral)", "El segundo año (intermedio)", "Ningún año es débil"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. El segundo año, el intermedio, suele ser el más flojo y a menudo marca suelos.", "bad": "El más débil suele ser el segundo año, el intermedio del mandato." }
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "Estacionalidad: los días y meses que importan",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Más allá del ciclo de cuatro años, el mercado muestra <strong>patrones estacionales</strong> que se repiten dentro del año: meses históricamente fuertes, meses traicioneros y un puñado de días que concentran lo mejor y lo peor. Conocerlos no te da una bola de cristal, pero te ayuda a <strong>no estar mal posicionado</strong> en las ventanas más peligrosas." },
+        { "type": "h2", "text": "Los meses que marcan el año" },
+        { "type": "p", "html": "El refrán bursátil más famoso lo resume bien: <strong>\"Sell in May and go away\"</strong> (vende en mayo y márchate). Apunta a que el periodo de verano suele ser más flojo, mientras que la recta final del año tiende a ser más alcista." },
+        { "type": "ul", "items": [
+          "<strong>Mayo–verano:</strong> menor volumen y rendimientos históricamente más pobres.",
+          "<strong>Septiembre:</strong> estadísticamente uno de los meses más débiles del año.",
+          "<strong>Octubre:</strong> famoso por los grandes <em>cracks</em> históricos; alta volatilidad.",
+          "<strong>Noviembre–diciembre:</strong> el clásico \"rally de fin de año\", de los tramos más alcistas."
+        ]},
+        { "type": "h2", "text": "Unos pocos días lo deciden casi todo" },
+        { "type": "p", "html": "Aquí está la idea más potente que destaca Cava: las grandes subidas y las grandes caídas se concentran en <strong>muy pocos días</strong>. Estar fuera en los mejores días te arruina el rendimiento, pero <strong>evitar los peores días</strong> lo dispara." },
+        { "type": "blockquote", "text": "Un dólar invertido en el S&P 500 en 1950 valdría unos 74 dólares en 2005; pero si hubieras evitado los 100 peores días, valdría cerca de 2.900. Ahí está la importancia de los factores estacionales.", "cite": "— Dato recogido en El Arte de Especular (Cava)" },
+        { "type": "p", "html": "La lectura no es \"adivinar el futuro\", sino <strong>gestionar la exposición</strong>: en las ventanas históricamente peligrosas (septiembre, octubre, periodos de baja liquidez), conviene exigir más a la tendencia y no estar sobreexpuesto si el precio ya está flojo." },
+        { "type": "callout", "title": "Estacionalidad ≠ certeza", "html": "La estacionalidad es un <strong>patrón de probabilidades</strong>, no un calendario garantizado. Hay octubres alcistas y mayos excelentes. Úsala combinada con la tendencia: el patrón te dice dónde estar atento; el precio te confirma qué hacer." },
+        { "type": "prompt", "label": "Prompt · Estudio", "text": "Hazme un resumen de la estacionalidad típica del S&P 500 mes a mes (fuerte, débil, neutral) según los patrones históricos, y recuérdame que son sesgos probabilísticos, no garantías. No inventes cifras concretas del año en curso." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "El Arte de Especular (Cava) — factores estacionales", "desc": "Origen del dato de los 'mejores y peores días' y su impacto en el rendimiento.", "icon": "doc" },
+        { "kind": "pdf", "title": "Mapa estacional del año bursátil", "desc": "Calendario visual con los meses fuertes, débiles y volátiles.", "icon": "list" },
+        { "kind": "spark", "title": "Checklist: ventanas peligrosas", "desc": "Recordatorio de los periodos en los que exigir más confirmación de tendencia.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué sugiere el dicho 'Sell in May and go away'?",
+          "options": ["Que mayo es siempre alcista", "Que el periodo de verano suele ser más flojo", "Que hay que comprar en mayo", "Que los mercados cierran en mayo"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Apunta a que el verano tiende a ser un periodo más débil.", "bad": "El refrán apunta a la debilidad estacional del verano, no a comprar." }
+        },
+        {
+          "q": "Según el dato del libro, ¿qué efecto tiene evitar los peores días en el S&P 500 desde 1950?",
+          "options": ["Apenas cambia el resultado", "Multiplica enormemente el rendimiento final", "Reduce el rendimiento a la mitad", "Hace perder dinero"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Evitar esos pocos días dispara el resultado: de ~74$ a ~2.900$.", "bad": "Evitar los peores días dispara el rendimiento: de unos 74$ a cerca de 2.900$." }
+        },
+        {
+          "q": "¿Qué mes es históricamente famoso por sus grandes cracks y alta volatilidad?",
+          "options": ["Enero", "Julio", "Octubre", "Diciembre"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. Octubre arrastra fama por varios cracks históricos.", "bad": "Es octubre el mes asociado a los grandes cracks históricos." }
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "title": "La M2 y la política monetaria",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Si el ciclo presidencial y la estacionalidad marcan el <em>calendario</em>, la <strong>liquidez</strong> marca la <em>marea</em>. Y la forma más directa de medir esa marea es vigilar la <strong>M2</strong>, la masa monetaria. Para Cava, entender la liquidez es entender por qué las bolsas suben o sufren de fondo." },
+        { "type": "h2", "text": "¿Qué es la M2?" },
+        { "type": "p", "html": "La <strong>M2</strong> es un agregado monetario que mide la cantidad de dinero en circulación en sentido amplio: efectivo, depósitos a la vista y otros depósitos de fácil disponibilidad. En términos sencillos, es una <strong>medida de cuánto dinero hay disponible</strong> en el sistema para gastar e invertir." },
+        { "type": "ul", "items": [
+          "<strong>M2 creciente:</strong> hay más dinero buscando destino. Parte de esa liquidez tiende a ir a los activos de riesgo y empuja las bolsas al alza.",
+          "<strong>M2 estancada o cayendo:</strong> se drena liquidez del sistema; los activos de riesgo lo suelen pasar peor.",
+          "<strong>M2 como termómetro:</strong> no marca el día exacto, pero da el <strong>clima de fondo</strong> del mercado."
+        ]},
+        { "type": "h2", "text": "La liquidez mueve las bolsas" },
+        { "type": "p", "html": "La idea central de Cava es contundente: <strong>la liquidez mueve las bolsas</strong>. Cuando los bancos centrales y el sistema inyectan dinero y la M2 se expande, el viento sopla a favor; cuando se retira liquidez, el viento sopla en contra aunque los fundamentales parezcan buenos." },
+        { "type": "blockquote", "text": "No luches contra la liquidez. Cuando hay dinero abundante, las bolsas tienden a subir; cuando se retira, sufren.", "cite": "— Enfoque de José Luis Cava sobre la liquidez" },
+        { "type": "p", "html": "Por eso la M2 funciona como un <strong>filtro de fondo</strong>: si la liquidez se expande, las correcciones tienden a ser oportunidades; si la liquidez se contrae, conviene ser mucho más prudente y dar más peso a las señales de debilidad de la tendencia." },
+        { "type": "callout", "title": "Cómo integrarla", "html": "La M2 no es una señal de entrada, sino un <strong>indicador de régimen</strong>. Combínala con la tendencia: liquidez al alza + precio en tendencia alcista es el escenario más cómodo; liquidez a la baja + precio dudoso es para reducir riesgo. Vigila la <strong>dirección y la aceleración</strong> de la M2, no su nivel absoluto." },
+        { "type": "prompt", "label": "Prompt · Análisis", "text": "Explícame cómo interpretar la evolución de la M2 como indicador de régimen de liquidez para las bolsas: qué significa que esté acelerando, estancándose o cayendo, y cómo combinarlo con la tendencia del precio. No me des datos en tiempo real ni predicciones." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "El Arte de Especular (Cava) — liquidez y mercados", "desc": "Por qué la liquidez es el motor de fondo de las bolsas.", "icon": "doc" },
+        { "kind": "link", "title": "Series de M2 (datos públicos de bancos centrales)", "desc": "Dónde consultar la evolución de la masa monetaria.", "icon": "link" },
+        { "kind": "spark", "title": "Guía rápida: leer la M2", "desc": "Cómo mirar dirección y aceleración en lugar del nivel absoluto.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué mide la M2 en términos sencillos?",
+          "options": ["El número de empresas cotizadas", "La cantidad de dinero disponible en el sistema en sentido amplio", "El precio del oro", "El tipo de interés exacto del día"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La M2 es una medida amplia del dinero disponible en el sistema.", "bad": "La M2 mide la cantidad de dinero disponible en el sistema en sentido amplio." }
+        },
+        {
+          "q": "Según el enfoque de Cava, ¿qué suele ocurrir cuando la M2 se expande con fuerza?",
+          "options": ["Las bolsas tienden a sufrir", "Las bolsas tienden a tener viento de cola alcista", "No tiene ningún efecto", "El mercado siempre cae"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Más liquidez tiende a empujar las bolsas al alza.", "bad": "Cuando la M2 se expande, el viento de fondo suele ser alcista." }
+        },
+        {
+          "q": "¿Cómo conviene usar la M2 en la operativa?",
+          "options": ["Como señal exacta de entrada y salida", "Como indicador de régimen o clima de fondo", "Para predecir el precio de mañana", "No sirve para nada"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Es un indicador de régimen que se combina con la tendencia.", "bad": "La M2 es un indicador de régimen de fondo, no una señal exacta de entrada." }
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "title": "Vigilar a la FED, el BCE y el BoJ",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Si la liquidez es la marea, los <strong>bancos centrales</strong> son la luna que la mueve. La <strong>Reserva Federal (FED)</strong>, el <strong>Banco Central Europeo (BCE)</strong> y el <strong>Banco de Japón (BoJ)</strong> son los grandes creadores de liquidez mundial, y vigilar su política monetaria es vigilar la dirección del viento." },
+        { "type": "h2", "text": "Los tres grandes grifos de liquidez" },
+        { "type": "p", "html": "Entre los tres dominan buena parte de la liquidez global. Cuando coinciden insuflando dinero, el efecto sobre los activos de riesgo es enorme; cuando coinciden retirándolo, el viento en contra también lo es." },
+        { "type": "ul", "items": [
+          "<strong>FED (EE.UU.):</strong> el banco central más influyente del planeta; marca el tono del dólar y de los mercados globales.",
+          "<strong>BCE (Eurozona):</strong> gestiona la liquidez del euro y condiciona a las bolsas europeas.",
+          "<strong>BoJ (Japón):</strong> históricamente muy expansivo; su política afecta a los flujos de capital globales."
+        ]},
+        { "type": "h2", "text": "Viento de cola o viento en contra" },
+        { "type": "p", "html": "La clave está en distinguir si los bancos centrales están en modo <strong>expansivo</strong> o <strong>restrictivo</strong>. Hay dos palancas principales que conviene seguir: los <strong>tipos de interés</strong> y el <strong>tamaño del balance</strong>." },
+        { "type": "ul", "items": [
+          "<strong>Expansivo (viento de cola):</strong> bajan tipos y/o amplían balance (inyectan liquidez). Favorable para los activos de riesgo.",
+          "<strong>Restrictivo (viento en contra):</strong> suben tipos y/o reducen balance (drenan liquidez). Desfavorable para los activos de riesgo."
+        ]},
+        { "type": "blockquote", "text": "No te pelees con los bancos centrales. Si están insuflando liquidez, viento de cola; si la retiran, viento en contra.", "cite": "— Enfoque de José Luis Cava" },
+        { "type": "p", "html": "El mensaje práctico es el mismo que con la M2: <strong>no remes contra la política monetaria</strong>. Si los grandes bancos centrales están en modo expansivo, las correcciones tienden a ser oportunidades; si están en modo restrictivo, conviene reducir riesgo y exigir más a la tendencia." },
+        { "type": "callout", "title": "Qué seguir y cómo", "html": "Pon atención a las <strong>reuniones de política monetaria</strong> (FED, BCE, BoJ), a las decisiones de <strong>tipos</strong> y a los cambios en el <strong>balance</strong>. No intentes adivinar la próxima decisión: limítate a leer el <strong>régimen actual</strong> (expansivo o restrictivo) y ajusta tu predisposición operativa en consecuencia." },
+        { "type": "prompt", "label": "Prompt · Síntesis", "text": "Resúmeme cómo identificar si la FED, el BCE y el BoJ están en un régimen expansivo o restrictivo a partir de tipos de interés y balance, y cómo eso condiciona la predisposición alcista o defensiva. No me des decisiones futuras ni predicciones de rentabilidad." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "El Arte de Especular (Cava) — bancos centrales y liquidez", "desc": "Por qué la política monetaria de FED, BCE y BoJ marca el viento de fondo.", "icon": "doc" },
+        { "kind": "link", "title": "Calendarios de reuniones de la FED, el BCE y el BoJ", "desc": "Fechas clave de las decisiones de política monetaria.", "icon": "link" },
+        { "kind": "pdf", "title": "Ficha: expansivo vs. restrictivo", "desc": "Tabla rápida de tipos y balance y su lectura para los mercados.", "icon": "list" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuáles son los tres grandes creadores de liquidez mundial citados en la lección?",
+          "options": ["FMI, Banco Mundial y OCDE", "FED, BCE y BoJ", "NYSE, Nasdaq y CME", "Solo la FED"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. FED, BCE y BoJ son los tres grandes grifos de liquidez global.", "bad": "Son la FED, el BCE y el BoJ los tres grandes creadores de liquidez mundial." }
+        },
+        {
+          "q": "¿Qué combinación define un régimen restrictivo (viento en contra)?",
+          "options": ["Bajar tipos y ampliar balance", "Subir tipos y/o reducir balance", "Mantener todo igual siempre", "Cerrar el banco central"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Subir tipos y reducir balance drena liquidez: viento en contra.", "bad": "Restrictivo es subir tipos y/o reducir balance, lo que drena liquidez." }
+        },
+        {
+          "q": "¿Cuál es el consejo práctico de Cava respecto a los bancos centrales?",
+          "options": ["Pelearse siempre contra su política", "No remar contra la política monetaria y leer el régimen actual", "Ignorarlos por completo", "Predecir su próxima decisión exacta"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Se trata de leer el régimen actual y no remar en contra.", "bad": "La idea es no remar contra la política monetaria y leer el régimen actual, no predecirlo." }
+        }
+      ]
+    }
+  ]
+}

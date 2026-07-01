@@ -1,0 +1,241 @@
+{
+  "lessons": [
+    {
+      "id": "7.1",
+      "title": "El modo imperativo",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "El <strong>imperativo</strong> es la forma del verbo que usamos para dar <strong>órdenes</strong>, <strong>instrucciones</strong> o <strong>consejos</strong>. La buena noticia para el hispanohablante es que en inglés es facilísimo: se usa simplemente el <strong>verbo base</strong>, sin sujeto y sin ninguna terminación especial." },
+        { "type": "h2", "text": "La regla de oro: solo el verbo base" },
+        { "type": "p", "html": "Mientras que en español el imperativo cambia (<em>abre, abra, abrid, abran</em>), en inglés es siempre la misma forma para todos. No se dice <em>tú</em> ni <em>usted</em>: el sujeto está implícito (es <em>you</em>)." },
+        { "type": "ul", "items": [
+          "<strong>Open the door.</strong> — Abre la puerta.",
+          "<strong>Come here.</strong> — Ven aquí.",
+          "<strong>Sit down.</strong> — Siéntate.",
+          "<strong>Look at me.</strong> — Mírame.",
+          "<strong>Give me the book.</strong> — Dame el libro."
+        ] },
+        { "type": "h2", "text": "El imperativo negativo: Don't + verbo" },
+        { "type": "p", "html": "Para prohibir o decir que NO se haga algo, ponemos <strong>Don't</strong> delante del verbo base. Esto vale para todas las personas." },
+        { "type": "ul", "items": [
+          "<strong>Don't go.</strong> — No vayas.",
+          "<strong>Don't open the window.</strong> — No abras la ventana.",
+          "<strong>Don't be afraid.</strong> — No tengas miedo.",
+          "<strong>Don't run here.</strong> — No corras aquí."
+        ] },
+        { "type": "h2", "text": "La cortesía: please" },
+        { "type": "p", "html": "Una orden seca puede sonar grosera. Para suavizarla y pedir las cosas con educación, añadimos <strong>please</strong> al principio o al final de la frase." },
+        { "type": "ul", "items": [
+          "<strong>Please sit down.</strong> — Siéntese, por favor.",
+          "<strong>Close the door, please.</strong> — Cierra la puerta, por favor.",
+          "<strong>Please don't smoke here.</strong> — Por favor, no fume aquí."
+        ] },
+        { "type": "callout", "title": "Cuidado: no pongas un sujeto", "html": "El error típico del hispanohablante es traducir literalmente y añadir el sujeto: <s>You open the door</s>. En inglés el imperativo NO lleva sujeto: se dice solo <strong>Open the door.</strong> Igualmente, no añadas terminaciones: el verbo va siempre en su forma base, nunca <s>Opens</s> ni <s>Opening</s>." },
+        { "type": "blockquote", "html": "Truco: si puedes señalar a alguien y darle una instrucción, usa el verbo desnudo. <em>Come. Wait. Help me.</em> Eso es todo el imperativo afirmativo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "20 órdenes de uso diario", "desc": "Lista imprimible de imperativos comunes (afirmativos y negativos) con su traducción.", "icon": "list" },
+        { "kind": "doc", "title": "Imperativo en el Inglés Básico", "desc": "Basado en Inglés Básico (Ogden/Ghio): cómo dar instrucciones con las 850 palabras.", "icon": "file-text" },
+        { "kind": "link", "title": "Práctica de órdenes con please", "desc": "Ejercicios para convertir frases secas en peticiones corteses.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice 'Abre la puerta' en inglés?",
+          "options": ["You open the door.", "Open the door.", "Opens the door.", "To open the door."],
+          "correct": 1,
+          "feedback": { "good": "Correcto. El imperativo usa el verbo base sin sujeto: Open the door.", "bad": "El imperativo en inglés no lleva sujeto ni terminaciones: se dice 'Open the door.'" }
+        },
+        {
+          "q": "¿Cuál es la forma correcta de decir 'No vayas'?",
+          "options": ["No go.", "Not go.", "Don't go.", "Don't goes."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. El imperativo negativo se forma con Don't + verbo base.", "bad": "Para prohibir usamos 'Don't' + el verbo base: Don't go." }
+        },
+        {
+          "q": "¿Cómo pides 'Siéntese, por favor' de forma cortés?",
+          "options": ["Sit down please.", "Please you sit down.", "Sit down not.", "You please sit."],
+          "correct": 0,
+          "feedback": { "good": "Bien. 'Please' suaviza la orden, al principio o al final.", "bad": "La opción cortés correcta es 'Please sit down' o 'Sit down, please', sin sujeto." }
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "title": "Las horas y expresiones impersonales",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Decir la hora y hablar del tiempo o del clima son dos de las cosas más útiles que aprenderás. En ambos casos el inglés usa una palabrita clave que confunde mucho al hispanohablante: el sujeto <strong>it</strong>, que en español muchas veces no se traduce." },
+        { "type": "h2", "text": "Preguntar y decir la hora" },
+        { "type": "p", "html": "Para preguntar la hora decimos <strong>What time is it?</strong> (¿Qué hora es?). Para responder empezamos siempre con <strong>It is</strong> (o <em>It's</em>)." },
+        { "type": "ul", "items": [
+          "<strong>It is three o'clock.</strong> — Son las tres en punto.",
+          "<strong>It is half past four.</strong> — Son las cuatro y media.",
+          "<strong>It is quarter past two.</strong> — Son las dos y cuarto.",
+          "<strong>It is quarter to five.</strong> — Son las cinco menos cuarto.",
+          "<strong>It is ten past six.</strong> — Son las seis y diez."
+        ] },
+        { "type": "h2", "text": "Past y to: pasado y para" },
+        { "type": "p", "html": "Usamos <strong>past</strong> (pasado/y) para los minutos después de la hora, y <strong>to</strong> (para/menos) para los minutos antes de la hora siguiente. <strong>half</strong> es <em>media</em> y <strong>quarter</strong> es <em>cuarto</em>." },
+        { "type": "ul", "items": [
+          "<strong>It is twenty past seven.</strong> — Son las siete y veinte.",
+          "<strong>It is ten to eight.</strong> — Son las ocho menos diez.",
+          "<strong>It is half past nine.</strong> — Son las nueve y media."
+        ] },
+        { "type": "h2", "text": "Expresiones impersonales con 'it'" },
+        { "type": "p", "html": "Cuando hablamos del clima, del tiempo o de cómo es algo en general, el inglés EXIGE un sujeto, aunque en español no haya ninguno. Ese sujeto vacío es <strong>it</strong>." },
+        { "type": "ul", "items": [
+          "<strong>It is cold.</strong> — Hace frío.",
+          "<strong>It is hot today.</strong> — Hoy hace calor.",
+          "<strong>It is raining.</strong> — Está lloviendo. / Llueve.",
+          "<strong>It is late.</strong> — Es tarde.",
+          "<strong>It is far.</strong> — Está lejos."
+        ] },
+        { "type": "callout", "title": "Cuidado: no olvides el 'it'", "html": "En español decimos <em>Hace frío</em> o <em>Son las tres</em> sin sujeto. El error típico es traducir literalmente: <s>Is cold</s>, <s>Is three o'clock</s>. En inglés SIEMPRE hace falta el sujeto: <strong>It is cold</strong>, <strong>It is three o'clock</strong>. Ese 'it' no se traduce, pero no puede faltar." },
+        { "type": "blockquote", "html": "Regla mental: toda frase en inglés necesita un sujeto. Si en español no hay ninguno (llueve, es tarde, son las dos), pon <strong>it</strong>." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Reloj de práctica: dilo en inglés", "desc": "Hoja con relojes para practicar 'past', 'to', 'half' y 'quarter'.", "icon": "clock" },
+        { "kind": "spark", "title": "Tarjetas: el clima con 'it'", "desc": "Flashcards de expresiones impersonales (It is cold, It is raining...).", "icon": "cloud" },
+        { "kind": "doc", "title": "El 'it' impersonal en Inglés Básico", "desc": "Basado en Inglés Básico (Ogden/Ghio): el uso del sujeto vacío 'it'.", "icon": "file-text" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se pregunta '¿Qué hora es?' en inglés?",
+          "options": ["What hour is?", "What time is it?", "How is the time?", "What is hour?"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La pregunta fija es 'What time is it?'", "bad": "Se dice 'What time is it?'. Recuerda incluir el sujeto 'it'." }
+        },
+        {
+          "q": "'Son las cinco menos cuarto' se dice:",
+          "options": ["It is quarter past five.", "It is half to five.", "It is quarter to five.", "It is five less quarter."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. 'to' indica los minutos que faltan: quarter to five.", "bad": "Antes de la hora usamos 'to': It is quarter to five." }
+        },
+        {
+          "q": "¿Cómo se traduce correctamente 'Hace frío'?",
+          "options": ["Is cold.", "It is cold.", "Makes cold.", "He is cold."],
+          "correct": 1,
+          "feedback": { "good": "Bien. El inglés necesita el sujeto impersonal 'it': It is cold.", "bad": "Aunque en español no hay sujeto, el inglés exige 'it': It is cold." }
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "title": "This, these, that y those",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Los <strong>demostrativos</strong> sirven para señalar cosas: <em>este, ese, aquel...</em> En inglés solo hay cuatro y se eligen según dos cosas: si el objeto está <strong>cerca</strong> o <strong>lejos</strong>, y si es <strong>singular</strong> o <strong>plural</strong>." },
+        { "type": "h2", "text": "El cuadro de los cuatro demostrativos" },
+        { "type": "p", "html": "Cerca usamos <strong>this</strong> (singular) y <strong>these</strong> (plural). Lejos usamos <strong>that</strong> (singular) y <strong>those</strong> (plural)." },
+        { "type": "ul", "items": [
+          "<strong>this</strong> — este/esta (cerca, uno).",
+          "<strong>these</strong> — estos/estas (cerca, varios).",
+          "<strong>that</strong> — ese/aquel, esa/aquella (lejos, uno).",
+          "<strong>those</strong> — esos/aquellos, esas/aquellas (lejos, varios)."
+        ] },
+        { "type": "h2", "text": "Ejemplos: cerca y lejos" },
+        { "type": "p", "html": "Fíjate cómo cambia el demostrativo según la distancia y el número." },
+        { "type": "ul", "items": [
+          "<strong>This book is good.</strong> — Este libro es bueno.",
+          "<strong>These books are mine.</strong> — Estos libros son míos.",
+          "<strong>That house is big.</strong> — Esa casa es grande.",
+          "<strong>Those cars are new.</strong> — Esos coches son nuevos.",
+          "<strong>I want this, not that.</strong> — Quiero esto, no eso."
+        ] },
+        { "type": "h2", "text": "'That' también significa 'que'" },
+        { "type": "p", "html": "Ojo: <strong>that</strong> tiene un segundo uso muy frecuente. Además de <em>ese/aquel</em>, sirve como nexo para unir dos frases, traduciéndose como <strong>que</strong>." },
+        { "type": "ul", "items": [
+          "<strong>I think that he is right.</strong> — Creo que él tiene razón.",
+          "<strong>She says that it is late.</strong> — Ella dice que es tarde.",
+          "<strong>The man that came is my friend.</strong> — El hombre que vino es mi amigo."
+        ] },
+        { "type": "callout", "title": "Cuidado: el plural de this NO es 'thises'", "html": "El error típico es inventar el plural: <s>thises</s> o <s>thats</s>. Los plurales son irregulares y hay que memorizarlos: <strong>this → these</strong> y <strong>that → those</strong>. Además, el demostrativo debe concordar con el sustantivo: <strong>these books</strong> (no <s>this books</s>)." },
+        { "type": "blockquote", "html": "Truco de distancia: <em>this/these</em> son lo que puedes tocar; <em>that/those</em>, lo que está más allá de tu mano." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Cuadro de demostrativos", "desc": "This/these/that/those en una tabla de cerca-lejos / singular-plural.", "icon": "table" },
+        { "kind": "link", "title": "Práctica: ¿cerca o lejos?", "desc": "Ejercicios con imágenes para elegir el demostrativo correcto.", "icon": "link" },
+        { "kind": "doc", "title": "Demostrativos en Inglés Básico", "desc": "Basado en Inglés Básico (Ogden/Ghio): los cuatro demostrativos del sistema.", "icon": "file-text" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice 'estos libros' (cerca, plural)?",
+          "options": ["this books", "these books", "those books", "that books"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Cerca y plural: these books.", "bad": "Cerca y en plural se usa 'these': these books." }
+        },
+        {
+          "q": "Para señalar algo lejos y en singular usamos:",
+          "options": ["this", "these", "that", "those"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. Lejos y singular: that.", "bad": "Para un objeto lejano y singular se usa 'that'." }
+        },
+        {
+          "q": "En 'I think ___ he is right', ¿qué palabra significa 'que'?",
+          "options": ["this", "that", "these", "those"],
+          "correct": 1,
+          "feedback": { "good": "Bien. Aquí 'that' funciona como nexo: 'que'.", "bad": "Además de 'ese', 'that' significa 'que': I think that he is right." }
+        }
+      ]
+    },
+    {
+      "id": "7.4",
+      "title": "El prefijo un-",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Aquí tienes uno de los trucos más poderosos del Inglés Básico. Con un solo prefijo, <strong>un-</strong>, puedes formar el <strong>opuesto</strong> de muchísimas palabras. Es como tener dos palabras por el precio de una: aprendes <em>happy</em> y, gratis, obtienes <em>unhappy</em>." },
+        { "type": "h2", "text": "La regla: un- delante = lo contrario" },
+        { "type": "p", "html": "El prefijo <strong>un-</strong> equivale al español <em>in-</em>, <em>des-</em> o simplemente <em>no</em>. Se pega delante del adjetivo o del participio sin cambiar nada más." },
+        { "type": "ul", "items": [
+          "<strong>happy → unhappy</strong> — feliz → infeliz.",
+          "<strong>known → unknown</strong> — conocido → desconocido.",
+          "<strong>able → unable</strong> — capaz → incapaz.",
+          "<strong>kind → unkind</strong> — amable → poco amable.",
+          "<strong>true → untrue</strong> — verdadero → falso."
+        ] },
+        { "type": "h2", "text": "Cómo duplica tu vocabulario" },
+        { "type": "p", "html": "El sistema del Inglés Básico aprovecha este prefijo para no tener que memorizar dos palabras distintas. En lugar de aprender <em>sad</em>, <em>cruel</em> o <em>impossible</em> por separado, partes de lo que ya sabes y le añades <strong>un-</strong>." },
+        { "type": "ul", "items": [
+          "<strong>This story is untrue.</strong> — Esta historia es falsa.",
+          "<strong>He is unhappy today.</strong> — Él está infeliz hoy.",
+          "<strong>The road is unknown to me.</strong> — El camino me es desconocido.",
+          "<strong>I am unable to come.</strong> — Soy incapaz de venir. / No puedo venir."
+        ] },
+        { "type": "h2", "text": "También con verbos: deshacer la acción" },
+        { "type": "p", "html": "Con algunos verbos, <strong>un-</strong> indica la acción contraria, como el español <em>des-</em>." },
+        { "type": "ul", "items": [
+          "<strong>do → undo</strong> — hacer → deshacer.",
+          "<strong>tie → untie</strong> — atar → desatar.",
+          "<strong>lock → unlock</strong> — cerrar con llave → abrir con llave."
+        ] },
+        { "type": "callout", "title": "Cuidado: un- no sirve con TODAS las palabras", "html": "El error típico es aplicar la regla a ciegas: <s>ungood</s> (lo correcto es <em>bad</em>) o <s>unbig</s> (es <em>small</em>). El prefijo <strong>un-</strong> es un truco muy útil, pero no universal. Úsalo con las palabras que has visto que lo aceptan y, ante la duda, comprueba antes de inventar." },
+        { "type": "blockquote", "html": "Filosofía del Inglés Básico: con pocas raíces y unos pocos prefijos como <em>un-</em>, multiplicas tu vocabulario con esfuerzo mínimo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Lista de opuestos con un-", "desc": "Adjetivos y verbos frecuentes que aceptan el prefijo un-, con traducción.", "icon": "list" },
+        { "kind": "doc", "title": "El prefijo un- en Inglés Básico", "desc": "Basado en Inglés Básico (Ogden/Ghio): cómo los prefijos amplían las 850 palabras.", "icon": "file-text" },
+        { "kind": "spark", "title": "Tarjetas: palabra y su opuesto", "desc": "Flashcards para emparejar happy/unhappy, known/unknown, able/unable...", "icon": "layers" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el opuesto de 'happy' usando el prefijo un-?",
+          "options": ["inhappy", "unhappy", "nothappy", "deshappy"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. happy → unhappy (infeliz).", "bad": "El prefijo es 'un-': happy → unhappy." }
+        },
+        {
+          "q": "'I am ___ to come' significa 'Soy incapaz de venir'. Completa:",
+          "options": ["unable", "inable", "disable", "notable"],
+          "correct": 0,
+          "feedback": { "good": "Exacto. able → unable (incapaz).", "bad": "El opuesto de 'able' con este prefijo es 'unable'." }
+        },
+        {
+          "q": "¿Cuál de estas palabras NO existe (el prefijo un- no es universal)?",
+          "options": ["unknown", "unkind", "ungood", "untrue"],
+          "correct": 2,
+          "feedback": { "good": "Bien visto. 'ungood' no existe; lo correcto es 'bad'.", "bad": "'ungood' no existe: un- no sirve con todas las palabras. El opuesto de 'good' es 'bad'." }
+        }
+      ]
+    }
+  ]
+}

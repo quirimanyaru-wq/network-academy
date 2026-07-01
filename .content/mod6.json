@@ -1,0 +1,423 @@
+{
+  "lessons": [
+    {
+      "id": "6.1",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Antes de dibujar una sola onda conviene entender <strong>por qué</strong> el mercado dibuja pautas que se repiten. Y para eso hay que viajar a Ámsterdam, año <strong>1688</strong>, cuando un comerciante sefardí llamado <strong>José de la Vega</strong> escribió el que se considera el primer tratado sobre la bolsa de la historia: <em>Confusión de Confusiones</em>. Trescientos años antes que Elliott, De la Vega ya había entendido la verdad que sostiene todo este edificio." },
+        { "type": "h2", "text": "Confusión de Confusiones (1688)" },
+        { "type": "p", "html": "De la Vega describía la bolsa de Ámsterdam como un teatro donde se mezclaban la codicia, el miedo, los rumores y la euforia. Lo notable no es que describiera operaciones financieras sorprendentemente modernas (opciones, ventas en corto, manipulación), sino que situara en el <strong>centro de todo a la psicología humana</strong>. El precio, venía a decir, no es más que el reflejo de las emociones de una multitud." },
+        { "type": "blockquote", "text": "Quien quiera enriquecerse con este juego debe tener paciencia y dinero, porque los valores no son tan firmes como para que no se desvanezcan, ni las esperanzas tan vanas como para que no se cumplan.", "cite": "— José de la Vega, Confusión de Confusiones (1688)" },
+        { "type": "h2", "text": "La tesis que enlaza con Livermore y con Elliott" },
+        { "type": "p", "html": "La idea central es sencilla y poderosa: <strong>la naturaleza humana no cambia</strong>. El miedo, la codicia y la esperanza funcionan hoy igual que en 1688. Como las personas reaccionan de la misma forma ante las mismas situaciones, sus comportamientos colectivos <strong>se repiten</strong>. De ahí que las mismas figuras aparezcan una y otra vez en los gráficos, década tras década, mercado tras mercado." },
+        { "type": "ul", "items": [
+          "<strong>De la Vega (1688):</strong> el precio es psicología de masas; las emociones mueven la bolsa.",
+          "<strong>Livermore (s. XX):</strong> 'No hay nada nuevo en Wall Street, porque la especulación es tan vieja como las colinas'.",
+          "<strong>Elliott (1930-40):</strong> ese comportamiento repetitivo tiene una estructura medible, las <strong>pautas de ondas</strong>."
+        ]},
+        { "type": "callout", "title": "Por qué esto importa para operar", "html": "Las ondas de Elliott no 'funcionan' por magia ni por números cabalísticos. Funcionan porque son la <strong>huella de la psicología de la multitud</strong>: optimismo creciente en los impulsos, dudas y recogidas de beneficios en las correcciones. Cuando entiendas que estás leyendo emociones colectivas y no fórmulas, dejarás de buscar la onda 'perfecta' y empezarás a leer el sentimiento del mercado." },
+        { "type": "p", "html": "Cava insiste en este punto en <em>Sistemas de Especulación en Bolsa</em>: las pautas no son una bola de cristal, son un <strong>mapa de probabilidades</strong> basado en cómo se comporta el ser humano cuando hay dinero en juego. Con esa humildad de fondo, abordamos el resto del módulo." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (cap. Ondas de Elliott)", "desc": "El marco psicológico de las pautas según Cava", "icon": "doc" },
+        { "kind": "pdf", "title": "Confusión de Confusiones (1688) — José de la Vega", "desc": "Primer tratado bursátil de la historia, Ámsterdam", "icon": "doc" },
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué se repiten las pautas de comportamiento en bolsa según esta tradición?",
+          "options": [
+            "Porque los algoritmos modernos las programan así.",
+            "Porque la naturaleza humana no cambia y las emociones colectivas se repiten.",
+            "Porque los bancos centrales obligan a que se cumplan.",
+            "Porque Elliott inventó las ondas y todos las copian."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Miedo, codicia y esperanza funcionan hoy igual que en 1688, y por eso los comportamientos colectivos se repiten.",
+            "bad": "La clave no es técnica ni impuesta: es psicológica. La naturaleza humana no cambia, y de ahí la repetición."
+          }
+        },
+        {
+          "q": "¿Qué obra de 1688 se considera el primer tratado sobre la bolsa?",
+          "options": [
+            "El Arte de Especular, de Cava.",
+            "Reminiscencias de un operador de bolsa, de Livermore.",
+            "Confusión de Confusiones, de José de la Vega.",
+            "El Principio de las Ondas, de Elliott."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. José de la Vega lo escribió en Ámsterdam en 1688, situando la psicología de masas en el centro.",
+            "bad": "Fue Confusión de Confusiones, de José de la Vega (1688), escrito en la bolsa de Ámsterdam."
+          }
+        },
+        {
+          "q": "¿Cómo conviene entender las ondas de Elliott para operar bien?",
+          "options": [
+            "Como una bola de cristal que predice el precio exacto.",
+            "Como un mapa de probabilidades basado en la psicología de la multitud.",
+            "Como una fórmula matemática infalible.",
+            "Como un indicador que sustituye a la tendencia."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Son la huella del sentimiento colectivo: un mapa de probabilidades, no una predicción cerrada.",
+            "bad": "No predicen el futuro. Son un mapa de probabilidades que refleja la psicología de las masas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "Toda tendencia, según Elliott, avanza dibujando una <strong>pauta de impulso</strong>: cinco ondas numeradas <strong>1-2-3-4-5</strong> en la dirección de la tendencia. Tres son de avance (1, 3 y 5) y dos son de descanso (2 y 4). No es un capricho de etiquetas: es el ritmo natural de una multitud que avanza, duda, vuelve a avanzar, vuelve a dudar y hace un último empujón." },
+        { "type": "h2", "text": "La estructura 1-2-3-4-5" },
+        { "type": "p", "html": "La onda 1 es el primer impulso, casi siempre tímido y poco reconocido. La onda 2 corrige ese avance. La <strong>onda 3</strong> es la más potente y reconocida (cuando 'todo el mundo' ya ve la tendencia). La onda 4 es otra corrección, más lateral. Y la onda 5 es el último esfuerzo, ya con menos fuerza interna. Tras las cinco ondas llega la corrección <strong>A-B-C</strong>." },
+        { "type": "h2", "text": "Las tres reglas innegociables" },
+        { "type": "p", "html": "Aquí está el corazón de la lección. Hay tres reglas que <strong>no admiten excepción</strong>. Si una se incumple, el conteo es incorrecto y hay que rehacerlo. Punto. No son orientaciones: son leyes." },
+        { "type": "ul", "items": [
+          "<strong>Regla 1 — La onda 2 no retrocede más del 100% de la onda 1.</strong> Si el precio se come todo lo avanzado en la onda 1, eso no era una onda 2.",
+          "<strong>Regla 2 — La onda 3 nunca es la más corta</strong> de las tres ondas de impulso (1, 3 y 5). Suele ser la más larga y violenta; jamás la más corta.",
+          "<strong>Regla 3 — La onda 4 no solapa el territorio de precios de la onda 1.</strong> El final de la 4 no entra en la zona donde estuvo la onda 1 (salvo en la pauta terminal, que veremos aparte)."
+        ]},
+        { "type": "blockquote", "text": "La onda 3 es la onda del reconocimiento: cuando la multitud por fin acepta la tendencia, el precio se mueve con la mayor amplitud y el mayor volumen.", "cite": "— En la línea de Cava sobre la onda extendida" },
+        { "type": "callout", "title": "Regla de oro: si dudas del conteo, mira las tres reglas", "html": "El error clásico es forzar un conteo bonito que viola una regla. <strong>No existe la onda 3 más corta, no existe la onda 2 que retrocede el 101%, no existe la onda 4 que pisa la onda 1</strong> (fuera de la diagonal). Cuando un análisis te 'encaje' pero rompa una regla, descártalo: el mercado te está diciendo que tu cuento de ondas es otro. Esta disciplina es lo que separa al analista serio del que ve dibujos en las nubes." },
+        { "type": "p", "html": "Memoriza estas tres reglas antes de seguir. Todo lo que viene después (extensiones, fallos, terminales, correctivas) se construye sobre ellas. Sin reglas, las ondas son arte abstracto; con reglas, son una herramienta." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (Pauta de impulso)", "desc": "Las reglas esenciales de las cinco ondas", "icon": "doc" },
+        { "kind": "list", "title": "Chuleta: las 3 reglas innegociables", "desc": "Onda 2 · onda 3 · onda 4, para tener siempre a la vista", "icon": "list" },
+        { "kind": "spark", "title": "Ejercicio: valida un conteo", "desc": "Comprueba si un gráfico cumple las tres reglas", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuántas ondas tiene una pauta de impulso y en qué dirección van?",
+          "options": [
+            "Tres ondas en contra de la tendencia.",
+            "Cinco ondas (1-2-3-4-5) en la dirección de la tendencia.",
+            "Ocho ondas siempre laterales.",
+            "Cinco ondas en contra de la tendencia."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Cinco ondas en la dirección de la tendencia: 1, 3 y 5 de avance; 2 y 4 de descanso.",
+            "bad": "La pauta de impulso son cinco ondas (1-2-3-4-5) a favor de la tendencia."
+          }
+        },
+        {
+          "q": "¿Cuál de estas afirmaciones es una regla innegociable de la pauta de impulso?",
+          "options": [
+            "La onda 5 siempre es la más larga.",
+            "La onda 2 retrocede exactamente el 50% de la onda 1.",
+            "La onda 3 nunca es la más corta de las ondas de impulso.",
+            "La onda 4 siempre solapa la onda 1."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Exacto. La onda 3 nunca es la más corta; suele ser la más larga y potente.",
+            "bad": "La regla es que la onda 3 nunca es la más corta. Las demás opciones son falsas o no son reglas."
+          }
+        },
+        {
+          "q": "Si la onda 2 retrocede el 105% de la onda 1, ¿qué deduces?",
+          "options": [
+            "Que la tendencia es muy fuerte.",
+            "Que el conteo es incorrecto: esa no era una onda 2.",
+            "Que la onda 3 será extendida.",
+            "Que estamos ante una pauta terminal."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La onda 2 no puede retroceder más del 100% de la onda 1; el conteo está mal.",
+            "bad": "Se viola la regla 1: la onda 2 no retrocede más del 100% de la 1. El conteo es incorrecto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "Las ondas no se mueven con longitudes aleatorias: guardan entre sí <strong>relaciones de Fibonacci</strong> sorprendentemente recurrentes. Esto no es numerología, es de nuevo psicología: la multitud tiende a corregir y a extender los movimientos en proporciones parecidas una y otra vez. Y de todas las ondas, la que más nos interesa medir es la <strong>tercera</strong>." },
+        { "type": "h2", "text": "Fibonacci en las ondas: retrocesos y extensiones" },
+        { "type": "p", "html": "Hay dos familias de relaciones que conviene tener grabadas. Los <strong>retrocesos</strong> (cuánto deshace una corrección del impulso previo) y las <strong>extensiones</strong> (cuánto se alarga una onda respecto a otra)." },
+        { "type": "ul", "items": [
+          "<strong>Retrocesos típicos:</strong> 0,382 — 0,5 — 0,618. La onda 2 suele retroceder mucho (0,5/0,618) y la onda 4 suele ser más superficial (0,382).",
+          "<strong>Extensión clásica:</strong> 1,618. La onda 3 mide con frecuencia <strong>1,618 veces la onda 1</strong>.",
+          "<strong>Proyección del objetivo:</strong> cuando la 3 es extendida, suele alcanzar 1,618 (o incluso 2,618) de la longitud de la onda 1 medida desde el final de la onda 2."
+        ]},
+        { "type": "h2", "text": "La tercera onda extendida" },
+        { "type": "p", "html": "Lo más habitual es que <strong>la onda 3 sea la extendida</strong>: la más larga, la del mayor volumen, la del reconocimiento masivo de la tendencia. Cuando la 3 se alarga con esa relación 1,618 respecto a la 1, estamos ante el tramo más rentable y reconocible del movimiento. Pero ojo: una extensión muy estirada también es un <strong>aviso de agotamiento</strong> del movimiento que llegará tras la onda 5." },
+        { "type": "blockquote", "text": "La tercera onda extendida es la más fácil de operar porque es la más reconocible; pero su propia fuerza anticipa que el final del movimiento está más cerca.", "cite": "— En la línea de Cava" },
+        { "type": "callout", "title": "Fibonacci es una guía de zonas, no un número exacto", "html": "El gran error es esperar que la onda 3 termine en el <strong>píxel exacto</strong> del 1,618. No funciona así. Fibonacci te da <strong>zonas de probabilidad</strong> donde es razonable que el precio reaccione. Úsalo para fijar objetivos y vigilar reacciones, combinándolo siempre con la media de 55, el MACD y el volumen. Si llegas a la zona de 1,618 y además el momento diverge, ahí sí tienes una confluencia que merece tu atención." },
+        { "type": "prompt", "label": "Prompt · Medir una tercera onda", "text": "Tengo un impulso alcista. Marca el inicio y el final de la onda 1 y el final de la onda 2. Calcula dónde quedaría el objetivo de una onda 3 extendida en 1,618 y en 2,618 de la onda 1, y dime qué señales de agotamiento debería vigilar al acercarme a esa zona." },
+        { "type": "p", "html": "Con la tercera onda controlada tienes ya casi todo el potencial del movimiento medido. En la siguiente lección abordamos lo que ocurre al final: la quinta onda y sus variantes." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (Fibonacci y ondas)", "desc": "Relaciones de Fibonacci y onda extendida", "icon": "doc" },
+        { "kind": "list", "title": "Tabla de ratios de Fibonacci", "desc": "Retrocesos 0,382 / 0,5 / 0,618 · extensiones 1,618 / 2,618", "icon": "list" },
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" },
+        { "kind": "spark", "title": "Ejercicio: proyecta la onda 3", "desc": "Practica la proyección de objetivos con Fibonacci", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué relación de Fibonacci suele cumplir una onda 3 extendida respecto a la onda 1?",
+          "options": [
+            "0,382 de la onda 1.",
+            "Exactamente 1,000 de la onda 1.",
+            "1,618 (o incluso 2,618) de la onda 1.",
+            "Nunca guarda relación con la onda 1."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. La onda 3 extendida suele medir 1,618 y a veces 2,618 veces la onda 1.",
+            "bad": "La extensión clásica de la onda 3 es 1,618 (a veces 2,618) de la onda 1, no un retroceso."
+          }
+        },
+        {
+          "q": "¿Cuáles son los retrocesos de Fibonacci más habituales en las correcciones?",
+          "options": [
+            "0,100 / 0,200 / 0,300.",
+            "0,382 / 0,5 / 0,618.",
+            "1,618 / 2,618 / 4,236.",
+            "0,9 / 0,95 / 1,0."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. 0,382, 0,5 y 0,618 son los retrocesos clásicos; la onda 4 suele ser más superficial que la 2.",
+            "bad": "Los retrocesos típicos son 0,382, 0,5 y 0,618. Los valores 1,618 y superiores son extensiones."
+          }
+        },
+        {
+          "q": "¿Cómo debe usarse Fibonacci en el conteo de ondas?",
+          "options": [
+            "Como un nivel exacto donde el precio girará al céntimo.",
+            "Como zonas de probabilidad a confirmar con tendencia, momento y volumen.",
+            "Como sustituto de las tres reglas innegociables.",
+            "Solo en gráficos intradía de 1 minuto."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Fibonacci marca zonas de probabilidad; la confluencia con media 55, MACD y volumen es lo que da valor.",
+            "bad": "Fibonacci no da niveles exactos: ofrece zonas que hay que confirmar con otras herramientas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "La <strong>quinta onda</strong> es el último empujón del movimiento, y precisamente por eso es la más rica en información sobre lo que viene después. En esta lección estudiamos tres variantes que aparecen al final de la tendencia: la <strong>quinta extendida</strong>, el <strong>fallo de quinta</strong> y la <strong>pauta terminal</strong> (cuña diagonal). Las tres son, en el fondo, señales de agotamiento." },
+        { "type": "h2", "text": "Quinta onda extendida" },
+        { "type": "p", "html": "Normalmente la onda extendida es la 3. Pero a veces el mercado guarda la energía para el final y es la <strong>onda 5 la que se alarga</strong> de forma espectacular. Suele coincidir con fases de euforia y entrada masiva del público. Cuidado: tras una quinta extendida, la corrección posterior suele ser <strong>rápida y profunda</strong>, llevando el precio de vuelta a la zona donde empezó la extensión." },
+        { "type": "h2", "text": "Fallo de quinta (truncamiento)" },
+        { "type": "p", "html": "El <strong>fallo de quinta</strong> ocurre cuando la onda 5 <strong>no logra superar el final de la onda 3</strong>. Es una clarísima señal de <strong>debilidad</strong>: el mercado intentó un último impulso y no le dieron las fuerzas. Anticipa un giro, y muchas veces uno violento, porque revela que los compradores (o vendedores) ya están exhaustos." },
+        { "type": "ul", "items": [
+          "<strong>Quinta extendida:</strong> la 5 se alarga; euforia final; la corrección posterior suele ser rápida y profunda.",
+          "<strong>Fallo de quinta:</strong> la 5 no supera a la 3; señal de debilidad; anticipa giro.",
+          "<strong>Pauta terminal (cuña diagonal):</strong> las ondas se solapan dentro de una cuña que se estrecha; es el último estertor de la tendencia."
+        ]},
+        { "type": "h2", "text": "Pauta terminal: la cuña diagonal" },
+        { "type": "p", "html": "La <strong>pauta terminal</strong> aparece en la posición de la onda 5 y tiene forma de <strong>cuña que se estrecha</strong>. Es la única estructura de impulso donde la onda 4 <strong>sí puede solapar</strong> el territorio de la onda 1. Indica que la tendencia está agotada y que el giro es inminente; cuando se rompe, el precio suele regresar con rapidez al origen de la cuña." },
+        { "type": "blockquote", "text": "El fallo de quinta es uno de los avisos de giro más fiables: el mercado quiso hacer un máximo más y no pudo.", "cite": "— En la línea de Cava" },
+        { "type": "callout", "title": "Las tres son señales de agotamiento, no de continuación", "html": "Lo que une a estas tres variantes es que aparecen <strong>al final del movimiento</strong> y anticipan un cambio de dirección. No las confundas con fuerza: una quinta extendida es euforia (techo emocional), un fallo de quinta es debilidad evidente y una cuña terminal es agotamiento dibujado. En las tres, prepara la estrategia de salida o de giro, nunca la de seguir entrando con la tendencia agotada." },
+        { "type": "p", "html": "Con el final del impulso comprendido, nos falta la otra mitad del ciclo: las correcciones. A ellas dedicamos la siguiente lección." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (La quinta onda)", "desc": "Quinta extendida, fallo de quinta y pauta terminal", "icon": "doc" },
+        { "kind": "list", "title": "Mapa de finales de tendencia", "desc": "Extendida · fallo · cuña diagonal, comparados", "icon": "list" },
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es un 'fallo de quinta'?",
+          "options": [
+            "Cuando la onda 5 supera ampliamente a la onda 3.",
+            "Cuando la onda 5 no consigue superar el final de la onda 3.",
+            "Cuando la onda 2 retrocede más del 100% de la onda 1.",
+            "Cuando la onda 3 es la más corta."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La quinta no supera el final de la tercera: señal de debilidad que anticipa un giro.",
+            "bad": "El fallo de quinta es justo lo contrario: la onda 5 NO logra superar el final de la onda 3."
+          }
+        },
+        {
+          "q": "¿Qué caracteriza a una pauta terminal o cuña diagonal?",
+          "options": [
+            "Aparece en la posición de la onda 1 y es señal de fuerza.",
+            "Tiene forma de cuña que se estrecha, en la onda 5, y anticipa agotamiento.",
+            "Es una pauta correctiva de continuación.",
+            "Es una onda 3 muy extendida."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Es una cuña que se estrecha en la posición de la onda 5; señala que la tendencia está agotada.",
+            "bad": "La pauta terminal es una cuña que se estrecha en la onda 5 y avisa de agotamiento, no de fuerza."
+          }
+        },
+        {
+          "q": "¿Qué tienen en común la quinta extendida, el fallo de quinta y la pauta terminal?",
+          "options": [
+            "Son señales de continuación de la tendencia.",
+            "Aparecen al inicio del movimiento.",
+            "Son señales de agotamiento al final del movimiento.",
+            "Violan siempre la regla de la onda 3."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Las tres aparecen al final del impulso y anticipan un cambio de dirección.",
+            "bad": "Las tres son señales de agotamiento al final del movimiento, no de continuación ni de inicio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6.5",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "Tras cada impulso de cinco ondas llega una <strong>corrección</strong>. Y aquí está uno de los puntos donde más dinero pierde el principiante: confundir una simple corrección con un <strong>cambio de tendencia</strong>. Las pautas correctivas que veremos hoy, planas y triángulos, son en su mayoría <strong>figuras de continuación</strong>: el mercado descansa para luego seguir en la misma dirección." },
+        { "type": "h2", "text": "Correcciones: el otro lado del ciclo" },
+        { "type": "p", "html": "Las correcciones suelen tener <strong>tres ondas (A-B-C)</strong>, frente a las cinco del impulso. Esa diferencia ya es información: un movimiento contra la tendencia que se desarrolla en tres ondas es, muy probablemente, una corrección, no un giro. Las dos familias que más nos interesan son las <strong>planas</strong> y los <strong>triángulos</strong>." },
+        { "type": "h2", "text": "Pautas planas (3-3-5)" },
+        { "type": "p", "html": "La <strong>plana</strong> es una corrección lateral con estructura interna <strong>3-3-5</strong>: la onda A tiene tres subondas, la B otras tres y la C cinco. Visualmente es un movimiento de ida y vuelta bastante horizontal. La onda B suele recuperar casi todo lo perdido por A, lo que despista al inexperto haciéndole creer que la tendencia ha vuelto antes de tiempo." },
+        { "type": "ul", "items": [
+          "<strong>Plana:</strong> estructura A-B-C con conteo interno 3-3-5; corrección lateral; continuación.",
+          "<strong>Triángulo:</strong> cinco ondas (A-B-C-D-E) que se contraen entre dos líneas convergentes.",
+          "<strong>Posición típica del triángulo:</strong> suele aparecer en la onda 4 (o en la onda B), justo antes del último impulso."
+        ]},
+        { "type": "h2", "text": "Triángulos" },
+        { "type": "p", "html": "El <strong>triángulo</strong> es una figura de contracción: cinco ondas (A-B-C-D-E) cada vez más pequeñas, encerradas entre dos directrices que convergen. Refleja un equilibrio temporal entre compradores y vendedores. Cuando el precio rompe el triángulo, suele hacerlo <strong>en la dirección de la tendencia previa</strong> y con un impulso final. Por eso el triángulo es la figura de continuación por excelencia." },
+        { "type": "blockquote", "text": "El triángulo aparece para que la multitud dude justo antes del último movimiento; cuando todos se cansan de esperar, el precio rompe a favor de la tendencia.", "cite": "— En la línea de Cava" },
+        { "type": "callout", "title": "El error mortal: confundir corrección con giro", "html": "Repítelo hasta interiorizarlo: una <strong>plana o un triángulo NO son un cambio de tendencia</strong>, son una pausa. El que vende su posición alcista al ver una plana, o se pone corto al ver un triángulo, suele acabar comprando de nuevo más arriba. La pregunta correcta no es '¿la tendencia ha terminado?', sino '¿esto es una corrección que me ofrece una nueva entrada a favor?'. Ahí está el negocio." },
+        { "type": "p", "html": "Saber identificar el fin de la corrección es, justamente, la clave operativa. Y a eso dedicamos la última lección del módulo." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (Pautas correctivas)", "desc": "Planas y triángulos como figuras de continuación", "icon": "doc" },
+        { "kind": "list", "title": "Comparativa: plana vs triángulo", "desc": "Estructura 3-3-5 frente a contracción A-B-C-D-E", "icon": "list" },
+        { "kind": "spark", "title": "Ejercicio: ¿corrección o giro?", "desc": "Distingue una pausa de un cambio real de tendencia", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuántas ondas tiene típicamente una pauta correctiva como la plana?",
+          "options": [
+            "Cinco ondas (1-2-3-4-5).",
+            "Tres ondas (A-B-C).",
+            "Ocho ondas.",
+            "Una sola onda continua."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Las correcciones suelen desarrollarse en tres ondas A-B-C, frente a las cinco del impulso.",
+            "bad": "Las pautas correctivas como la plana se desarrollan en tres ondas (A-B-C), no en cinco."
+          }
+        },
+        {
+          "q": "¿Qué estructura interna tiene una pauta plana?",
+          "options": [
+            "5-3-5.",
+            "3-3-5.",
+            "5-5-5.",
+            "3-5-3."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La plana tiene conteo 3-3-5: A con tres subondas, B con tres y C con cinco.",
+            "bad": "La plana se cuenta como 3-3-5. La onda C es la que lleva cinco subondas."
+          }
+        },
+        {
+          "q": "¿Qué representan habitualmente las planas y los triángulos respecto a la tendencia?",
+          "options": [
+            "Un cambio definitivo de tendencia.",
+            "El inicio de una tendencia nueva en sentido contrario.",
+            "Una pausa o continuación de la tendencia previa.",
+            "Una pauta de impulso disfrazada."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Son figuras de continuación: el mercado descansa para seguir en la misma dirección.",
+            "bad": "Planas y triángulos son, por lo general, figuras de continuación, no de giro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6.6",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "Llega el momento de convertir la teoría en operativa. Saber contar ondas no sirve de nada si no se traduce en <strong>cuándo entrar, dónde poner el stop y cuándo dar la pauta por terminada</strong>. La filosofía de Cava aquí es nítida: usar las pautas para operar <strong>a favor de la tendencia</strong>, entrando al final de las correcciones, nunca apostando contra el movimiento dominante." },
+        { "type": "h2", "text": "Dónde entrar: el final de la corrección" },
+        { "type": "p", "html": "La operativa de bajo riesgo no consiste en cazar el techo de la onda 5, sino en <strong>identificar el final de una corrección</strong> (onda 2 o onda 4) para subirse a la siguiente onda de impulso a favor de la tendencia. Entrar al inicio de una onda 3 (la más potente) es el escenario ideal: máximo recorrido potencial, riesgo controlado." },
+        { "type": "h2", "text": "Dónde poner el stop" },
+        { "type": "p", "html": "El stop nace de las propias reglas. Si entras al final de una corrección esperando un impulso, el stop va <strong>por debajo del inicio de la pauta</strong> en tendencia alcista (o por encima, en bajista). Si el precio lo perfora, la estructura que habías contado era falsa y la regla te saca con una pérdida pequeña y definida. <strong>El stop no es una opinión, es la invalidación del conteo.</strong>" },
+        { "type": "ul", "items": [
+          "<strong>Entrada:</strong> al confirmarse el final de la corrección (onda 2 o 4), a favor de la tendencia.",
+          "<strong>Stop:</strong> por debajo (alcista) o por encima (bajista) del inicio de la pauta; si se viola, el conteo era erróneo.",
+          "<strong>Salida / fin de pauta:</strong> cuando el precio perfora <strong>violentamente la línea 2-4</strong>.",
+          "<strong>Confirmación:</strong> media de 55, MACD y volumen apuntando en la misma dirección."
+        ]},
+        { "type": "h2", "text": "Cuándo dar la pauta por concluida: la línea 2-4" },
+        { "type": "p", "html": "Este es el truco operativo más valioso de Elliott aplicado por Cava. La <strong>línea 2-4</strong> es la recta que une el final de la onda 2 con el final de la onda 4. Mientras el precio la respete, el impulso sigue vivo. Cuando el precio la <strong>perfora violentamente</strong>, das la pauta por <strong>concluida</strong>: el movimiento de cinco ondas ha terminado y empieza la corrección. Es tu señal objetiva de que toca recoger beneficios o cambiar de sesgo." },
+        { "type": "blockquote", "text": "No intentes adivinar el final de la quinta onda: deja que el precio rompa la línea 2-4 y que sea el propio mercado quien te diga que la pauta ha terminado.", "cite": "— En la línea de Cava, Sistemas de Especulación en Bolsa" },
+        { "type": "callout", "title": "Las ondas no operan solas: combínalas", "html": "Cava es insistente en esto: las ondas de Elliott son un <strong>marco</strong>, no un sistema completo por sí mismas. La operativa robusta nace de la <strong>confluencia</strong>: la pauta te da el guion, pero la entrada se confirma cuando el precio respeta la <strong>media de 55</strong>, el <strong>MACD</strong> apoya el momento y el <strong>volumen</strong> acompaña el impulso. Onda + tendencia + momento + volumen en la misma dirección: ese es el disparo de calidad." },
+        { "type": "prompt", "label": "Prompt · Plan de operación con pautas", "text": "Tengo un impulso alcista con ondas 1 a 4 ya formadas. Dibuja conceptualmente la línea 2-4, indícame dónde situaría la entrada a favor de tendencia, dónde el stop según el inicio de la pauta, y qué señales de media 55, MACD y volumen confirmarían la entrada. Recuérdame que esto es gestión de probabilidades, no una predicción." },
+        { "type": "p", "html": "Con esto cerramos el segundo libro de pautas. Tienes ya el mapa completo: por qué se repiten (psicología), cómo se construyen los impulsos (reglas y Fibonacci), cómo terminan (quintas y terminales), cómo corrigen (planas y triángulos) y, sobre todo, <strong>cómo operarlas con riesgo controlado</strong>." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (Estrategia con pautas)", "desc": "Entrada, stop y línea 2-4 en la operativa", "icon": "doc" },
+        { "kind": "list", "title": "Checklist operativo de pautas", "desc": "Entrada · stop · línea 2-4 · confirmación 55/MACD/volumen", "icon": "list" },
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" },
+        { "kind": "spark", "title": "Ejercicio: traza tu línea 2-4", "desc": "Practica el cierre de la pauta sobre gráficos", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "Según esta estrategia, ¿cuál es el momento ideal para entrar a favor de la tendencia?",
+          "options": [
+            "En el techo de la onda 5, cazando el máximo.",
+            "Al identificar el final de una corrección (onda 2 o 4), antes de un nuevo impulso.",
+            "En contra de la tendencia, durante la onda C.",
+            "Cuando se rompe violentamente la línea 2-4."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Se busca entrar al final de la corrección para subirse al siguiente impulso a favor de la tendencia.",
+            "bad": "No se caza el techo: se entra al final de una corrección (onda 2 o 4) para aprovechar el siguiente impulso."
+          }
+        },
+        {
+          "q": "¿Qué señala la perforación violenta de la línea 2-4?",
+          "options": [
+            "Que la onda 3 será extendida.",
+            "Que la pauta de impulso ha concluido y empieza la corrección.",
+            "Que hay que añadir más posición a favor de la tendencia.",
+            "Que la onda 2 ha retrocedido demasiado."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La línea 2-4 une el final de las ondas 2 y 4; al perforarse, la pauta se da por concluida.",
+            "bad": "Romper violentamente la línea 2-4 indica que el impulso de cinco ondas ha terminado."
+          }
+        },
+        {
+          "q": "¿Con qué herramientas conviene confirmar la operativa de pautas según Cava?",
+          "options": [
+            "Solo con el conteo de ondas, sin nada más.",
+            "Con la media de 55, el MACD y el volumen apuntando en la misma dirección.",
+            "Únicamente con noticias macroeconómicas.",
+            "Con el número exacto de Fibonacci al céntimo."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Las ondas son el marco; la confluencia con media 55, MACD y volumen confirma la entrada.",
+            "bad": "Las ondas no operan solas: se confirman con media 55, MACD y volumen en la misma dirección."
+          }
+        }
+      ]
+    }
+  ]
+}

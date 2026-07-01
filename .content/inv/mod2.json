@@ -1,0 +1,173 @@
+{
+  "lessons": [
+    {
+      "id": "2.1",
+      "title": "Mr. Market, el socio maníaco-depresivo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Imagina que eres dueño de una parte pequeña de un negocio, y que tienes un socio muy especial llamado <strong>Mr. Market</strong> (el señor Mercado). Cada mañana, sin falta, este socio aparece y te ofrece dos cosas: comprarte tu parte o venderte la suya, siempre a un precio que él mismo inventa ese día. Lo curioso es que ese precio cambia todo el tiempo, y muchas veces sin ninguna razón sensata." },
+        { "type": "h2", "text": "¿Quién es Mr. Market?" },
+        { "type": "p", "html": "Mr. Market es una <strong>parábola</strong> (una historia con enseñanza) que creó Benjamin Graham, el maestro de la inversión en valor. Graham imaginó al mercado de acciones como una persona con emociones extremas: unos días está eufórico y te ofrece precios altísimos por tu parte; otros días está deprimido y te la vende casi regalada. No es un experto que sabe cuánto vale de verdad tu negocio: es solo un vecino con cambios de humor." },
+        { "type": "p", "html": "Lo más importante de esta historia es esto: <strong>tú no estás obligado a hacerle caso</strong>. Puedes ignorar su oferta cualquier día. Mr. Market volverá mañana con un precio nuevo, sin ofenderse." },
+        { "type": "h2", "text": "La volatilidad: amenaza u oportunidad" },
+        { "type": "p", "html": "A la subida y bajada constante de los precios se le llama <em>volatilidad</em>. Mucha gente la vive con miedo, como si fuera una amenaza. Pero para el inversor paciente, es justo lo contrario: es una <strong>oportunidad</strong>. Los extremos de humor de Mr. Market son regalos." },
+        { "type": "ul", "items": [
+          "Cuando Mr. Market está eufórico y ofrece precios muy altos, puedes venderle (o simplemente no comprarle nada caro).",
+          "Cuando está deprimido y ofrece precios muy bajos por buenos negocios, puedes aprovechar y comprar.",
+          "Cuando su precio se parece a lo que vale el negocio, no tienes por qué hacer nada."
+        ]},
+        { "type": "h2", "text": "El error de dejarse arrastrar" },
+        { "type": "p", "html": "El peligro real no es Mr. Market, sino <strong>contagiarse de su estado de ánimo</strong>. Si te emocionas cuando él se emociona y te asustas cuando él se asusta, terminarás comprando caro y vendiendo barato: exactamente al revés de lo que conviene. Ser honesto contigo mismo: esto es difícil, porque las emociones son fuertes. Por eso conviene tener reglas escritas de antemano." },
+        { "type": "blockquote", "text": "El mercado es una máquina de votar en el corto plazo, pero una máquina de pesar en el largo plazo.", "cite": "— Benjamin Graham" },
+        { "type": "callout", "title": "Recuerda", "html": "Mr. Market está a tu servicio, no al revés. Su humor no cambia el valor real del negocio; solo cambia el precio que te ofrece hoy. Tu trabajo es aprovechar sus extremos, no imitarlos." },
+        { "type": "prompt", "label": "Prompt · Entender la parábola", "text": "Explícame la parábola de Mr. Market de Benjamin Graham como si tuviera 15 años, con un ejemplo cotidiano de mi vida en Latinoamérica. Luego dame 3 preguntas para comprobar que la entendí bien." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Ficha: Mr. Market en una página", "desc": "Resumen visual de la parábola y qué hacer ante sus extremos.", "icon": "doc" },
+        { "kind": "doc", "title": "Tabla: euforia vs depresión del mercado", "desc": "Cómo reconocer y aprovechar cada estado de ánimo.", "icon": "list" },
+        { "kind": "link", "title": "El inversor inteligente (cap. 8)", "desc": "El capítulo donde Graham presenta a Mr. Market.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Qué representa Mr. Market en la parábola de Graham?", "options": ["Un asesor financiero experto", "El mercado como un socio con cambios de humor extremos", "El gobierno que regula la bolsa", "Un banco que presta dinero"], "correct": 1, "feedback": { "good": "Correcto. Es una metáfora del mercado como un socio emocional que cada día ofrece un precio distinto.", "bad": "No exactamente. Mr. Market es una metáfora del mercado como un socio de humor cambiante, no un experto." } },
+        { "q": "¿Qué debe hacer el inversor cuando Mr. Market está deprimido y ofrece precios muy bajos por buenos negocios?", "options": ["Vender rápido antes de perder más", "Asustarse igual que él", "Aprovechar para comprar barato", "Ignorar la bolsa para siempre"], "correct": 2, "feedback": { "good": "Así es. Los precios deprimidos por buenos negocios son una oportunidad de compra.", "bad": "Piénsalo de nuevo: un precio bajo por un buen negocio es una oportunidad, no una amenaza." } },
+        { "q": "¿Cuál es el mayor peligro asociado a Mr. Market?", "options": ["Que te obligue a comprar", "Contagiarte de su estado de ánimo y comprar caro o vender barato", "Que cierre la bolsa", "Que suba los impuestos"], "correct": 1, "feedback": { "good": "Exacto. El riesgo es imitar sus emociones y actuar al revés de lo conveniente.", "bad": "El verdadero riesgo es contagiarte de su humor; Mr. Market nunca te obliga a nada." } }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "Precio vs valor: la idea más importante",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Si tuvieras que quedarte con una sola idea de todo el curso, sería esta: <strong>el precio no es lo mismo que el valor</strong>. Parecen sinónimos en el día a día, pero en la inversión son dos cosas muy distintas, y confundirlas es la causa de la mayoría de los errores." },
+        { "type": "h2", "text": "Dos palabras que no significan lo mismo" },
+        { "type": "p", "html": "Warren Buffett lo resume así: <em>el precio es lo que pagas; el valor es lo que recibes</em>. El <strong>precio</strong> es la cifra que aparece en la pantalla, la que Mr. Market te ofrece hoy. El <strong>valor</strong> es cuánto vale de verdad el negocio: cuánto dinero es capaz de generar para sus dueños a lo largo del tiempo." },
+        { "type": "p", "html": "Un ejemplo sencillo: si en un mercado ves una fruta madura de buena calidad a mitad de precio que en otros puestos, el precio es bajo pero el valor sigue siendo alto. Pagas poco y recibes mucho. En la bolsa buscamos exactamente eso, pero con empresas." },
+        { "type": "h2", "text": "¿Qué es el valor intrínseco?" },
+        { "type": "p", "html": "Al valor real de un negocio se le llama <strong>valor intrínseco</strong>. Es una estimación de lo que vale la empresa por lo que produce, independientemente de lo que diga el mercado hoy. Seamos honestos: <strong>nadie puede calcularlo con precisión exacta</strong>. No es un número mágico. Es más bien un rango razonable al que llegas estudiando el negocio." },
+        { "type": "ul", "items": [
+          "El precio lo pone el mercado y cambia cada segundo.",
+          "El valor intrínseco lo estimas tú y cambia lentamente, según cómo le vaya al negocio.",
+          "Con el tiempo, el precio tiende a acercarse al valor, aunque puede tardar años."
+        ]},
+        { "type": "h2", "text": "En qué consiste invertir" },
+        { "type": "p", "html": "Toda la inversión en valor se reduce a una frase: <strong>comprar valor por menos de su precio</strong>, es decir, pagar un precio inferior al valor intrínseco estimado. Si crees que un negocio vale 100 y el mercado te lo ofrece a 60, tienes una posible oportunidad. Si te lo ofrece a 130, mejor esperar." },
+        { "type": "blockquote", "text": "El precio es lo que pagas; el valor es lo que recibes.", "cite": "— Warren Buffett" },
+        { "type": "callout", "title": "La regla de oro", "html": "No preguntes primero <em>¿cuánto cuesta?</em>, sino <em>¿cuánto vale?</em>. Solo comparando ambas cifras sabes si tienes una buena oportunidad o una trampa cara." },
+        { "type": "prompt", "label": "Prompt · Precio vs valor", "text": "Ayúdame a distinguir precio de valor con 3 ejemplos de la vida cotidiana (no de bolsa) y luego 1 ejemplo aplicado a una empresa imaginaria. Sé honesto sobre por qué el valor intrínseco es una estimación y no un número exacto." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Ficha: precio ≠ valor", "desc": "Definiciones claras y ejemplos comparados.", "icon": "doc" },
+        { "kind": "list", "title": "Checklist: ¿pago menos de lo que vale?", "desc": "Preguntas antes de comprar cualquier acción.", "icon": "list" },
+        { "kind": "link", "title": "Cartas de Buffett a los accionistas", "desc": "Donde repite esta idea a lo largo de los años.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "Según Buffett, ¿qué diferencia hay entre precio y valor?", "options": ["Son sinónimos", "El precio es lo que pagas; el valor es lo que recibes", "El valor lo fija el gobierno", "El precio siempre es mayor que el valor"], "correct": 1, "feedback": { "good": "Correcto. Es la frase clave de la inversión en valor.", "bad": "No. El precio es lo que pagas y el valor es lo que recibes; no son lo mismo." } },
+        { "q": "¿Qué es el valor intrínseco de una empresa?", "options": ["El precio de hoy en la pantalla", "Una estimación de lo que vale el negocio por lo que produce", "Un número exacto que da la bolsa", "El dinero que tiene en el banco"], "correct": 1, "feedback": { "good": "Así es: una estimación razonable, no un dato exacto.", "bad": "El valor intrínseco es una estimación de cuánto vale el negocio, no el precio de la pantalla." } },
+        { "q": "¿En qué consiste, en esencia, la inversión en valor?", "options": ["Comprar lo que sube más rápido", "Comprar valor por menos de su precio", "Vender siempre en enero", "Seguir a los famosos de internet"], "correct": 1, "feedback": { "good": "Exacto: pagar un precio inferior al valor intrínseco estimado.", "bad": "La idea central es comprar valor por menos de su precio, no perseguir modas." } }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "El margen de seguridad",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Ya sabes que buscamos comprar por debajo del valor intrínseco. Pero, ¿cuánto por debajo? Aquí entra el concepto más importante que dejó Benjamin Graham: el <strong>margen de seguridad</strong>. Es la diferencia entre el valor que estimas y el precio que pagas, y es la que te protege cuando te equivocas." },
+        { "type": "h2", "text": "¿Qué es el margen de seguridad?" },
+        { "type": "p", "html": "El margen de seguridad es el <strong>colchón</strong> que dejas al comprar barato. Si estimas que un negocio vale 100 y lo compras a 60, tienes un margen de seguridad de 40. Ese espacio te protege de dos cosas muy reales: <strong>tus propios errores de cálculo</strong> y la <strong>mala suerte</strong> (un mal año, un imprevisto en la empresa)." },
+        { "type": "p", "html": "Seamos honestos: como el valor intrínseco es solo una estimación, casi siempre te equivocarás un poco. El margen de seguridad existe precisamente porque no eres perfecto." },
+        { "type": "h2", "text": "La analogía del puente" },
+        { "type": "p", "html": "Graham lo explicaba con un puente. Si por un puente van a pasar camiones de hasta 10 toneladas, no lo construyes para que aguante justo 10: lo construyes para <strong>aguantar 30</strong>. Ese exceso de resistencia es el margen de seguridad. Si un día pasa un camión más pesado de lo esperado, o el material era un poco más débil, el puente no se cae." },
+        { "type": "p", "html": "En la inversión pasa lo mismo: comprar con descuento es como diseñar un puente con margen de sobra. Aunque tu estimación de valor falle un poco, sigues protegido." },
+        { "type": "h2", "text": "Cómo aplicarlo en la práctica" },
+        { "type": "ul", "items": [
+          "Estima un valor intrínseco de forma conservadora (mejor pecar de prudente).",
+          "Exige comprar bastante por debajo de esa cifra, no justo debajo.",
+          "Cuanto más incierto sea el negocio, mayor margen deberías exigir.",
+          "Si no hay margen suficiente, la respuesta correcta es no comprar y esperar."
+        ]},
+        { "type": "blockquote", "text": "Las tres palabras más importantes de la inversión son: margen de seguridad.", "cite": "— Benjamin Graham" },
+        { "type": "callout", "title": "Ojo con esto", "html": "El margen de seguridad no elimina el riesgo: lo reduce. Puedes seguir perdiendo dinero en una inversión concreta. Pero comprar con descuento inclina las probabilidades a tu favor a lo largo de muchas decisiones." },
+        { "type": "prompt", "label": "Prompt · Margen de seguridad", "text": "Explícame el margen de seguridad con la analogía del puente y con un segundo ejemplo distinto. Luego dime cómo decidir cuánto margen exigir según cuán seguro estoy del valor de un negocio. Sé honesto: aclara que reduce el riesgo pero no lo elimina." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Ficha: el colchón del inversor", "desc": "El margen de seguridad explicado con la analogía del puente.", "icon": "doc" },
+        { "kind": "list", "title": "Guía: cuánto descuento exigir", "desc": "Cómo ajustar el margen según la incertidumbre.", "icon": "list" },
+        { "kind": "link", "title": "El inversor inteligente (cap. 20)", "desc": "El capítulo dedicado al margen de seguridad.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Qué es el margen de seguridad?", "options": ["El interés que paga el banco", "La diferencia entre el valor estimado y el precio que pagas", "El impuesto de la bolsa", "La comisión del corredor"], "correct": 1, "feedback": { "good": "Correcto: es el colchón que dejas al comprar por debajo del valor.", "bad": "No. Es la distancia entre el valor estimado y el precio pagado, tu colchón de protección." } },
+        { "q": "En la analogía del puente, ¿qué representa construirlo para aguantar 30 toneladas cuando pasan camiones de 10?", "options": ["Un desperdicio de dinero", "El margen de seguridad", "Una ley obligatoria", "El precio de mercado"], "correct": 1, "feedback": { "good": "Así es: el exceso de resistencia es el margen de seguridad.", "bad": "Ese exceso de resistencia es justo el margen de seguridad que te protege de imprevistos." } },
+        { "q": "¿Qué hace realmente el margen de seguridad?", "options": ["Elimina por completo el riesgo", "Garantiza ganancias", "Reduce el riesgo, pero no lo elimina", "Sube el precio de la acción"], "correct": 2, "feedback": { "good": "Exacto. Inclina las probabilidades a tu favor, pero no elimina el riesgo.", "bad": "Ningún margen elimina el riesgo del todo; solo lo reduce e inclina las probabilidades a tu favor." } }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "Pensar como dueño del negocio",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Hay un cambio mental que separa al inversor del apostador, y es este: entender que <strong>una acción no es un número que sube y baja, sino una parte de una empresa real</strong>. Cuando compras una acción, te vuelves dueño de un pedacito de un negocio con empleados, clientes, productos y facturas." },
+        { "type": "h2", "text": "Una acción no es un billete de lotería" },
+        { "type": "p", "html": "Mucha gente trata las acciones como un <strong>ticket de lotería</strong>: compran esperando que el número suba pronto para venderlo, sin saber siquiera a qué se dedica la empresa. Eso no es invertir, es apostar. El inversor en valor hace lo contrario: primero entiende el negocio y luego, casi como consecuencia, mira el precio." },
+        { "type": "p", "html": "Piensa en un negocio de tu barrio, una panadería. Si te ofrecieran una parte de ella, no preguntarías <em>¿cuánto subió su precio esta semana?</em>. Preguntarías cuántos clientes tiene, si gana dinero, si la competencia aprieta. Con las acciones debería ser exactamente igual." },
+        { "type": "h2", "text": "Las preguntas de un dueño" },
+        { "type": "p", "html": "Pensar como dueño cambia las preguntas que te haces. En lugar de <em>¿subirá mañana?</em>, un dueño se pregunta cosas como estas:" },
+        { "type": "ul", "items": [
+          "¿Este negocio ganará más dinero dentro de 5 o 10 años que hoy?",
+          "¿Entiendo cómo gana dinero y por qué la gente le compra?",
+          "¿Tiene alguna ventaja que le cueste copiar a la competencia?",
+          "¿Confío en las personas que lo dirigen?",
+          "Si la bolsa cerrara 5 años, ¿seguiría tranquilo con esta empresa?"
+        ]},
+        { "type": "h2", "text": "Cómo esta mentalidad lo cambia todo" },
+        { "type": "p", "html": "Cuando piensas como dueño, la volatilidad deja de asustarte, porque sabes que estás pegado a un negocio, no a un número. Dejas de revisar el precio cada hora. Dejas de vender por pánico cuando Mr. Market se deprime. Y empiezas a valorar lo que de verdad importa: que el negocio siga siendo bueno." },
+        { "type": "blockquote", "text": "Yo soy mejor inversor porque soy empresario, y mejor empresario porque soy inversor.", "cite": "— Warren Buffett" },
+        { "type": "callout", "title": "El cambio de chip", "html": "Antes de comprar, imagina que vas a poseer esa empresa entera durante 10 años y que no podrás vender. ¿Seguirías comprándola? Si la respuesta te incomoda, quizá estabas comprando un número, no un negocio." },
+        { "type": "prompt", "label": "Prompt · Mentalidad de dueño", "text": "Dame una lista de 8 preguntas que se haría el dueño de un negocio antes de invertir en él, ordenadas de la más importante a la menos importante. Explica por qué cada una importa, con lenguaje sencillo para un principiante." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Ficha: piensa como dueño", "desc": "Las preguntas clave de un propietario de negocio.", "icon": "doc" },
+        { "kind": "list", "title": "Checklist del dueño en 10 preguntas", "desc": "Para evaluar cualquier empresa antes de comprar.", "icon": "list" },
+        { "kind": "link", "title": "Carta de Buffett sobre poseer negocios", "desc": "Su visión de la acción como parte de una empresa.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Qué es realmente una acción?", "options": ["Un billete de lotería", "Una parte de una empresa real", "Un préstamo al gobierno", "Una apuesta deportiva"], "correct": 1, "feedback": { "good": "Correcto. Comprar una acción es hacerte dueño de un pedazo del negocio.", "bad": "No. Una acción es una parte de una empresa real, no un billete de lotería." } },
+        { "q": "¿Cuál de estas es una pregunta típica de un dueño de negocio?", "options": ["¿Subirá el precio mañana?", "¿Qué dicen los influencers hoy?", "¿Ganará más dinero este negocio dentro de 5 años?", "¿Cuándo cierra la bolsa?"], "correct": 2, "feedback": { "good": "Así es: el dueño piensa en el futuro del negocio, no en el precio de mañana.", "bad": "Un dueño piensa en si el negocio ganará más dinero a futuro, no en el precio de mañana." } },
+        { "q": "¿Cómo cambia la volatilidad cuando piensas como dueño?", "options": ["Da más miedo", "Deja de asustarte porque estás pegado al negocio, no al número", "Desaparece por completo", "Te obliga a vender cada semana"], "correct": 1, "feedback": { "good": "Exacto. Al enfocarte en el negocio, las oscilaciones del precio pesan menos.", "bad": "Pensar como dueño reduce el miedo a la volatilidad, porque te enfocas en el negocio y no en el número." } }
+      ]
+    },
+    {
+      "id": "2.5",
+      "title": "Tu círculo de competencia",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Nadie entiende todos los negocios del mundo, y no hace falta. La clave, según Warren Buffett y su socio Charlie Munger, es <strong>invertir solo en lo que entiendes</strong>. A esa zona de conocimiento la llamaron el <em>círculo de competencia</em>, y respetar sus límites es una de las mayores ventajas del inversor común." },
+        { "type": "h2", "text": "¿Qué es el círculo de competencia?" },
+        { "type": "p", "html": "Tu <strong>círculo de competencia</strong> es el conjunto de negocios que de verdad comprendes: sabes cómo ganan dinero, quiénes son sus clientes, qué los puede hundir y qué los hace fuertes. Puede ser pequeño y aun así servir de mucho. Buffett insiste en que <strong>lo importante no es el tamaño del círculo, sino conocer bien sus límites</strong>." },
+        { "type": "p", "html": "Si trabajas en salud, quizá entiendas mejor las farmacias o clínicas. Si vendes comida, entenderás mejor los negocios de consumo. Ese conocimiento cotidiano ya es una ventaja: úsalo." },
+        { "type": "h2", "text": "Por qué respetar los límites" },
+        { "type": "p", "html": "El peligro no es tener un círculo pequeño, sino <strong>salirte de él sin darte cuenta</strong>. Invertir en un negocio de moda que no entiendes, solo porque todos hablan de él, es entrar en terreno que no conoces. Seamos honestos: casi todos hemos sentido la tentación de comprar algo que no comprendemos por miedo a quedarnos fuera." },
+        { "type": "blockquote", "text": "No necesitas ser un experto en todas las empresas, ni siquiera en muchas. Solo debes ser capaz de evaluar las que están dentro de tu círculo de competencia.", "cite": "— Warren Buffett" },
+        { "type": "h2", "text": "Cómo delimitar y ampliar tu círculo" },
+        { "type": "p", "html": "Delimitar tu círculo es un ejercicio de honestidad. Pregúntate con calma qué negocios entiendes de verdad y cuáles solo crees entender. Y recuerda que el círculo <strong>se puede ampliar poco a poco</strong>, con estudio y paciencia, nunca de golpe." },
+        { "type": "ul", "items": [
+          "Haz una lista de sectores que entiendes por tu trabajo, estudios o vida diaria.",
+          "Sé honesto: si no sabes explicar cómo gana dinero una empresa, está fuera de tu círculo.",
+          "Amplíalo de a poco, estudiando un sector nuevo con calma antes de invertir en él.",
+          "Ante la duda, la respuesta prudente es no invertir: siempre habrá otra oportunidad."
+        ]},
+        { "type": "callout", "title": "Una fortaleza disfrazada de límite", "html": "Decir <em>no entiendo este negocio</em> no es debilidad: es una de las decisiones más rentables que puedes tomar. Munger repetía que evitar los errores tontos vale más que ser muy brillante." },
+        { "type": "prompt", "label": "Prompt · Delimitar mi círculo", "text": "Hazme 6 preguntas, una a una, para ayudarme a definir mi círculo de competencia según mi trabajo y mi vida diaria. Al final, resume qué sectores parecen estar dentro y cuáles debería estudiar más antes de invertir. Sé honesto conmigo." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Ficha: tu círculo de competencia", "desc": "Qué es, por qué importa y cómo definir sus límites.", "icon": "doc" },
+        { "kind": "list", "title": "Ejercicio: mapea tu círculo", "desc": "Plantilla para listar los sectores que entiendes.", "icon": "list" },
+        { "kind": "link", "title": "Charlas de Buffett y Munger", "desc": "Sus ideas sobre conocer y respetar tus límites.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Qué es el círculo de competencia?", "options": ["Todas las empresas de la bolsa", "El conjunto de negocios que de verdad entiendes", "Un grupo de inversores expertos", "Un tipo de acción especial"], "correct": 1, "feedback": { "good": "Correcto: es la zona de negocios que comprendes bien.", "bad": "No. Es el conjunto de negocios que realmente entiendes, no toda la bolsa." } },
+        { "q": "Según Buffett, ¿qué es lo más importante del círculo de competencia?", "options": ["Que sea lo más grande posible", "Conocer bien sus límites", "Copiarlo de otro inversor", "Cambiarlo cada semana"], "correct": 1, "feedback": { "good": "Así es: importa más conocer los límites que el tamaño del círculo.", "bad": "Lo clave no es el tamaño, sino conocer bien dónde están sus límites." } },
+        { "q": "Si no entiendes cómo gana dinero una empresa de moda, ¿qué es lo prudente?", "options": ["Comprarla igual para no quedarte fuera", "No invertir y estudiarla o buscar otra oportunidad", "Pedir un préstamo para comprar más", "Copiar lo que hace todo el mundo"], "correct": 1, "feedback": { "good": "Exacto. Decir 'no entiendo esto' y abstenerte es una decisión rentable.", "bad": "Lo prudente es no invertir en lo que no entiendes; siempre habrá otra oportunidad." } }
+      ]
+    }
+  ]
+}

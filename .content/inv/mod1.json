@@ -1,0 +1,595 @@
+{
+  "lessons": [
+    {
+      "id": "1.1",
+      "title": "Inversión vs especulación: dos juegos distintos",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Mucha gente cree que <em>invertir</em> y <em>especular</em> son lo mismo, y por confundirlos pierde dinero y paz mental. En realidad son dos deportes distintos, con reglas distintas. En este curso vamos a practicar solo uno: la <strong>inversión</strong>. Entender la diferencia desde el primer día te ahorrará muchos errores."
+        },
+        {
+          "type": "h2",
+          "text": "Invertir: comprar un trozo de negocio"
+        },
+        {
+          "type": "p",
+          "html": "Cuando inviertes, compras una <strong>parte real de una empresa</strong> (una acción es eso: un trocito del negocio). Tu pregunta no es \"¿subirá mañana?\", sino \"¿es este un buen negocio que ganará dinero durante muchos años?\". Miras cosas del negocio: sus <strong>beneficios</strong> (lo que gana), su <strong>deuda</strong>, si vende cada año más o menos. Tu horizonte es de años, no de días."
+        },
+        {
+          "type": "h2",
+          "text": "Especular: apostar al movimiento del precio"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "El especulador no mira tanto el negocio como el <strong>gráfico</strong> del precio.",
+            "Su horizonte es corto: minutos, días, semanas.",
+            "Su apuesta es que el precio se moverá en cierta dirección, y quiere entrar y salir rápido.",
+            "No es \"malo\" ni \"bueno\": es <em>otro oficio</em>, con otras herramientas y otra mentalidad."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Por qué mezclarlos arruina a la gente"
+        },
+        {
+          "type": "p",
+          "html": "El problema aparece cuando alguien compra una acción \"para invertir\" pero, al ver que baja una semana, se asusta y vende como si fuera especulador. O al revés: entra a especular a corto y, cuando pierde, se dice \"bueno, la dejo a largo plazo\" para no aceptar la pérdida. <strong>Cambiar de juego a mitad de partida</strong> es una de las formas más rápidas de perder dinero."
+        },
+        {
+          "type": "blockquote",
+          "text": "La inversión más inteligente es la que se hace de manera más empresarial.",
+          "cite": "— Benjamin Graham"
+        },
+        {
+          "type": "callout",
+          "title": "Idea clave",
+          "html": "Esta academia también tiene un <strong>curso de especulación</strong>, y es igual de respetable. Pero son deportes distintos: no se juegan con las mismas reglas ni la misma mentalidad. En <em>este</em> curso jugamos a invertir. Decide en qué juego estás <em>antes</em> de comprar, y no lo cambies a mitad de camino solo porque el precio se mueva."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Aclara tu mentalidad",
+          "text": "Actúa como un tutor de finanzas para principiantes. Explícame, con un ejemplo cotidiano de Latinoamérica, la diferencia entre invertir en el negocio y especular con el precio. Luego hazme 3 preguntas para ayudarme a decidir cuál de los dos juegos quiero practicar y por qué."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Inversión vs especulación (resumen de 1 página)",
+          "desc": "Tabla comparativa: horizonte, qué miras y mentalidad.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "El inversor inteligente — Graham (idea central)",
+          "desc": "El clásico que definió la diferencia entre invertir y especular.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Curso de especulación de Network Academy",
+          "desc": "El otro deporte: para cuando quieras conocer ese enfoque.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué mira principalmente un inversor (no un especulador)?",
+          "options": [
+            "El gráfico del precio de los últimos minutos.",
+            "El negocio: sus beneficios, su deuda y su evolución.",
+            "Lo que opinan los influencers cada mañana.",
+            "El movimiento del precio para entrar y salir en el día."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Invertir es comprar un trozo de negocio y juzgar el negocio, no el gráfico.",
+            "bad": "El especulador mira el gráfico; el inversor mira el negocio: beneficios, deuda y evolución."
+          }
+        },
+        {
+          "q": "¿Cuál es el horizonte típico de la inversión frente a la especulación?",
+          "options": [
+            "Minutos u horas.",
+            "Un día como máximo.",
+            "Años; la especulación trabaja el corto plazo.",
+            "No hay diferencia de horizonte entre ambos."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. El inversor piensa en años; el especulador, en el corto plazo.",
+            "bad": "La inversión trabaja horizontes de años; la especulación, el corto plazo."
+          }
+        },
+        {
+          "q": "¿Por qué es peligroso mezclar los dos juegos?",
+          "options": [
+            "Porque especular está prohibido por la ley.",
+            "Porque cambiar de reglas a mitad de partida (p. ej. \"dejarla a largo\" para no aceptar una pérdida) suele hacer perder dinero.",
+            "Porque invertir siempre da más que especular.",
+            "Porque no se pueden tener acciones y gráficos a la vez."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Así es. El daño viene de cambiar de juego a mitad de camino según se mueva el precio.",
+            "bad": "El riesgo no es legal: es cambiar de reglas a mitad de partida para no aceptar una pérdida."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "title": "El interés compuesto: tu mayor aliado es el tiempo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Si solo te llevaras una idea de todo el curso, que sea esta: el <strong>interés compuesto</strong>. Es lo que convierte cantidades pequeñas, con paciencia, en cantidades grandes. Y su ingrediente secreto no es el dinero, sino el <strong>tiempo</strong>."
+        },
+        {
+          "type": "h2",
+          "text": "¿Qué es el interés compuesto?"
+        },
+        {
+          "type": "p",
+          "html": "Interés simple es ganar sobre tu dinero inicial. Interés <strong>compuesto</strong> es ganar también <em>sobre las ganancias anteriores</em>: tus intereses generan nuevos intereses. Es una bola de nieve que rueda cuesta abajo y va recogiendo más nieve. Al principio parece que no pasa nada; con los años, la bola es enorme."
+        },
+        {
+          "type": "h2",
+          "text": "La regla del 72"
+        },
+        {
+          "type": "p",
+          "html": "Un truco mental muy útil: divide <strong>72 entre la rentabilidad anual</strong> y sabrás, más o menos, en cuántos años se duplica tu dinero. Si un año rinde un 8%, 72 ÷ 8 = 9: tu dinero tardaría unos 9 años en duplicarse. Es una aproximación (los números son <em>ilustrativos</em>), pero sirve para hacerte una idea rápida."
+        },
+        {
+          "type": "h2",
+          "text": "Empezar temprano y reinvertir"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Empieza pronto</strong>, aunque sea con poco: cada año extra de \"bola rodando\" pesa muchísimo al final.",
+            "<strong>Reinvierte</strong> lo que ganes en vez de gastarlo: si sacas las ganancias, la bola deja de crecer.",
+            "<strong>Sé constante</strong>: aportar poco cada mes, sin fallar, suele vencer a aportar mucho una sola vez."
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "El interés compuesto es la octava maravilla del mundo. Quien lo entiende, lo gana; quien no, lo paga.",
+          "cite": "— Frase atribuida popularmente a Albert Einstein"
+        },
+        {
+          "type": "callout",
+          "title": "Ojo con esto",
+          "html": "El ejemplo siguiente es <strong>ilustrativo</strong>, no una promesa: imagina que inviertes una cantidad modesta cada mes y, a lo largo de muchos años, con reinversión, crece de forma notable. Las rentabilidades reales varían, algunos años son negativos, y nada está garantizado. La magia no es una cifra concreta: es <em>el tiempo dejando trabajar al compuesto</em>."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Juega con tus números",
+          "text": "Ayúdame a entender el interés compuesto con MIS cifras (recuérdame que son solo ilustrativas). Voy a darte una aportación mensual, un número de años y una rentabilidad anual supuesta. Muéstrame de forma sencilla cómo crecería y aplica la regla del 72 para estimar cuándo se duplicaría. Explícame también qué pasa si empiezo 5 años más tarde."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "spark",
+          "title": "Calculadora de interés compuesto (plantilla)",
+          "desc": "Mete aportación, años y % para ver la bola de nieve.",
+          "icon": "spark"
+        },
+        {
+          "kind": "pdf",
+          "title": "La regla del 72 explicada",
+          "desc": "Cómo estimar en cuántos años se duplica tu dinero.",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "Gráfico: empezar 10 años antes",
+          "desc": "Ejemplo visual (ilustrativo) del poder de empezar temprano.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué diferencia al interés compuesto del interés simple?",
+          "options": [
+            "El compuesto solo aplica a los bancos.",
+            "En el compuesto, las ganancias también generan ganancias.",
+            "El compuesto siempre garantiza duplicar tu dinero en un año.",
+            "No hay diferencia real entre ambos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. En el compuesto, los intereses generan nuevos intereses: la bola de nieve.",
+            "bad": "La clave del compuesto es que las ganancias anteriores también generan ganancias."
+          }
+        },
+        {
+          "q": "Según la regla del 72, si algo rinde un 6% anual, ¿en cuántos años se duplicaría (aprox.)?",
+          "options": [
+            "6 años.",
+            "12 años.",
+            "24 años.",
+            "3 años."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Bien: 72 ÷ 6 = 12 años (aproximadamente).",
+            "bad": "Divide 72 entre la rentabilidad: 72 ÷ 6 = 12 años, es una aproximación."
+          }
+        },
+        {
+          "q": "¿Cuál es el ingrediente más poderoso del interés compuesto?",
+          "options": [
+            "Tener mucho dinero desde el principio.",
+            "Adivinar el mejor momento para entrar.",
+            "El tiempo: empezar pronto y reinvertir.",
+            "Cambiar de inversión cada semana."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Exacto. El tiempo, empezando pronto y reinvirtiendo, es lo que hace la magia.",
+            "bad": "No es la cantidad ni el timing: es el tiempo, empezar pronto y reinvertir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "title": "La gran ventaja del inversor pequeño",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Quizá piensas que invertir con poco dinero es una desventaja frente a los grandes fondos. Sorpresa: en varios sentidos es una <strong>ventaja</strong>. Los gigantes del mercado tienen problemas que tú, con poco capital, no tienes. Aprender a usar esa ventaja es de lo más valioso de este módulo."
+        },
+        {
+          "type": "h2",
+          "text": "Casi todos empezaron con poco"
+        },
+        {
+          "type": "p",
+          "html": "Nombres como <strong>Warren Buffett</strong> o <strong>Peter Lynch</strong> no nacieron manejando millones: empezaron pequeños, aprendiendo, equivocándose y componiendo con el tiempo. El punto de partida modesto no fue un obstáculo; en sus primeros años fue, de hecho, parte de su ventaja."
+        },
+        {
+          "type": "h2",
+          "text": "Puedes ir donde los grandes no pueden"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Un fondo enorme que necesita invertir cientos de millones <strong>no puede comprar empresas pequeñas</strong>: no le \"caben\", moverían el precio en su contra.",
+            "Eso deja compañías pequeñas y situaciones especiales <strong>sin la competencia</strong> de los grandes: terreno para el inversor pequeño.",
+            "La <strong>liquidez</strong> (facilidad de comprar/vender sin mover el precio) es un límite para ellos, no tanto para ti si inviertes cantidades modestas."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Agilidad para entrar y salir"
+        },
+        {
+          "type": "p",
+          "html": "Con poco capital puedes tomar una posición completa en minutos, y deshacerla igual de rápido si cambias de opinión. Un gigante tarda semanas en construir o vender una posición sin estropear el precio. Esa <strong>agilidad</strong> es una ventaja real, siempre que la uses con criterio y no para operar como si especularas."
+        },
+        {
+          "type": "blockquote",
+          "text": "Si estuviera manejando menos de un millón de dólares, o incluso un millón, estaría plenamente invertido. Le garantizo que podría ganar un 50% al año con esa cantidad... buscaría entre las compañías pequeñas.",
+          "cite": "— Warren Buffett"
+        },
+        {
+          "type": "callout",
+          "title": "Ojo con esto",
+          "html": "Ventaja no significa \"dinero fácil\". Las empresas pequeñas suelen ser <strong>más volátiles</strong> y tienen menos información pública, así que exigen más estudio, no menos. La ventaja del pequeño es <em>poder ir</em> a donde otros no pueden; aprovecharla bien sigue requiriendo trabajo, prudencia y diversificación."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Tu ventaja de tamaño",
+          "text": "Explícame, como a un principiante, por qué un inversor con poco capital puede tener ventajas frente a los grandes fondos. Dame 3 ejemplos concretos de situaciones donde el tamaño pequeño ayuda, y 3 riesgos que debo vigilar para no confiarme. Usa un lenguaje sencillo y honesto."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "One Up on Wall Street — Peter Lynch (ideas)",
+          "desc": "El inversor común puede batir a los profesionales.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Cita de Buffett sobre compañías pequeñas",
+          "desc": "El contexto de \"ganaría 50% con poco capital\".",
+          "icon": "link"
+        },
+        {
+          "kind": "pdf",
+          "title": "Qué es la liquidez (guía breve)",
+          "desc": "Por qué limita a los grandes y no tanto a ti.",
+          "icon": "doc"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué los grandes fondos no pueden comprar muchas empresas pequeñas?",
+          "options": [
+            "Porque la ley se lo prohíbe.",
+            "Porque no les caben: su tamaño movería el precio en su contra por falta de liquidez.",
+            "Porque las empresas pequeñas nunca dan beneficios.",
+            "Porque prefieren no ganar dinero."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Su tamaño choca con la falta de liquidez de las empresas pequeñas.",
+            "bad": "El motivo es la liquidez: un fondo enorme movería el precio al intentar entrar en algo pequeño."
+          }
+        },
+        {
+          "q": "¿Qué dijo Buffett sobre manejar poco capital?",
+          "options": [
+            "Que es imposible ganar con poco dinero.",
+            "Que se enfocaría en compañías pequeñas y podría lograr rentabilidades altas.",
+            "Que solo se puede invertir en las empresas más grandes.",
+            "Que lo mejor es no invertir hasta tener millones."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Buffett dijo que con poco capital se enfocaría en compañías pequeñas.",
+            "bad": "Buffett afirmó que con poco capital buscaría entre las compañías pequeñas."
+          }
+        },
+        {
+          "q": "La ventaja del inversor pequeño significa que...",
+          "options": [
+            "Ganar es fácil y sin riesgo.",
+            "Puede ir donde los grandes no pueden, pero sigue exigiendo estudio y prudencia.",
+            "No necesita diversificar ni estudiar.",
+            "Las empresas pequeñas son siempre seguras."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Así es. Es la posibilidad de ir a donde otros no pueden, pero con trabajo y prudencia.",
+            "bad": "Ventaja no es dinero fácil: las empresas pequeñas son más volátiles y exigen más estudio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "title": "Índice vs elegir acciones: la verdad honesta",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Aquí toca ser honestos, aunque no sea el discurso más vendedor. Existen dos caminos: comprar un <strong>índice</strong> (una cesta de muchas empresas de golpe) o <strong>elegir acciones</strong> una por una. Ninguno es \"mágico\", y conviene entender la verdad de cada uno antes de decidir."
+        },
+        {
+          "type": "h2",
+          "text": "El índice de bajo coste suele ganar a la mayoría"
+        },
+        {
+          "type": "p",
+          "html": "Un fondo <strong>índice</strong> (por ejemplo un ETF sobre el S&amp;P 500) compra automáticamente muchas empresas grandes a un coste muy bajo. La sorpresa es que <em>gana a la mayoría de la gente</em>, no porque sea genial eligiendo, sino porque impone <strong>disciplina</strong>: no te deja hacer las tonterías emocionales que destruyen rentabilidad."
+        },
+        {
+          "type": "h2",
+          "text": "El verdadero enemigo: nuestras emociones"
+        },
+        {
+          "type": "p",
+          "html": "Según estudios de <strong>J.P. Morgan</strong>, el inversor promedio ha sacado en torno a un <strong>2% anual</strong> a lo largo de largos periodos, muy por debajo del propio mercado. ¿La causa? Comprar caro por euforia y vender barato por miedo. El índice ayuda justamente porque te quita las manos de encima."
+        },
+        {
+          "type": "h2",
+          "text": "Elegir acciones: más potencial, más exigencia"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Elegir bien acciones concretas <strong>puede rendir más</strong> que el índice. Puede.",
+            "Pero cuesta <strong>tiempo</strong> (estudiar negocios), <strong>conocimiento</strong> y asumir más <strong>riesgo</strong> y volatilidad.",
+            "No es el atajo fácil que venden por ahí: la mayoría que lo intenta sin método <em>rinde peor</em> que un simple índice."
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "El dinero se hace sentándose, no operando.",
+          "cite": "— Idea recurrente de Jesse Livermore y del value investing"
+        },
+        {
+          "type": "callout",
+          "title": "Idea clave",
+          "html": "Una postura equilibrada y honesta: pon el <strong>núcleo</strong> de tu dinero en un índice de bajo coste (disciplina y diversificación) y reserva una <strong>parte pequeña</strong> para aprender a elegir acciones sin arriesgar tu futuro. Así aprendes el oficio con red de seguridad, en vez de creerte el discurso fácil de \"elige acciones y ya\"."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Diseña tu mezcla",
+          "text": "Explícame de forma honesta las ventajas y desventajas de invertir en un índice de bajo coste frente a elegir acciones yo mismo. Luego ayúdame a pensar qué porcentaje podría ir a un núcleo indexado y qué parte pequeña podría reservar para aprender a elegir acciones, recordándome los riesgos. No me vendas atajos."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Estudio J.P. Morgan: el inversor promedio",
+          "desc": "Por qué las emociones cuestan tanta rentabilidad.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Qué es un ETF índice (guía sencilla)",
+          "desc": "Comprar muchas empresas de golpe a bajo coste.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Núcleo indexado + satélite: cómo funciona",
+          "desc": "El enfoque equilibrado que recomendamos aquí.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué el índice de bajo coste gana a la mayoría de la gente?",
+          "options": [
+            "Porque elige mejor las empresas que un experto.",
+            "Sobre todo porque impone disciplina y evita las decisiones emocionales.",
+            "Porque garantiza no perder nunca.",
+            "Porque solo invierte en la mejor empresa."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. No es que \"elija\" mejor: te protege de tus propias emociones.",
+            "bad": "El índice no adivina: gana porque impone disciplina y evita las tonterías emocionales."
+          }
+        },
+        {
+          "q": "Según J.P. Morgan, ¿cuánto ha sacado el inversor promedio, y por qué?",
+          "options": [
+            "Un 15% anual, por su gran habilidad.",
+            "En torno a un 2% anual, por comprar caro y vender barato guiado por emociones.",
+            "Lo mismo que el mercado, exactamente.",
+            "Nada, porque invertir siempre da pérdidas."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Alrededor de un 2% anual: las emociones destruyen rentabilidad.",
+            "bad": "El dato citado es cercano al 2% anual, arrastrado por comprar por euforia y vender por miedo."
+          }
+        },
+        {
+          "q": "¿Cuál es la recomendación equilibrada de esta lección?",
+          "options": [
+            "Todo a elegir acciones, es lo más rentable seguro.",
+            "Núcleo en índice de bajo coste y una parte pequeña para aprender a elegir acciones.",
+            "No invertir hasta ser un experto.",
+            "Solo índice, jamás mirar acciones individuales."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Así es. Núcleo indexado con disciplina y una parte pequeña para aprender, sin arriesgar tu futuro.",
+            "bad": "La idea es combinar: núcleo en índice y una parte pequeña para aprender a elegir acciones."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "title": "Tu punto de partida: metas, horizonte y perfil",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Antes de comprar tu primera acción, hay tareas que no puedes saltarte. Invertir sin preparar el terreno es como construir una casa sin cimientos. Esta lección es esa base: <strong>qué asegurar antes</strong>, con qué dinero, y cómo definir tus metas y tu perfil."
+        },
+        {
+          "type": "h2",
+          "text": "Primero, el fondo de emergencia"
+        },
+        {
+          "type": "p",
+          "html": "Antes de invertir un solo peso, arma un <strong>fondo de emergencia</strong>: dinero guardado y disponible para cubrir varios meses de tus gastos (una guía común son de 3 a 6 meses, según tu situación). Es tu colchón para imprevistos —un trabajo perdido, una urgencia médica— para que <strong>nunca</strong> tengas que vender tus inversiones en el peor momento por necesidad."
+        },
+        {
+          "type": "h2",
+          "text": "Invierte solo dinero que no necesitas en años"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Invierte únicamente dinero que <strong>no vas a necesitar en varios años</strong>.",
+            "<strong>Nunca inviertas dinero prestado</strong> ni con tarjetas de crédito: el mercado baja a veces, y la deuda no espera.",
+            "<strong>Nada de dinero de corto plazo</strong> (la cuota del próximo semestre, el arriendo): eso no se invierte, se guarda."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Define horizonte, tolerancia y metas"
+        },
+        {
+          "type": "p",
+          "html": "Tres preguntas te dan tu perfil. <strong>Horizonte</strong>: ¿para cuándo quieres este dinero, en 5, 10, 20 años? <strong>Tolerancia al riesgo</strong>: si tu inversión cayera un 30% temporalmente, ¿aguantarías sin vender presa del pánico? <strong>Metas</strong>: ¿para qué inviertes —jubilación, casa, libertad—? Responderlas te evita tomar decisiones improvisadas cuando el mercado tiemble."
+        },
+        {
+          "type": "blockquote",
+          "text": "La regla número uno es no perder dinero. La regla número dos es no olvidar la regla número uno.",
+          "cite": "— Warren Buffett"
+        },
+        {
+          "type": "callout",
+          "title": "Error del principiante",
+          "html": "El fallo más caro es empezar a comprar acciones <strong>sin fondo de emergencia</strong> y con dinero que sí hace falta pronto. Cuando llega el bajón —y llega—, se ven obligados a vender con pérdida justo cuando no debían. Prepara los cimientos <em>primero</em>: casi todo el resto del curso se apoya en este orden."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Define tu perfil",
+          "text": "Actúa como un asesor prudente para principiantes. Hazme preguntas, una a una, para ayudarme a definir: (1) si ya tengo fondo de emergencia, (2) mi horizonte de inversión, (3) mi tolerancia al riesgo y (4) mis metas. Al final, resúmeme mi perfil en un párrafo sencillo y recuérdame qué debo tener listo antes de invertir mi primer peso."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Checklist antes de invertir",
+          "desc": "Fondo de emergencia, deudas y dinero disponible.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Cómo calcular tu fondo de emergencia",
+          "desc": "De 3 a 6 meses de gastos: cómo estimarlo.",
+          "icon": "list"
+        },
+        {
+          "kind": "spark",
+          "title": "Cuestionario de perfil de riesgo",
+          "desc": "Horizonte, tolerancia y metas en 10 preguntas.",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué deberías tener listo ANTES de invertir tu primer peso?",
+          "options": [
+            "Un préstamo grande para invertir más.",
+            "Un fondo de emergencia y usar solo dinero que no necesitas en años.",
+            "El dato de la próxima gran subida.",
+            "Una tarjeta de crédito disponible."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Fondo de emergencia primero y solo dinero que no necesitarás en años.",
+            "bad": "Antes de invertir: fondo de emergencia y solo dinero que no necesitas pronto, nunca prestado."
+          }
+        },
+        {
+          "q": "¿Por qué no se debe invertir dinero prestado o de corto plazo?",
+          "options": [
+            "Porque el mercado nunca baja.",
+            "Porque el mercado puede bajar y podrías verte obligado a vender con pérdida, mientras la deuda no espera.",
+            "Porque está prohibido tener acciones.",
+            "Porque el dinero prestado rinde más."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Si el mercado baja y necesitas el dinero, vendes con pérdida y la deuda sigue ahí.",
+            "bad": "El mercado baja a veces: con dinero prestado o de corto plazo te obligarías a vender en el peor momento."
+          }
+        },
+        {
+          "q": "¿Qué tres cosas definen tu perfil de inversor?",
+          "options": [
+            "Horizonte, tolerancia al riesgo y metas.",
+            "El color de tu banco, tu edad y tu ciudad.",
+            "El último tuit del mercado.",
+            "La marca de tu celular."
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Así es. Horizonte, tolerancia al riesgo y metas dan forma a tu perfil.",
+            "bad": "Tu perfil sale de tres preguntas: horizonte, tolerancia al riesgo y metas."
+          }
+        }
+      ]
+    }
+  ]
+}

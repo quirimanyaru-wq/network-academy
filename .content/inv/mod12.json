@@ -1,0 +1,212 @@
+{
+  "lessons": [
+    {
+      "id": "12.1",
+      "title": "Por qué la IA cambia la inversión",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Llegaste al módulo que le da nombre a Network Academy: aprender a <strong>invertir con Claude</strong>. Durante todo el curso construiste el criterio; ahora vamos a ponerle un motor. Antes, analizar bien una empresa exigía años de estudio, montañas de informes y muchísimo tiempo libre. Hoy, buena parte de esa brecha se cierra con algo mucho más accesible: <strong>saber preguntar bien y a las fuentes correctas</strong>." },
+        { "type": "h2", "text": "Qué cambió realmente" },
+        { "type": "p", "html": "La inteligencia artificial no descubrió una fórmula secreta para ganar en bolsa. Lo que hizo fue <strong>acortar la brecha de conocimiento del principiante</strong>. Un concepto que antes tomaba semanas entender, hoy Claude te lo explica en minutos con un ejemplo a tu medida. Un informe de 200 páginas puede resumirse en sus puntos clave. Una comparación entre tres competidores que antes era un día de trabajo, ahora es un buen prompt." },
+        { "type": "p", "html": "Eso democratiza el análisis: ya no necesitas ser analista profesional para hacerte las preguntas correctas sobre un negocio. Pero ojo, porque aquí viene la parte honesta." },
+        { "type": "h2", "text": "Lo que la IA NO hace por ti" },
+        { "type": "p", "html": "Claude es un <strong>asistente que acelera</strong>, no un oráculo que decide. Hay tres cosas que jamás debes delegar en una IA:" },
+        { "type": "ul", "items": [
+          "El criterio: entender el negocio y juzgar si te convence sigue siendo tuyo.",
+          "La decisión final de comprar o vender: es tu dinero y tu responsabilidad.",
+          "La verificación de las cifras: una IA puede equivocarse con números, fechas y datos financieros."
+        ]},
+        { "type": "h2", "text": "La regla que repetiremos todo el módulo" },
+        { "type": "p", "html": "Grábate esto porque volverá lección tras lección: <strong>toda cifra que te dé Claude debe verificarse en una fuente oficial</strong>. Los informes anuales y trimestrales de la propia empresa, la web del regulador del país, la sección de relación con inversionistas. La IA es fantástica para ordenar ideas, explicar conceptos y estructurar el análisis; es poco confiable como <em>fuente de datos numéricos exactos</em>. Úsala para pensar más rápido, no para creer sin comprobar." },
+        { "type": "blockquote", "text": "La IA no reemplaza tu criterio; lo amplifica. Y un mal criterio amplificado sigue siendo un mal criterio.", "cite": "— Network Academy" },
+        { "type": "callout", "title": "Modelo recomendado", "html": "En este módulo trabajamos con <strong>Claude Opus 4.8</strong>, el modelo más capaz para razonamiento y análisis largo. Aun así, la regla no cambia: <em>verifica siempre las cifras en fuentes oficiales</em>." },
+        { "type": "prompt", "label": "Prompt · Configurar a Claude como copiloto", "text": "Eres mi copiloto de inversión en valor. Trabajaremos juntos analizando empresas. Reglas para ti: 1) explícame todo en español neutro y sencillo; 2) cuando me des una cifra financiera, avísame explícitamente que debo verificarla en el informe oficial de la empresa o en la web del regulador; 3) si no estás seguro de un dato, dilo en lugar de inventarlo; 4) al final de cada análisis, recuérdame que la decisión final es mía. ¿Entendido? Confírmame las reglas con tus palabras." },
+        { "type": "prompt", "label": "Prompt · Cerrar mi brecha de principiante", "text": "Soy principiante en inversión. Explícame en 5 minutos de lectura qué preguntas debe hacerse un inversor en valor antes de comprar una acción, en orden lógico: primero el negocio, luego la competencia, luego los riesgos y por último la valoración. Dame una frase por cada paso, sencilla, que yo pueda memorizar." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Ficha: lo que la IA sí y no hace", "desc": "Tabla clara de tareas para delegar y tareas que siguen siendo tuyas.", "icon": "doc" },
+        { "kind": "list", "title": "Checklist: reglas de uso responsable de la IA", "desc": "Verificar cifras, no delegar el criterio, contrastar fuentes.", "icon": "list" },
+        { "kind": "link", "title": "Web del regulador de tu país", "desc": "CNMV, CNBV, SFC, CMF: la fuente oficial para verificar datos.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Cuál es el principal cambio que trae la IA para el inversor principiante?", "options": ["Garantiza ganancias en bolsa", "Acorta la brecha de conocimiento: importa más saber preguntar bien", "Elimina la necesidad de tener criterio", "Sustituye a los informes oficiales"], "correct": 1, "feedback": { "good": "Correcto. La IA acerca el análisis al principiante, pero no reemplaza el criterio.", "bad": "No. La IA no garantiza nada ni sustituye tu criterio; acorta la brecha de conocimiento." } },
+        { "q": "¿Qué NO debes delegar nunca en una IA?", "options": ["Resumir un informe largo", "El criterio y la decisión final de invertir", "Explicarte un concepto", "Comparar dos empresas"], "correct": 1, "feedback": { "good": "Así es. El criterio y la decisión final son siempre tuyos.", "bad": "La IA puede ayudarte con resúmenes y comparaciones, pero el criterio y la decisión final son tuyos." } },
+        { "q": "¿Qué debes hacer con las cifras numéricas que te da Claude?", "options": ["Confiar ciegamente en ellas", "Verificarlas en fuentes oficiales como los informes de la empresa o el regulador", "Publicarlas sin revisar", "Ignorar todos los datos"], "correct": 1, "feedback": { "good": "Exacto. Toda cifra debe verificarse en una fuente oficial.", "bad": "Recuerda: la IA puede equivocarse con datos numéricos; verifica siempre en fuentes oficiales." } }
+      ]
+    },
+    {
+      "id": "12.2",
+      "title": "Genera ideas con Claude",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "El primer problema de todo inversor es sencillo: <strong>¿qué empresa miro?</strong>. Hay miles de compañías cotizadas y no puedes analizarlas todas. Aquí Claude brilla como generador y digestor de ideas: puede masticar cartas de inversores, newsletters, hilos y tesis largas, y devolverte lo esencial para que decidas si vale la pena investigar más." },
+        { "type": "h2", "text": "Digerir cartas, newsletters y tesis" },
+        { "type": "p", "html": "Los grandes inversores publican <strong>cartas trimestrales</strong> donde explican por qué compraron algo. Son oro, pero suelen ser largas y densas. En lugar de leer 30 páginas, puedes pegarle el texto a Claude y pedirle el hueso: qué empresa, por qué les gusta, qué riesgos ven. Lo mismo con newsletters de inversión y con hilos que encuentres." },
+        { "type": "p", "html": "Importante: usar la idea de otro como <strong>punto de partida</strong> está bien, copiar su decisión sin entenderla no. Claude te ayuda a comprender la tesis; comprobarla es tu trabajo." },
+        { "type": "prompt", "label": "Prompt · Resumir una carta de inversor", "text": "Te voy a pegar la carta trimestral de un fondo de inversión. Resúmela así: 1) las 3 empresas que mencionan; 2) por cada una, en una frase, por qué les gusta; 3) los riesgos que ellos mismos admiten; 4) qué me tocaría verificar a mí antes de creerles. Sé breve y directo. Aquí va la carta: [PEGA EL TEXTO]" },
+        { "type": "h2", "text": "Explicar una tesis desde una imagen" },
+        { "type": "p", "html": "A veces la idea llega como una <strong>captura de pantalla</strong>: un gráfico, una diapositiva, un tuit con una tesis. Claude puede leer imágenes. Súbela y pídele que te explique qué están argumentando, en cristiano, y qué supuestos hay detrás." },
+        { "type": "prompt", "label": "Prompt · Explicar una tesis desde una captura", "text": "Te adjunto una imagen con la tesis de inversión de alguien sobre una empresa. Explícame en lenguaje sencillo: 1) qué afirma la tesis (¿por qué comprarían?); 2) qué supuestos clave tiene que cumplirse para que funcione; 3) qué señales de alerta ves. Si en la imagen hay cifras, recuérdame que debo verificarlas en el informe oficial de la empresa antes de confiar en ellas." },
+        { "type": "h2", "text": "Generar ideas desde cero con filtros" },
+        { "type": "p", "html": "También puedes pedirle que te proponga <strong>tipos de empresas</strong> según un criterio: negocios sencillos de entender, con marca fuerte, poca deuda. No para comprar a ciegas lo que diga, sino para tener una lista inicial que luego investigas de verdad." },
+        { "type": "prompt", "label": "Prompt · Lluvia de ideas por criterio", "text": "Dame una lluvia de ideas de 8 empresas cotizadas de negocio sencillo de entender, con marca reconocida y demanda estable en el tiempo, en el sector de consumo. Por cada una, una frase de qué hace y por qué podría ser interesante para un inversor en valor. Aclárame que esto es solo un punto de partida y que debo verificar cada dato yo mismo." },
+        { "type": "callout", "title": "Cuidado con los datos inventados", "html": "Cuando pides ideas, Claude puede mencionar cifras (ventas, deuda, PER) que suenan reales pero pueden estar desactualizadas o equivocadas. Trátalas como <strong>hipótesis a comprobar</strong>, nunca como hechos. La idea vale; el número, verifícalo." },
+        { "type": "blockquote", "text": "Una buena idea de inversión es una pregunta bien formulada, no una respuesta copiada.", "cite": "— Network Academy" },
+        { "type": "prompt", "label": "Prompt · Convertir una idea en preguntas", "text": "Tengo una idea de invertir en [EMPRESA]. Antes de emocionarme, hazme de abogado del diablo: dame las 5 preguntas más incómodas que debería responder sobre este negocio antes de comprar, y dime qué fuente oficial usaría para responder cada una." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Plantilla: resumen de tesis en 4 puntos", "desc": "Empresa, por qué gusta, riesgos y qué verificar.", "icon": "doc" },
+        { "kind": "list", "title": "Fuentes de ideas de inversión", "desc": "Cartas de fondos, newsletters y filtros para empezar a buscar.", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: de idea a lista de preguntas", "desc": "Convierte cualquier corazonada en preguntas verificables.", "icon": "spark" }
+      ],
+      "quiz": [
+        { "q": "¿Para qué sirve principalmente Claude al generar ideas?", "options": ["Para comprar automáticamente lo que recomiende", "Para digerir cartas, newsletters y tesis y darte el punto de partida", "Para garantizar que una empresa subirá", "Para reemplazar los informes oficiales"], "correct": 1, "feedback": { "good": "Correcto. Sirve para digerir información y darte un punto de partida a investigar.", "bad": "No. Genera ideas a investigar, no órdenes de compra ni garantías." } },
+        { "q": "Si Claude menciona cifras al proponer una idea, ¿cómo las tratas?", "options": ["Como hechos confirmados", "Como hipótesis a verificar en fuentes oficiales", "Las ignoras por completo", "Las publicas de inmediato"], "correct": 1, "feedback": { "good": "Así es: son hipótesis a comprobar, no hechos.", "bad": "Trátalas como hipótesis a verificar; la IA puede dar cifras desactualizadas o erróneas." } },
+        { "q": "¿Qué puede hacer Claude con una captura de pantalla de una tesis?", "options": ["Nada, no lee imágenes", "Leerla y explicarte el argumento y sus supuestos", "Ejecutar la compra", "Cambiar el precio de la acción"], "correct": 1, "feedback": { "good": "Correcto. Claude puede leer la imagen y explicarte la tesis y sus supuestos.", "bad": "Claude sí lee imágenes y puede explicarte la tesis; lo que no hace es comprar por ti." } }
+      ]
+    },
+    {
+      "id": "12.3",
+      "title": "Analiza una empresa con Claude",
+      "videoTime": "00:00 / 22:00",
+      "body": [
+        { "type": "p", "html": "Ya tienes una empresa candidata. Ahora viene el trabajo de verdad: <strong>entenderla</strong>. En esta lección montamos un flujo completo de análisis con prompts encadenados, uno detrás de otro, para pasar del negocio a la competencia y a los riesgos. La idea es que Claude te lleve de la mano en el orden correcto, sin saltarte pasos." },
+        { "type": "h2", "text": "Paso 1: entender el modelo de negocio" },
+        { "type": "p", "html": "Nunca inviertas en algo que no entiendes. El primer prompt sirve para que Claude te explique <strong>cómo gana dinero</strong> la empresa, con palabras simples. Si al terminar no puedes explicárselo a un amigo en una frase, todavía no lo entendiste." },
+        { "type": "prompt", "label": "Prompt · Modelo de negocio", "text": "Explícame el modelo de negocio de [EMPRESA] como si yo no supiera nada del sector: 1) ¿qué vende y a quién?; 2) ¿cómo gana dinero exactamente?; 3) ¿por qué la gente le compra a ella y no a otro (su ventaja)?; 4) ¿es un negocio fácil o difícil de entender? Termina con una sola frase que yo pueda repetir para explicar el negocio." },
+        { "type": "h2", "text": "Paso 2: comparar con competidores" },
+        { "type": "p", "html": "Una empresa no vive sola. Para saber si es buena, la comparas con sus <strong>competidores</strong> en tres cosas: márgenes (¿gana más por cada venta?), crecimiento (¿vende cada vez más?) y deuda (¿está sana o ahogada?). Aquí es donde más aparecen las cifras, así que aquí es donde más hay que verificar." },
+        { "type": "prompt", "label": "Prompt · Comparar con la competencia", "text": "Compara a [EMPRESA] con sus 3 principales competidores en una tabla: margen operativo, crecimiento de ventas de los últimos años, y nivel de deuda. Explícame en palabras quién sale mejor parado y por qué. MUY IMPORTANTE: marca cada cifra como 'a verificar' y dime en qué documento oficial (informe anual o trimestral de cada empresa) debo comprobarla, porque no confío en números sin fuente." },
+        { "type": "prompt", "label": "Prompt · Traducir los números", "text": "De la comparación anterior, olvídate por un momento de las cifras exactas y dime la conclusión de fondo en lenguaje humano: ¿[EMPRESA] es más rentable, crece más y está menos endeudada que sus rivales, o no? Dame una valoración cualitativa clara: mejor, parecida o peor que la competencia." },
+        { "type": "h2", "text": "Paso 3: identificar los riesgos" },
+        { "type": "p", "html": "Un buen análisis dedica tanto tiempo a lo que puede salir mal como a lo que puede salir bien. Pídele a Claude que sea tu <strong>abogado del diablo</strong> y liste los riesgos reales: competencia, regulación, dependencia de un cliente, deuda, tecnología que la puede volver obsoleta." },
+        { "type": "prompt", "label": "Prompt · Riesgos del negocio", "text": "Ponte en el peor escenario razonable para [EMPRESA]. Dame los 5 riesgos más serios que podrían dañar este negocio en los próximos años, ordenados de más a menos probable. Por cada riesgo: una frase de qué pasaría y una señal temprana que yo podría vigilar para detectarlo a tiempo." },
+        { "type": "callout", "title": "Verifica antes de creer", "html": "En este paso Claude te dará muchos datos: márgenes, deuda, crecimiento. Son estupendos para <em>orientarte</em>, pero pueden estar equivocados o desactualizados. Antes de tomar cualquier decisión, abre el <strong>informe anual o trimestral oficial</strong> de la empresa y comprueba tú mismo las cifras clave." },
+        { "type": "blockquote", "text": "Analizar es entender por qué el negocio gana dinero hoy y por qué seguirá ganándolo mañana.", "cite": "— Network Academy" },
+        { "type": "prompt", "label": "Prompt · Cierre del análisis", "text": "Resume todo lo que hemos analizado de [EMPRESA] en una ficha de media página: qué hace, su ventaja, cómo está frente a la competencia y sus 3 mayores riesgos. Al final añade una línea recordándome que las cifras deben verificarse en el informe oficial y que la decisión de invertir es solo mía." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Plantilla: ficha de análisis de empresa", "desc": "Negocio, ventaja, competencia y riesgos en una página.", "icon": "doc" },
+        { "kind": "list", "title": "Checklist: los 3 pasos del análisis", "desc": "Negocio, comparación con competidores y riesgos.", "icon": "list" },
+        { "kind": "link", "title": "Dónde encontrar los informes oficiales", "desc": "Relación con inversionistas y web del regulador.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Cuál es el primer paso del flujo de análisis con Claude?", "options": ["Calcular la valoración", "Entender el modelo de negocio de la empresa", "Comprar una posición pequeña", "Comparar con competidores"], "correct": 1, "feedback": { "good": "Correcto. Primero se entiende el negocio; nunca inviertas en lo que no entiendes.", "bad": "El primer paso es entender el modelo de negocio; lo demás viene después." } },
+        { "q": "Al comparar con competidores, ¿qué tres cosas mira el flujo?", "options": ["Color del logo, país y antigüedad", "Márgenes, crecimiento y deuda", "Número de empleados y oficinas", "Nombre del CEO y su edad"], "correct": 1, "feedback": { "good": "Así es: márgenes, crecimiento y nivel de deuda.", "bad": "Se comparan márgenes, crecimiento y deuda, no datos anecdóticos." } },
+        { "q": "En el paso de las cifras comparadas, ¿qué te pide el módulo?", "options": ["Confiar en las cifras de la IA sin más", "Marcarlas como 'a verificar' y comprobarlas en informes oficiales", "No usar cifras nunca", "Publicarlas en redes"], "correct": 1, "feedback": { "good": "Exacto. Las cifras se marcan como a verificar y se comprueban en fuentes oficiales.", "bad": "Las cifras se verifican en los informes oficiales; la IA puede equivocarse con números." } }
+      ]
+    },
+    {
+      "id": "12.4",
+      "title": "Valora con Claude",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "Ya entiendes el negocio y sus riesgos. Falta la pregunta del millón: <strong>¿está cara o barata?</strong>. Valorar es estimar cuánto vale la empresa para compararlo con lo que pide el mercado. Claude te ayuda a ordenar la valoración con múltiplos y comparaciones, pero aquí la disciplina de verificar es más crítica que nunca, porque son todo números." },
+        { "type": "h2", "text": "Los múltiplos: PER y EV/EBITDA" },
+        { "type": "p", "html": "Dos atajos clásicos de valoración: el <strong>PER</strong> (cuántas veces el beneficio anual estás pagando) y el <strong>EV/EBITDA</strong> (parecido, pero teniendo en cuenta la deuda). Un múltiplo alto suele significar caro o con muchas expectativas; uno bajo, barato o con problemas. Nunca se miran solos: se comparan." },
+        { "type": "prompt", "label": "Prompt · Múltiplos actuales", "text": "Dime a qué PER y a qué EV/EBITDA cotiza aproximadamente [EMPRESA] hoy, y explícame en palabras sencillas qué significa cada múltiplo. ADVERTENCIA: estos números cambian a diario y tú puedes tener datos desactualizados. Márcalos claramente como estimaciones a verificar y dime dónde consultar el dato real y actual." },
+        { "type": "h2", "text": "Comparar la valoración con similares" },
+        { "type": "p", "html": "Un múltiplo cobra sentido al lado de sus pares. Si la empresa cotiza a un PER de 12 y sus competidoras a 20, quizás esté barata (o quizás tenga un problema que el mercado ya vio). Pídele a Claude que ponga la valoración en contexto del sector." },
+        { "type": "prompt", "label": "Prompt · Valoración vs competidores", "text": "Compara la valoración de [EMPRESA] con la de sus 3 principales competidoras usando PER y EV/EBITDA en una tabla. Dime si cotiza más cara, más barata o parecida al sector, y ofréceme 2 razones posibles de por qué (buena razón: infravalorada; mala razón: el mercado ve un problema). Recuérdame verificar cada múltiplo en fuentes oficiales." },
+        { "type": "prompt", "label": "Prompt · Crecimiento esperado del sector", "text": "¿Cuál es el crecimiento esperado del sector de [SECTOR] en los próximos años y qué lo impulsa? Diferencia claramente entre datos verificables (que debo confirmar) y tu razonamiento cualitativo. Sé honesto si no tienes datos recientes fiables." },
+        { "type": "h2", "text": "Un rango de valoración justo" },
+        { "type": "p", "html": "La valoración no es un número exacto sino un <strong>rango</strong>. Pídele a Claude un rango razonable de valor y compáralo con el precio de mercado. Si el precio está por debajo del rango, hay posible margen de seguridad; si está por encima, mejor esperar." },
+        { "type": "prompt", "label": "Prompt · Rango de valoración justo", "text": "A partir de todo lo analizado, dame un rango de valoración justo para [EMPRESA] (bajo, medio, alto), explicando los supuestos de cada escenario. Compáralo con el precio actual de mercado y dime si parece barata, en su precio o cara. Deja claro que es una estimación, no una recomendación, y que la decisión es mía." },
+        { "type": "h2", "text": "Cómo detectar si la IA se inventa datos" },
+        { "type": "p", "html": "Este es el punto más importante de la lección. A veces la IA da cifras con total seguridad aunque sean inventadas (lo llaman <em>alucinar</em>). Tres defensas prácticas:" },
+        { "type": "ul", "items": [
+          "Pídele siempre la fuente: '¿de dónde sacas ese dato?'. Si no puede citar nada concreto, desconfía.",
+          "Contrasta la cifra clave con el informe oficial de la empresa o la web del regulador.",
+          "Si dos veces te da números distintos para lo mismo, ninguno es de fiar: ve a la fuente."
+        ]},
+        { "type": "callout", "title": "La prueba de la fuente", "html": "Antes de usar cualquier cifra de valoración, hazte una pregunta: <strong>¿podría abrir el informe oficial y encontrar este número?</strong> Si la respuesta es no, todavía no puedes confiar en él. La IA valora rápido; la fuente oficial es la que manda." },
+        { "type": "blockquote", "text": "Valorar con IA es rapidísimo; equivocarse con una cifra inventada, también. Verifica.", "cite": "— Network Academy" },
+        { "type": "prompt", "label": "Prompt · Auditar los datos de la IA", "text": "De todas las cifras que me diste sobre [EMPRESA] (PER, EV/EBITDA, crecimiento, deuda), haz una lista de cuáles son datos que yo debo verificar sí o sí antes de decidir, y por cada uno indícame la fuente oficial exacta donde comprobarlo. Sé honesto sobre tu grado de confianza en cada número." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Ficha: PER y EV/EBITDA explicados", "desc": "Qué son, cómo leerlos y con qué compararlos.", "icon": "doc" },
+        { "kind": "list", "title": "Checklist: detectar datos inventados", "desc": "Pedir fuente, contrastar y desconfiar de cifras cambiantes.", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: rango de valoración justo", "desc": "Escenario bajo, medio y alto frente al precio de mercado.", "icon": "spark" }
+      ],
+      "quiz": [
+        { "q": "¿Qué mide aproximadamente el PER?", "options": ["El color del logo", "Cuántas veces el beneficio anual estás pagando por la acción", "El número de empleados", "La antigüedad de la empresa"], "correct": 1, "feedback": { "good": "Correcto. El PER indica cuántas veces el beneficio anual pagas.", "bad": "El PER mide cuántas veces el beneficio anual estás pagando, no datos anecdóticos." } },
+        { "q": "¿Cómo se detecta si la IA se está inventando un dato?", "options": ["Confiando siempre en ella", "Pidiéndole la fuente y contrastando con informes oficiales", "Cerrando la app", "Cambiando de empresa"], "correct": 1, "feedback": { "good": "Así es: pide la fuente y contrasta con documentos oficiales.", "bad": "Se detecta pidiendo la fuente y contrastando; si no puede citar nada, desconfía." } },
+        { "q": "¿Qué es una valoración justa según la lección?", "options": ["Un número único y exacto", "Un rango razonable de valor que se compara con el precio", "El precio de hoy en la pantalla", "Lo que diga cualquier influencer"], "correct": 1, "feedback": { "good": "Exacto. La valoración es un rango, no un número mágico.", "bad": "La valoración es un rango razonable, no un número exacto ni el precio de pantalla." } }
+      ]
+    },
+    {
+      "id": "12.5",
+      "title": "Tu watchlist y bitácora con Claude",
+      "videoTime": "00:00 / 22:00",
+      "body": [
+        { "type": "p", "html": "Analizar una empresa es solo el principio. Los inversores que mejoran con los años tienen dos herramientas humildes pero poderosas: una <strong>watchlist</strong> (lista de empresas que vigilan y esperan comprar a buen precio) y una <strong>bitácora</strong> (diario donde anotan por qué compraron cada cosa). Claude te ayuda a montarlas y, sobre todo, a aprender de ellas con el tiempo." },
+        { "type": "h2", "text": "La watchlist: comprar preparado" },
+        { "type": "p", "html": "Rara vez la empresa que te gusta está barata justo cuando la encuentras. La watchlist resuelve eso: apuntas los negocios que te convencen y el <strong>precio al que te interesaría comprar</strong>, y esperas con paciencia. Cuando Mr. Market se deprime, tú ya sabes qué querías y a cuánto." },
+        { "type": "prompt", "label": "Prompt · Crear tu watchlist", "text": "Ayúdame a montar mi watchlist. Formato de tabla con estas columnas: empresa, qué hace en una frase, por qué me gusta, precio actual aproximado (a verificar), precio al que me interesaría comprar, y qué evento debería vigilar. Voy a darte mis empresas una por una; hazme las preguntas que falten para completar cada fila." },
+        { "type": "prompt", "label": "Prompt · Revisión periódica de la watchlist", "text": "Esta es mi watchlist [PEGA LA TABLA]. Hazme de revisor: por cada empresa, pregúntame si algo cambió desde que la anoté (negocio, competencia, riesgos) y si mi precio objetivo sigue teniendo sentido. No me des cifras nuevas inventadas; guíame con preguntas para que yo actualice los datos desde fuentes oficiales." },
+        { "type": "h2", "text": "La bitácora: tu memoria honesta" },
+        { "type": "p", "html": "La bitácora es donde anotas, <strong>en el momento de comprar</strong>, por qué lo hiciste: qué esperabas del negocio, a qué valoración, qué riesgos aceptabas. Suena aburrido, pero es lo que te salva de engañarte a ti mismo después. La memoria reescribe el pasado; la bitácora no." },
+        { "type": "prompt", "label": "Prompt · Registrar una compra en la bitácora", "text": "Voy a registrar una compra en mi bitácora. Hazme las preguntas necesarias para dejarlo bien documentado: fecha, empresa, precio de compra, por qué la compré (tesis en 2 frases), qué valoración justa le estimé, los 3 riesgos que acepté, y qué señales me harían cambiar de opinión. Devuélvemelo ordenado como una entrada de diario que yo pueda guardar." },
+        { "type": "h2", "text": "Aprender de los errores con el tiempo" },
+        { "type": "p", "html": "Aquí está la magia: pasados unos meses, le das a Claude tus entradas de bitácora y le pides que te ayude a <strong>sacar lecciones</strong>. ¿Sueles vender por miedo? ¿Compras siempre lo mismo? ¿Aciertas más cuando entiendes bien el negocio? Ver tus propios patrones es la forma más rápida de mejorar." },
+        { "type": "prompt", "label": "Prompt · Revisión trimestral de la bitácora", "text": "Estas son mis entradas de bitácora de los últimos meses [PEGA LAS ENTRADAS]. Analiza mis decisiones como un mentor honesto pero amable: 1) ¿qué patrones de acierto veo?; 2) ¿qué errores repito?; 3) ¿mis tesis se cumplieron o me equivoqué en algo concreto?; 4) dame 3 consejos accionables para mejorar. No inventes resultados de mercado; trabaja solo con lo que yo escribí." },
+        { "type": "prompt", "label": "Prompt · Diario post-error", "text": "Cometí un error con [EMPRESA]: [DESCRIBE QUÉ PASÓ]. Ayúdame a hacer una autopsia sin culparme: ¿el error fue de análisis, de valoración, de paciencia o de emoción? ¿Qué regla podría escribir para no repetirlo? Sé directo pero constructivo." },
+        { "type": "callout", "title": "La IA ordena, tú decides", "html": "Claude es un revisor y un espejo excelente para tu watchlist y tu bitácora: te hace las preguntas correctas y te muestra patrones. Pero <strong>los datos los verificas tú</strong> en fuentes oficiales y las decisiones siguen siendo tuyas. La herramienta no sustituye la honestidad contigo mismo." },
+        { "type": "blockquote", "text": "El inversor que anota por qué compró aprende el doble de rápido que el que solo recuerda cuánto ganó.", "cite": "— Network Academy" }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Plantilla: watchlist en tabla", "desc": "Empresa, tesis, precio objetivo y qué vigilar.", "icon": "doc" },
+        { "kind": "list", "title": "Plantilla: entrada de bitácora", "desc": "Qué anotar cada vez que compras o vendes.", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: revisión trimestral de decisiones", "desc": "Encuentra tus patrones de acierto y de error.", "icon": "spark" }
+      ],
+      "quiz": [
+        { "q": "¿Para qué sirve la watchlist?", "options": ["Para comprar todo de inmediato", "Para tener listas las empresas que te gustan y el precio al que comprarías", "Para presumir en redes", "Para calcular impuestos"], "correct": 1, "feedback": { "good": "Correcto. Te deja preparado para comprar a buen precio cuando llegue.", "bad": "La watchlist te prepara para comprar a buen precio, no para comprar todo ya." } },
+        { "q": "¿Qué se anota en la bitácora en el momento de comprar?", "options": ["Solo el precio", "Por qué compraste, la tesis, la valoración y los riesgos aceptados", "Nada, es opcional recordarlo", "El clima del día"], "correct": 1, "feedback": { "good": "Así es: la tesis, la valoración y los riesgos que aceptaste.", "bad": "Se anota la tesis completa: por qué, a qué valoración y qué riesgos aceptaste." } },
+        { "q": "¿Cómo ayuda Claude a mejorar con la bitácora?", "options": ["Inventando resultados de mercado", "Analizando tus entradas para mostrarte patrones de acierto y error", "Decidiendo por ti", "Borrando tus errores"], "correct": 1, "feedback": { "good": "Exacto. Te muestra tus patrones para que aprendas de ellos.", "bad": "Ayuda mostrando tus patrones a partir de lo que escribiste, no inventando resultados." } }
+      ]
+    },
+    {
+      "id": "12.6",
+      "title": "Biblioteca de prompts + proyecto final y certificado",
+      "videoTime": "00:00 / 24:00",
+      "body": [
+        { "type": "p", "html": "Llegaste al final del curso. En esta última lección hacemos dos cosas: reunimos los mejores prompts del módulo en una <strong>biblioteca reutilizable</strong> que te acompañará en cada nueva empresa, y realizas el <strong>proyecto final</strong>: analizar y valorar una empresa real de principio a fin con Claude. Al terminarlo, recibes tu certificado." },
+        { "type": "h2", "text": "Tu biblioteca de prompts" },
+        { "type": "p", "html": "Un buen prompt es una herramienta que fabricas una vez y usas cientos. Guarda estos en una nota, un documento o donde te sea cómodo, y solo cambia el nombre de la empresa. Esta es tu caja de herramientas para toda la vida inversora:" },
+        { "type": "prompt", "label": "1 · Copiloto de inversión", "text": "Eres mi copiloto de inversión en valor. Explícame en español sencillo, avísame cuando una cifra deba verificarse en fuentes oficiales, dime si no estás seguro de un dato en lugar de inventarlo, y recuérdame al final que la decisión es mía." },
+        { "type": "prompt", "label": "2 · Modelo de negocio", "text": "Explícame el modelo de negocio de [EMPRESA]: qué vende y a quién, cómo gana dinero, cuál es su ventaja frente a la competencia, y termina con una frase que resuma el negocio." },
+        { "type": "prompt", "label": "3 · Competencia (márgenes, crecimiento, deuda)", "text": "Compara a [EMPRESA] con sus 3 principales competidores en margen operativo, crecimiento de ventas y deuda, en una tabla. Marca cada cifra como 'a verificar' e indícame el informe oficial donde comprobarla." },
+        { "type": "prompt", "label": "4 · Riesgos", "text": "Dame los 5 riesgos más serios de [EMPRESA] para los próximos años, ordenados por probabilidad, con una señal temprana que yo pueda vigilar para cada uno." },
+        { "type": "prompt", "label": "5 · Valoración por múltiplos", "text": "Dime a qué PER y EV/EBITDA cotiza [EMPRESA] y compáralo con sus competidoras. Marca los múltiplos como estimaciones a verificar e indícame dónde consultar el dato actual y real." },
+        { "type": "prompt", "label": "6 · Rango de valor justo", "text": "Dame un rango de valoración justo (bajo, medio, alto) para [EMPRESA] con los supuestos de cada escenario, compáralo con el precio de mercado, y aclara que es una estimación, no una recomendación." },
+        { "type": "prompt", "label": "7 · Auditoría de cifras", "text": "Lista todas las cifras que me diste sobre [EMPRESA] que yo deba verificar sí o sí, y por cada una indícame la fuente oficial exacta y tu grado de confianza." },
+        { "type": "prompt", "label": "8 · Entrada de bitácora", "text": "Ayúdame a documentar mi compra de [EMPRESA] en la bitácora: fecha, precio, tesis en 2 frases, valoración estimada, 3 riesgos aceptados y qué señales me harían cambiar de opinión." },
+        { "type": "h2", "text": "El proyecto final" },
+        { "type": "p", "html": "Ahora lo juntas todo. Elige una empresa real que te interese de verdad y recorre el flujo completo con Claude, usando los prompts de tu biblioteca en orden: <strong>idea → negocio → competencia → valoración → decisión</strong>. No busques la respuesta 'correcta'; busca entender y decidir con criterio propio." },
+        { "type": "ul", "items": [
+          "Idea: por qué esta empresa llamó tu atención y qué preguntas incómodas surgen.",
+          "Negocio: cómo gana dinero y cuál es su ventaja, en una frase tuya.",
+          "Competencia: cómo está frente a sus rivales en márgenes, crecimiento y deuda (cifras verificadas).",
+          "Valoración: múltiplos, comparación con similares y tu rango de valor justo.",
+          "Decisión: ¿comprarías, esperarías o pasarías? Justifícalo y anótalo en tu bitácora."
+        ]},
+        { "type": "prompt", "label": "Prompt · Guion del proyecto final", "text": "Voy a hacer el análisis completo de [EMPRESA] contigo, paso a paso: idea, negocio, competencia, valoración y decisión. Guíame como un mentor: en cada paso, hazme las preguntas clave, avísame qué cifras debo verificar en fuentes oficiales, y no me des la decisión hecha. Al final, ayúdame a escribir mi conclusión y mi entrada de bitácora. Empecemos por la idea: ¿qué me preguntarías primero?" },
+        { "type": "prompt", "label": "Prompt · Autoevaluar mi proyecto", "text": "Este es mi análisis final de [EMPRESA] [PEGA TU TRABAJO]. Evalúalo como un mentor honesto: ¿entendí bien el negocio?, ¿verifiqué las cifras?, ¿mi valoración es razonable?, ¿mi decisión está bien justificada? Dime qué está sólido y qué debería reforzar antes de darlo por bueno." },
+        { "type": "h2", "text": "Cierre y certificado" },
+        { "type": "p", "html": "Al completar tu proyecto final habrás cerrado el círculo: pasaste de no saber por dónde empezar a analizar y valorar una empresa real de principio a fin, con la IA como copiloto y tu criterio al mando. Ese es el logro que certifica <strong>Network Academy</strong>." },
+        { "type": "callout", "title": "Antes de cerrar, recuerda", "html": "La IA te acompañará siempre, pero el curso te deja algo que ninguna herramienta reemplaza: <strong>criterio propio</strong>. Usa Claude para pensar más rápido, verifica las cifras en fuentes oficiales, anota tus decisiones y sé paciente. El resto es tiempo y disciplina. ¡Felicidades por llegar hasta aquí!" },
+        { "type": "blockquote", "text": "La mejor herramienta de inversión no es una IA: es un inversor con criterio que sabe usarla.", "cite": "— Network Academy" }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Biblioteca de prompts de inversión", "desc": "Los 8 prompts del módulo listos para copiar y reutilizar.", "icon": "doc" },
+        { "kind": "list", "title": "Guía del proyecto final", "desc": "Idea, negocio, competencia, valoración y decisión, paso a paso.", "icon": "list" },
+        { "kind": "spark", "title": "Certificado del curso", "desc": "Tu logro al analizar y valorar una empresa real con Claude.", "icon": "spark" }
+      ],
+      "quiz": [
+        { "q": "¿Cuál es el orden correcto del flujo del proyecto final?", "options": ["Valoración → decisión → negocio", "Idea → negocio → competencia → valoración → decisión", "Decisión → idea → riesgos", "Solo mirar el precio"], "correct": 1, "feedback": { "good": "Correcto. Ese es el recorrido completo del análisis.", "bad": "El orden es idea, negocio, competencia, valoración y por último la decisión." } },
+        { "q": "¿Para qué sirve tener una biblioteca de prompts?", "options": ["Para no volver a analizar nunca", "Para reutilizar herramientas probadas cambiando solo la empresa", "Para que la IA decida por ti", "Para evitar verificar cifras"], "correct": 1, "feedback": { "good": "Así es: se fabrican una vez y se reutilizan en cada empresa.", "bad": "La biblioteca sirve para reutilizar buenos prompts, no para dejar de pensar ni de verificar." } },
+        { "q": "¿Qué es lo que, según el cierre, ninguna herramienta reemplaza?", "options": ["La conexión a internet", "El criterio propio del inversor", "El precio de la acción", "La suerte"], "correct": 1, "feedback": { "good": "Exacto. El criterio propio es el verdadero logro del curso.", "bad": "Lo que ninguna IA reemplaza es tu criterio propio; esa es la enseñanza central." } }
+      ]
+    }
+  ]
+}

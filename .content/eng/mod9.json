@@ -1,0 +1,222 @@
+{
+  "lessons": [
+    {
+      "id": "9.1",
+      "title": "Hablando del clima",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "El clima es el tema universal para romper el hielo. En inglés, hablar del tiempo es la forma más natural y educada de empezar una conversación con cualquier persona, incluso con desconocidos. En esta lección aprenderás el vocabulario esencial del tiempo y cómo preguntar y responder sobre él." },
+        { "type": "h2", "text": "El vocabulario del tiempo" },
+        { "type": "p", "html": "Empecemos con las palabras básicas. Muchas terminan en <strong>-y</strong>, que convierte un sustantivo en adjetivo (sun → sunny, rain → rainy)." },
+        { "type": "ul", "items": [
+          "<strong>sunny</strong> — soleado",
+          "<strong>rainy</strong> — lluvioso",
+          "<strong>cloudy</strong> — nublado",
+          "<strong>hot</strong> — caluroso, caliente",
+          "<strong>cold</strong> — frío",
+          "<strong>wind</strong> — viento (windy = ventoso)",
+          "<strong>snow</strong> — nieve (snowy = nevado)"
+        ]},
+        { "type": "h2", "text": "Preguntar y responder" },
+        { "type": "p", "html": "La pregunta clave es <strong>What is the weather like?</strong> (¿Qué tiempo hace?). Fíjate que en inglés se usa el verbo <strong>to be</strong> (is) y muchas veces el sujeto impersonal <strong>it</strong>." },
+        { "type": "ul", "items": [
+          "<strong>What is the weather like?</strong> — ¿Qué tiempo hace?",
+          "<strong>It is sunny today.</strong> — Hoy está soleado.",
+          "<strong>It is raining.</strong> — Está lloviendo.",
+          "<strong>It is cold and windy.</strong> — Hace frío y viento.",
+          "<strong>The weather is nice.</strong> — El tiempo está agradable."
+        ]},
+        { "type": "blockquote", "html": "<strong>It is a beautiful day, isn't it?</strong> — Es un día hermoso, ¿verdad?" },
+        { "type": "callout", "title": "Truco: el 'it' impersonal", "html": "En español decimos \"hace frío\" sin sujeto. En inglés SIEMPRE necesitas un sujeto: usamos <strong>it</strong>. Nunca digas \"is raining\" sino <strong>It is raining</strong> (Está lloviendo)." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Tarjetas del clima", "desc": "Vocabulario ilustrado del tiempo con su pronunciación y traducción.", "icon": "cloud" },
+        { "kind": "link", "title": "Inglés Básico (Ogden/Ghio)", "desc": "Las palabras del clima dentro de las 850 palabras del método.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: el parte del tiempo", "desc": "Describe el clima de hoy en tu ciudad usando 'It is...'.", "icon": "sun" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se pregunta '¿Qué tiempo hace?' en inglés?",
+          "options": ["How is the time?", "What is the weather like?", "What time is it?", "How weather is?"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. 'What is the weather like?' es la pregunta estándar.", "bad": "Recuerda: 'What is the weather like?'. 'What time is it?' pregunta la hora." }
+        },
+        {
+          "q": "¿Cuál es la traducción correcta de 'Está lloviendo'?",
+          "options": ["Is raining.", "It raining.", "It is raining.", "Rain is."],
+          "correct": 2,
+          "feedback": { "good": "Muy bien. En inglés necesitas el sujeto 'it' y el verbo 'is'.", "bad": "Falta el sujeto impersonal: la forma correcta es 'It is raining'." }
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "Comparativos (y los irregulares)",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Para comparar cosas usamos los <strong>comparativos</strong> (más... que) y los <strong>superlativos</strong> (el más...). El inglés tiene dos caminos según el largo del adjetivo. Vamos paso a paso." },
+        { "type": "h2", "text": "Adjetivos cortos: +er / +est" },
+        { "type": "p", "html": "Con adjetivos de una sílaba añadimos <strong>-er</strong> para el comparativo y <strong>-est</strong> para el superlativo." },
+        { "type": "ul", "items": [
+          "<strong>tall → taller → tallest</strong> — alto → más alto → el más alto",
+          "<strong>old → older → oldest</strong> — viejo → más viejo → el más viejo",
+          "<strong>cold → colder → coldest</strong> — frío → más frío → el más frío",
+          "<strong>It is colder today.</strong> — Hoy hace más frío.",
+          "<strong>She is the tallest in the class.</strong> — Ella es la más alta de la clase."
+        ]},
+        { "type": "h2", "text": "Adjetivos largos: more / most" },
+        { "type": "p", "html": "Con adjetivos de dos o más sílabas NO añadimos terminación: usamos <strong>more</strong> (más) y <strong>most</strong> (el más) delante." },
+        { "type": "ul", "items": [
+          "<strong>beautiful → more beautiful → most beautiful</strong> — hermoso → más hermoso → el más hermoso",
+          "<strong>important → more important → most important</strong> — importante → más importante → el más importante",
+          "<strong>This is more beautiful than that one.</strong> — Este es más hermoso que aquel."
+        ]},
+        { "type": "h2", "text": "La palabra 'than' y los irregulares" },
+        { "type": "p", "html": "Para comparar dos cosas usamos <strong>than</strong> (que). Y ojo: algunos adjetivos muy comunes son irregulares y debes memorizarlos." },
+        { "type": "ul", "items": [
+          "<strong>good → better → best</strong> — bueno → mejor → el mejor",
+          "<strong>bad → worse → worst</strong> — malo → peor → el peor",
+          "<strong>He is taller than me.</strong> — Él es más alto que yo.",
+          "<strong>This book is better than that one.</strong> — Este libro es mejor que aquel."
+        ]},
+        { "type": "callout", "title": "No mezcles los dos caminos", "html": "Es un error muy común decir <em>more taller</em> o <em>more better</em>. Solo se usa UN método: o bien <strong>-er</strong> (taller) o bien <strong>more</strong> (more beautiful), nunca los dos juntos." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Tabla de comparativos", "desc": "Adjetivos cortos, largos e irregulares con sus tres formas.", "icon": "table" },
+        { "kind": "link", "title": "Inglés Básico (Ogden/Ghio)", "desc": "Los grados de comparación en el método de las 850 palabras.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: compara objetos", "desc": "Compara dos cosas de tu casa usando -er/more y 'than'.", "icon": "scale" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el comparativo correcto de 'beautiful'?",
+          "options": ["beautifuller", "more beautiful", "most beautiful", "beautifuler than"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Los adjetivos largos usan 'more' delante.", "bad": "'Beautiful' es largo, así que el comparativo es 'more beautiful'." }
+        },
+        {
+          "q": "¿Cómo se dice 'Este libro es mejor que aquel'?",
+          "options": ["This book is gooder than that one.", "This book is more good than that one.", "This book is better than that one.", "This book is best than that one."],
+          "correct": 2,
+          "feedback": { "good": "Muy bien. 'Good' es irregular: good → better → best.", "bad": "'Good' es irregular: su comparativo es 'better', no 'gooder' ni 'more good'." }
+        },
+        {
+          "q": "¿Qué palabra usamos para comparar dos cosas (más alto QUE)?",
+          "options": ["that", "then", "than", "as"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. 'Taller than me' = más alto que yo.", "bad": "La palabra es 'than' (no confundir con 'then', que significa 'entonces')." }
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "La negación: presente, pasado y futuro",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Para negar en inglés (con la mayoría de los verbos) necesitas el auxiliar <strong>do</strong>. No basta con poner 'no' delante del verbo como en español. Veremos las tres formas según el tiempo: presente, pasado y futuro." },
+        { "type": "h2", "text": "Presente: don't / doesn't" },
+        { "type": "p", "html": "En presente usamos <strong>do not (don't)</strong> para I/you/we/they, y <strong>does not (doesn't)</strong> para he/she/it. El verbo principal va en su forma base." },
+        { "type": "ul", "items": [
+          "<strong>I don't work on Sunday.</strong> — No trabajo el domingo.",
+          "<strong>She doesn't like coffee.</strong> — A ella no le gusta el café.",
+          "<strong>They don't live here.</strong> — Ellos no viven aquí."
+        ]},
+        { "type": "h2", "text": "Pasado: didn't" },
+        { "type": "p", "html": "En pasado usamos <strong>did not (didn't)</strong> para TODAS las personas. Algo muy importante: el verbo principal vuelve a su forma base. Decimos <strong>I didn't go</strong>, NO 'I didn't went'." },
+        { "type": "ul", "items": [
+          "<strong>I didn't go to the party.</strong> — No fui a la fiesta.",
+          "<strong>He didn't eat breakfast.</strong> — Él no desayunó.",
+          "<strong>We didn't see the film.</strong> — No vimos la película."
+        ]},
+        { "type": "h2", "text": "Futuro: won't" },
+        { "type": "p", "html": "En futuro negamos con <strong>will not</strong>, que casi siempre se contrae a <strong>won't</strong>." },
+        { "type": "ul", "items": [
+          "<strong>I won't be late.</strong> — No llegaré tarde.",
+          "<strong>She won't come tomorrow.</strong> — Ella no vendrá mañana.",
+          "<strong>They won't forget.</strong> — Ellos no olvidarán."
+        ]},
+        { "type": "blockquote", "html": "<strong>I didn't see him, and I won't call him.</strong> — No lo vi, y no lo llamaré." },
+        { "type": "callout", "title": "Error típico: doble verbo conjugado", "html": "El auxiliar (does/did/will) ya lleva la marca de tiempo y persona, así que el verbo principal NO se conjuga otra vez. Está mal decir <em>She doesn't likes</em> o <em>I didn't went</em>. Lo correcto: <strong>She doesn't like</strong>, <strong>I didn't go</strong>." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía de la negación", "desc": "don't / doesn't / didn't / won't con ejemplos y traducción.", "icon": "ban" },
+        { "kind": "link", "title": "Inglés Básico (Ogden/Ghio)", "desc": "El uso del operador 'do' para negar según el método.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: niega tu rutina", "desc": "Escribe 3 cosas que no haces, no hiciste ayer y no harás mañana.", "icon": "pencil" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la forma correcta de 'No fui a la fiesta'?",
+          "options": ["I didn't went to the party.", "I don't go to the party.", "I didn't go to the party.", "I not go to the party."],
+          "correct": 2,
+          "feedback": { "good": "Correcto. Con 'didn't' el verbo vuelve a la base: go.", "bad": "Con 'didn't' el verbo principal va en base: 'I didn't go', no 'went'." }
+        },
+        {
+          "q": "¿Cómo se niega en futuro 'Ella no vendrá mañana'?",
+          "options": ["She doesn't come tomorrow.", "She won't come tomorrow.", "She didn't come tomorrow.", "She not will come tomorrow."],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. 'won't' es la contracción de 'will not'.", "bad": "El futuro negativo usa 'won't' (will not): She won't come tomorrow." }
+        },
+        {
+          "q": "¿Cuál frase es correcta en presente?",
+          "options": ["She doesn't likes coffee.", "She don't like coffee.", "She doesn't like coffee.", "She not like coffee."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. Con 'doesn't' el verbo va en base, sin -s.", "bad": "Con 'doesn't' el verbo no se vuelve a conjugar: 'doesn't like', no 'doesn't likes'." }
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "La negación de to be y to have",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Aquí viene una excepción muy importante. Los verbos <strong>to be</strong> (ser/estar) y <strong>to have</strong> (haber/tener) se niegan SIN el auxiliar 'do'. Simplemente añadimos <strong>not</strong> después del verbo. Esto contrasta con lo que vimos en la lección anterior." },
+        { "type": "h2", "text": "La negación de to be" },
+        { "type": "p", "html": "Con <strong>to be</strong> solo añades <strong>not</strong> después de am/is/are. Nada de 'do'." },
+        { "type": "ul", "items": [
+          "<strong>I am not tired.</strong> — No estoy cansado.",
+          "<strong>He isn't at home.</strong> — Él no está en casa.",
+          "<strong>They aren't ready.</strong> — Ellos no están listos."
+        ]},
+        { "type": "h2", "text": "To be en pasado: was not / were not" },
+        { "type": "p", "html": "En pasado también niegas directamente: <strong>was not (wasn't)</strong> y <strong>were not (weren't)</strong>." },
+        { "type": "ul", "items": [
+          "<strong>I wasn't there.</strong> — Yo no estaba allí.",
+          "<strong>We weren't happy.</strong> — No estábamos contentos."
+        ]},
+        { "type": "h2", "text": "La negación de to have" },
+        { "type": "p", "html": "Como auxiliar (en tiempos perfectos), <strong>to have</strong> también niega con not: <strong>have not (haven't)</strong> y <strong>has not (hasn't)</strong>." },
+        { "type": "ul", "items": [
+          "<strong>I haven't finished.</strong> — No he terminado.",
+          "<strong>She hasn't arrived.</strong> — Ella no ha llegado.",
+          "<strong>They haven't seen it.</strong> — Ellos no lo han visto."
+        ]},
+        { "type": "blockquote", "html": "<strong>He isn't here and he hasn't called.</strong> — Él no está aquí y no ha llamado." },
+        { "type": "callout", "title": "El contraste clave", "html": "Verbos normales necesitan do/does/did para negar (<em>I don't work</em>). Pero <strong>to be</strong> y <strong>to have</strong> niegan solos con <strong>not</strong> (<em>I am not / he isn't / she hasn't</em>). Es un error decir <em>I don't be</em> o <em>he doesn't have finished</em>." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "to be y to have en negativo", "desc": "Tabla con todas las formas negativas y sus contracciones.", "icon": "table" },
+        { "kind": "link", "title": "Inglés Básico (Ogden/Ghio)", "desc": "El comportamiento especial de 'be' y 'have' en el método.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: compara las negaciones", "desc": "Escribe una negación con un verbo normal y otra con 'to be'.", "icon": "pencil" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se niega 'Él no está en casa'?",
+          "options": ["He doesn't at home.", "He don't be at home.", "He isn't at home.", "He not is at home."],
+          "correct": 2,
+          "feedback": { "good": "Correcto. 'To be' niega solo con not: He isn't.", "bad": "'To be' no usa 'do': la forma correcta es 'He isn't at home'." }
+        },
+        {
+          "q": "¿Cuál es la forma correcta de 'Ella no ha llegado'?",
+          "options": ["She doesn't arrived.", "She hasn't arrived.", "She don't have arrived.", "She not has arrived."],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. 'To have' niega con not: hasn't arrived.", "bad": "El auxiliar 'have' niega con not, no con do: 'She hasn't arrived'." }
+        },
+        {
+          "q": "¿Cuál de estas negaciones es INCORRECTA?",
+          "options": ["I am not tired.", "They weren't happy.", "I don't be ready.", "We haven't finished."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. 'I don't be' es incorrecto; lo correcto es 'I am not'.", "bad": "'I don't be' está mal: 'to be' niega solo con not (I am not ready)." }
+        }
+      ]
+    }
+  ]
+}

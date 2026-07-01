@@ -1,0 +1,166 @@
+{
+  "lessons": [
+    {
+      "id": "11.1",
+      "title": "Elegir bróker desde Latam / Colombia",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Llegó el momento de bajar de la teoría a la vida real. Para comprar acciones necesitas un <strong>bróker</strong>: una empresa que te da acceso al mercado y ejecuta tus órdenes. Desde Colombia y el resto de Latinoamérica hay varias opciones, y elegir bien al principio te ahorra dolores de cabeza más adelante. No voy a recomendarte ninguno en concreto: mi trabajo es darte los <strong>criterios</strong> para que tú decidas con cabeza." },
+        { "type": "h2", "text": "Lo primero de todo: regulación y seguridad" },
+        { "type": "p", "html": "Antes de mirar precios, mira <strong>quién regula a ese bróker</strong>. Un bróker serio está supervisado por una autoridad financiera reconocida (por ejemplo, un regulador de un país con instituciones sólidas). La regulación no elimina el riesgo de mercado, pero sí reduce el riesgo de que la empresa desaparezca con tu dinero. Seamos honestos: en internet abundan plataformas llamativas y mal reguladas. Si un bróker no dice claramente quién lo supervisa, esa ya es tu respuesta." },
+        { "type": "ul", "items": [
+          "Verifica el nombre del regulador y búscalo tú mismo en su web oficial.",
+          "Revisa si tus valores están segregados de las cuentas de la empresa (custodia separada).",
+          "Desconfía de promesas de rentabilidad garantizada: ningún bróker legítimo las hace."
+        ]},
+        { "type": "h2", "text": "Acceso a los mercados que quieres" },
+        { "type": "p", "html": "No todos los brókers dan acceso a los mismos mercados. Si tu plan es invertir en empresas de <strong>Estados Unidos</strong> o de <strong>Europa</strong>, confirma que la plataforma te deja comprar en esas bolsas. Algunos brókers locales solo ofrecen el mercado nacional o una selección limitada. Elige según dónde estén las empresas que de verdad piensas comprar, no al revés." },
+        { "type": "h2", "text": "Costes y manejo de la moneda" },
+        { "type": "p", "html": "Aquí conviene leer la letra pequeña. Los costes típicos incluyen <strong>comisión por compra y venta</strong>, posibles cuotas de <strong>custodia</strong> y, ojo, cuotas por <strong>inactividad</strong> si dejas de operar. Además, si inviertes en dólares desde una cuenta en pesos, habrá un <strong>cambio de moneda</strong> (COP a USD) que también tiene un coste. No te doy cifras porque cambian y dependen de cada bróker: lo importante es que <strong>sepas que existen</strong> y las compares antes de abrir cuenta." },
+        { "type": "blockquote", "text": "El primer trabajo del inversor no es ganar mucho, sino no perder por descuido lo que ya tiene.", "cite": "— Sabiduría del inversor prudente" },
+        { "type": "callout", "title": "Antes de firmar nada", "html": "Haz una tabla comparando 2 o 3 brókers: regulador, mercados a los que da acceso, comisión de compra/venta, custodia, inactividad y cómo maneja el cambio de moneda. Verlo todo junto en una hoja te evita sorpresas y te obliga a decidir con datos, no con publicidad." },
+        { "type": "prompt", "label": "Prompt · Comparar brókers", "text": "Ayúdame a construir una lista de verificación para comparar brókers desde Colombia sin recomendarme ninguno en concreto. Incluye regulación, mercados disponibles (EE.UU. y Europa), comisiones de compra/venta, custodia, inactividad y manejo del cambio COP a USD. Explícame cómo verificar por mi cuenta que un bróker está bien regulado." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Ficha: cómo elegir bróker", "desc": "Los criterios clave sin nombres, para que decidas tú.", "icon": "doc" },
+        { "kind": "list", "title": "Checklist comparador de brókers", "desc": "Tabla para poner 2 o 3 opciones lado a lado.", "icon": "list" },
+        { "kind": "link", "title": "Cómo verificar un regulador", "desc": "Pasos para confirmar la supervisión oficial de una plataforma.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Qué deberías revisar antes que cualquier otra cosa al elegir un bróker?", "options": ["El color de su aplicación", "Quién lo regula y la seguridad de tu dinero", "Cuántos seguidores tiene en redes", "Si lo usan los famosos"], "correct": 1, "feedback": { "good": "Correcto. La regulación y la seguridad van primero; sin eso, lo demás no importa.", "bad": "Lo primero es la regulación y la seguridad de tu dinero, no la apariencia ni la fama." } },
+        { "q": "¿Por qué importa confirmar a qué mercados da acceso un bróker?", "options": ["Porque todos dan acceso a todo", "Porque no todos permiten comprar en EE.UU. o Europa", "Porque los mercados no cambian", "Porque el mercado no afecta al precio"], "correct": 1, "feedback": { "good": "Así es: elige según dónde estén las empresas que piensas comprar.", "bad": "No todos los brókers dan acceso a EE.UU. o Europa; confírmalo antes de abrir cuenta." } },
+        { "q": "¿Cuál de estos NO es un coste típico que debas comparar?", "options": ["Comisión de compra y venta", "Cuota por inactividad", "Cambio de moneda COP a USD", "Un impuesto que fija el bróker por su cuenta"], "correct": 3, "feedback": { "good": "Exacto. Los brókers no fijan impuestos; sí cobran comisiones, custodia, inactividad y cambio de moneda.", "bad": "El bróker no inventa impuestos. Los costes reales a comparar son comisiones, custodia, inactividad y cambio de moneda." } }
+      ]
+    },
+    {
+      "id": "11.2",
+      "title": "Tu primera compra paso a paso",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Ya elegiste bróker. Ahora viene el momento que muchos temen sin razón: tu <strong>primera compra</strong>. En realidad es un proceso ordenado y sencillo. Vamos a recorrerlo paso a paso, con calma, para que llegues a tu primera orden sabiendo exactamente qué estás haciendo y por qué." },
+        { "type": "h2", "text": "Abrir y verificar la cuenta" },
+        { "type": "p", "html": "El primer paso es <strong>registrarte y verificar tu identidad</strong>. Casi todos los brókers regulados te pedirán documento de identidad y, a veces, un comprobante de domicilio. Esto no es un capricho: es parte de las normas que protegen al sistema (y a ti). Tómate esta parte en serio y usa tus datos reales; una cuenta mal verificada puede darte problemas justo cuando quieras retirar tu dinero." },
+        { "type": "h2", "text": "Fondear la cuenta" },
+        { "type": "p", "html": "<strong>Fondear</strong> significa meter dinero en tu cuenta del bróker para poder comprar. Suele hacerse por transferencia desde tu banco. Aquí aplica todo lo que vimos en la lección anterior: si tu dinero está en pesos y vas a comprar en dólares, habrá un cambio de moneda con su coste. Empieza con una cantidad pequeña, una que no te quite el sueño. Las primeras compras son también para <strong>aprender el proceso</strong>, no para hacerte rico." },
+        { "type": "h2", "text": "Los tipos de orden: mercado vs limitada" },
+        { "type": "p", "html": "Cuando vas a comprar, el bróker te preguntará qué tipo de orden quieres. Las dos básicas son:" },
+        { "type": "ul", "items": [
+          "<strong>Orden a mercado (market):</strong> compra ya, al precio disponible en ese instante. Es rápida, pero no controlas el precio exacto al que se ejecuta.",
+          "<strong>Orden limitada (limit):</strong> tú fijas el precio máximo que aceptas pagar. Solo se ejecuta si el mercado llega a ese precio o mejor. Te da control, aunque puede que no se llene si el precio no baja hasta ahí."
+        ]},
+        { "type": "p", "html": "Para un principiante, la <strong>orden limitada</strong> suele ser la más prudente: te protege de comprar a un precio muy distinto del que esperabas, sobre todo en acciones que se mueven mucho. Con la orden a mercado corres el riesgo de que el precio salte justo cuando aprietas el botón." },
+        { "type": "blockquote", "text": "La disciplina se practica en las decisiones pequeñas mucho antes de necesitarla en las grandes.", "cite": "— Principio del inversor paciente" },
+        { "type": "callout", "title": "Tu primera vez, en pequeño", "html": "Haz tu primera compra con un monto reducido y usando una orden limitada. No para ganar, sino para ver cómo funciona todo: el fondeo, la ejecución y cómo queda registrada la acción en tu cuenta. Aprender el mecanismo con poco dinero es una de las mejores inversiones que puedes hacer." },
+        { "type": "prompt", "label": "Prompt · Mi primera orden", "text": "Explícame paso a paso cómo hacer mi primera compra de acciones: verificar la cuenta, fondearla y elegir el tipo de orden. Compárame orden a mercado y orden limitada con un ejemplo sencillo, y dime por qué la limitada suele proteger más a un principiante. Recuérdame empezar en pequeño." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía: tu primera compra en 5 pasos", "desc": "Del registro a la orden, sin saltarte nada.", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: orden a mercado vs limitada", "desc": "Cuándo usar cada una y por qué.", "icon": "list" },
+        { "kind": "link", "title": "Cómo leer la pantalla de compra", "desc": "Qué significan los campos que verás en tu bróker.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Qué significa 'fondear' la cuenta?", "options": ["Cerrar la cuenta", "Meter dinero para poder comprar", "Verificar tu identidad", "Vender todas tus acciones"], "correct": 1, "feedback": { "good": "Correcto. Fondear es transferir dinero a tu cuenta del bróker para invertir.", "bad": "Fondear es meter dinero en tu cuenta del bróker; no es cerrarla ni verificarla." } },
+        { "q": "¿Qué hace una orden limitada?", "options": ["Compra al instante a cualquier precio", "Fija el precio máximo que aceptas pagar", "Vende automáticamente cada mes", "Impide comprar acciones extranjeras"], "correct": 1, "feedback": { "good": "Así es: solo se ejecuta si el mercado llega a tu precio o mejor.", "bad": "La orden limitada fija el precio máximo que aceptas; la de mercado es la que compra al instante." } },
+        { "q": "¿Por qué la orden limitada suele ser más prudente para un principiante?", "options": ["Porque es gratis", "Porque garantiza ganancias", "Porque te protege de pagar un precio muy distinto al esperado", "Porque siempre se ejecuta"], "correct": 2, "feedback": { "good": "Exacto. Te da control del precio, sobre todo en acciones que se mueven mucho.", "bad": "No garantiza ganancias ni siempre se ejecuta; su ventaja es que controlas el precio que pagas." } }
+      ]
+    },
+    {
+      "id": "11.3",
+      "title": "La trampa de las small caps ilíquidas",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Esta es una de las lecciones más honestas del curso, porque toca algo que el marketing esconde. Suena romántico buscar la <strong>joya escondida</strong>: una empresa pequeña que casi nadie conoce y que un día se multiplica. Existen casos así, sí. Pero hay una trampa práctica que casi nadie te explica, y que puede dejarte atrapado con tu dinero dentro." },
+        { "type": "h2", "text": "Qué es la liquidez (y por qué te importa)" },
+        { "type": "p", "html": "La <strong>liquidez</strong> es lo fácil que resulta comprar o vender una acción sin mover mucho su precio. Las empresas grandes y conocidas suelen ser muy líquidas: hay tanta gente comprando y vendiendo todo el tiempo que puedes entrar y salir casi cuando quieras. Las empresas muy pequeñas y poco conocidas (las llamadas <strong>small caps ilíquidas</strong>) son lo contrario: se negocian poco, y eso lo cambia todo." },
+        { "type": "h2", "text": "El spread y el poco volumen" },
+        { "type": "p", "html": "En una acción poco líquida aparecen dos problemas juntos:" },
+        { "type": "ul", "items": [
+          "<strong>Spread ancho:</strong> hay una diferencia grande entre el precio al que alguien te vende y el precio al que alguien te compra. Ese hueco es un coste oculto que pagas solo por entrar y salir.",
+          "<strong>Poco volumen:</strong> se intercambian pocas acciones al día. Si quieres vender una cantidad, quizá no haya suficientes compradores dispuestos a ese precio, y tengas que bajarlo para lograr salir.",
+          "<strong>Movimientos bruscos:</strong> como hay pocas operaciones, una sola orden grande puede mover el precio de golpe, en tu contra."
+        ]},
+        { "type": "p", "html": "El resultado es que puedes quedar <strong>atrapado</strong>: comprar es fácil, pero cuando quieres vender descubres que no hay a quién, o que solo puedes hacerlo perdiendo. Es como una fiesta con una sola puerta estrecha: entrar cuesta poco, salir en medio de la multitud es otra historia." },
+        { "type": "h2", "text": "Qué hacer al empezar" },
+        { "type": "p", "html": "Seamos claros: al principio, <strong>prioriza acciones líquidas</strong>. Empresas grandes, conocidas, que se negocian mucho todos los días. No porque las pequeñas sean malas, sino porque la iliquidez añade un riesgo que un principiante no necesita cargar. Ya habrá tiempo, con más experiencia, de explorar terrenos menos transitados y sabiendo lo que arriesgas." },
+        { "type": "blockquote", "text": "No basta con comprar bien: también tienes que poder salir cuando lo decidas.", "cite": "— Lección que el marketing olvida contar" },
+        { "type": "callout", "title": "La pregunta incómoda", "html": "Antes de comprar una empresa muy pequeña y desconocida, pregúntate: <em>si mañana necesitara vender, ¿habría alguien dispuesto a comprarme a un precio justo?</em> Si la respuesta es dudosa, la iliquidez es un riesgo real, no un detalle menor." },
+        { "type": "prompt", "label": "Prompt · Detectar iliquidez", "text": "Explícame de forma honesta los riesgos de las small caps ilíquidas: qué son el spread ancho y el poco volumen, y cómo pueden dejarme atrapado al querer vender. Dame señales prácticas para reconocer si una acción es poco líquida y por qué al empezar conviene priorizar acciones líquidas." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Ficha: liquidez explicada", "desc": "Spread, volumen y por qué importan al comprar y vender.", "icon": "doc" },
+        { "kind": "list", "title": "Señales de una acción ilíquida", "desc": "Banderas rojas antes de entrar en una empresa pequeña.", "icon": "list" },
+        { "kind": "link", "title": "El coste oculto del spread", "desc": "Cómo la diferencia compra/venta te resta rendimiento.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Qué significa que una acción sea poco líquida?", "options": ["Que su precio nunca sube", "Que es difícil comprarla o venderla sin mover su precio", "Que paga muchos dividendos", "Que está prohibida"], "correct": 1, "feedback": { "good": "Correcto. Poca liquidez significa que entrar y salir es difícil y costoso.", "bad": "La iliquidez no habla de dividendos ni prohibiciones: es la dificultad de comprar o vender sin mover el precio." } },
+        { "q": "¿Qué es el 'spread ancho' en una acción ilíquida?", "options": ["Un impuesto del gobierno", "La gran diferencia entre el precio de compra y el de venta", "Una comisión del banco", "El dividendo anual"], "correct": 1, "feedback": { "good": "Así es: ese hueco es un coste oculto que pagas al entrar y salir.", "bad": "El spread es la diferencia entre el precio al que te compran y al que te venden, no un impuesto." } },
+        { "q": "Al empezar a invertir, ¿qué es lo más prudente respecto a la liquidez?", "options": ["Buscar solo empresas diminutas y desconocidas", "Priorizar acciones líquidas y conocidas", "Ignorar la liquidez por completo", "Comprar solo lo que nadie compra"], "correct": 1, "feedback": { "good": "Exacto. La iliquidez añade un riesgo que un principiante no necesita cargar.", "bad": "Al empezar conviene priorizar acciones líquidas; las diminutas y desconocidas suman un riesgo evitable." } }
+      ]
+    },
+    {
+      "id": "11.4",
+      "title": "Impuestos y costes que se comen tu rendimiento",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Hay una parte poco glamorosa de invertir que, sin embargo, puede decidir si ganas o no: los <strong>costes y los impuestos</strong>. En cuentas pequeñas, estos gastos pesan mucho más de lo que la gente cree, y pueden llevarse buena parte de tu ganancia si no los tienes en cuenta desde el principio. Aviso importante: esto no es asesoría fiscal; cada país y cada persona tiene su situación, así que verifica siempre tu caso concreto." },
+        { "type": "h2", "text": "Las comisiones y el cambio de divisa" },
+        { "type": "p", "html": "Ya conoces las comisiones de compra y venta. En cuentas pequeñas tienen un efecto traicionero: si inviertes montos bajos, una comisión fija representa un <strong>porcentaje grande</strong> de tu operación. A eso súmale el <strong>cambio de divisa</strong> cada vez que conviertes entre pesos y dólares. Ninguno de estos costes es enorme por separado, pero juntos y repetidos van erosionando tu rendimiento. Por eso conviene operar menos y con más criterio, no comprar y vender a cada rato." },
+        { "type": "h2", "text": "Los impuestos: la parte que muerde" },
+        { "type": "p", "html": "Aquí está lo que casi nadie explica. Al invertir en acciones extranjeras suelen aparecer dos tipos de impuestos:" },
+        { "type": "ul", "items": [
+          "<strong>Retención sobre dividendos:</strong> cuando una empresa extranjera te paga un dividendo, el país de origen suele retener un porcentaje antes de que llegue a tu cuenta.",
+          "<strong>Impuesto a las ganancias:</strong> cuando vendes con beneficio, esa ganancia puede estar sujeta a impuestos según las reglas de tu país de residencia."
+        ]},
+        { "type": "p", "html": "No te doy porcentajes concretos porque dependen de tu país, de tratados entre países y de tu situación personal, y además cambian con el tiempo. Lo esencial es que <strong>sepas que existen</strong> y los incorpores a tus cuentas antes de invertir, no después de la sorpresa." },
+        { "type": "h2", "text": "Cómo tenerlo en cuenta antes de invertir" },
+        { "type": "p", "html": "La clave es pensar en tu rendimiento <strong>después de costes e impuestos</strong>, no en el número bonito de antes. Un beneficio del 10% en pantalla puede quedar bastante más pequeño una vez descuentas comisiones, cambio de moneda y lo que corresponda al fisco. No es para desanimarte: es para que planees con los números reales." },
+        { "type": "blockquote", "text": "No es cuánto ganas lo que importa, sino cuánto te queda después de costes e impuestos.", "cite": "— Realismo del inversor" },
+        { "type": "callout", "title": "Antes de invertir, haz la cuenta completa", "html": "Antes de calcular cuánto podrías ganar, resta mentalmente comisiones, cambio de divisa e impuestos. Y consulta con un contador o la autoridad tributaria de tu país cómo declarar tus inversiones: cumplir bien te ahorra problemas mayores que cualquier comisión." },
+        { "type": "prompt", "label": "Prompt · Costes reales", "text": "Ayúdame a entender, sin darme cifras inventadas, cómo las comisiones, el cambio de divisa y los impuestos (retención sobre dividendos y ganancias) afectan el rendimiento real de una cuenta pequeña. Explícame por qué debo pensar en el resultado después de costes e impuestos y recuérdame verificar las reglas de mi país." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Ficha: costes que erosionan tu rendimiento", "desc": "Comisiones, divisa e impuestos explicados con claridad.", "icon": "doc" },
+        { "kind": "list", "title": "Checklist: rendimiento después de impuestos", "desc": "Qué restar antes de estimar tu ganancia real.", "icon": "list" },
+        { "kind": "link", "title": "Dividendos e impuestos extranjeros", "desc": "Conceptos para entender la retención en origen.", "icon": "link" }
+      ],
+      "quiz": [
+        { "q": "¿Por qué las comisiones pesan más en cuentas pequeñas?", "options": ["Porque son más altas para todos", "Porque una comisión fija es un porcentaje grande de un monto bajo", "Porque el gobierno lo ordena", "Porque las cuentas pequeñas no pagan impuestos"], "correct": 1, "feedback": { "good": "Correcto. Sobre montos bajos, un coste fijo representa un porcentaje mayor.", "bad": "El problema es proporcional: una comisión fija es un porcentaje grande cuando el monto es bajo." } },
+        { "q": "¿Qué es la retención sobre dividendos de acciones extranjeras?", "options": ["Una comisión del bróker", "Un porcentaje que el país de origen retiene del dividendo", "Un premio por invertir fuera", "Un tipo de orden"], "correct": 1, "feedback": { "good": "Así es: el país de origen suele retener parte del dividendo antes de que te llegue.", "bad": "No es una comisión ni un premio: es un impuesto que el país de origen retiene del dividendo." } },
+        { "q": "¿En qué rendimiento debes basar tus planes?", "options": ["En el número antes de costes", "En el rendimiento después de costes e impuestos", "En lo que prometen los anuncios", "En el precio más alto del año"], "correct": 1, "feedback": { "good": "Exacto. Lo que importa es lo que te queda una vez descontado todo.", "bad": "Planea con el rendimiento después de costes e impuestos, no con el número bonito de antes." } }
+      ]
+    },
+    {
+      "id": "11.5",
+      "title": "Tu plan de inversión en una página",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "Cerramos el módulo práctico con la herramienta más simple y más poderosa que tendrás: tu <strong>plan de inversión en una página</strong>. No es un documento complicado ni lleno de jerga. Son unas pocas reglas claras, escritas de tu puño y letra, que te recuerdan qué hacer cuando las emociones te empujen a hacer una tontería. Y créeme: llegará ese día." },
+        { "type": "h2", "text": "Por qué escribirlo cambia todo" },
+        { "type": "p", "html": "Cuando Mr. Market entra en pánico o en euforia, tu cabeza también se altera. Un plan <strong>escrito de antemano</strong>, en un momento de calma, funciona como un ancla: te obliga a seguir tus propias reglas en vez de improvisar bajo estrés. Seamos honestos, tener el plan en la cabeza no basta: bajo emoción, la memoria se vuelve muy flexible. El papel no discute contigo." },
+        { "type": "h2", "text": "Las cuatro preguntas del plan" },
+        { "type": "p", "html": "Un buen plan de una página responde con claridad a cuatro preguntas:" },
+        { "type": "ul", "items": [
+          "<strong>¿Qué compro?</strong> Tus criterios: negocios que entiendes, dentro de tu círculo de competencia, con margen de seguridad.",
+          "<strong>¿Cuánto pongo en cada posición?</strong> Un límite por empresa para no concentrar demasiado en una sola, protegiéndote de tus propios errores.",
+          "<strong>¿Cuándo vendo?</strong> Las razones que te harían vender (por ejemplo, que el negocio ya no sea el que creías, o que el precio supere con creces su valor), no un impulso del día.",
+          "<strong>¿Cada cuánto reviso?</strong> Una frecuencia sana de revisión (por ejemplo, cada cierto tiempo), para no vivir pegado a la pantalla."
+        ]},
+        { "type": "h2", "text": "Simple, tuyo y a la vista" },
+        { "type": "p", "html": "Tu plan debe ser <strong>tan simple que quepa en una página</strong> y tan tuyo que lo entiendas de un vistazo. No copies el de otro: escribe el que encaje con tu situación, tu dinero y tu tolerancia al riesgo. Y ponlo donde puedas verlo. Un plan guardado en un cajón que nunca abres no sirve; su magia está en releerlo justo cuando estás a punto de romperlo." },
+        { "type": "blockquote", "text": "Un plan mediocre que sigues vale más que un plan brillante que abandonas en el primer susto.", "cite": "— Disciplina sobre genialidad" },
+        { "type": "callout", "title": "Escríbelo hoy, no mañana", "html": "Tómate 20 minutos y escribe tu plan de una página respondiendo a las cuatro preguntas: qué compras, cuánto por posición, cuándo vendes y cada cuánto revisas. Fírmalo con la fecha. Es un compromiso contigo mismo, y el escudo más barato que tienes contra las decisiones emocionales." },
+        { "type": "prompt", "label": "Prompt · Mi plan en una página", "text": "Guíame para escribir mi plan de inversión en una sola página respondiendo a cuatro preguntas: qué compro (criterios), cuánto pongo en cada posición, cuándo vendo y cada cuánto reviso. Hazme preguntas para adaptarlo a mi situación y mi tolerancia al riesgo, y ayúdame a redactar reglas claras y sencillas que pueda releer bajo presión." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Plantilla: plan de inversión en una página", "desc": "Formato para completar con tus propias reglas.", "icon": "doc" },
+        { "kind": "list", "title": "Las 4 preguntas del plan", "desc": "Qué comprar, cuánto, cuándo vender y cada cuánto revisar.", "icon": "list" },
+        { "kind": "spark", "title": "Genera tu plan con IA", "desc": "Usa el prompt para redactar tu primer borrador.", "icon": "spark" }
+      ],
+      "quiz": [
+        { "q": "¿Por qué conviene escribir el plan en lugar de tenerlo solo en la cabeza?", "options": ["Porque queda más bonito", "Porque bajo emoción la memoria se vuelve flexible y el papel no discute", "Porque es obligatorio por ley", "Porque el bróker lo exige"], "correct": 1, "feedback": { "good": "Correcto. Un plan escrito en calma te ancla cuando las emociones aprietan.", "bad": "No es por ley ni por el bróker: escribirlo te protege porque bajo estrés la memoria se vuelve flexible." } },
+        { "q": "¿Cuál de estas es una de las cuatro preguntas del plan?", "options": ["¿Qué dicen los influencers?", "¿Cuánto pongo en cada posición?", "¿Qué acción subió hoy?", "¿Cuándo abre la bolsa?"], "correct": 1, "feedback": { "good": "Así es: cuánto poner por posición es una de las cuatro preguntas clave.", "bad": "Las cuatro preguntas son qué compras, cuánto por posición, cuándo vendes y cada cuánto revisas." } },
+        { "q": "¿Cómo debe ser un buen plan de inversión?", "options": ["Largo y lleno de jerga", "Copiado de otro inversor", "Simple, tuyo y a la vista para releerlo bajo presión", "Guardado en un cajón que nunca abres"], "correct": 2, "feedback": { "good": "Exacto. Su magia está en releerlo justo cuando estás por romperlo.", "bad": "Debe ser simple, propio y visible; un plan copiado o guardado y olvidado no te protege." } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "lessons": [
+    {
+      "id": "9.1",
+      "title": "Diversificación: 6+ sectores",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Ya sabes elegir buenas empresas. Ahora toca <strong>ordenarlas en una cartera</strong>. La primera regla es sencilla y salva carteras: no dependas de una sola apuesta. La <strong>diversificación</strong> consiste en repartir tu dinero entre negocios distintos para que un problema en uno no te arrastre a ti." },
+        { "type": "h2", "text": "¿Qué significa diversificar bien?" },
+        { "type": "p", "html": "Diversificar no es solo tener muchas acciones: es tener acciones <strong>que no dependan de lo mismo</strong>. Un <em>sector</em> es un grupo de empresas que viven de una actividad parecida (banca, tecnología, salud, consumo, energía, etc.). Si todas tus empresas pertenecen al mismo sector, en la práctica tienes <strong>una sola apuesta disfrazada de varias</strong>." },
+        { "type": "ul", "items": [
+          "<strong>Meta mínima:</strong> repartir tu cartera en al menos <strong>seis sectores distintos</strong>.",
+          "<strong>Ojo con las correlaciones:</strong> un banco y una aseguradora sufren juntos cuando suben los impagos; no cuentan como diversificación real.",
+          "<strong>Piensa en clientes:</strong> ¿tus empresas venden a los mismos consumidores y en las mismas condiciones económicas?"
+        ]},
+        { "type": "h2", "text": "El ejemplo de 2020" },
+        { "type": "p", "html": "En la crisis del COVID de 2020, quien tenía su cartera concentrada en <strong>turismo, hoteles y aerolíneas</strong> vio caer casi todo a la vez: los aviones se pararon y los hoteles se vaciaron el mismo mes. En cambio, quien también tenía tecnología, alimentación o farmacéuticas amortiguó el golpe, porque esos negocios siguieron funcionando. La misma tormenta, resultados muy distintos según cómo estuviera repartida la cartera." },
+        { "type": "h2", "text": "Diversificar sí, sobre-diversificar no" },
+        { "type": "p", "html": "El extremo contrario también es un error. Si repartes tu dinero entre <strong>demasiadas</strong> empresas, tu cartera empieza a parecerse al mercado entero y tus mejores ideas casi no notan. Peter Lynch lo llamaba <em>diworsification</em>: diversificar tanto que empeoras. El objetivo es <strong>no depender de una sola apuesta, sin diluir tus buenas decisiones</strong>." },
+        { "type": "blockquote", "text": "Diversifica para sobrevivir a tus errores, no para renunciar a tus aciertos.", "cite": "— Principio clásico del value investing" },
+        { "type": "callout", "title": "Regla práctica del principiante", "html": "Antes de comprar una acción nueva, pregúntate: <strong>¿de qué sector es y cuántas ya tengo de ese mismo sector?</strong> Si ya estás cargado ahí, busca en otro lado. Tener seis o más sectores distintos es un suelo razonable para dormir tranquilo." },
+        { "type": "prompt", "label": "Prompt · Diagnóstico", "text": "Te voy a listar las empresas de mi cartera. Agrúpalas por sector, dime en cuántos sectores distintos estoy realmente invertido y señálame si hay concentración peligrosa (varias empresas que dependen de lo mismo). No me recomiendes comprar ni vender nada concreto: solo ayúdame a ver mi reparto." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Ficha: los grandes sectores del mercado", "desc": "Lista de sectores (banca, tecnología, salud, consumo, energía, industria...) para clasificar tus posiciones.", "icon": "list" },
+        { "kind": "doc", "title": "Cómo detectar correlaciones ocultas", "desc": "Guía breve para descubrir cuándo dos empresas 'distintas' en realidad dependen de lo mismo.", "icon": "doc" },
+        { "kind": "link", "title": "Caso 2020: sectores ganadores y perdedores", "desc": "Repaso de cómo distintos sectores reaccionaron a la crisis del COVID.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es una meta mínima razonable de diversificación por sectores?",
+          "options": ["Un solo sector muy bueno", "Al menos seis sectores distintos", "Todo en el sector de moda", "No hace falta diversificar"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Al menos seis sectores distintos evita depender de una sola apuesta.", "bad": "La idea es repartir en al menos seis sectores distintos para no depender de una sola apuesta." }
+        },
+        {
+          "q": "¿Por qué sufrió tanto quien en 2020 tenía todo en turismo y hoteles?",
+          "options": ["Porque eran malas empresas siempre", "Porque toda su cartera dependía de lo mismo y cayó junta", "Porque no leyó los informes", "Por pura mala suerte irrepetible"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Al depender toda la cartera del mismo factor, cayó a la vez.", "bad": "El problema fue la concentración: toda la cartera dependía de lo mismo y cayó junta." }
+        },
+        {
+          "q": "¿Qué es la 'sobre-diversificación'?",
+          "options": ["Tener seis sectores", "Repartir en tantas empresas que diluyes tus mejores ideas", "Comprar solo una acción", "Invertir solo en fondos"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Diversificar de más hace que tus buenas decisiones casi no se noten.", "bad": "Sobre-diversificar es repartir en tantas empresas que tus mejores ideas dejan de importar." }
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "El tamaño de cada posición",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Decidir <em>qué</em> comprar es solo la mitad del trabajo. La otra mitad es decidir <strong>cuánto</strong> poner en cada empresa. A eso lo llamamos el <strong>tamaño de la posición</strong>, y define de verdad cuánto pesa cada acción en tu resultado final." },
+        { "type": "h2", "text": "Convicción y riesgo mandan" },
+        { "type": "p", "html": "El tamaño de cada posición debería depender de dos cosas: tu <strong>convicción</strong> (cuánto entiendes y confías en el negocio) y su <strong>riesgo</strong> (qué puede salir mal). Una empresa sólida que conoces a fondo puede pesar más; una que apenas empiezas a entender, o más frágil, debe pesar poco. La regla de oro: <strong>que ninguna posición individual pueda hundir tu cartera</strong> si sale mal." },
+        { "type": "ul", "items": [
+          "<strong>Alta convicción + bajo riesgo:</strong> puedes darle un peso mayor.",
+          "<strong>Idea prometedora pero incierta:</strong> empieza pequeño, es una 'semilla'.",
+          "<strong>Regla de sueño:</strong> ninguna acción debería poder arruinarte la noche si cae un 30%."
+        ]},
+        { "type": "h2", "text": "Sembrar semillas" },
+        { "type": "p", "html": "Al principio no tienes por qué acertar el tamaño exacto. Una buena estrategia es <strong>sembrar semillas</strong>: entrar con posiciones pequeñas en varias empresas que te gustan y, con el tiempo, <strong>regar las que confirman tu tesis</strong> (añadir más) y dejar morir las que se tuercen. Así dejas que la realidad, y no tu ilusión inicial, decida quién merece más peso." },
+        { "type": "h2", "text": "De diversificado a concentrado" },
+        { "type": "p", "html": "Cuando estás aprendiendo, tiene sentido empezar <strong>muy diversificado</strong>: quizá 30 o 40 posiciones pequeñas. Suena mucho, pero es tu campo de entrenamiento: cometes errores baratos y aprendes qué buscas de verdad. Con los años y la experiencia, lo natural es <strong>ir concentrando</strong> en tus mejores ideas, esas que entiendes mejor que nadie. La concentración se gana con conocimiento, no se improvisa el primer día." },
+        { "type": "blockquote", "text": "Diversifica mientras aprendes; concentra cuando ya sabes qué estás haciendo.", "cite": "— Idea recurrente en la enseñanza del value investing" },
+        { "type": "callout", "title": "Cuidado con la trampa", "html": "El peligro no es tener muchas posiciones pequeñas al empezar, es <strong>concentrar demasiado pronto</strong> por exceso de confianza. Concentrar antes de tener criterio convierte un acierto de suerte en una lección cara. Deja que la concentración sea consecuencia de tu experiencia, no de tu entusiasmo." },
+        { "type": "prompt", "label": "Prompt · Método", "text": "Ayúdame a diseñar un criterio de tamaño de posiciones para un principiante: cómo empezar diversificado con posiciones pequeñas, cómo 'sembrar semillas' y bajo qué condiciones ir aumentando una posición. Explícamelo como reglas generales, sin decirme cuánto invertir en ninguna empresa concreta." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Guía: dimensionar posiciones por convicción y riesgo", "desc": "Marco sencillo para decidir cuánto peso darle a cada acción.", "icon": "doc" },
+        { "kind": "pdf", "title": "Plantilla: sembrar y regar posiciones", "desc": "Registro para anotar tesis inicial, tamaño y cuándo añadir a cada semilla.", "icon": "list" },
+        { "kind": "spark", "title": "Ejercicio: de 40 a 15 posiciones", "desc": "Simulación de cómo una cartera se concentra con el tiempo y la experiencia.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿De qué deberían depender sobre todo el tamaño de cada posición?",
+          "options": ["De cuánto ha subido ya", "De tu convicción y del riesgo del negocio", "Del consejo de un influencer", "De un sorteo"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Convicción y riesgo son los dos factores clave.", "bad": "El tamaño depende de tu convicción en el negocio y de su riesgo, no de lo que ya subió." }
+        },
+        {
+          "q": "¿Qué significa 'sembrar semillas'?",
+          "options": ["Comprar todo de golpe", "Entrar pequeño en varias ideas y regar las que confirman su tesis", "No invertir nunca", "Vender en cuanto suben"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Entras pequeño y añades a las que van confirmando tu tesis.", "bad": "Sembrar semillas es entrar pequeño en varias ideas y añadir a las que confirman su tesis." }
+        },
+        {
+          "q": "¿Cómo suele evolucionar una cartera con la experiencia?",
+          "options": ["De concentrada a diversificada", "De diversificada (aprendiendo) a más concentrada (con criterio)", "Siempre igual de dispersa", "Cada vez con más apalancamiento"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Se empieza diversificado y se concentra a medida que ganas criterio.", "bad": "Lo natural es empezar diversificado mientras aprendes e ir concentrando con la experiencia." }
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "Riesgo primero, rentabilidad después",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "La mayoría de la gente, al mirar una inversión, se pregunta primero <strong>cuánto puede ganar</strong>. El buen inversor invierte el orden: se pregunta primero <strong>cuánto puede perder</strong>. Suena poco emocionante, pero es exactamente lo que separa a quien dura décadas de quien desaparece tras un mal año." },
+        { "type": "h2", "text": "Por qué el riesgo va primero" },
+        { "type": "p", "html": "Hay una razón matemática incómoda: <strong>perder mucho es carísimo de recuperar</strong>. Si una inversión cae un 50%, necesitas que suba un 100% solo para volver a empezar. Por eso Warren Buffett resume su filosofía en dos reglas medio en broma: 'Regla número 1: nunca pierdas dinero. Regla número 2: nunca olvides la regla número 1'. No significa que nunca vayas a perder, sino que <strong>evitar pérdidas grandes es la prioridad</strong>." },
+        { "type": "h2", "text": "Cómo se ve un negocio de bajo riesgo" },
+        { "type": "p", "html": "Antes de mirar cuánto puede rendir una empresa, mira si es un <strong>negocio de bajo riesgo</strong>. No hay fórmula mágica, pero sí señales que reducen el peligro de una sorpresa desagradable." },
+        { "type": "ul", "items": [
+          "<strong>Poca o ninguna deuda:</strong> una empresa endeudada es frágil cuando llegan los problemas.",
+          "<strong>Beneficios reales y constantes:</strong> gana dinero de verdad, no solo promesas de futuro.",
+          "<strong>Negocio que entiendes:</strong> si no sabes cómo gana dinero, no puedes juzgar su riesgo.",
+          "<strong>Ventaja duradera:</strong> algo que le permita seguir ganando aunque llegue la competencia."
+        ]},
+        { "type": "h2", "text": "Primero el suelo, luego el techo" },
+        { "type": "p", "html": "El orden correcto es: <strong>primero descarta el desastre, después busca la buena rentabilidad</strong>. Un negocio sin deuda, con beneficios y que entiendes, ya tiene un 'suelo' más firme. Sobre ese suelo, entonces sí, buscas comprarlo a buen precio para que además rinda bien. La rentabilidad sin control de riesgo es una invitación a un mal día muy grande." },
+        { "type": "blockquote", "text": "El riesgo viene de no saber lo que estás haciendo.", "cite": "— Warren Buffett" },
+        { "type": "callout", "title": "Dormir tranquilo cuenta", "html": "Una cartera que te quita el sueño es una cartera mal construida, aunque suba. Si una posición te obliga a mirar el precio con angustia, probablemente <strong>pesa demasiado o su riesgo es mayor de lo que aceptas</strong>. La paz mental no es un lujo: es una señal de que has puesto el riesgo por delante." },
+        { "type": "prompt", "label": "Prompt · Análisis de riesgo", "text": "Antes de valorar cuánto puede ganar una empresa, ayúdame a evaluar su riesgo: nivel de deuda, si tiene beneficios reales y constantes, si entiendo su negocio y si tiene alguna ventaja duradera. Preséntame primero los peligros y solo después hablamos de rentabilidad. No inventes cifras concretas de la empresa: pídemelas si las necesitas." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Checklist: ¿es un negocio de bajo riesgo?", "desc": "Preguntas sobre deuda, beneficios, comprensión y ventaja competitiva.", "icon": "list" },
+        { "kind": "doc", "title": "La matemática de las pérdidas", "desc": "Por qué caer un 50% exige subir un 100% y cómo eso cambia tus decisiones.", "icon": "doc" },
+        { "kind": "link", "title": "Las 'dos reglas' de Buffett", "desc": "Contexto y lectura honesta de la famosa frase sobre no perder dinero.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿En qué orden analiza un buen inversor una oportunidad?",
+          "options": ["Primero la rentabilidad, luego el riesgo", "Primero el riesgo, luego la rentabilidad", "Solo la rentabilidad", "Solo el precio de hoy"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Primero se evalúa cuánto puedes perder, después cuánto puedes ganar.", "bad": "El buen inversor mira primero el riesgo (cuánto puede perder) y después la rentabilidad." }
+        },
+        {
+          "q": "¿Por qué es tan importante evitar pérdidas grandes?",
+          "options": ["Porque suben los impuestos", "Porque recuperar una caída fuerte exige subidas mucho mayores", "Porque lo dice la ley", "No es importante"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Una caída del 50% necesita un +100% solo para recuperar.", "bad": "Recuperar pérdidas grandes es carísimo: caer 50% exige subir 100% para volver a empezar." }
+        },
+        {
+          "q": "¿Cuál es una señal de negocio de bajo riesgo?",
+          "options": ["Mucha deuda y promesas de futuro", "Poca deuda y beneficios reales y constantes", "Que esté muy de moda", "Que haya subido rápido"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Poca deuda y beneficios reales reducen el riesgo de sorpresas.", "bad": "Un negocio de bajo riesgo suele tener poca deuda y beneficios reales y constantes." }
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "Cuándo comprar",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Hay una parte del resultado que no controlas: lo que hará el precio mañana. Pero hay otra que sí controlas por completo: <strong>a qué precio y en qué momento entras</strong>. Por eso el punto de compra es uno de los pocos lugares donde tu disciplina se traduce directamente en ventaja." },
+        { "type": "h2", "text": "El negocio de comprar bien" },
+        { "type": "p", "html": "Warren Buffett lo resume con una idea que conviene grabar: <strong>estamos en el negocio de hacer buenas compras, no buenas ventas</strong>. Si compras un gran negocio a buen precio, gran parte del trabajo ya está hecho. Comprar bien te da margen de error; comprar caro te obliga a que todo salga perfecto para no perder." },
+        { "type": "h2", "text": "Las tres preguntas antes de comprar" },
+        { "type": "p", "html": "Antes de pulsar 'comprar', pasa la idea por tres filtros. Si alguno falla con claridad, no hay prisa: siempre habrá otra oportunidad." },
+        { "type": "ul", "items": [
+          "<strong>Valoración:</strong> ¿estoy pagando un precio razonable frente a lo que vale el negocio?",
+          "<strong>Calidad:</strong> ¿es un buen negocio, con beneficios, poca deuda y ventaja duradera?",
+          "<strong>Crecimiento:</strong> ¿tiene el negocio motivos creíbles para valer más dentro de años?"
+        ]},
+        { "type": "h2", "text": "No perseguir" },
+        { "type": "p", "html": "El error más caro del principiante es <strong>perseguir</strong>: comprar algo solo porque está subiendo con fuerza y da miedo 'quedarse fuera'. Esa prisa te lleva a pagar de más justo cuando el margen de seguridad ha desaparecido. La disciplina consiste en <strong>tener tu precio en mente y esperar</strong>; si no llega, no pasa nada. El mercado ofrece oportunidades continuamente: tu ventaja es poder decir 'hoy no'." },
+        { "type": "blockquote", "text": "El precio es lo que pagas; el valor es lo que recibes.", "cite": "— Warren Buffett" },
+        { "type": "callout", "title": "La paciencia es una posición", "html": "Esperar con liquidez a un buen precio <strong>también es invertir</strong>. No estás 'perdiendo el tiempo': estás guardando munición para cuando la calidad se ofrezca barata. El inversor paciente no compite por comprar rápido, compite por comprar bien." },
+        { "type": "prompt", "label": "Prompt · Decisión de compra", "text": "Voy a pasar una empresa por tres filtros antes de comprar: valoración (precio razonable frente a su valor), calidad del negocio y crecimiento creíble a futuro. Ayúdame a estructurar esas preguntas y a detectar si estoy 'persiguiendo' por miedo a quedarme fuera. No me des una recomendación de comprar: ayúdame a pensar con disciplina." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Checklist de compra: valoración, calidad, crecimiento", "desc": "Los tres filtros que debes pasar antes de entrar en una acción.", "icon": "list" },
+        { "kind": "doc", "title": "Precio vs. valor y margen de seguridad", "desc": "Cómo comprar con margen para que no todo tenga que salir perfecto.", "icon": "doc" },
+        { "kind": "spark", "title": "Ejercicio: '¿estoy persiguiendo?'", "desc": "Preguntas para frenar la compra impulsiva por miedo a quedarse fuera.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "Según Buffett, ¿en qué negocio estamos como inversores?",
+          "options": ["En el de hacer buenas ventas", "En el de hacer buenas compras", "En el de operar cada día", "En el de adivinar el precio de mañana"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La ventaja está en comprar bien; controlas el punto de entrada.", "bad": "La frase es al revés de lo que parece: estamos en el negocio de hacer buenas compras." }
+        },
+        {
+          "q": "¿Qué tres filtros conviene pasar antes de comprar?",
+          "options": ["Moda, rumor y prisa", "Valoración, calidad y crecimiento", "Volumen, noticias y suerte", "Ninguno, comprar rápido"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Valoración razonable, calidad del negocio y crecimiento creíble.", "bad": "Los filtros son valoración (precio razonable), calidad del negocio y crecimiento creíble." }
+        },
+        {
+          "q": "¿Qué significa 'no perseguir'?",
+          "options": ["Comprar porque algo sube y da miedo quedarse fuera", "No comprar solo porque sube; esperar tu precio con disciplina", "Vender todo cuando baja", "Comprar cada día un poco"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. No perseguir es tener tu precio y esperar, sin comprar por miedo a quedarse fuera.", "bad": "No perseguir es no comprar solo porque sube: esperas tu precio con disciplina." }
+        }
+      ]
+    },
+    {
+      "id": "9.5",
+      "title": "Cuándo vender: las reglas de salida",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Vender es, para muchos, la decisión más difícil. Se vende por miedo, por euforia o por aburrimiento, casi nunca por buenas razones. Tener <strong>reglas de salida claras</strong> te protege de venderte a ti mismo tu peor decisión en el peor momento." },
+        { "type": "h2", "text": "Las tres razones válidas para vender" },
+        { "type": "p", "html": "Como inversor de largo plazo, hay básicamente <strong>tres motivos legítimos</strong> para vender una acción. Fuera de estos, casi siempre es mejor quedarse quieto." },
+        { "type": "ul", "items": [
+          "<strong>Oportunidad mejor sin liquidez:</strong> encuentras algo claramente superior y no te queda efectivo, así que vendes lo peor para comprar lo mejor.",
+          "<strong>Se rompe tu tesis:</strong> la razón por la que compraste ya no aplica (el negocio se deterioró, la ventaja desapareció, la deuda se disparó).",
+          "<strong>Te quita la paz:</strong> la posición te genera una angustia que no te deja pensar con calma ni dormir."
+        ]},
+        { "type": "h2", "text": "La mejor comprobación" },
+        { "type": "p", "html": "Hay una pregunta que ordena casi todo: <strong>'¿La compraría hoy, a este precio, si no la tuviera?'</strong>. Si la respuesta es un sí convencido, no hay razón para vender. Si es un no claro, quizá ya no debería estar en tu cartera. Esta pregunta te libera del ancla psicológica de 'lo que pagué', que es irrelevante para decidir el futuro." },
+        { "type": "h2", "text": "El error de vender solo porque subió" },
+        { "type": "p", "html": "El error más común es <strong>vender una buena empresa solo porque ha subido</strong>. Que el precio suba no rompe tu tesis; si el negocio sigue siendo excelente y comprándolo hoy tendría sentido, subir no es motivo para irte. Cortar tus flores para regar las malas hierbas, decía Lynch, es justo lo contrario de lo que hace un buen inversor. Deja correr a los ganadores mientras la tesis siga intacta." },
+        { "type": "blockquote", "text": "Vender a los ganadores y aferrarse a los perdedores es como cortar las flores y regar las malas hierbas.", "cite": "— Peter Lynch" },
+        { "type": "callout", "title": "Distingue precio de negocio", "html": "Una caída del precio <strong>no</strong> es, por sí sola, una razón para vender; ni una subida es razón para hacerlo. Lo que decide es <strong>el negocio</strong>: ¿sigue en pie la tesis? Si el negocio está sano y solo el precio se mueve, tu trabajo es aguantar, no reaccionar." },
+        { "type": "prompt", "label": "Prompt · Revisión de venta", "text": "Estoy pensando en vender una acción. Ayúdame a comprobar si tengo una razón válida: ¿hay una oportunidad claramente mejor y me falta liquidez?, ¿se ha roto mi tesis original?, ¿me quita la paz mental? Y hazme la pregunta clave: '¿la compraría hoy si no la tuviera?'. No decidas por mí ni me digas que venda: ayúdame a razonarlo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Ficha: las 3 razones válidas para vender", "desc": "Oportunidad mejor sin liquidez, tesis rota o pérdida de paz mental.", "icon": "list" },
+        { "kind": "doc", "title": "'¿La compraría hoy?' como filtro de venta", "desc": "Cómo usar esta pregunta para soltar el ancla de lo que pagaste.", "icon": "doc" },
+        { "kind": "link", "title": "Lynch: no cortes tus flores", "desc": "Por qué vender ganadores por el simple hecho de que subieron suele ser un error.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál NO es una de las tres razones válidas para vender?",
+          "options": ["Se rompió tu tesis original", "Encontraste algo mejor y no tienes liquidez", "La posición te quita la paz mental", "El precio subió y quieres realizar la ganancia"],
+          "correct": 3,
+          "feedback": { "good": "Correcto. Subir de precio, por sí solo, no es una razón válida para vender.", "bad": "Subir de precio no es razón para vender. Las válidas son tesis rota, mejor oportunidad sin liquidez o perder la paz." }
+        },
+        {
+          "q": "¿Cuál es la mejor pregunta de comprobación antes de vender?",
+          "options": ["¿Cuánto pagué por ella?", "¿La compraría hoy si no la tuviera?", "¿Cuánto ha subido el índice?", "¿Qué dice el rumor de hoy?"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Si la comprarías hoy, no la vendas; si no, reconsidérala.", "bad": "La clave es preguntarte si la comprarías hoy al precio actual si no la tuvieras." }
+        },
+        {
+          "q": "¿Qué significa 'cortar las flores y regar las malas hierbas' según Lynch?",
+          "options": ["Vender ganadores y conservar perdedores", "Diversificar en seis sectores", "Comprar solo lo que baja", "Reinvertir dividendos"],
+          "correct": 0,
+          "feedback": { "good": "Correcto. Es vender lo bueno que sube y aferrarse a lo malo que cae: el error inverso.", "bad": "Se refiere a vender los ganadores y quedarse con los perdedores, justo lo que no hay que hacer." }
+        }
+      ]
+    },
+    {
+      "id": "9.6",
+      "title": "Revisar la cartera sin obsesionarse",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Ya tienes una cartera diversificada, con posiciones bien dimensionadas y reglas claras de compra y venta. Falta el mantenimiento: <strong>revisarla cada cierto tiempo</strong> sin convertirte en esclavo de la pantalla. El equilibrio entre atención y calma es una habilidad que se entrena." },
+        { "type": "h2", "text": "Cada cuánto mirar" },
+        { "type": "p", "html": "Como inversor de largo plazo, no necesitas mirar el precio cada hora; de hecho, hacerlo suele empeorar tus decisiones. Una cadencia razonable es <strong>trimestral</strong>: cada tres meses, cuando las empresas publican resultados, revisas con calma cómo va tu cartera. Entre revisiones, la regla es sencilla: <strong>vive tu vida</strong>." },
+        { "type": "h2", "text": "Qué revisar de verdad" },
+        { "type": "p", "html": "Revisar no es mirar cuánto ha subido o bajado el precio. Es comprobar si el <strong>negocio</strong> sigue siendo el que compraste. La pregunta central de cada revisión es: <strong>¿sigue intacta mi tesis?</strong>" },
+        { "type": "ul", "items": [
+          "<strong>¿Sigue sano el negocio?</strong> Beneficios, deuda y ventaja competitiva.",
+          "<strong>¿Se cumple la razón por la que compré?</strong> Si no, quizá toque aplicar tus reglas de venta.",
+          "<strong>¿Mi diversificación sigue equilibrada?</strong> A veces una posición crece tanto que desequilibra la cartera.",
+          "<strong>¿Compraría hoy cada posición?</strong> El filtro de la lección anterior, aplicado a toda la cartera."
+        ]},
+        { "type": "h2", "text": "El enemigo: el trading emocional" },
+        { "type": "p", "html": "Mirar el precio constantemente activa el miedo y la codicia, los dos peores consejeros. Ver una posición roja te tienta a vender por pánico; verla verde te tienta a vender por avaricia. Ese <strong>trading emocional</strong> destruye más rentabilidad que casi cualquier error de análisis. Menos pantalla y más criterio: tu ventaja como inversor paciente nace precisamente de <strong>no reaccionar</strong> a cada movimiento." },
+        { "type": "blockquote", "text": "El principal problema del inversor, e incluso su peor enemigo, suele ser él mismo.", "cite": "— Benjamin Graham" },
+        { "type": "callout", "title": "Rutina saludable de revisión", "html": "Reserva un momento tranquilo cada trimestre. Repasa <strong>la tesis</strong> de cada posición, no solo el precio. Anota si algo cambió de verdad en el negocio. Y luego cierra la app: si no ha cambiado nada, <strong>no hacer nada también es una decisión</strong>, y muchas veces la mejor." },
+        { "type": "prompt", "label": "Prompt · Revisión trimestral", "text": "Ayúdame a montar una rutina de revisión trimestral de mi cartera centrada en la tesis, no en el precio: para cada posición, comprobar si el negocio sigue sano, si la razón por la que compré sigue vigente, si la diversificación sigue equilibrada y si la compraría hoy. Recuérdame evitar el trading emocional. No me digas qué comprar o vender: dame el marco para revisarlo yo con calma." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Plantilla de revisión trimestral", "desc": "Checklist por posición: tesis, negocio, diversificación y '¿la compraría hoy?'.", "icon": "list" },
+        { "kind": "doc", "title": "Cómo evitar el trading emocional", "desc": "Hábitos para no reaccionar al precio cada hora y proteger tu rentabilidad.", "icon": "doc" },
+        { "kind": "spark", "title": "Ejercicio: 'no hacer nada' como decisión", "desc": "Practica reconocer cuándo lo correcto es mantener y cerrar la app.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Con qué frecuencia es razonable revisar la cartera como inversor de largo plazo?",
+          "options": ["Cada hora", "Cada día varias veces", "Trimestralmente, con calma", "Nunca"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. Una revisión trimestral cuidada basta y evita el ruido diario.", "bad": "Una cadencia trimestral es razonable; mirar cada hora suele empeorar tus decisiones." }
+        },
+        {
+          "q": "¿Qué es lo más importante que debes revisar en tu cartera?",
+          "options": ["Cuánto subió o bajó el precio", "Si sigue intacta tu tesis y sano el negocio", "Qué dicen las noticias del día", "El color rojo o verde de la pantalla"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. La pregunta central es si la tesis y el negocio siguen en pie.", "bad": "Lo clave es si la tesis sigue intacta y el negocio sano, no el movimiento del precio." }
+        },
+        {
+          "q": "¿Por qué es peligroso mirar el precio constantemente?",
+          "options": ["Consume batería", "Activa miedo y codicia y provoca trading emocional", "Sube las comisiones automáticamente", "No es peligroso, es lo ideal"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. La sobreexposición al precio dispara decisiones emocionales que destruyen rentabilidad.", "bad": "Mirar el precio a todas horas activa miedo y codicia, y eso lleva al trading emocional." }
+        }
+      ]
+    }
+  ]
+}

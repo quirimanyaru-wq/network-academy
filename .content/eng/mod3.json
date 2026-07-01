@@ -1,0 +1,263 @@
+{
+  "lessons": [
+    {
+      "id": "3.1",
+      "title": "Los 16 verbos básicos",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "En español usamos cientos de verbos distintos. El secreto del <strong>Inglés Básico</strong> es que con apenas 16 verbos, llamados <strong>operadores</strong>, puedes expresar casi cualquier acción de la vida diaria. Son el corazón del método y los usarás en cada frase." },
+        { "type": "h2", "text": "¿Por qué solo 16 verbos?" },
+        { "type": "p", "html": "Estos verbos son tan flexibles que, combinados entre sí y con otras palabras, sustituyen a muchísimos otros. En lugar de aprender un verbo nuevo para cada idea, aprendes a <strong>combinar</strong> los que ya conoces. Por ejemplo, en vez de \"enter\" (entrar) dices <strong>go in</strong>." },
+        { "type": "h2", "text": "Los 16 operadores" },
+        { "type": "ul", "items": [
+          "<strong>be</strong> — ser / estar",
+          "<strong>have</strong> — tener",
+          "<strong>do</strong> — hacer",
+          "<strong>make</strong> — hacer / fabricar",
+          "<strong>get</strong> — obtener / conseguir",
+          "<strong>take</strong> — tomar / coger",
+          "<strong>give</strong> — dar",
+          "<strong>send</strong> — enviar",
+          "<strong>go</strong> — ir",
+          "<strong>come</strong> — venir",
+          "<strong>put</strong> — poner",
+          "<strong>keep</strong> — mantener / guardar",
+          "<strong>let</strong> — dejar / permitir",
+          "<strong>seem</strong> — parecer",
+          "<strong>say</strong> — decir",
+          "<strong>see</strong> — ver"
+        ]},
+        { "type": "h2", "text": "Combinarlos lo es todo" },
+        { "type": "ul", "items": [
+          "<strong>I go to work.</strong> — Voy al trabajo.",
+          "<strong>I take a taxi.</strong> — Tomo un taxi.",
+          "<strong>She gives me the book.</strong> — Ella me da el libro.",
+          "<strong>We make dinner.</strong> — Hacemos la cena."
+        ]},
+        { "type": "blockquote", "html": "\"Con pocas palabras bien elegidas se dice mucho.\" Esa es la idea central del Inglés Básico." },
+        { "type": "callout", "title": "Consejo del autor", "html": "No intentes memorizar los 16 verbos hoy mismo. Empieza por <strong>be, have, do, go</strong> y <strong>see</strong>. Son los que más aparecen. Los demás llegarán de forma natural con la práctica." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Tabla de los 16 verbos operadores", "desc": "Ficha imprimible con cada verbo y su traducción al español.", "icon": "table" },
+        { "kind": "doc", "title": "Capítulo de verbos — Inglés Básico (Ogden/Ghio)", "desc": "Lectura sobre los operadores y por qué bastan 16 verbos.", "icon": "book" },
+        { "kind": "link", "title": "Audio: pronunciación de los 16 verbos", "desc": "Escucha cada verbo dicho lentamente para imitarlo.", "icon": "headphones" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál de estos NO es uno de los 16 verbos operadores del Inglés Básico?",
+          "options": ["go", "have", "enter", "give"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. \"enter\" no es operador; se dice \"go in\".", "bad": "Recuerda: \"enter\" no está en la lista; en su lugar se usa \"go in\"." }
+        },
+        {
+          "q": "¿Cómo se traduce \"She gives me the book.\"?",
+          "options": ["Ella ve el libro.", "Ella me da el libro.", "Ella toma el libro.", "Ella tiene el libro."],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. \"give\" significa dar.", "bad": "\"give\" significa dar, así que es \"Ella me da el libro\"." }
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "El tiempo presente",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El <strong>presente simple</strong> es el tiempo que más vas a usar. Sirve para hablar de hábitos, rutinas y verdades generales. La buena noticia: en inglés el verbo casi no cambia." },
+        { "type": "h2", "text": "El verbo apenas cambia" },
+        { "type": "p", "html": "Con <strong>I, you, we, they</strong> el verbo va igual que en el infinitivo, sin añadir nada." },
+        { "type": "ul", "items": [
+          "<strong>I work.</strong> — Yo trabajo.",
+          "<strong>You work.</strong> — Tú trabajas.",
+          "<strong>We work.</strong> — Nosotros trabajamos.",
+          "<strong>They work.</strong> — Ellos trabajan."
+        ]},
+        { "type": "h2", "text": "La -s de la tercera persona" },
+        { "type": "p", "html": "Solo hay un cambio que recordar: con <strong>he, she, it</strong> (él, ella, ello) se añade una <strong>-s</strong> al verbo." },
+        { "type": "ul", "items": [
+          "<strong>He works.</strong> — Él trabaja.",
+          "<strong>She goes.</strong> — Ella va.",
+          "<strong>It seems easy.</strong> — Parece fácil.",
+          "<strong>He has a car.</strong> — Él tiene un coche."
+        ]},
+        { "type": "h2", "text": "Para hábitos y verdades" },
+        { "type": "ul", "items": [
+          "<strong>I drink water every day.</strong> — Bebo agua todos los días.",
+          "<strong>The sun is hot.</strong> — El sol es caliente."
+        ]},
+        { "type": "callout", "title": "Ojo con la -s", "html": "Algunos verbos cambian un poco al añadir la -s: <strong>go → goes</strong>, <strong>do → does</strong>, <strong>have → has</strong>. Apréndelos como excepciones; son muy comunes." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El presente simple en una página", "desc": "Resumen visual del verbo con cada pronombre y la -s.", "icon": "file-text" },
+        { "kind": "doc", "title": "Notas de gramática — Inglés Básico (Ogden/Ghio)", "desc": "Cómo el método trata el presente con muy pocas reglas.", "icon": "book" },
+        { "kind": "spark", "title": "Ejercicio: añade la -s", "desc": "Practica convertir frases a la tercera persona.", "icon": "zap" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la forma correcta?",
+          "options": ["She go to work.", "She goes to work.", "She going to work.", "She gos to work."],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Con \"she\" se usa \"goes\".", "bad": "Con he/she/it se añade -s: \"go\" se vuelve \"goes\"." }
+        },
+        {
+          "q": "¿Qué frase usa bien el presente simple?",
+          "options": ["He have a car.", "He has a car.", "He haves a car.", "He is have a car."],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. \"have\" se vuelve \"has\" con he/she/it.", "bad": "Recuerda: \"have\" cambia a \"has\" en la tercera persona." }
+        },
+        {
+          "q": "El presente simple se usa principalmente para...",
+          "options": ["acciones de hace un año", "hábitos y verdades generales", "algo que pasa justo ahora mismo", "planes con will"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Hábitos, rutinas y verdades.", "bad": "El presente simple expresa hábitos y verdades generales." }
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "El gerundio (-ing)",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "Cuando quieres decir que algo está pasando <strong>en este momento</strong>, en inglés añades <strong>-ing</strong> al verbo y lo acompañas del verbo <strong>be</strong>. Es la acción en desarrollo." },
+        { "type": "h2", "text": "La fórmula: be + verbo-ing" },
+        { "type": "ul", "items": [
+          "<strong>I am working.</strong> — Estoy trabajando.",
+          "<strong>She is reading.</strong> — Ella está leyendo.",
+          "<strong>We are going home.</strong> — Vamos camino a casa.",
+          "<strong>They are eating.</strong> — Ellos están comiendo."
+        ]},
+        { "type": "h2", "text": "Presente simple vs. -ing" },
+        { "type": "p", "html": "Esta es la diferencia clave. El <strong>presente simple</strong> es para hábitos; el <strong>-ing</strong> es para lo que ocurre ahora mismo." },
+        { "type": "ul", "items": [
+          "<strong>I work every day.</strong> — Trabajo todos los días. <em>(hábito)</em>",
+          "<strong>I am working now.</strong> — Estoy trabajando ahora. <em>(en desarrollo)</em>",
+          "<strong>She drinks coffee.</strong> — Ella bebe café. <em>(hábito)</em>",
+          "<strong>She is drinking coffee.</strong> — Ella está bebiendo café. <em>(ahora)</em>"
+        ]},
+        { "type": "blockquote", "html": "Truco: si en español dirías \"estoy + -ando/-iendo\", en inglés usa el -ing." },
+        { "type": "callout", "title": "No olvides el be", "html": "El -ing nunca va solo. Siempre necesita <strong>am, is</strong> o <strong>are</strong> delante. Decir \"I working\" es un error muy común; lo correcto es <strong>I am working</strong>." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía del -ing (presente continuo)", "desc": "Ejemplos lado a lado de hábito vs. acción en desarrollo.", "icon": "file-text" },
+        { "kind": "doc", "title": "El -ing en Inglés Básico (Ogden/Ghio)", "desc": "Cómo el método explica la acción en desarrollo.", "icon": "book" },
+        { "kind": "link", "title": "Vídeo: presente simple vs. continuo", "desc": "Repaso visual de la diferencia con muchos ejemplos.", "icon": "play" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice \"Estoy trabajando\"?",
+          "options": ["I work.", "I am working.", "I working.", "I will work."],
+          "correct": 1,
+          "feedback": { "good": "Correcto. be + verbo-ing.", "bad": "El -ing necesita \"be\": I am working." }
+        },
+        {
+          "q": "\"She drinks coffee.\" expresa...",
+          "options": ["una acción ahora mismo", "un hábito", "el futuro", "una orden"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Sin -ing, es un hábito.", "bad": "Sin -ing es presente simple: un hábito." }
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "El tiempo futuro con will",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "El futuro en inglés es sorprendentemente fácil. No hay que cambiar el verbo como en español. Solo añades la palabra <strong>will</strong> delante del verbo y listo." },
+        { "type": "h2", "text": "La fórmula: will + verbo" },
+        { "type": "p", "html": "El verbo se queda igual para todas las personas. <strong>will</strong> no cambia nunca." },
+        { "type": "ul", "items": [
+          "<strong>I will go.</strong> — Iré.",
+          "<strong>She will work tomorrow.</strong> — Ella trabajará mañana.",
+          "<strong>We will see you.</strong> — Te veremos.",
+          "<strong>They will come.</strong> — Ellos vendrán."
+        ]},
+        { "type": "h2", "text": "La contracción 'll" },
+        { "type": "p", "html": "En la conversación, <strong>will</strong> casi siempre se acorta a <strong>'ll</strong>, pegado al pronombre. Significa exactamente lo mismo." },
+        { "type": "ul", "items": [
+          "<strong>I'll go.</strong> — Iré.",
+          "<strong>You'll see.</strong> — Verás.",
+          "<strong>She'll come.</strong> — Ella vendrá.",
+          "<strong>We'll make dinner.</strong> — Haremos la cena."
+        ]},
+        { "type": "blockquote", "html": "Un solo truco para todo el futuro: will + verbo. Más simple que en español." },
+        { "type": "callout", "title": "Lo bueno del futuro inglés", "html": "Mientras que en español cada verbo tiene una terminación distinta (iré, comeré, vendré), en inglés solo añades <strong>will</strong> y el verbo no cambia. ¡Una sola regla para todo!" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El futuro con will", "desc": "Ficha con la fórmula y la contracción 'll.", "icon": "file-text" },
+        { "kind": "doc", "title": "El futuro en Inglés Básico (Ogden/Ghio)", "desc": "Por qué el método considera el futuro tan sencillo.", "icon": "book" },
+        { "kind": "spark", "title": "Ejercicio: pasa frases al futuro", "desc": "Convierte presentes en futuros con will.", "icon": "zap" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice \"Ella trabajará mañana\"?",
+          "options": ["She works tomorrow.", "She will work tomorrow.", "She is working tomorrow.", "She will works tomorrow."],
+          "correct": 1,
+          "feedback": { "good": "Correcto. will + verbo, sin -s.", "bad": "Es will + verbo sin cambios: She will work tomorrow." }
+        },
+        {
+          "q": "¿Qué significa \"I'll come\"?",
+          "options": ["Vengo.", "Vendré.", "Estoy viniendo.", "Vine."],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. 'll es la contracción de will.", "bad": "\"I'll\" es \"I will\", así que es \"Vendré\"." }
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "A y An · meses, días y palabras internacionales",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "En esta lección cerramos el módulo con tres temas prácticos: el artículo indeterminado <strong>a/an</strong>, los <strong>meses y días</strong> de la semana, y un regalo para tu confianza: las <strong>palabras internacionales</strong> que ya conoces." },
+        { "type": "h2", "text": "A y An (un / una)" },
+        { "type": "p", "html": "Ambos significan <strong>un/una</strong>. La elección depende del sonido de la palabra que sigue: <strong>an</strong> antes de sonido vocálico, <strong>a</strong> antes de sonido consonántico." },
+        { "type": "ul", "items": [
+          "<strong>a book</strong> — un libro",
+          "<strong>a taxi</strong> — un taxi",
+          "<strong>an apple</strong> — una manzana",
+          "<strong>an hour</strong> — una hora <em>(la h es muda, suena a vocal)</em>"
+        ]},
+        { "type": "h2", "text": "Meses y días (siempre en mayúscula)" },
+        { "type": "p", "html": "A diferencia del español, en inglés los días y los meses se escriben con <strong>mayúscula inicial</strong>, aunque vayan en medio de la frase." },
+        { "type": "ul", "items": [
+          "<strong>Monday, Tuesday, Wednesday</strong> — lunes, martes, miércoles",
+          "<strong>Saturday, Sunday</strong> — sábado, domingo",
+          "<strong>January, June, December</strong> — enero, junio, diciembre",
+          "<strong>I will see you on Friday.</strong> — Te veré el viernes."
+        ]},
+        { "type": "h2", "text": "Palabras internacionales" },
+        { "type": "p", "html": "Buenas noticias: muchas palabras en inglés son casi idénticas al español. Ya las sabes; solo cambia la pronunciación." },
+        { "type": "ul", "items": [
+          "<strong>hotel</strong> — hotel",
+          "<strong>taxi</strong> — taxi",
+          "<strong>doctor</strong> — doctor",
+          "<strong>problem</strong> — problema"
+        ]},
+        { "type": "callout", "title": "Regla de oído", "html": "Para elegir entre a/an, fíjate en el <strong>sonido</strong>, no en la letra. Por eso es <strong>an hour</strong> (la h no suena) y <strong>a university</strong> (suena \"iu\", como consonante)." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Días, meses y artículos a/an", "desc": "Lista completa con traducción y la regla del sonido.", "icon": "calendar" },
+        { "kind": "doc", "title": "Vocabulario internacional — Inglés Básico (Ogden/Ghio)", "desc": "Selección de palabras casi iguales en ambos idiomas.", "icon": "book" },
+        { "kind": "link", "title": "Audio: pronunciación de días y meses", "desc": "Escucha cómo suenan los días y meses en inglés.", "icon": "headphones" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es correcta?",
+          "options": ["a apple", "an apple", "an book", "a hour"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. \"apple\" empieza con sonido vocálico, así que \"an\".", "bad": "Antes de sonido vocálico se usa \"an\": an apple." }
+        },
+        {
+          "q": "¿Cómo se escribe correctamente en inglés?",
+          "options": ["i will see you on friday", "I will see you on Friday", "I will see you on friday", "i will see you on Friday"],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. Los días van en mayúscula y \"I\" también.", "bad": "Los días se escriben con mayúscula: Friday." }
+        },
+        {
+          "q": "¿Cuál de estas es una \"palabra internacional\" casi igual al español?",
+          "options": ["water", "hotel", "tree", "house"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. \"hotel\" es casi idéntica en ambos idiomas.", "bad": "\"hotel\" es la palabra internacional; las otras no se parecen al español." }
+        }
+      ]
+    }
+  ]
+}

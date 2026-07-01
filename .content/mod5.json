@@ -1,0 +1,107 @@
+{
+  "lessons": [
+    {
+      "id": "5.1",
+      "title": "El volumen confirma o desmiente",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "El precio nos dice <strong>qué</strong> está pasando; el volumen nos dice <strong>con cuánta convicción</strong> está pasando. Para José Luis Cava, el volumen es el <strong>combustible del movimiento</strong>: un avance o una ruptura sin volumen es como un coche que acelera con el depósito casi vacío. Antes o después se queda parado."},
+        {"type": "h2", "text": "El volumen es el combustible"},
+        {"type": "p", "html": "Cuando el precio rompe una resistencia o pierde un soporte, la pregunta clave no es solo <em>si</em> ha roto, sino <strong>cómo</strong> ha roto. Una ruptura acompañada de <strong>volumen alto</strong> indica que hay manos fuertes detrás empujando: la ruptura es fiable. Una ruptura con <strong>volumen escaso</strong> es sospechosa, porque sugiere que casi nadie está participando y que el movimiento puede ser una trampa."},
+        {"type": "ul", "items": [
+          "Ruptura con volumen alto = participación real, mayor fiabilidad.",
+          "Ruptura con volumen bajo = pocos participantes, alto riesgo de falsa ruptura.",
+          "El volumen importa sobre todo en las zonas críticas: soportes, resistencias y rupturas.",
+          "En tendencia sana, el volumen acompaña al movimiento; cuando contradice al precio, conviene estar alerta."
+        ]},
+        {"type": "h2", "text": "Confirmar o desmentir el precio"},
+        {"type": "p", "html": "La frase de Cava resume el papel del volumen: <strong>confirma o desmiente lo que dice el precio</strong>. Si el precio sube y el volumen acompaña, el mensaje es coherente. Si el precio sube pero el volumen se va secando, el avance pierde respaldo y aumenta la probabilidad de que se agote. No es una bola de cristal: es una lectura de la fuerza interna del movimiento."},
+        {"type": "blockquote", "text": "Una ruptura sin volumen es una invitación a la duda; una ruptura con volumen es una invitación a la acción.", "cite": "— Idea atribuida al método de J. L. Cava"},
+        {"type": "h2", "text": "El clímax de volumen: agotamiento"},
+        {"type": "p", "html": "Cuando aparece un <strong>volumen extremo</strong> (un clímax) tras un movimiento prolongado, suele señalar <strong>agotamiento</strong>: el último empujón en el que entran masivamente los rezagados mientras las manos fuertes aprovechan para soltar (o recoger) papel. Un clímax de volumen en techo o en suelo es una de las pistas más útiles para sospechar un giro, no para garantizarlo."},
+        {"type": "callout", "title": "Regla práctica del volumen", "html": "Antes de fiarte de una ruptura, mira <strong>siempre</strong> el volumen. Si la barra de ruptura destaca claramente por encima de la media de las sesiones anteriores, gana credibilidad. Si la ruptura ocurre con volumen plano o decreciente, baja tu confianza y reduce tamaño: puede ser una trampa."},
+        {"type": "prompt", "label": "Prompt · Análisis de ruptura", "text": "Describe una ruptura de resistencia que estés observando y compara el volumen de la barra de ruptura con la media de las 20 sesiones previas. ¿La ruptura está confirmada o desmentida por el volumen?"}
+      ],
+      "resources": [
+        {"kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Capítulos sobre el papel del volumen como combustible y confirmador del movimiento.", "icon": "doc"},
+        {"kind": "doc", "title": "Checklist: ¿la ruptura tiene volumen?", "desc": "Lista de comprobación rápida para validar rupturas de soporte y resistencia con volumen.", "icon": "list"},
+        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Análisis didácticos donde se observa el volumen en zonas críticas del precio.", "icon": "link"},
+        {"kind": "spark", "title": "Ejercicio: detectar clímax de volumen", "desc": "Localiza en gráficos históricos barras de volumen extremo y observa qué ocurrió después.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "Según el método de Cava, ¿qué indica una ruptura de resistencia acompañada de volumen muy bajo?", "options": ["Que la ruptura es muy fiable", "Que la ruptura es sospechosa y puede ser falsa", "Que el precio caerá con seguridad", "Que el volumen no influye en las rupturas"], "correct": 1, "feedback": {"good": "Correcto: sin combustible (volumen), la ruptura pierde fiabilidad y puede ser una trampa.", "bad": "Recuerda: una ruptura sin volumen es sospechosa, porque casi nadie está participando."}},
+        {"q": "¿Qué suele señalar un clímax de volumen (volumen extremo) tras un movimiento largo?", "options": ["El inicio de una tendencia nueva garantizada", "Un posible agotamiento del movimiento", "Que el volumen dejará de importar", "Que conviene aumentar el riesgo al máximo"], "correct": 1, "feedback": {"good": "Exacto: el clímax suele marcar agotamiento, una pista de posible giro.", "bad": "Un volumen extremo tras un movimiento largo suele anticipar agotamiento, no continuación segura."}},
+        {"q": "¿Cómo describe Cava el papel del volumen respecto al precio?", "options": ["Lo sustituye por completo", "Lo predice con exactitud", "Confirma o desmiente lo que dice el precio", "Es irrelevante salvo en mercados bajistas"], "correct": 2, "feedback": {"good": "Así es: el volumen confirma o desmiente el mensaje del precio, sobre todo en zonas críticas.", "bad": "El volumen no predice ni sustituye al precio: lo confirma o lo desmiente."}}
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Amplitud: la salud interna del mercado",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "Un índice como el S&P 500 o el Ibex es un <strong>promedio</strong>. Puede estar subiendo mientras, por dentro, la mayoría de sus valores flaquean. La <strong>amplitud de mercado</strong> mide esa salud interna: nos dice si el avance lo sostiene <strong>toda la tropa</strong> o solo unos pocos generales."},
+        {"type": "h2", "text": "Qué es la amplitud"},
+        {"type": "p", "html": "La amplitud responde a una pregunta sencilla: <strong>¿cuántos valores participan realmente en el movimiento del índice?</strong> Un avance saludable es aquel en el que muchos valores suben a la vez. Un avance enfermo es el que se sostiene gracias a un puñado de grandes compañías mientras el resto se queda atrás o cae."},
+        {"type": "h2", "text": "La línea de avance/descenso (A/D)"},
+        {"type": "p", "html": "El indicador clásico de amplitud es la <strong>línea de avance/descenso</strong>. Cada día se calcula el número de valores que suben menos el número de valores que bajan, y ese resultado se va <strong>acumulando</strong> día tras día. Si la línea A/D sube junto con el índice, la tropa acompaña. Si el índice sube pero la línea A/D se gira o se estanca, hay un problema de fondo."},
+        {"type": "ul", "items": [
+          "Línea A/D = (valores que suben − valores que bajan), acumulado en el tiempo.",
+          "Nuevos máximos vs nuevos mínimos: cuántos valores marcan máximos frente a cuántos marcan mínimos.",
+          "Amplitud fuerte: muchos valores acompañan al índice en su dirección.",
+          "Amplitud débil: el índice avanza pero pocos valores lo respaldan."
+        ]},
+        {"type": "h2", "text": "La divergencia que avisa de un techo"},
+        {"type": "p", "html": "La señal más valiosa de la amplitud es la <strong>divergencia</strong>: el índice marca un <strong>nuevo máximo</strong>, pero la amplitud (la línea A/D, o los nuevos máximos) se <strong>debilita</strong> y no acompaña. Esto significa que el avance lo están sosteniendo unos pocos valores grandes mientras la mayoría ya ha empezado a debilitarse. Para Cava, es un <strong>aviso de posible techo</strong>: la tropa se está retirando aunque los generales sigan al frente."},
+        {"type": "blockquote", "text": "Cuando el índice sube pero la tropa se queda atrás, el general avanza solo. Y un general solo no gana batallas.", "cite": "— Idea divulgativa sobre amplitud"},
+        {"type": "callout", "title": "Cómo leer una divergencia de amplitud", "html": "No la uses como gatillo de venta inmediata. Léela como un <strong>aviso de deterioro interno</strong>: el índice está más frágil de lo que aparenta. Cuando se confirme con el precio (pérdida de soportes, fallo en un máximo), tendrás un cuadro mucho más sólido. La amplitud anticipa la <em>salud</em>; el precio confirma la <em>decisión</em>."},
+        {"type": "prompt", "label": "Prompt · Chequeo de salud interna", "text": "Para un índice que sigas, compara su evolución reciente con la de su línea de avance/descenso. ¿Suben juntos o hay divergencia? ¿Qué te sugiere sobre la salud interna del mercado?"}
+      ],
+      "resources": [
+        {"kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Apartados sobre amplitud, divergencias y la lectura de la salud interna del mercado.", "icon": "doc"},
+        {"kind": "doc", "title": "Guía de indicadores de amplitud", "desc": "Línea A/D, nuevos máximos/mínimos y cómo interpretarlos paso a paso.", "icon": "list"},
+        {"kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Explicaciones divulgativas sobre amplitud y divergencias en los índices.", "icon": "link"},
+        {"kind": "spark", "title": "Ejercicio: caza la divergencia", "desc": "Busca en gráficos históricos un nuevo máximo del índice no acompañado por la amplitud.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "¿Qué mide la amplitud de mercado?", "options": ["El precio de cierre del índice", "La salud interna: cuántos valores participan en el movimiento", "El volumen de un único valor", "El tipo de interés del banco central"], "correct": 1, "feedback": {"good": "Correcto: la amplitud mide la participación interna del conjunto de valores.", "bad": "La amplitud no es el precio del índice: mide cuántos valores acompañan realmente el movimiento."}},
+        {"q": "¿Cómo se construye la línea de avance/descenso (A/D)?", "options": ["Sumando los volúmenes diarios", "Restando valores que bajan a los que suben, de forma acumulada", "Multiplicando precio por volumen", "Promediando los máximos del índice"], "correct": 1, "feedback": {"good": "Exacto: valores que suben menos los que bajan, acumulado día a día.", "bad": "La línea A/D acumula la diferencia entre valores que suben y valores que bajan."}},
+        {"q": "El índice marca nuevo máximo pero la línea A/D se debilita. ¿Qué sugiere?", "options": ["Una señal de compra garantizada", "Un aviso de posible techo por deterioro interno", "Que el volumen ha desaparecido", "Que la tendencia alcista es indestructible"], "correct": 1, "feedback": {"good": "Así es: una divergencia bajista de amplitud avisa de fragilidad interna y posible techo.", "bad": "Cuando la amplitud no acompaña al nuevo máximo, es un aviso de deterioro, no una garantía alcista."}}
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "Huecos (gaps) y su lectura",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "Un <strong>hueco</strong> (gap) es un intervalo de precios en el que <strong>no se cruzó ninguna operación</strong>: el mercado abre por encima del máximo anterior o por debajo del mínimo, dejando un salto en el gráfico. Los huecos son señales de <strong>desequilibrio</strong> entre oferta y demanda, y leerlos bien aporta mucha información sobre la fuerza del movimiento."},
+        {"type": "h2", "text": "Qué es un hueco"},
+        {"type": "p", "html": "El hueco aparece cuando la presión compradora o vendedora es tan fuerte que el precio <strong>salta</strong> sin negociar en los niveles intermedios. Suele producirse tras noticias, resultados o cambios bruscos de sentimiento. No todos los huecos significan lo mismo: lo importante es <strong>dónde</strong> aparecen dentro del movimiento."},
+        {"type": "h2", "text": "Los cuatro tipos de hueco"},
+        {"type": "ul", "items": [
+          "Hueco común: aparece en zonas sin importancia, con poco volumen; suele cerrarse pronto y aporta poca señal.",
+          "Hueco de ruptura: surge al romper una zona relevante (soporte/resistencia) con fuerza; confirma el inicio de un movimiento.",
+          "Hueco de continuación o medición: aparece en mitad del movimiento y ayuda a estimar el recorrido pendiente.",
+          "Hueco de agotamiento: surge al final del movimiento, con euforia o pánico, y suele anticipar un giro."
+        ]},
+        {"type": "h2", "text": "Cómo distinguirlos"},
+        {"type": "p", "html": "La clave es el <strong>contexto</strong> y el <strong>volumen</strong>. Un hueco de <strong>ruptura</strong> suele venir con volumen elevado y tiende a no cerrarse rápido. Un hueco de <strong>continuación</strong> aparece cuando el movimiento ya está en marcha y refuerza la tendencia. Un hueco de <strong>agotamiento</strong> llega tras un recorrido amplio, a menudo con clímax de volumen, y cuando se cierra rápido suele confirmar que el movimiento se ha terminado."},
+        {"type": "blockquote", "text": "No todos los huecos son iguales: importa menos el salto en sí que el lugar del movimiento donde aparece.", "cite": "— Idea sobre la lectura de gaps"},
+        {"type": "h2", "text": "El hueco que te quita recorrido"},
+        {"type": "p", "html": "A veces el hueco juega en tu contra: el precio <strong>salta por encima de tu señal de entrada</strong> y te obliga a entrar peor, quitándote parte del recorrido. Es frustrante, pero la disciplina manda: <strong>se sigue el sistema</strong>. Perseguir el precio o saltarse las reglas por un hueco desfavorable suele costar más caro que asumir ese recorrido perdido."},
+        {"type": "callout", "title": "Disciplina ante los huecos", "html": "Cuando un hueco te quite parte del recorrido, no lo conviertas en un drama. Pregúntate: <strong>¿la señal sigue siendo válida según mi sistema?</strong> Si lo es, entra con el tamaño y el stop que toquen. Si el hueco ha invalidado la relación riesgo/beneficio, no fuerces la operación. El gap no cambia las reglas; solo cambia el punto de partida."},
+        {"type": "prompt", "label": "Prompt · Clasifica el hueco", "text": "Describe un hueco reciente que hayas visto en un gráfico: ¿dónde aparece dentro del movimiento, con qué volumen y se ha cerrado o no? Clasifícalo como común, de ruptura, de continuación o de agotamiento."}
+      ],
+      "resources": [
+        {"kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Sección sobre huecos: tipos, lectura y su relación con el volumen y la disciplina.", "icon": "doc"},
+        {"kind": "doc", "title": "Tabla de tipos de hueco", "desc": "Resumen comparativo: común, ruptura, continuación y agotamiento, con sus pistas de identificación.", "icon": "list"},
+        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Ejemplos prácticos de lectura de gaps en distintos contextos de mercado.", "icon": "link"},
+        {"kind": "spark", "title": "Ejercicio: identifica cuatro gaps", "desc": "Localiza en gráficos históricos un ejemplo de cada uno de los cuatro tipos de hueco.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "¿Qué es exactamente un hueco (gap)?", "options": ["Una vela con mucho volumen", "Un intervalo de precios donde no se cruzó ninguna operación", "Un soporte muy fuerte", "Un cambio de tipo de interés"], "correct": 1, "feedback": {"good": "Correcto: el hueco es un salto de precio sin operaciones cruzadas en los niveles intermedios.", "bad": "Un hueco es un intervalo de precios donde el mercado saltó sin negociar."}},
+        {"q": "¿Qué tipo de hueco suele aparecer al final de un movimiento y anticipa un giro?", "options": ["Hueco común", "Hueco de ruptura", "Hueco de continuación o medición", "Hueco de agotamiento"], "correct": 3, "feedback": {"good": "Exacto: el hueco de agotamiento aparece al final del movimiento y anticipa un posible giro.", "bad": "El que aparece al final y anticipa giro es el hueco de agotamiento, no los demás."}},
+        {"q": "Si un hueco salta por encima de tu señal y te quita recorrido, ¿qué hace un operador disciplinado?", "options": ["Persigue el precio sin stop", "Abandona el sistema para siempre", "Sigue el sistema y evalúa si la señal sigue siendo válida", "Dobla el tamaño para recuperar lo perdido"], "correct": 2, "feedback": {"good": "Así es: el gap no cambia las reglas; se sigue el sistema y se valora la relación riesgo/beneficio.", "bad": "La disciplina manda: se sigue el sistema y se comprueba si la señal sigue siendo válida."}}
+      ]
+    }
+  ]
+}

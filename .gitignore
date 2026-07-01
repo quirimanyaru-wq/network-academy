@@ -1,0 +1,12 @@
+# Configuración local de Claude Code (específica de la máquina)
+.claude/settings.local.json
+
+# Archivos del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Dependencias / builds (por si se agregan más adelante)
+node_modules/
+dist/
+build/

@@ -1,0 +1,236 @@
+{
+  "lessons": [
+    {
+      "id": "2.1",
+      "title": "El verbo to be: is y are",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El verbo <strong>to be</strong> es el más importante del inglés. Lo usarás en casi todas las frases, así que vale la pena dominarlo desde el principio. En español equivale a dos verbos a la vez: <strong>ser</strong> y <strong>estar</strong>." },
+        { "type": "h2", "text": "Las formas del presente" },
+        { "type": "p", "html": "A diferencia del español, en inglés el verbo cambia muy poco. Solo hay tres formas en presente: <strong>am</strong>, <strong>is</strong> y <strong>are</strong>. Cada una va con su pronombre." },
+        { "type": "ul", "items": [
+          "<strong>I am</strong> a teacher. — Yo soy profesor.",
+          "<strong>You are</strong> my friend. — Tú eres mi amigo.",
+          "<strong>He is</strong> tall. — Él es alto.",
+          "<strong>She is</strong> at home. — Ella está en casa.",
+          "<strong>It is</strong> a dog. — Es un perro.",
+          "<strong>We are</strong> ready. — Nosotros estamos listos.",
+          "<strong>They are</strong> happy. — Ellos están felices."
+        ] },
+        { "type": "h2", "text": "Ser y estar: un solo verbo" },
+        { "type": "p", "html": "En español distingues entre <em>ser</em> (lo permanente) y <em>estar</em> (el lugar o el estado). En inglés no tienes que decidir: <strong>to be</strong> sirve para los dos casos. Esto te facilita mucho la vida." },
+        { "type": "ul", "items": [
+          "<strong>She is a doctor.</strong> — Ella es médica.",
+          "<strong>She is happy.</strong> — Ella está feliz.",
+          "<strong>The book is on the table.</strong> — El libro está sobre la mesa."
+        ] },
+        { "type": "h2", "text": "Las contracciones" },
+        { "type": "p", "html": "En el inglés hablado y escrito normal se juntan el pronombre y el verbo con un apóstrofo. Suena más natural y se usa todo el tiempo." },
+        { "type": "ul", "items": [
+          "<strong>I'm</strong> here. — Estoy aquí. (I am)",
+          "<strong>You're</strong> right. — Tienes razón. (You are)",
+          "<strong>He's</strong> my brother. — Es mi hermano. (He is)",
+          "<strong>It's</strong> a new day. — Es un nuevo día. (It is)",
+          "<strong>We're</strong> together. — Estamos juntos. (We are)"
+        ] },
+        { "type": "blockquote", "text": "To be, or not to be.", "cite": "— William Shakespeare" },
+        { "type": "callout", "title": "Error típico del hispanohablante", "html": "No olvides el verbo <strong>to be</strong>. En español decimos \"feliz\" o \"estoy feliz\" sin problema, pero en inglés NO puedes decir <em>I happy</em>. Siempre necesitas el verbo: <strong>I am happy.</strong> — Estoy feliz. Igual: <em>he tired</em> ✗ → <strong>he is tired</strong> ✓ (él está cansado)." },
+        { "type": "prompt", "label": "Prompt · Práctica con to be", "text": "Dame 8 frases sencillas en inglés básico con el verbo to be (am, is, are), con su traducción al español, y luego pídeme que las repita usando contracciones." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Tabla del verbo to be (presente)", "desc": "Hoja imprimible con I am, you are, he/she/it is, we/you/they are y sus contracciones.", "icon": "doc" },
+        { "kind": "doc", "title": "Inglés Básico (Ogden/Ghio)", "desc": "Lectura del método Basic English sobre el papel central del verbo to be entre las 850 palabras.", "icon": "list" },
+        { "kind": "link", "title": "Audio: contracciones I'm, you're, he's", "desc": "Escucha la pronunciación natural de las contracciones más usadas.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la forma correcta de to be con 'she'?",
+          "options": ["she am", "she are", "she is", "she be"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. He, she e it siempre van con 'is'.", "bad": "Recuerda: he, she, it → is." }
+        },
+        {
+          "q": "¿Cómo se traduce \"Estoy aquí\" usando la contracción?",
+          "options": ["I here.", "I'm here.", "I am're here.", "Me here."],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. I am se contrae como I'm.", "bad": "I am se contrae en I'm. Y nunca omitas el verbo." }
+        },
+        {
+          "q": "¿Qué frase es correcta en inglés?",
+          "options": ["They happy.", "They is happy.", "They are happy.", "They am happy."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. We, you, they → are. Y nunca falta el verbo.", "bad": "Con 'they' se usa 'are', y el verbo no se puede omitir: They are happy." }
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "La terminación -ing",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "La terminación <strong>-ing</strong> es una de las más versátiles del inglés. Se añade al final del verbo y, en su uso más común, expresa una <strong>acción en curso</strong>: algo que está pasando ahora mismo." },
+        { "type": "h2", "text": "La idea de acción en curso" },
+        { "type": "p", "html": "Cuando combinas <strong>to be</strong> (de la lección anterior) con un verbo terminado en <strong>-ing</strong>, dices que la acción ocurre en este momento. Es como nuestro \"estoy + -ando/-iendo\"." },
+        { "type": "ul", "items": [
+          "<strong>I am working.</strong> — Estoy trabajando.",
+          "<strong>She is going home.</strong> — Ella está yendo a casa.",
+          "<strong>They are eating.</strong> — Ellos están comiendo.",
+          "<strong>We are learning English.</strong> — Estamos aprendiendo inglés."
+        ] },
+        { "type": "h2", "text": "Cómo añadir -ing (las reglas de ortografía)" },
+        { "type": "p", "html": "En la mayoría de los casos solo añades <strong>-ing</strong> al verbo. Pero hay dos ajustes ortográficos importantes que conviene memorizar." },
+        { "type": "ul", "items": [
+          "Regla general: <strong>go → going</strong> (ir → yendo), <strong>read → reading</strong> (leer → leyendo).",
+          "Si termina en <strong>-e</strong> muda, se quita la e: <strong>make → making</strong> (hacer), <strong>give → giving</strong> (dar).",
+          "Si termina en consonante + vocal + consonante acentuada, se dobla la consonante: <strong>run → running</strong> (correr), <strong>get → getting</strong> (conseguir), <strong>put → putting</strong> (poner)."
+        ] },
+        { "type": "h2", "text": "También forma sustantivos y adjetivos" },
+        { "type": "p", "html": "La forma <strong>-ing</strong> no sirve solo para acciones en curso. También crea sustantivos (el nombre de la actividad) y adjetivos (que describen). En el método Basic English esto multiplica lo que puedes decir con pocas palabras." },
+        { "type": "ul", "items": [
+          "<strong>Reading is good.</strong> — Leer es bueno. (sustantivo)",
+          "<strong>The running water.</strong> — El agua corriente. (adjetivo)",
+          "<strong>An interesting book.</strong> — Un libro interesante. (adjetivo)"
+        ] },
+        { "type": "callout", "title": "Error típico del hispanohablante", "html": "Cuidado al doblar la consonante. Muchos escriben <em>runing</em> o <em>geting</em>, pero lo correcto es <strong>running</strong> y <strong>getting</strong> (consonante doble). Y al revés, no dobles cuando termina en -e: es <strong>making</strong>, NO <em>makking</em> ni <em>makeing</em>." },
+        { "type": "prompt", "label": "Prompt · Práctica con -ing", "text": "Dame 10 verbos del inglés básico y pídeme que escriba su forma -ing. Luego corrígeme prestando atención a doblar la consonante (run→running) y quitar la e (make→making)." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Reglas de ortografía del -ing", "desc": "Guía con las tres reglas: añadir -ing, quitar la e muda y doblar la consonante.", "icon": "doc" },
+        { "kind": "doc", "title": "Inglés Básico (Ogden/Ghio)", "desc": "Cómo la terminación -ing amplía las 850 palabras para formar acciones, sustantivos y adjetivos.", "icon": "list" },
+        { "kind": "spark", "title": "Lista de verbos comunes en -ing", "desc": "Tarjetas de práctica con going, making, running, reading y más.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la forma -ing correcta de 'run' (correr)?",
+          "options": ["runing", "running", "running", "runeing"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Se dobla la consonante final: run → running.", "bad": "Se dobla la consonante: run → running." }
+        },
+        {
+          "q": "¿Cómo se forma el -ing de 'make' (hacer)?",
+          "options": ["makeing", "makking", "making", "makin"],
+          "correct": 2,
+          "feedback": { "good": "Muy bien. La -e muda se quita: make → making.", "bad": "Se quita la e muda: make → making." }
+        },
+        {
+          "q": "¿Qué frase significa \"Estoy aprendiendo inglés\"?",
+          "options": ["I learning English.", "I am learn English.", "I am learning English.", "I learn English."],
+          "correct": 2,
+          "feedback": { "good": "Exacto. to be + verbo-ing = acción en curso.", "bad": "Necesitas to be + el verbo en -ing: I am learning English." }
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "El adjetivo inglés (invariable)",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Aquí tienes una de las mejores noticias para el hispanohablante: el adjetivo inglés es <strong>invariable</strong>. No cambia por género ni por número. Una sola forma sirve para todo." },
+        { "type": "h2", "text": "El adjetivo no cambia" },
+        { "type": "p", "html": "En español decimos rojo, roja, rojos, rojas. En inglés solo existe <strong>red</strong>. La misma palabra vale para masculino, femenino, singular y plural. Menos formas que memorizar." },
+        { "type": "ul", "items": [
+          "<strong>a big house</strong> — una casa grande",
+          "<strong>big houses</strong> — casas grandes",
+          "<strong>a red car</strong> — un coche rojo",
+          "<strong>red cars</strong> — coches rojos",
+          "<strong>a happy girl</strong> — una niña feliz",
+          "<strong>happy boys</strong> — niños felices"
+        ] },
+        { "type": "h2", "text": "El adjetivo va DELANTE del sustantivo" },
+        { "type": "p", "html": "La otra regla clave: en inglés el adjetivo casi siempre va <strong>antes</strong> del sustantivo, al revés que en español. Decimos \"coche rojo\", pero en inglés es \"red car\" (rojo coche, literalmente)." },
+        { "type": "ul", "items": [
+          "<strong>a red car</strong> — un coche rojo (NO 'a car red')",
+          "<strong>a good idea</strong> — una buena idea",
+          "<strong>cold water</strong> — agua fría",
+          "<strong>an old man</strong> — un hombre viejo"
+        ] },
+        { "type": "h2", "text": "Una gran ventaja" },
+        { "type": "p", "html": "Como el adjetivo no concuerda, no tienes que preocuparte de si el sustantivo es masculino o femenino, singular o plural. Aprendes la palabra una vez y la usas siempre igual. Esto encaja perfecto con el espíritu de economía del Basic English." },
+        { "type": "blockquote", "text": "Small words, big ideas.", "cite": "— Basic English" },
+        { "type": "callout", "title": "Error típico del hispanohablante", "html": "Por costumbre del español, es muy frecuente poner el adjetivo detrás: <em>a car red</em> o <em>a house big</em>. ¡Es incorrecto! En inglés va delante: <strong>a red car</strong>, <strong>a big house</strong>. Y nunca le pongas -s al adjetivo: es <strong>red cars</strong>, NO <em>reds cars</em>." },
+        { "type": "prompt", "label": "Prompt · Práctica con adjetivos", "text": "Dame 8 parejas de sustantivo + adjetivo en español (por ejemplo 'casa grande') y pídeme que las traduzca al inglés colocando el adjetivo delante y sin cambiarlo por género o número." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El adjetivo invariable", "desc": "Hoja de práctica: el adjetivo va delante y no cambia por género ni número.", "icon": "doc" },
+        { "kind": "doc", "title": "Inglés Básico (Ogden/Ghio)", "desc": "Los adjetivos (qualities) dentro de las 850 palabras del Basic English.", "icon": "list" },
+        { "kind": "link", "title": "Orden de palabras: adjetivo + sustantivo", "desc": "Ejemplos visuales del orden correcto en inglés frente al español.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice \"un coche rojo\" en inglés?",
+          "options": ["a car red", "a red car", "a reds car", "a car reds"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. El adjetivo va delante del sustantivo.", "bad": "En inglés el adjetivo va antes: a red car." }
+        },
+        {
+          "q": "¿Cuál es el plural de \"a big house\" (una casa grande)?",
+          "options": ["bigs houses", "big houses", "bigs house", "houses big"],
+          "correct": 1,
+          "feedback": { "good": "Muy bien. El adjetivo no cambia: big houses.", "bad": "El adjetivo es invariable y va delante: big houses." }
+        },
+        {
+          "q": "¿Qué tiene de especial el adjetivo inglés frente al español?",
+          "options": ["Cambia por género y número", "Va detrás del sustantivo", "No cambia por género ni número", "Siempre lleva -s en plural"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. Es invariable: una sola forma para todo.", "bad": "El adjetivo inglés es invariable: no cambia por género ni número." }
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "Repaso y examen · Lección 1",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Has completado la primera lección del Módulo 2. Antes del examen, repasemos brevemente las tres ideas clave que viste: el verbo <strong>to be</strong>, la terminación <strong>-ing</strong> y el <strong>adjetivo invariable</strong>." },
+        { "type": "h2", "text": "Repaso 1 · El verbo to be" },
+        { "type": "p", "html": "El verbo <strong>to be</strong> equivale a <em>ser</em> y <em>estar</em>. Tiene tres formas en presente y nunca se omite." },
+        { "type": "ul", "items": [
+          "<strong>I am / I'm</strong> — yo soy/estoy",
+          "<strong>he, she, it is / he's</strong> — él, ella, ello es/está",
+          "<strong>we, you, they are / we're</strong> — nosotros, ustedes, ellos somos/estamos"
+        ] },
+        { "type": "h2", "text": "Repaso 2 · La terminación -ing" },
+        { "type": "p", "html": "Añade <strong>-ing</strong> para expresar acción en curso (con to be) y para formar sustantivos y adjetivos. Recuerda las reglas de ortografía." },
+        { "type": "ul", "items": [
+          "<strong>go → going</strong> — ir → yendo",
+          "<strong>make → making</strong> — hacer (se quita la e)",
+          "<strong>run → running</strong> — correr (se dobla la consonante)"
+        ] },
+        { "type": "h2", "text": "Repaso 3 · El adjetivo invariable" },
+        { "type": "p", "html": "El adjetivo no cambia por género ni número y va <strong>delante</strong> del sustantivo." },
+        { "type": "ul", "items": [
+          "<strong>a red car</strong> — un coche rojo",
+          "<strong>big houses</strong> — casas grandes"
+        ] },
+        { "type": "callout", "title": "Antes del examen, recuerda", "html": "Los tres errores que más cometemos los hispanohablantes: (1) omitir el verbo to be (<em>I happy</em> ✗ → <strong>I am happy</strong> ✓); (2) ortografía del -ing (<strong>running</strong>, <strong>making</strong>); (3) poner el adjetivo detrás (<em>a car red</em> ✗ → <strong>a red car</strong> ✓)." },
+        { "type": "p", "html": "Cuando te sientas listo, responde el examen de 3 preguntas. ¡Mucha suerte! — <em>Good luck!</em>" },
+        { "type": "prompt", "label": "Prompt · Simulacro de examen", "text": "Hazme un mini examen de 6 preguntas mezclando el verbo to be, la terminación -ing y los adjetivos invariables del inglés básico. Corrige cada respuesta y explícame los errores en español." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Resumen de la Lección 1", "desc": "Una hoja con to be, las reglas del -ing y el adjetivo invariable.", "icon": "doc" },
+        { "kind": "doc", "title": "Inglés Básico (Ogden/Ghio)", "desc": "Repaso de operadores y cualidades dentro del método Basic English de 850 palabras.", "icon": "list" },
+        { "kind": "spark", "title": "Tarjetas de repaso mezcladas", "desc": "Práctica combinada de to be, -ing y adjetivos para preparar el examen.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué frase es completamente correcta?",
+          "options": ["She is making a big cake.", "She making a big cake.", "She is making a cake big.", "She is makeing a big cake."],
+          "correct": 0,
+          "feedback": { "good": "Perfecto. to be + making (sin e), y el adjetivo big delante.", "bad": "Lo correcto: She is making a big cake. (to be presente, making sin e, big delante)." }
+        },
+        {
+          "q": "Traduce: \"Ellos están corriendo en la casa grande.\"",
+          "options": ["They running in the house big.", "They are runing in the big house.", "They are running in the big house.", "They are running in the house big."],
+          "correct": 2,
+          "feedback": { "good": "Excelente. are + running (consonante doble) y big delante de house.", "bad": "Lo correcto: They are running in the big house." }
+        },
+        {
+          "q": "¿Cuál contiene un error?",
+          "options": ["I'm reading a good book.", "He is a happy boy.", "We are old friends.", "The cars red are fast."],
+          "correct": 3,
+          "feedback": { "good": "Bien visto. El adjetivo va delante: the red cars are fast.", "bad": "El error está en 'the cars red': debe ser 'the red cars' (adjetivo delante)." }
+        }
+      ]
+    }
+  ]
+}

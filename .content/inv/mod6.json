@@ -1,0 +1,149 @@
+{
+  "lessons": [
+    {
+      "id": "6.1",
+      "title": "Las 4 comprobaciones esenciales",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "Antes de leerte cien páginas de un informe anual, conviene pasar cada empresa por un <strong>filtro rápido</strong>. Estas cuatro comprobaciones no te dicen si algo es una gran inversión, pero sí te ahorran horas descartando lo que claramente no vale la pena. Piensa en ellas como el <strong>portero de discoteca</strong>: no deciden quién baila, pero deciden quién entra."},
+        {"type": "h2", "text": "1. Mira el gráfico a 5-10 años"},
+        {"type": "p", "html": "El primer vistazo es al <strong>gráfico de largo plazo</strong>. No para adivinar el futuro, sino para leer el pasado: si una empresa ha subido de forma sostenida durante muchos años, casi siempre hay una <strong>buena historia detrás</strong> (un negocio que gana más dinero cada año). Un gráfico plano o descendente durante una década es una señal de que algo estructural no funciona. Ojo: un buen pasado no garantiza un buen futuro, pero es un buen punto de partida para investigar el <em>por qué</em>."},
+        {"type": "h2", "text": "2. ¿El sector tiene futuro?"},
+        {"type": "p", "html": "Una empresa excelente en un sector que se apaga es como remar contra corriente. Pregúntate: dentro de diez años, ¿la gente seguirá necesitando lo que vende esta empresa? Hay sectores en <strong>declive estructural</strong> (por tecnología, hábitos o regulación) donde hasta el mejor gestor lo tiene muy difícil. No necesitas modas ni promesas revolucionarias: basta con negocios cuya <strong>demanda sea duradera</strong>."},
+        {"type": "h2", "text": "3. Vigila la valoración"},
+        {"type": "p", "html": "Una gran empresa a un <strong>precio absurdo</strong> puede ser una mala inversión. En value investing, el precio que pagas determina buena parte de tu rentabilidad futura. No hace falta un cálculo perfecto: basta con un rango razonable. Si el mercado ya descuenta un futuro brillante y sin sobresaltos, el <strong>margen de error</strong> desaparece. Comprar barato no es tacañería: es tu red de seguridad."},
+        {"type": "h2", "text": "4. El riesgo primero"},
+        {"type": "p", "html": "Buffett lo resume así: la primera regla es no perder dinero. Antes de soñar con la ganancia, mira lo que puede <strong>salir mal</strong>. Dos filtros sencillos y poderosos: ¿tiene <strong>poca o ninguna deuda</strong>? y ¿gana dinero de verdad (beneficios reales, no promesas)? Una empresa sin deuda y con beneficios difícilmente quiebra; una muy endeudada y sin ganancias puede desaparecer en la próxima crisis."},
+        {"type": "blockquote", "text": "Regla número uno: nunca pierdas dinero. Regla número dos: nunca olvides la regla número uno.", "cite": "— Warren Buffett"},
+        {"type": "callout", "title": "El orden importa", "html": "Fíjate en que el riesgo va al final de la lista pero es lo <strong>primero</strong> que descarta. Si una empresa suspende en deuda o beneficios, no importa lo bonito que sea su gráfico o su sector: no pasa el filtro. Estas cuatro comprobaciones se hacen en <strong>cinco minutos</strong> y te evitan enamorarte de historias que los números no sostienen."},
+        {"type": "prompt", "label": "Prompt · Filtro de 5 minutos", "text": "Elige una empresa que te interese y pásala por las cuatro comprobaciones: gráfico a 5-10 años, futuro del sector, valoración razonable y riesgo (deuda y beneficios). ¿Pasa el filtro o se cae en alguna? Justifica cada una en una frase."}
+      ],
+      "resources": [
+        {"kind": "doc", "title": "Checklist: las 4 comprobaciones esenciales", "desc": "Hoja imprimible para pasar cualquier empresa por el filtro rápido antes de estudiarla a fondo.", "icon": "list"},
+        {"kind": "link", "title": "One Up on Wall Street — Peter Lynch", "desc": "Enfoque práctico para separar rápido las historias buenas de las malas.", "icon": "link"},
+        {"kind": "spark", "title": "Ejercicio: descarta cinco empresas", "desc": "Aplica el filtro a cinco compañías y quédate solo con las que superen las cuatro comprobaciones.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "Según Buffett, ¿qué debe mirar el inversor antes que la ganancia potencial?", "options": ["El gráfico de la última semana", "El riesgo: lo que puede salir mal", "La opinión de los analistas", "El logotipo de la empresa"], "correct": 1, "feedback": {"good": "Correcto: primero el riesgo. Si evitas las pérdidas grandes, las ganancias llegan solas.", "bad": "Recuerda la regla número uno de Buffett: primero mirar el riesgo, no perder dinero."}},
+        {"q": "¿Qué sugiere normalmente un gráfico que ha subido de forma sostenida durante 5-10 años?", "options": ["Que el precio bajará seguro", "Que suele haber una buena historia de negocio detrás", "Que la empresa no tiene deuda con certeza", "Que hay que comprar sin investigar más"], "correct": 1, "feedback": {"good": "Exacto: un buen gráfico de largo plazo suele reflejar un negocio que gana más cada año, aunque hay que investigar el porqué.", "bad": "Un ascenso sostenido a largo plazo suele indicar una buena historia detrás, no una garantía ni una orden de compra."}},
+        {"q": "¿Por qué importa vigilar la valoración aunque la empresa sea excelente?", "options": ["Porque el precio no afecta a la rentabilidad", "Porque pagar un precio absurdo elimina el margen de error", "Porque las empresas caras nunca quiebran", "Porque la valoración solo importa en cripto"], "correct": 1, "feedback": {"good": "Así es: el precio que pagas define buena parte de tu rentabilidad futura y tu margen de seguridad.", "bad": "Una gran empresa a un precio absurdo puede ser mala inversión: el precio elimina o crea el margen de error."}}
+      ]
+    },
+    {
+      "id": "6.2",
+      "title": "Copiar a los mejores: 13F, Dataroma y cartas",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "No tienes que inventar cada idea desde cero. El propio Munger recomendaba <strong>aprender de los mejores</strong>, y una forma sensata de generar ideas es mirar <strong>qué compran los grandes inversores</strong>. No para copiar a ciegas, sino para tener una lista de candidatos ya filtrados por gente que dedica su vida a esto."},
+        {"type": "h2", "text": "Los informes 13F"},
+        {"type": "p", "html": "En Estados Unidos, los grandes fondos están obligados a publicar cada trimestre un documento llamado <strong>13F</strong>: una lista de las acciones que tienen en cartera. Es información <strong>pública y gratuita</strong>. Gracias a ella puedes ver, con cierto retraso, qué compró o vendió un inversor que admiras. Es como mirar la lista de la compra de los mejores cocineros del mundo."},
+        {"type": "h2", "text": "Webs como Dataroma"},
+        {"type": "p", "html": "Leer los 13F en bruto es tedioso. Por eso existen webs como <strong>Dataroma</strong> que los recopilan y ordenan por inversor: puedes ver la cartera de figuras conocidas del value investing, sus movimientos recientes y qué acciones se repiten entre varios de ellos. Cuando <strong>varios buenos inversores</strong> coinciden en una misma empresa, merece la pena mirarla con atención."},
+        {"type": "h2", "text": "Las cartas trimestrales"},
+        {"type": "p", "html": "Muchos gestores escriben <strong>cartas a sus inversores</strong> explicando por qué compraron o vendieron algo. Ahí está el oro: no solo <em>qué</em> compraron, sino <strong>por qué</strong>. Leer estas cartas es una clase gratuita de razonamiento inversor. Las cartas de Buffett a los accionistas de Berkshire son el ejemplo más famoso, pero hay decenas de gestores que comparten su tesis con claridad."},
+        {"type": "blockquote", "text": "Es notable cuánta ventaja de largo plazo obtiene gente como nosotros por tratar de ser consistentemente no estúpidos, en lugar de muy inteligentes.", "cite": "— Charlie Munger"},
+        {"type": "h2", "text": "Tu ventaja: el tamaño pequeño"},
+        {"type": "p", "html": "Aquí viene el matiz clave, y es una <strong>buena noticia</strong> para ti. Estos gigantes gestionan miles de millones, así que <strong>no pueden</strong> comprar empresas pequeñas: moverían el precio ellos solos. Tú, con poco capital, puedes ir a <strong>sitios donde ellos no caben</strong>. Copia su <em>razonamiento</em>, no necesariamente sus acciones concretas: muchas de tus mejores oportunidades serán demasiado pequeñas para su radar."},
+        {"type": "callout", "title": "Copiar con cabeza", "html": "Ver que un gran inversor compró algo <strong>no es una orden de compra</strong>. El 13F llega con semanas de retraso, no explica el porqué y quizá sea una posición pequeña dentro de su cartera. Úsalo como <strong>fuente de ideas</strong>, no como atajo: cada empresa que encuentres así debe pasar igualmente tu propio filtro."},
+        {"type": "prompt", "label": "Prompt · Rastrea a un inversor", "text": "Elige un inversor value que admires, busca su cartera pública (por ejemplo en Dataroma) y quédate con una empresa que se repita o que te llame la atención. Explica en tres frases por qué crees que la tiene, antes de mirar su carta."}
+      ],
+      "resources": [
+        {"kind": "link", "title": "Dataroma", "desc": "Agregador gratuito de carteras (13F) de inversores value reconocidos, ordenadas y con sus movimientos.", "icon": "link"},
+        {"kind": "doc", "title": "Guía: cómo leer un 13F", "desc": "Qué es, cada cuánto se publica, qué muestra y qué limitaciones tiene esta información pública.", "icon": "list"},
+        {"kind": "spark", "title": "Ejercicio: busca coincidencias", "desc": "Encuentra una empresa que aparezca en la cartera de al menos tres inversores value distintos.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "¿Qué es un informe 13F?", "options": ["Un impuesto sobre acciones", "Una lista pública y trimestral de las acciones de un gran fondo", "Un tipo de acción sin voto", "Una comisión que cobran los brokers"], "correct": 1, "feedback": {"good": "Correcto: el 13F es la declaración pública y trimestral de las posiciones de los grandes fondos en EE. UU.", "bad": "El 13F no es un impuesto ni una comisión: es la lista pública de acciones de un gran fondo."}},
+        {"q": "¿Cuál es la principal ventaja del inversor pequeño frente a los grandes fondos?", "options": ["Tiene más información privilegiada", "Puede invertir en empresas pequeñas donde ellos no caben", "Paga menos impuestos siempre", "Nunca se equivoca"], "correct": 1, "feedback": {"good": "Exacto: con poco capital puedes ir a empresas pequeñas que quedan fuera del radar de los grandes.", "bad": "La ventaja del pequeño es de tamaño: puede comprar empresas pequeñas donde los gigantes no caben."}},
+        {"q": "¿Cómo conviene usar el hecho de que un gran inversor compró una acción?", "options": ["Como una orden de compra inmediata", "Como fuente de ideas que debes filtrar tú mismo", "Como garantía de rentabilidad", "Como motivo para invertir todo tu capital"], "correct": 1, "feedback": {"good": "Así es: es una fuente de ideas con retraso y sin explicación; cada empresa debe pasar tu propio filtro.", "bad": "Un 13F llega tarde y sin el porqué: es fuente de ideas, no una orden de compra ni una garantía."}}
+      ]
+    },
+    {
+      "id": "6.3",
+      "title": "Newsletters y fuentes con poco dinero",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "Los grandes fondos aparecen en los 13F, pero hay otro mundo muy valioso: el de los <strong>inversores privados</strong> que gestionan su propio dinero y comparten sus ideas gratis. Muchos de ellos se centran precisamente en las empresas pequeñas que a ti te interesan, porque comparten tu misma <strong>ventaja de tamaño</strong>."},
+        {"type": "h2", "text": "Newsletters gratuitas"},
+        {"type": "p", "html": "Existen <strong>boletines (newsletters)</strong> escritos por inversores particulares que publican sus tesis de inversión, sus errores y su forma de pensar. Muchos son gratuitos o tienen una parte gratuita muy generosa. Leerlos de forma regular es como sentarte al lado de alguien que piensa en voz alta sobre negocios. Elige pocos y buenos: la calidad importa más que la cantidad."},
+        {"type": "h2", "text": "X (Twitter) y las comunidades"},
+        {"type": "p", "html": "En <strong>X (antes Twitter)</strong> hay una comunidad muy activa de inversores value que comparten análisis, debaten tesis y señalan empresas poco conocidas. Es una fuente riquísima de ideas <strong>gratis</strong>, pero también un lugar ruidoso: conviven excelentes analistas con vendedores de humo. Sigue a quien <strong>razona y muestra sus errores</strong>, y desconfía de quien solo promete ganancias fáciles."},
+        {"type": "h2", "text": "La IA para digerir una tesis"},
+        {"type": "p", "html": "Aquí llega un adelanto de lo que verás en el módulo dedicado a Claude. Cuando encuentres una tesis larga (una carta, un hilo, un informe), puedes pedirle a una <strong>IA que te la resuma</strong> en segundos: los puntos clave, los riesgos y las cifras principales. No sustituye a tu criterio, pero te ahorra tiempo y te ayuda a <strong>decidir qué merece un estudio profundo</strong> y qué puedes descartar."},
+        {"type": "blockquote", "text": "La mejor inversión que puedes hacer es en ti mismo. Cuanto más aprendes, más ganas.", "cite": "— Warren Buffett"},
+        {"type": "h2", "text": "Filtrar el ruido"},
+        {"type": "p", "html": "Con tantas fuentes gratuitas, el problema deja de ser encontrar ideas y pasa a ser <strong>filtrarlas</strong>. Una idea ajena es solo un punto de partida: nadie va a hacer tu trabajo por ti. Usa las newsletters y X para <strong>generar candidatos</strong>, la IA para digerirlos rápido y tu propio filtro (el de la lección 6.1) para decidir. La disciplina de no fiarte de nadie a ciegas es lo que te protege."},
+        {"type": "callout", "title": "Cuidado con los intereses ocultos", "html": "Cuando alguien recomienda una acción en internet, pregúntate: <strong>¿tiene algún interés en que suba?</strong> Muchas veces sí, y no siempre lo dice. Eso no invalida la idea, pero te obliga a <strong>verificarla por tu cuenta</strong>. Trata cada recomendación gratuita como una pista para investigar, nunca como una conclusión."},
+        {"type": "prompt", "label": "Prompt · Resume una tesis", "text": "Encuentra una tesis de inversión (una carta, un hilo o un artículo). Pide a una IA que te la resuma en cinco puntos: negocio, por qué es barata, principales riesgos, cifras clave y qué debería comprobar tú antes de confiar en ella."}
+      ],
+      "resources": [
+        {"kind": "link", "title": "X (Twitter) · comunidad value", "desc": "Cuentas de inversores que comparten análisis y tesis; sigue a quien razona y muestra sus errores.", "icon": "link"},
+        {"kind": "doc", "title": "Lista: fuentes gratuitas de ideas", "desc": "Newsletters, foros y comunidades gratuitas para generar candidatos con poco capital.", "icon": "list"},
+        {"kind": "spark", "title": "Ejercicio: cría tu propio radar", "desc": "Selecciona tres fuentes de calidad y descarta las que solo prometen ganancias sin explicar riesgos.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "¿Por qué los inversores privados con poco capital son una buena fuente de ideas para ti?", "options": ["Porque tienen información privilegiada", "Porque comparten tu ventaja de tamaño y miran empresas pequeñas", "Porque nunca se equivocan", "Porque cobran por cada acierto"], "correct": 1, "feedback": {"good": "Correcto: comparten tu ventaja de tamaño, así que suelen mirar las empresas pequeñas que a ti te interesan.", "bad": "Su valor está en que comparten tu ventaja de tamaño y suelen cubrir empresas pequeñas."}},
+        {"q": "¿Para qué sirve pedirle a una IA que resuma una tesis de inversión?", "options": ["Para que decida por ti sin revisar nada", "Para digerirla rápido y decidir qué merece estudio profundo", "Para garantizar que la inversión será rentable", "Para sustituir por completo tu criterio"], "correct": 1, "feedback": {"good": "Exacto: la IA te ahorra tiempo y te ayuda a filtrar, pero la decisión y la verificación siguen siendo tuyas.", "bad": "La IA resume y agiliza, pero no decide ni garantiza nada: tu criterio sigue siendo imprescindible."}},
+        {"q": "Ante una recomendación gratuita en internet, ¿qué actitud es la más sensata?", "options": ["Comprar de inmediato", "Verificarla tú mismo y preguntarte qué interés tiene quien la da", "Ignorar todas las ideas ajenas por sistema", "Confiar si tiene muchos seguidores"], "correct": 1, "feedback": {"good": "Así es: úsala como pista para investigar y comprueba si quien la da tiene intereses ocultos.", "bad": "Una recomendación gratuita es una pista para verificar, no una conclusión; ojo con los intereses ocultos."}}
+      ]
+    },
+    {
+      "id": "6.4",
+      "title": "Invertir en lo que conoces (Lynch)",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "Peter Lynch, uno de los mejores inversores de la historia, popularizó una idea tan sencilla como poderosa: <strong>invierte en lo que conoces</strong>. Muchas grandes inversiones no nacen en una pantalla de Wall Street, sino en el <strong>supermercado, en tu trabajo o en lo que usas cada día</strong>. Tu vida cotidiana es un radar de oportunidades que los analistas de traje no siempre tienen."},
+        {"type": "h2", "text": "La ventaja de la vida cotidiana"},
+        {"type": "p", "html": "Tú notas antes que nadie cuándo una tienda está siempre llena, cuándo un producto nuevo arrasa entre tus amigos o cuándo la marca de tu sector empieza a comerse a las demás. Esa observación de primera mano es una <strong>ventaja real</strong>. Lynch descubrió muchas de sus mejores acciones así: viendo qué compraba su familia o qué producto no paraba de crecer a su alrededor."},
+        {"type": "h2", "text": "Tu círculo de competencia"},
+        {"type": "p", "html": "Cada persona entiende bien unas cuantas cosas: su profesión, sus aficiones, los productos que usa. Ese es tu <strong>círculo de competencia</strong>. Dentro de él, evalúas mejor que la media si un negocio tiene sentido, si un producto es realmente bueno y si la competencia aprieta. Fuera de él, estás en desventaja. Invertir en lo que conoces es, sobre todo, <strong>jugar en tu propio campo</strong>."},
+        {"type": "h2", "text": "El aviso importante"},
+        {"type": "p", "html": "Aquí viene la parte honesta y crucial: <strong>\"me gusta el producto\" es solo el principio</strong>, nunca la conclusión. Una gran empresa como negocio puede ser una <strong>mala inversión</strong> si está muy endeudada, no gana dinero o cotiza carísima. Que te encante el café de una cadena no significa que sus acciones sean una buena compra. La observación te da la <strong>idea</strong>; los números deciden."},
+        {"type": "blockquote", "text": "Detrás de cada acción hay una empresa. Averigua qué está haciendo.", "cite": "— Peter Lynch"},
+        {"type": "h2", "text": "De la corazonada a la tesis"},
+        {"type": "p", "html": "El camino correcto es este: una observación cotidiana te da una <strong>corazonada</strong>; entonces abres el capó y revisas los números (deuda, beneficios, valoración, futuro del sector). Si la empresa también supera esa prueba, tienes una <strong>tesis</strong>, no solo un gusto. Lynch insistía en hacer los deberes: la ventaja de conocer el producto se desperdicia si te saltas la verificación."},
+        {"type": "callout", "title": "Cómo convertir un gusto en una inversión", "html": "Cuando algo te entusiasme como consumidor, hazte estas preguntas antes de invertir: ¿la <strong>empresa</strong> detrás gana dinero de verdad? ¿tiene deuda manejable? ¿está el precio en un rango razonable? ¿el sector tiene futuro? Si el producto te gusta <em>y</em> los números acompañan, tienes algo. Si solo te gusta el producto, tienes una idea a medio hacer."},
+        {"type": "prompt", "label": "Prompt · Del carrito a la tesis", "text": "Piensa en un producto o tienda que uses y admires. Explica primero por qué te gusta como consumidor. Después investiga la empresa detrás: ¿gana dinero, cuánta deuda tiene y a qué precio cotiza? ¿Sigue pareciéndote buena inversión?"}
+      ],
+      "resources": [
+        {"kind": "link", "title": "One Up on Wall Street — Peter Lynch", "desc": "El clásico donde Lynch desarrolla la idea de invertir en lo que conoces y hacer los deberes.", "icon": "link"},
+        {"kind": "doc", "title": "Plantilla: de la observación a la tesis", "desc": "Guía para pasar de \"me gusta el producto\" a comprobar deuda, beneficios, valoración y sector.", "icon": "list"},
+        {"kind": "spark", "title": "Ejercicio: tu círculo de competencia", "desc": "Anota tres sectores que entiendas bien por trabajo o afición y busca una empresa en cada uno.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "¿Qué significa la idea de Lynch de \"invertir en lo que conoces\"?", "options": ["Comprar solo acciones famosas", "Aprovechar tu observación cotidiana como fuente de ideas", "Invertir únicamente en tu propio país", "Copiar siempre a los grandes fondos"], "correct": 1, "feedback": {"good": "Correcto: tu vida diaria (trabajo, compras, aficiones) es un radar de ideas dentro de tu círculo de competencia.", "bad": "No se trata de acciones famosas ni de tu país: es usar tu observación cotidiana como fuente de ideas."}},
+        {"q": "Según la lección, \"me gusta el producto\" es...", "options": ["Suficiente para comprar la acción", "Solo el principio; falta verificar con los números", "Una señal de venta", "Irrelevante para invertir"], "correct": 1, "feedback": {"good": "Exacto: el gusto da la idea, pero deuda, beneficios y valoración deciden si es buena inversión.", "bad": "Que te guste el producto es solo el inicio: hay que verificar la empresa con los números."}},
+        {"q": "¿Qué es el \"círculo de competencia\"?", "options": ["El grupo de amigos que invierten contigo", "El conjunto de temas y negocios que entiendes bien", "Un índice bursátil", "El límite de dinero que puedes invertir"], "correct": 1, "feedback": {"good": "Así es: es lo que entiendes de verdad (tu profesión, aficiones, productos), donde juegas con ventaja.", "bad": "El círculo de competencia es el conjunto de temas que entiendes bien, no un índice ni un grupo de amigos."}}
+      ]
+    },
+    {
+      "id": "6.5",
+      "title": "Small caps: el premio del tamaño",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "Las <strong>small caps</strong> son las compañías pequeñas de la bolsa (empresas de valor de mercado reducido). Suenan menos glamurosas que los gigantes conocidos, pero esconden una de las mejores oportunidades para el inversor con poco capital. Históricamente, <strong>de media y a largo plazo, las pequeñas han batido a las grandes</strong>. Aquí es donde tu tamaño se convierte en superpoder."},
+        {"type": "h2", "text": "Menos cobertura, más ineficiencia"},
+        {"type": "p", "html": "Las grandes empresas las siguen decenas de analistas: su precio suele estar bastante <strong>ajustado</strong> a lo que se sabe de ellas. Las pequeñas, en cambio, apenas tienen seguimiento. Menos ojos mirando significa <strong>más ineficiencias</strong>: precios que no reflejan del todo el valor real. Y en esas ineficiencias es donde el inversor paciente encuentra <strong>gangas</strong> que en las grandes ya han desaparecido."},
+        {"type": "h2", "text": "Más margen para crecer"},
+        {"type": "p", "html": "A una empresa gigante le cuesta muchísimo <strong>duplicar su tamaño</strong>: ya vende en medio mundo. A una empresa pequeña y sólida le queda <strong>mucho recorrido</strong> por delante. Es más fácil pasar de pequeño a mediano que de gigante a doble de gigante. Ese margen de crecimiento es una de las razones por las que, bien elegidas, las small caps pueden ofrecer rentabilidades mayores."},
+        {"type": "h2", "text": "Tu ventaja frente a los grandes fondos"},
+        {"type": "p", "html": "Recuerda la lección 6.2: los grandes fondos <strong>no pueden</strong> invertir en compañías demasiado pequeñas sin distorsionar su precio. Eso deja un terreno de juego enorme <strong>libre de gigantes</strong>, justo donde tú sí puedes entrar con tu capital modesto. Es un raro caso en el que ser pequeño es una <strong>ventaja competitiva</strong>, no una limitación."},
+        {"type": "blockquote", "text": "Las grandes empresas no dan grandes movimientos. Encontrarás tus mayores ganancias en las compañías más pequeñas.", "cite": "— Peter Lynch"},
+        {"type": "h2", "text": "Los riesgos, sin adornos"},
+        {"type": "p", "html": "Ahora la parte honesta: las small caps también son <strong>más arriesgadas</strong>. Tienen <strong>más volatilidad</strong> (su precio se mueve con violencia en ambas direcciones) y <strong>menos liquidez</strong> (a veces cuesta comprar o vender sin mover el precio). Una empresa pequeña puede tener menos colchón para aguantar una crisis. Por eso aquí el filtro de riesgo de la lección 6.1 (poca deuda, beneficios reales) es aún más importante."},
+        {"type": "callout", "title": "Pequeñas, sí; frágiles, no", "html": "El premio del tamaño no es \"compra cualquier cosa pequeña\". Es \"busca en un terreno con más gangas, pero <strong>selecciona con más rigor</strong>\". Prioriza pequeñas empresas <strong>con beneficios, poca deuda y un negocio comprensible</strong>. Y ajusta el tamaño de tu posición a su mayor volatilidad: la calidad y la diversificación son tu red de seguridad."},
+        {"type": "prompt", "label": "Prompt · Caza una small cap", "text": "Busca una empresa pequeña dentro de un sector que entiendas. Comprueba su deuda, sus beneficios y si el negocio es comprensible. Después evalúa su volatilidad y liquidez. ¿Es una pequeña sólida o una pequeña frágil? Justifica tu conclusión."}
+      ],
+      "resources": [
+        {"kind": "doc", "title": "Guía: qué es una small cap", "desc": "Definición, por qué han batido de media a las grandes y qué mirar antes de entrar.", "icon": "list"},
+        {"kind": "link", "title": "One Up on Wall Street — Peter Lynch", "desc": "Lynch explica por qué las compañías pequeñas ofrecen las mayores oportunidades (y sus riesgos).", "icon": "link"},
+        {"kind": "spark", "title": "Ejercicio: pequeña sólida vs frágil", "desc": "Compara dos small caps del mismo sector: una con beneficios y poca deuda, otra sin ellos.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "¿Qué han hecho históricamente, de media y a largo plazo, las small caps frente a las grandes?", "options": ["Han rendido siempre menos", "Han batido de media a las grandes", "Han rendido exactamente igual", "Nunca se pueden comparar"], "correct": 1, "feedback": {"good": "Correcto: de media y a largo plazo, las pequeñas han batido a las grandes, aunque con más riesgo.", "bad": "Históricamente, de media y a largo plazo, las small caps han batido a las grandes."}},
+        {"q": "¿Por qué suele haber más ineficiencias (gangas) en las small caps?", "options": ["Porque tienen más deuda", "Porque las siguen muchos menos analistas", "Porque nunca caen de precio", "Porque los grandes fondos las compran todas"], "correct": 1, "feedback": {"good": "Exacto: menos cobertura significa precios menos ajustados, y ahí aparecen oportunidades.", "bad": "La clave es la menor cobertura: menos analistas mirando dejan más ineficiencias."}},
+        {"q": "¿Cuáles son los riesgos principales de las small caps?", "options": ["Ninguno, son inversiones seguras", "Más volatilidad y menos liquidez", "Que las siguen demasiados analistas", "Que no pueden crecer"], "correct": 1, "feedback": {"good": "Así es: mayor volatilidad y menor liquidez; por eso el filtro de deuda y beneficios es aún más crucial.", "bad": "Las small caps no son seguras: su riesgo está en más volatilidad y menos liquidez."}}
+      ]
+    }
+  ]
+}

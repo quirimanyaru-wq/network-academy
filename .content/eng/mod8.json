@@ -1,0 +1,223 @@
+{
+  "lessons": [
+    {
+      "id": "8.1",
+      "title": "Pronombres personales (sujeto y objeto)",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "En inglés los pronombres personales cambian de forma según su función en la oración. Hay una forma de <strong>sujeto</strong> (quien realiza la acción) y una forma de <strong>objeto</strong> (quien recibe la acción). En español también ocurre algo parecido (yo / me, mí), pero en inglés es muy regular y conviene memorizar las dos columnas juntas." },
+        { "type": "h2", "text": "Pronombres de sujeto" },
+        { "type": "p", "html": "El pronombre de sujeto va normalmente <strong>delante del verbo</strong> y nos dice quién hace la acción." },
+        { "type": "ul", "items": [
+          "<strong>I</strong> work here. — Yo trabajo aquí.",
+          "<strong>You</strong> are my friend. — Tú eres mi amigo.",
+          "<strong>He / She</strong> is tired. — Él / Ella está cansado(a).",
+          "<strong>It</strong> is a good book. — Es un buen libro.",
+          "<strong>We / They</strong> have time. — Nosotros / Ellos tenemos tiempo."
+        ] },
+        { "type": "h2", "text": "Pronombres de objeto" },
+        { "type": "p", "html": "El pronombre de objeto va <strong>después del verbo</strong> o después de una preposición, y nos dice quién recibe la acción." },
+        { "type": "ul", "items": [
+          "I see <strong>him</strong>. — Yo lo veo (a él).",
+          "He sees <strong>me</strong>. — Él me ve (a mí).",
+          "She gave it to <strong>us</strong>. — Ella nos lo dio.",
+          "We know <strong>them</strong>. — Nosotros los conocemos.",
+          "Call <strong>her</strong>, please. — Llámala, por favor."
+        ] },
+        { "type": "callout", "title": "Truco para no confundirte", "html": "Si está <strong>antes del verbo</strong> (hace la acción) usa la columna de sujeto: <em>I, you, he, she, it, we, they</em>. Si está <strong>después del verbo</strong> o de una preposición (recibe la acción) usa la de objeto: <em>me, you, him, her, it, us, them</em>. Fíjate: <strong>I</strong> see <strong>him</strong> / <strong>He</strong> sees <strong>me</strong>." },
+        { "type": "blockquote", "html": "Nota: <strong>you</strong> e <strong>it</strong> son iguales en ambas columnas, así que solo tienes que aprender bien las demás." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Tabla de pronombres sujeto/objeto", "desc": "Las dos columnas enfrentadas con ejemplos y traducción.", "icon": "table" },
+        { "kind": "doc", "title": "Inglés Básico (Ogden/Ghio) — pronombres", "desc": "Los pronombres dentro de las 850 palabras del Basic English.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: I/he/me/him", "desc": "Ejercicios para elegir sujeto u objeto en cada hueco.", "icon": "bolt" }
+      ],
+      "quiz": [
+        {
+          "q": "Completa: \"___ sees me.\" (Él me ve)",
+          "options": ["Him", "He", "His", "Me"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: el que hace la acción va delante del verbo, forma de sujeto: He.", "bad": "El sujeto (quien ve) va antes del verbo y usa la forma de sujeto: He." }
+        },
+        {
+          "q": "Completa: \"I know ___.\" (Yo los conozco)",
+          "options": ["they", "their", "them", "theirs"],
+          "correct": 2,
+          "feedback": { "good": "Muy bien: después del verbo se usa la forma de objeto: them.", "bad": "Después del verbo va la forma de objeto: them (a ellos)." }
+        },
+        {
+          "q": "¿Cuál es la forma de objeto de \"she\"?",
+          "options": ["her", "she", "hers", "him"],
+          "correct": 0,
+          "feedback": { "good": "Exacto: she (sujeto) → her (objeto).", "bad": "La forma de objeto de she es her: I see her (la veo a ella)." }
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "Here y there · some y any",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "En esta lección verás dos parejas muy útiles. Primero los adverbios de lugar <strong>here</strong> (aquí) y <strong>there</strong> (allí). Después <strong>some</strong> y <strong>any</strong>, que usamos para hablar de una cantidad indefinida (algo de, algunos), pero en contextos distintos." },
+        { "type": "h2", "text": "Here y there" },
+        { "type": "ul", "items": [
+          "Come <strong>here</strong>. — Ven aquí.",
+          "The book is <strong>there</strong>. — El libro está allí.",
+          "<strong>Here</strong> is your coffee. — Aquí está tu café.",
+          "I live <strong>here</strong>; she lives <strong>there</strong>. — Yo vivo aquí; ella vive allí."
+        ] },
+        { "type": "h2", "text": "Some y any" },
+        { "type": "p", "html": "Usamos <strong>some</strong> en oraciones <strong>afirmativas</strong> y <strong>any</strong> en oraciones <strong>negativas</strong> y en <strong>preguntas</strong>." },
+        { "type": "ul", "items": [
+          "I have <strong>some</strong> money. — Tengo algo de dinero.",
+          "I don't have <strong>any</strong> money. — No tengo nada de dinero.",
+          "Do you have <strong>any</strong> water? — ¿Tienes (algo de) agua?",
+          "We need <strong>some</strong> help. — Necesitamos algo de ayuda."
+        ] },
+        { "type": "h2", "text": "Compuestos: something / anything, someone / anyone" },
+        { "type": "p", "html": "La misma regla se aplica a las palabras compuestas con <strong>some-</strong> y <strong>any-</strong>." },
+        { "type": "ul", "items": [
+          "I want <strong>something</strong>. — Quiero algo.",
+          "I don't want <strong>anything</strong>. — No quiero nada.",
+          "<strong>Someone</strong> is here. — Alguien está aquí.",
+          "Is <strong>anyone</strong> there? — ¿Hay alguien allí?"
+        ] },
+        { "type": "callout", "title": "Regla rápida", "html": "<strong>some</strong> → frases afirmativas (I have <em>some</em>). <strong>any</strong> → negativas y preguntas (I don't have <em>any</em> / Do you have <em>any</em>?). Lo mismo con <em>something/anything</em> y <em>someone/anyone</em>." }
+      ],
+      "resources": [
+        { "kind": "link", "title": "some vs any — guía visual", "desc": "Cuándo usar cada uno con ejemplos afirmativos, negativos y preguntas.", "icon": "link" },
+        { "kind": "pdf", "title": "Inglés Básico (Ogden/Ghio) — some/any", "desc": "El uso de some y any dentro del vocabulario básico de 850 palabras.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: some / any / -thing / -one", "desc": "Completa frases eligiendo la palabra correcta.", "icon": "bolt" }
+      ],
+      "quiz": [
+        {
+          "q": "Completa: \"I don't have ___ money.\"",
+          "options": ["some", "any", "something", "someone"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: en negativas usamos any.", "bad": "En oraciones negativas se usa any: I don't have any money." }
+        },
+        {
+          "q": "Completa: \"Do you have ___ questions?\"",
+          "options": ["some", "any", "anyone", "somewhere"],
+          "correct": 1,
+          "feedback": { "good": "Muy bien: en preguntas usamos any.", "bad": "En preguntas se usa any: Do you have any questions?" }
+        },
+        {
+          "q": "Completa: \"I want ___.\" (Quiero algo) — frase afirmativa",
+          "options": ["anything", "something", "anyone", "any"],
+          "correct": 1,
+          "feedback": { "good": "Exacto: en afirmativas se usa something.", "bad": "En afirmativas usamos something (algo): I want something." }
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "title": "Posesivos y la posesión con 's",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Para decir de quién es algo, en inglés tienes dos herramientas principales: los <strong>adjetivos posesivos</strong> (my, your, his...) y el <strong>genitivo sajón</strong>, que añade <strong>'s</strong> al poseedor. Ojo: el orden es <strong>inverso al español</strong>." },
+        { "type": "h2", "text": "Adjetivos posesivos" },
+        { "type": "p", "html": "Van <strong>delante del sustantivo</strong> y no cambian según el número del objeto poseído." },
+        { "type": "ul", "items": [
+          "<strong>my</strong> house — mi casa",
+          "<strong>your</strong> car — tu coche",
+          "<strong>his</strong> name / <strong>her</strong> name — su nombre (de él) / su nombre (de ella)",
+          "<strong>its</strong> color — su color (de una cosa o animal)",
+          "<strong>our</strong> friends / <strong>their</strong> house — nuestros amigos / su casa (de ellos)"
+        ] },
+        { "type": "h2", "text": "El genitivo sajón: 's" },
+        { "type": "p", "html": "Para indicar posesión con nombres de personas o seres, añadimos <strong>'s</strong> al poseedor. Fíjate en el orden: primero el poseedor, después la cosa." },
+        { "type": "ul", "items": [
+          "<strong>John's</strong> car — el coche de John",
+          "<strong>Mary's</strong> book — el libro de Mary",
+          "the <strong>dog's</strong> name — el nombre del perro",
+          "my <strong>brother's</strong> house — la casa de mi hermano"
+        ] },
+        { "type": "blockquote", "html": "Orden inverso al español: nosotros decimos \"el coche <strong>de</strong> John\"; en inglés es \"<strong>John's</strong> car\" (literalmente \"de-John coche\"). El poseedor va primero." },
+        { "type": "callout", "title": "No confundas his/her con 's", "html": "<strong>his / her</strong> son adjetivos (van antes del sustantivo: <em>her book</em>). El <strong>'s</strong> se añade a un nombre concreto para decir de quién es: <em>Mary's book</em>. Recuerda también <strong>its</strong> (posesivo, sin apóstrofo) frente a <em>it's</em> = it is." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Posesivos y genitivo sajón", "desc": "Tabla de my/your/his/her... y reglas del 's con ejemplos.", "icon": "doc" },
+        { "kind": "pdf", "title": "Inglés Básico (Ogden/Ghio) — posesión", "desc": "Cómo se expresa la posesión en el sistema básico de 850 palabras.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: 's y posesivos", "desc": "Traduce frases de posesión del español al inglés.", "icon": "bolt" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice \"el coche de John\"?",
+          "options": ["the car of John", "John car", "John's car", "car John's"],
+          "correct": 2,
+          "feedback": { "good": "Correcto: el poseedor lleva 's y va primero: John's car.", "bad": "Se usa el genitivo sajón: el poseedor + 's va delante: John's car." }
+        },
+        {
+          "q": "Completa: \"This is ___ book.\" (de ella)",
+          "options": ["his", "her", "its", "their"],
+          "correct": 1,
+          "feedback": { "good": "Muy bien: her = su (de ella).", "bad": "Para \"de ella\" se usa her: her book." }
+        },
+        {
+          "q": "Completa: \"___ house is big.\" (nuestra)",
+          "options": ["Our", "Their", "Your", "Its"],
+          "correct": 0,
+          "feedback": { "good": "Exacto: our = nuestro/a.", "bad": "\"Nuestra\" se dice our: Our house is big." }
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "title": "Pronombres reflexivos",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Los <strong>pronombres reflexivos</strong> se usan cuando la acción del verbo recae sobre la misma persona que la realiza. En español usamos partículas como \"me, te, se\" (me corté, se lavó); en inglés se forman con <strong>-self</strong> (singular) y <strong>-selves</strong> (plural)." },
+        { "type": "h2", "text": "La lista completa" },
+        { "type": "ul", "items": [
+          "<strong>myself</strong> — me / a mí mismo",
+          "<strong>yourself</strong> — te / a ti mismo",
+          "<strong>himself / herself / itself</strong> — se / a sí mismo(a)",
+          "<strong>ourselves</strong> — nos / a nosotros mismos",
+          "<strong>yourselves</strong> — os / a vosotros mismos",
+          "<strong>themselves</strong> — se / a sí mismos"
+        ] },
+        { "type": "h2", "text": "Cuándo se usan" },
+        { "type": "p", "html": "Cuando el sujeto y el objeto son la misma persona, el objeto se convierte en reflexivo." },
+        { "type": "ul", "items": [
+          "I cut <strong>myself</strong>. — Me corté.",
+          "She looks at <strong>herself</strong>. — Ella se mira (a sí misma).",
+          "We enjoyed <strong>ourselves</strong>. — Nos divertimos.",
+          "They hurt <strong>themselves</strong>. — Ellos se hicieron daño."
+        ] },
+        { "type": "h2", "text": "Contraste con el español" },
+        { "type": "p", "html": "En español el reflexivo suele ser una partícula corta antes del verbo (me, te, se); en inglés es una palabra completa que va <strong>después del verbo</strong>." },
+        { "type": "ul", "items": [
+          "I wash <strong>myself</strong>. — Me lavo.",
+          "Be careful, don't burn <strong>yourself</strong>. — Ten cuidado, no te quemes."
+        ] },
+        { "type": "callout", "title": "Ojo con singular y plural", "html": "El singular termina en <strong>-self</strong> (myself, yourself, himself) y el plural en <strong>-selves</strong> (ourselves, yourselves, themselves). Fíjate: <em>yourself</em> = a ti mismo (una persona); <em>yourselves</em> = a vosotros mismos (varias)." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Tabla de pronombres reflexivos", "desc": "myself...themselves con su traducción y ejemplos.", "icon": "table" },
+        { "kind": "doc", "title": "Inglés Básico (Ogden/Ghio) — self/selves", "desc": "El uso reflexivo dentro del sistema básico de 850 palabras.", "icon": "book" },
+        { "kind": "spark", "title": "Práctica: -self / -selves", "desc": "Elige el reflexivo correcto según el sujeto.", "icon": "bolt" }
+      ],
+      "quiz": [
+        {
+          "q": "Completa: \"I cut ___ with the knife.\"",
+          "options": ["me", "myself", "mine", "my"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: la acción recae sobre uno mismo, así que myself.", "bad": "Cuando sujeto y objeto son la misma persona se usa el reflexivo: myself." }
+        },
+        {
+          "q": "Completa: \"They hurt ___.\" (Ellos se hicieron daño)",
+          "options": ["himself", "themself", "themselves", "theirselves"],
+          "correct": 2,
+          "feedback": { "good": "Muy bien: plural → -selves: themselves.", "bad": "El plural \"ellos mismos\" es themselves (-selves)." }
+        },
+        {
+          "q": "¿Cuál es el reflexivo de \"she\"?",
+          "options": ["herself", "hisself", "herselves", "sheself"],
+          "correct": 0,
+          "feedback": { "good": "Exacto: she → herself.", "bad": "El reflexivo de she es herself: She looks at herself." }
+        }
+      ]
+    }
+  ]
+}

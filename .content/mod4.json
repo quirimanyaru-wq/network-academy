@@ -1,0 +1,417 @@
+{
+  "lessons": [
+    {
+      "id": "4.1",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Hasta ahora hemos hablado de tendencia. Toca la otra mitad del mapa: el <strong>momento</strong>. Si la tendencia te dice <em>hacia dónde</em> va el precio, el momento te dice <em>con qué fuerza</em> va. Cava lo describe como la <strong>velocidad y la aceleración del precio</strong>: igual que un coche que empieza a levantar el pie del acelerador todavía avanza, pero ya no acelera, el precio puede seguir subiendo mientras pierde impulso. Y eso es justo lo que anticipa un cambio de fuerza." },
+        { "type": "h2", "text": "Qué mide realmente un indicador de momento" },
+        { "type": "p", "html": "Los osciladores de momento (MACD, estocástico, RSI, CCI…) no miden el precio, miden <strong>el ritmo al que cambia el precio</strong>. Por eso suelen girarse <em>antes</em> que el precio: cuando la subida pierde gas, el oscilador deja de hacer máximos aunque la cotización aún haga uno más. Ese desajuste es la información valiosa." },
+        { "type": "h2", "text": "Las tres lecturas clásicas" },
+        { "type": "ul", "items": [
+          "<strong>Divergencias:</strong> el precio hace un nuevo máximo (o mínimo) pero el indicador no lo acompaña. Es el aviso de agotamiento más importante.",
+          "<strong>Cruces de la línea cero (o de niveles de referencia):</strong> marcan el cambio de sesgo del momento, de comprador a vendedor o al revés.",
+          "<strong>Agotamientos en zonas extremas:</strong> el momento se estira tanto que la probabilidad de un descanso o giro aumenta."
+        ]},
+        { "type": "blockquote", "text": "El momento anticipa los cambios de fuerza; el precio los confirma después.", "cite": "— Idea central del módulo, en la línea de Cava" },
+        { "type": "callout", "title": "El momento NO sustituye a la tendencia", "html": "Este es el error número uno del principiante: operar el oscilador a solas. Un indicador de momento <strong>confirma o desmiente la lectura de la tendencia</strong>, no la reemplaza. La operativa buena nace cuando <strong>tendencia y momento apuntan en la misma dirección</strong>. Una divergencia contra una tendencia muy fuerte puede tardar muchísimo en resolverse — o no resolverse." },
+        { "type": "p", "html": "En las próximas lecciones desmontamos uno a uno los indicadores de la caja de herramientas. Pero todos comparten esta misma gramática: <strong>divergencia, cruce y agotamiento</strong>. Si entiendes el momento como concepto, el resto son matices de cada herramienta." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Indicadores de momento", "desc": "Velocidad y aceleración del precio según Cava", "icon": "doc" },
+        { "kind": "doc", "title": "Mapa: las tres lecturas del momento", "desc": "Divergencia · cruce de cero · agotamiento", "icon": "list" },
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué mide un indicador de momento?",
+          "options": [
+            "El precio absoluto del activo en cada vela.",
+            "La velocidad y la aceleración del precio, es decir, su ritmo de cambio.",
+            "El volumen negociado en el mercado.",
+            "La dirección exacta a la que irá el precio mañana."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. El momento mide el ritmo al que cambia el precio, no el precio en sí. Por eso suele girarse antes.",
+            "bad": "El momento no mide el precio ni predice el futuro: mide su velocidad y aceleración."
+          }
+        },
+        {
+          "q": "El precio marca un nuevo máximo pero el oscilador de momento se queda por debajo de su máximo anterior. ¿Cómo se llama esto?",
+          "options": [
+            "Un cruce de la línea cero.",
+            "Una sobrecompra.",
+            "Una divergencia, que avisa de posible agotamiento.",
+            "Una confirmación de tendencia."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Es una divergencia bajista: el precio sube pero la fuerza no acompaña. Aviso de agotamiento.",
+            "bad": "Cuando el precio hace máximo y el indicador no, hablamos de divergencia, no de confirmación."
+          }
+        },
+        {
+          "q": "¿Cuál es el uso correcto de un indicador de momento?",
+          "options": [
+            "Operarlo solo, ignorando la tendencia.",
+            "Sustituir el análisis de tendencia por el oscilador.",
+            "Confirmar o desmentir la lectura de la tendencia, buscando que ambos coincidan.",
+            "Usarlo únicamente en gráficos de 1 minuto."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Eso es. Tendencia + momento en la misma dirección es donde nace la mejor operativa.",
+            "bad": "El momento confirma a la tendencia, no la sustituye ni se opera a solas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        { "type": "p", "html": "Si Cava tuviera que quedarse con un solo indicador de momento, sería el <strong>MACD</strong>. Es su herramienta favorita porque combina, en un mismo dibujo, tres informaciones: la dirección del impulso, su giro y el sesgo de fondo. Lo construye la diferencia entre dos medias móviles exponenciales, y sobre esa diferencia se traza una media (la línea de señal)." },
+        { "type": "h2", "text": "Las dos líneas y la zona cero" },
+        { "type": "p", "html": "El MACD tiene una <strong>línea continua</strong> (el MACD propiamente dicho) y una <strong>línea discontinua</strong> (la señal). Y, sobre todo, tiene una referencia clave: el <strong>nivel cero</strong>. Por encima de cero el sesgo es alcista; por debajo de cero, bajista. Esa posición respecto al cero es el primer dato que mira Cava, incluso antes que los cruces." },
+        { "type": "h2", "text": "Los cruces" },
+        { "type": "ul", "items": [
+          "<strong>Cruce al alza:</strong> la línea continua cruza por encima de la discontinua → el impulso comprador se impone.",
+          "<strong>Cruce a la baja:</strong> la continua cruza por debajo de la discontinua → el impulso vendedor toma el mando.",
+          "<strong>Posición vs cero:</strong> el mismo cruce vale mucho más si ocurre del lado correcto del cero."
+        ]},
+        { "type": "h2", "text": "La señal de compra preferida de Cava" },
+        { "type": "p", "html": "Aquí está la joya del módulo. La compra de mayor calidad para Cava es: <strong>un cruce al alza de la línea continua sobre la discontinua, estando ambas líneas por encima de cero, y en la dirección de la tendencia.</strong> Es decir, el sesgo de fondo ya es alcista (líneas sobre cero), el impulso se reactiva (cruce al alza) y la tendencia mayor lo respalda. Cuando esas tres cosas coinciden, la probabilidad juega a tu favor." },
+        { "type": "callout", "title": "El MACD del marco mayor manda", "html": "Cava insiste: el MACD en <strong>gráfico mensual o semanal te da el marco de fondo</strong>, y el diario te da el momento de ejecución. No operes un cruce diario al alza si el MACD mensual está por debajo de cero y cayendo: estarías peleando contra la marea. <strong>Primero el marco grande, luego el detalle.</strong>" },
+        { "type": "prompt", "label": "Prompt · Lee un MACD conmigo", "text": "Actúa como mentor de trading formado en el método de José Luis Cava.\nVoy a describirte la situación del MACD en varios marcos temporales:\n- Mensual: [posición respecto a cero y pendiente]\n- Semanal: [posición respecto a cero y pendiente]\n- Diario: [¿hay cruce?, ¿de qué tipo?, ¿sobre o bajo cero?]\nDime si, según el método de Cava, se da o no su señal de compra preferida, y por qué. No me des una predicción de precio; explícame la lectura." },
+        { "type": "p", "html": "El MACD no es infalible: en mercados laterales encadena cruces falsos. Por eso vuelve siempre al mensaje del módulo: <strong>combínalo con la tendencia</strong> y desconfía de sus señales cuando no hay tendencia que las sostenga." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — El MACD", "desc": "El indicador de momento favorito de Cava", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: la señal de compra de Cava", "desc": "Cruce al alza + ambas líneas sobre cero + tendencia", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: lectura de MACD multimarco", "desc": "Mensual y semanal dan el marco; diario, la ejecución", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué indica que el MACD esté por encima de la línea cero?",
+          "options": [
+            "Que el activo está sobrecomprado y hay que vender.",
+            "Que el sesgo de fondo del momento es alcista.",
+            "Que no hay tendencia.",
+            "Que el volumen es alto."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Sobre cero, sesgo alcista; bajo cero, bajista. Es lo primero que mira Cava.",
+            "bad": "La posición respecto a cero marca el sesgo: sobre cero es alcista, no sobreventa ni sobrecompra."
+          }
+        },
+        {
+          "q": "¿Cuál es la señal de compra de mayor calidad según Cava?",
+          "options": [
+            "Cualquier cruce al alza, esté donde esté el MACD.",
+            "Un cruce a la baja por debajo de cero.",
+            "Un cruce al alza de la continua sobre la discontinua, con ambas líneas sobre cero y a favor de la tendencia.",
+            "Que el MACD toque exactamente el nivel cero."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Exacto. Sesgo alcista (sobre cero), impulso que se reactiva (cruce al alza) y tendencia que respalda: las tres a la vez.",
+            "bad": "No vale cualquier cruce. Cava pide cruce al alza, ambas líneas sobre cero y a favor de la tendencia."
+          }
+        },
+        {
+          "q": "¿Qué papel juega el MACD en gráfico mensual o semanal?",
+          "options": [
+            "Ninguno; solo sirve el diario.",
+            "Da el marco de fondo que debe respaldar la ejecución en el diario.",
+            "Sirve para colocar el stop exacto.",
+            "Sustituye al análisis de la tendencia."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Primero el marco grande (mensual/semanal) y luego el detalle diario para ejecutar.",
+            "bad": "El marco mayor da el contexto de fondo; no operes el diario contra él."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El <strong>estocástico</strong> es un oscilador que se mueve en una escala fija de <strong>0 a 100</strong>. Mide dónde cierra el precio respecto a su rango reciente: cerca del techo del rango da lecturas altas; cerca del suelo, lecturas bajas. Es un termómetro de cuán estirado está el precio dentro de su propio recorrido." },
+        { "type": "h2", "text": "Sobrecompra, sobreventa y las dos líneas" },
+        { "type": "ul", "items": [
+          "<strong>Por encima de 80:</strong> zona de sobrecompra — el precio está pegado al techo de su rango.",
+          "<strong>Por debajo de 20:</strong> zona de sobreventa — pegado al suelo de su rango.",
+          "<strong>%K y %D:</strong> el estocástico dibuja dos líneas; %K es la rápida y %D su media. Sus cruces, sobre todo dentro de las zonas extremas, son las señales que se vigilan."
+        ]},
+        { "type": "h2", "text": "Dónde funciona bien… y dónde no" },
+        { "type": "p", "html": "Esta es la clave práctica del estocástico: <strong>brilla en mercados laterales o sin tendencia fuerte</strong>. En un rango, el precio rebota entre suelo y techo, y el estocástico te avisa cuando llega a cada extremo. Pero <strong>en una tendencia fuerte el estocástico se queda pegado en la zona extrema</strong> — puede pasar semanas en sobrecompra mientras el precio sigue subiendo. Quien venda solo porque marca sobrecompra en plena tendencia alcista, se pelea con la tendencia." },
+        { "type": "blockquote", "text": "Sobrecompra no significa 'vender ya'; significa 'precio caro dentro de su rango'. En tendencia, lo caro se vuelve más caro.", "cite": "— Lectura prudente del estocástico" },
+        { "type": "h2", "text": "Cómo lo usaría un seguidor de Cava" },
+        { "type": "p", "html": "Primero diagnostica el régimen. Si el mercado está lateral, el cruce de %K y %D en zona de sobreventa puede ofrecer compras tácticas hacia el techo del rango, y al revés. Si hay tendencia fuerte, <strong>el estocástico se usa solo a favor de la tendencia</strong>: en una tendencia alcista, esperar a que descargue hacia sobreventa y vuelva a cruzar al alza, ignorando sus señales de venta." },
+        { "type": "callout", "title": "Primero el régimen, luego el oscilador", "html": "El estocástico no se interpreta igual en lateral que en tendencia. <strong>Antes de leerlo, decide en qué régimen estás</strong> (recuerda el ADX de la lección 4.6). Usar el estocástico contra una tendencia fuerte es la forma más rápida de coleccionar señales falsas." },
+        { "type": "p", "html": "Como todos los osciladores, también admite divergencias, pero su valor principal está en las <strong>zonas extremas dentro de rangos</strong>. Es una herramienta táctica, no un sistema completo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Osciladores en rango", "desc": "El estocástico y los mercados laterales", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: 80/20 y cruces de %K y %D", "desc": "Cómo leer sobrecompra y sobreventa", "icon": "list" },
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué niveles del estocástico marcan sobrecompra y sobreventa?",
+          "options": [
+            "70 y 30.",
+            "80 (sobrecompra) y 20 (sobreventa).",
+            "100 y 0.",
+            "60 y 40."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Por encima de 80, sobrecompra; por debajo de 20, sobreventa.",
+            "bad": "Los niveles clásicos del estocástico son 80 y 20 (los 70/30 son del RSI)."
+          }
+        },
+        {
+          "q": "¿En qué tipo de mercado funciona mejor el estocástico?",
+          "options": [
+            "En tendencias muy fuertes y sostenidas.",
+            "En mercados laterales o sin tendencia fuerte.",
+            "Solo en gráficos mensuales.",
+            "Cuando hay mucho volumen de noticias."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. En rangos avisa de los extremos; en tendencia fuerte se queda pegado en la zona extrema.",
+            "bad": "Justo al contrario: en tendencia fuerte se queda pegado. Brilla en laterales."
+          }
+        },
+        {
+          "q": "El estocástico lleva semanas por encima de 80 mientras el precio sigue subiendo con fuerza. ¿Qué conclusión es correcta?",
+          "options": [
+            "Hay que vender de inmediato porque está sobrecomprado.",
+            "El indicador está roto y hay que cambiarlo.",
+            "En tendencia fuerte el oscilador se queda pegado en sobrecompra; no es señal de venta por sí sola.",
+            "Significa que la tendencia ha terminado."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. En tendencia, 'caro' se vuelve más caro. No se opera el estocástico contra la tendencia.",
+            "bad": "En tendencia fuerte la sobrecompra persiste; vender solo por eso es pelearse con la tendencia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "El <strong>RSI</strong> (Índice de Fuerza Relativa) es, junto al MACD, uno de los osciladores más usados. También se mueve de <strong>0 a 100</strong> y compara la magnitud de las subidas recientes frente a la de las bajadas. Pero su gran valor para un seguidor de Cava no está tanto en los niveles como en sus <strong>divergencias</strong>." },
+        { "type": "h2", "text": "Los niveles 30 y 70" },
+        { "type": "p", "html": "Los umbrales clásicos del RSI son <strong>70 (sobrecompra)</strong> y <strong>30 (sobreventa)</strong>. Por encima de 70, las subidas dominan con fuerza; por debajo de 30, dominan las bajadas. Son referencias útiles, pero —igual que en el estocástico— <strong>en una tendencia fuerte los umbrales se desplazan</strong>: en una tendencia alcista potente el RSI puede no bajar de 40 y pasar mucho tiempo sobre 70." },
+        { "type": "h2", "text": "Lo que hace especial al RSI: las divergencias" },
+        { "type": "ul", "items": [
+          "<strong>Divergencia bajista:</strong> el precio hace un máximo más alto, pero el RSI hace un máximo más bajo → la fuerza compradora se agota.",
+          "<strong>Divergencia alcista:</strong> el precio hace un mínimo más bajo, pero el RSI hace un mínimo más alto → la presión vendedora se agota.",
+          "<strong>Valor de aviso:</strong> la divergencia no es una orden de operar; es un aviso de que la fuerza se está retirando antes de que el precio lo muestre."
+        ]},
+        { "type": "blockquote", "text": "El RSI no te dice cuándo girará el precio; te dice que la gasolina del movimiento se está acabando.", "cite": "— Sobre la lectura de divergencias" },
+        { "type": "h2", "text": "Cómo encaja con la tendencia" },
+        { "type": "p", "html": "Una divergencia del RSI gana muchísimo valor cuando <strong>coincide con un nivel relevante</strong> (un soporte/resistencia, un objetivo de Elliott) y con un giro del MACD. Una divergencia aislada, contra una tendencia muy fuerte, puede tardar mucho en materializarse. Por eso el RSI <strong>confirma</strong>; no dispara la operación a solas." },
+        { "type": "callout", "title": "Ajusta los umbrales al régimen", "html": "No uses 30/70 a ciegas. En tendencia alcista, considera que la <strong>sobreventa real puede estar en 40-50</strong> (zona desde la que rebota), y la sobrecompra deja de ser señal de venta. En tendencia bajista, lo simétrico. <strong>El umbral útil depende del régimen del mercado</strong>, no es fijo." },
+        { "type": "prompt", "label": "Prompt · Valida una divergencia", "text": "Actúa como mentor de trading formado en el método de José Luis Cava.\nCreo ver una divergencia en el RSI. Te describo:\n- Precio: [máximos/mínimos que está marcando]\n- RSI: [qué está haciendo el RSI en esos mismos puntos]\n- Tendencia mayor: [alcista/bajista/lateral]\n- ¿Coincide con algún soporte/resistencia o giro del MACD?\nDime si la divergencia tiene calidad o no según el método, y qué la confirmaría. No me des un pronóstico de precio." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — El RSI y las divergencias", "desc": "El oscilador de las divergencias según Cava", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: divergencia alcista vs bajista", "desc": "Cómo identificarlas paso a paso", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: validar divergencias del RSI", "desc": "Comprobar calidad y confirmación", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuáles son los niveles clásicos de referencia del RSI?",
+          "options": [
+            "80 y 20.",
+            "70 (sobrecompra) y 30 (sobreventa).",
+            "100 y 50.",
+            "±100."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El RSI usa 70 y 30 como referencias clásicas (el estocástico usa 80/20).",
+            "bad": "Los niveles del RSI son 70 y 30; el 80/20 corresponde al estocástico."
+          }
+        },
+        {
+          "q": "¿Qué uso del RSI destaca Cava como el más valioso?",
+          "options": [
+            "Comprar siempre que cruce 50.",
+            "Sus divergencias con el precio.",
+            "Vender cada vez que toca 70.",
+            "Usarlo como única señal de entrada."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Las divergencias avisan de que la fuerza del movimiento se está retirando.",
+            "bad": "Lo más valioso del RSI son sus divergencias, no un nivel mecánico ni operarlo a solas."
+          }
+        },
+        {
+          "q": "En una tendencia alcista muy fuerte, ¿qué ocurre con los umbrales del RSI?",
+          "options": [
+            "Dejan de existir.",
+            "Se desplazan: la sobreventa puede situarse en 40-50 y la sobrecompra deja de ser señal de venta.",
+            "Se vuelven 0 y 100.",
+            "El RSI deja de calcularse."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El umbral útil depende del régimen; en tendencia fuerte 30/70 ya no sirven a ciegas.",
+            "bad": "En tendencia fuerte los umbrales se desplazan; no se usan 30/70 de forma fija."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "El <strong>CCI (Commodity Channel Index)</strong> nació en las materias primas, pero se usa en cualquier mercado. Su idea es distinta a la del estocástico o el RSI: en lugar de moverse en una caja fija de 0 a 100, mide <strong>cuánto se ha desviado el precio respecto a su media</strong>. Cuando el precio se aleja mucho de su promedio reciente, el CCI se dispara; cuando vuelve a la media, regresa hacia cero." },
+        { "type": "h2", "text": "Los niveles de referencia ±100" },
+        { "type": "ul", "items": [
+          "<strong>Por encima de +100:</strong> el precio se ha desviado fuerte al alza de su media — extremo alcista.",
+          "<strong>Por debajo de -100:</strong> desviación fuerte a la baja — extremo bajista.",
+          "<strong>Entre -100 y +100:</strong> el precio se mueve dentro de su desviación normal; zona poco informativa."
+        ]},
+        { "type": "h2", "text": "Dos lecturas distintas de los ±100" },
+        { "type": "p", "html": "Aquí está lo interesante del CCI: el cruce de ±100 admite <strong>dos lecturas según el régimen</strong>. En un mercado en rango, superar +100 puede señalar un <strong>extremo</strong> del que el precio tiende a volver. Pero en un arranque de tendencia, cruzar +100 puede ser justo lo contrario: la señal de un <strong>movimiento que empieza con fuerza</strong> y va a continuar. De nuevo, el régimen lo cambia todo." },
+        { "type": "blockquote", "text": "Superar +100 puede ser un techo del que volver… o el pistoletazo de salida de una tendencia. El contexto decide.", "cite": "— Sobre la doble lectura del CCI" },
+        { "type": "h2", "text": "Para qué lo usa un seguidor de Cava" },
+        { "type": "p", "html": "El CCI es especialmente útil para <strong>detectar el arranque de un movimiento</strong>: un precio que llevaba tiempo plano y cuyo CCI rompe con decisión por encima de +100 está avisando de que el impulso despierta. Combinado con una tendencia que se reactiva, ayuda a no llegar tarde. Y, como el resto, también marca <strong>divergencias</strong> frente al precio." },
+        { "type": "callout", "title": "El CCI no es una caja cerrada", "html": "A diferencia del RSI o el estocástico, el CCI <strong>no está limitado a un rango fijo</strong>: puede irse a +200, +300 o más en un movimiento explosivo. Por eso un CCI muy alto no es, por sí mismo, señal de venta. Lee primero si estás en rango (extremos que vuelven) o en tendencia (extremos que continúan)." },
+        { "type": "p", "html": "Resumen: el CCI mide desviación respecto a la media, usa ±100 como referencia y sirve sobre todo para <strong>detectar extremos y arranques de movimiento</strong>. Como siempre, confirma la lectura de la tendencia; no manda solo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Osciladores de desviación", "desc": "El CCI y la distancia del precio a su media", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: ±100 en rango vs en tendencia", "desc": "Extremo que vuelve o arranque que continúa", "icon": "list" },
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué mide el CCI?",
+          "options": [
+            "El volumen de las materias primas.",
+            "Cuánto se ha desviado el precio respecto a su media.",
+            "La dirección de la tendencia.",
+            "El número de operaciones por sesión."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El CCI mide la desviación del precio respecto a su media reciente.",
+            "bad": "El CCI no mide volumen ni dirección: mide la desviación del precio respecto a su media."
+          }
+        },
+        {
+          "q": "¿Cuáles son los niveles de referencia del CCI?",
+          "options": [
+            "0 y 100.",
+            "30 y 70.",
+            "±100.",
+            "±25."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Eso es. ±100 son las referencias; además, el CCI no está limitado a una caja fija.",
+            "bad": "El CCI usa ±100 como referencia, y puede superarlos ampliamente (no es una escala cerrada)."
+          }
+        },
+        {
+          "q": "Un precio que llevaba semanas plano rompe con decisión por encima de +100 en el CCI. ¿Qué puede estar señalando?",
+          "options": [
+            "Siempre un techo del que el precio volverá.",
+            "Que el indicador está mal calculado.",
+            "El posible arranque de un movimiento con fuerza, sobre todo si la tendencia se reactiva.",
+            "Que hay que vender de inmediato."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Tras una fase plana, romper +100 puede avisar de un arranque; el contexto decide si es extremo o inicio.",
+            "bad": "+100 no es siempre un techo: en arranques de tendencia señala movimiento que empieza con fuerza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.6",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Cerramos la caja de herramientas con un indicador especial: el <strong>ADX</strong> (parte del sistema de movimiento direccional de Wilder). Es especial porque <strong>no mide la dirección del precio, sino la FUERZA de la tendencia</strong>. No te dice si el mercado sube o baja; te dice si hay tendencia y cuánta. Y eso, en el método de Cava, es lo que decide qué tipo de sistema debes usar." },
+        { "type": "h2", "text": "Tres líneas: ADX, +DI y -DI" },
+        { "type": "ul", "items": [
+          "<strong>ADX:</strong> mide la fuerza de la tendencia, sin importar el sentido. Cuanto más alto, más fuerte la tendencia.",
+          "<strong>+DI:</strong> mide la presión compradora.",
+          "<strong>-DI:</strong> mide la presión vendedora.",
+          "<strong>+DI sobre -DI</strong> indica dominio comprador; <strong>-DI sobre +DI</strong>, dominio vendedor. Ahí está la pista de dirección, no en el ADX."
+        ]},
+        { "type": "h2", "text": "El umbral que lo cambia todo" },
+        { "type": "p", "html": "La lectura práctica del ADX es directa: <strong>ADX por encima de 25 = tendencia fuerte</strong>; <strong>ADX por debajo de 20 = ausencia de tendencia</strong> (mercado lateral). Entre 20 y 25 hay una zona gris de tendencia incipiente o débil. Este número es la brújula que te dice qué herramienta sacar de la caja." },
+        { "type": "h2", "text": "Por qué el ADX ordena toda la caja de herramientas" },
+        { "type": "p", "html": "Recuerda el mensaje del módulo 1: los <strong>sistemas tendenciales</strong> brillan con tendencia fuerte y fracasan en laterales; los <strong>no-tendenciales</strong>, al revés. El ADX es justo el indicador que te dice en qué régimen estás. <strong>ADX alto → saca los sistemas tendenciales</strong> (medias, MACD a favor de tendencia). <strong>ADX bajo → los tendenciales fallarán</strong>; toca operativa de rango (estocástico en extremos, venta de opciones cerca de soportes/resistencias)." },
+        { "type": "blockquote", "text": "El ADX no te dice hacia dónde ir; te dice si vale la pena ir. Es el director de orquesta de los demás indicadores.", "cite": "— Sobre el papel del ADX en el método" },
+        { "type": "callout", "title": "Dirección y fuerza son cosas distintas", "html": "El error típico es pedirle al ADX que diga si subir o bajar. <strong>El ADX solo mide fuerza.</strong> La dirección la dan +DI y -DI (y, sobre todo, tu análisis de tendencia). Un ADX alto en una tendencia bajista significa tendencia bajista fuerte, no que vayas a comprar. Combina siempre: <strong>fuerza (ADX) + dirección (DI y tendencia) + momento (MACD/RSI…)</strong>." },
+        { "type": "p", "html": "Con esto cierras la caja de herramientas. Ningún indicador se usa solo: el ADX decide el régimen, la tendencia da la dirección y los osciladores de momento afinan la entrada. <strong>Tendencia y momento que confirman = mejor operativa.</strong>" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — Fuerza de la tendencia", "desc": "El ADX y cuándo usar cada tipo de sistema", "icon": "doc" },
+        { "kind": "doc", "title": "Tabla: ADX y elección de sistema", "desc": ">25 tendencial · <20 no-tendencial", "icon": "list" },
+        { "kind": "spark", "title": "Prompt: diagnóstico de régimen con ADX", "desc": "Decidir tendencial vs no-tendencial", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué mide el ADX?",
+          "options": [
+            "La dirección del precio (si sube o baja).",
+            "La fuerza de la tendencia, sin indicar su dirección.",
+            "El nivel de sobrecompra del mercado.",
+            "El volumen negociado."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El ADX mide cuánta fuerza tiene la tendencia; la dirección la dan +DI/-DI y tu análisis.",
+            "bad": "El ADX no da dirección: mide la fuerza de la tendencia. La dirección viene de +DI y -DI."
+          }
+        },
+        {
+          "q": "Según la lectura práctica del ADX, ¿qué indica un valor por encima de 25?",
+          "options": [
+            "Ausencia de tendencia (mercado lateral).",
+            "Tendencia fuerte: es el terreno de los sistemas tendenciales.",
+            "Que hay que vender.",
+            "Sobreventa."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. ADX>25 indica tendencia fuerte, donde brillan los sistemas tendenciales.",
+            "bad": "Por encima de 25 hay tendencia fuerte; el lateral es ADX por debajo de 20."
+          }
+        },
+        {
+          "q": "El ADX está por debajo de 20. ¿Qué tipo de sistema encaja mejor?",
+          "options": [
+            "Un sistema tendencial de seguimiento, con más tamaño.",
+            "Un sistema no-tendencial / de rango, porque los tendenciales darán señales falsas.",
+            "Cualquiera, da igual el régimen.",
+            "Comprar siempre que +DI cruce -DI."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. ADX bajo = sin tendencia; los tendenciales fallan y toca operativa de rango.",
+            "bad": "Con ADX bajo no hay tendencia: insistir en un tendencial es buscar señales falsas."
+          }
+        }
+      ]
+    }
+  ]
+}

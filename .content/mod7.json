@@ -1,0 +1,356 @@
+{
+  "lessons": [
+    {
+      "id": "7.1",
+      "title": "Método Wyckoff: clímax y agotamiento",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Richard Wyckoff fue uno de los grandes pioneros del análisis técnico moderno. Su idea central es tan simple como poderosa: el precio y el volumen son la <strong>huella que deja el dinero inteligente</strong>. Cuando aprendemos a leer esa huella, dejamos de operar a ciegas y empezamos a entender qué está haciendo realmente el operador profesional, las llamadas <strong>manos fuertes</strong>."
+        },
+        {
+          "type": "p",
+          "html": "Como repite José Luis Cava, no se trata de adivinar el futuro, sino de <strong>interpretar la acción del precio</strong>. El mercado deja pistas: subidas con poco volumen, caídas con pánico, agotamientos. Wyckoff nos da el alfabeto para descifrarlas."
+        },
+        {
+          "type": "h2",
+          "text": "Las tres leyes de Wyckoff"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Oferta y demanda:</strong> son las únicas fuerzas que mueven el precio. Si hay más demanda que oferta, sube; si hay más oferta, baja. Todo lo demás es ruido alrededor de esta verdad básica.",
+            "<strong>Causa y efecto:</strong> un rango lateral acumula \"causa\" (compras o ventas escondidas). Cuanto mayor y más prolongado el rango, mayor será el \"efecto\", es decir, el movimiento posterior será proporcional a la causa acumulada.",
+            "<strong>Esfuerzo vs resultado:</strong> el volumen es el esfuerzo y el movimiento del precio es el resultado. Cuando hay mucho esfuerzo (volumen alto) pero poco resultado (el precio apenas avanza), algo está cambiando: es una divergencia que avisa."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Clímax de venta y clímax de compra"
+        },
+        {
+          "type": "p",
+          "html": "El <strong>clímax de venta</strong> (selling climax) aparece tras una caída prolongada: el precio se desploma con un <strong>volumen extremo</strong>, fruto del pánico minorista que vende a cualquier precio. Ese volumen brutal suele indicar que las manos fuertes están absorbiendo todo ese papel: es un posible <strong>suelo</strong>. Su espejo es el <strong>clímax de compra</strong> (buying climax): tras una subida larga, una vela de euforia con volumen disparado donde el profesional vende a la masa eufórica. Posible <strong>techo</strong>."
+        },
+        {
+          "type": "p",
+          "html": "Después del clímax casi nunca gira el precio de golpe. Lo habitual es una <strong>prueba secundaria</strong>: el precio vuelve a acercarse a la zona del clímax, pero ahora con <strong>mucho menos volumen</strong>. Esa caída de volumen confirma que ya no queda papel agresivo. Es la señal de que el agotamiento ha hecho su trabajo."
+        },
+        {
+          "type": "callout",
+          "title": "La clave del agotamiento",
+          "html": "Un clímax no es una señal de entrada inmediata, sino un <strong>aviso de que la tendencia previa se está agotando</strong>. Espera siempre la prueba secundaria con volumen decreciente antes de actuar. El volumen extremo marca el pánico; el volumen seco confirma que el suelo o techo está madurando."
+        },
+        {
+          "type": "blockquote",
+          "text": "El profesional compra cuando el aficionado vende presa del pánico, y vende cuando el aficionado compra eufórico.",
+          "cite": "— Espíritu del método Wyckoff"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Sistemas de Especulación en Bolsa — José Luis Cava",
+          "desc": "Capítulo sobre Wyckoff: lectura del precio y el volumen como huella del dinero inteligente.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Guía rápida: clímax de venta y clímax de compra",
+          "desc": "Plantilla para identificar selling/buying climax y la prueba secundaria en un gráfico.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
+          "desc": "Vídeos donde se comenta la acción del precio y el volumen en mercados reales.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué representan principalmente el precio y el volumen según Wyckoff?",
+          "options": [
+            "Predicciones matemáticas exactas del futuro",
+            "La huella que deja el dinero inteligente (manos fuertes)",
+            "Ruido aleatorio sin valor informativo",
+            "Únicamente las decisiones del pequeño inversor"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Precio y volumen son la huella del operador profesional; leerla es la base del método.",
+            "bad": "Recuerda: Wyckoff lee precio y volumen como la huella del dinero inteligente, no como una predicción ni como ruido."
+          }
+        },
+        {
+          "q": "Tras un clímax de venta con volumen extremo, ¿qué confirma que el agotamiento ha funcionado?",
+          "options": [
+            "Una segunda caída con volumen aún mayor",
+            "Una prueba secundaria con volumen claramente decreciente",
+            "Una subida vertical inmediata sin pausa",
+            "La ausencia total de movimiento durante meses"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La prueba secundaria con volumen seco indica que ya no queda papel agresivo.",
+            "bad": "La señal es la prueba secundaria con volumen decreciente: confirma que el pánico se ha agotado."
+          }
+        },
+        {
+          "q": "Según la ley de esfuerzo vs resultado, ¿qué indica un volumen muy alto que apenas mueve el precio?",
+          "options": [
+            "Que la tendencia se va a acelerar con fuerza",
+            "Que no hay información relevante en ese tramo",
+            "Una divergencia que avisa de un posible cambio",
+            "Que el volumen siempre confirma la dirección"
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Eso es. Mucho esfuerzo con poco resultado es una divergencia que avisa de un giro potencial.",
+            "bad": "Es una divergencia: gran esfuerzo (volumen) con poco resultado (precio) avisa de un posible cambio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "title": "Acumulación y distribución",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Las manos fuertes no pueden comprar o vender una posición enorme de golpe: si lo hicieran, dispararían el precio en su contra. Por eso operan dentro de <strong>rangos laterales</strong> donde van construyendo su posición poco a poco. Reconocer esos rangos es reconocer dónde está actuando el <strong>dinero inteligente</strong>, y la meta de Wyckoff es posicionarnos <strong>con él, nunca contra él</strong>."
+        },
+        {
+          "type": "p",
+          "html": "Cava lo resume bien: el mercado pasa la mayor parte del tiempo en rangos, y es ahí donde se decide el siguiente gran movimiento. Quien sabe leer si el rango es de <strong>acumulación</strong> o de <strong>distribución</strong> tiene media batalla ganada."
+        },
+        {
+          "type": "h2",
+          "text": "Acumulación: comprar sin que se note"
+        },
+        {
+          "type": "p",
+          "html": "La <strong>acumulación</strong> ocurre tras una tendencia bajista, en una <strong>zona de precios baja</strong>. El profesional compra dentro de un rango lateral, absorbiendo el papel que sueltan los minoristas asustados, sin disparar el precio. Cuando termina de acumular, el precio rompe al alza: ese es el efecto de toda la causa construida en el rango."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Fase A:</strong> se detiene la tendencia bajista previa (aparece el clímax de venta y la prueba secundaria).",
+            "<strong>Fase B:</strong> construcción de la causa; el rango se mueve lateral mientras las manos fuertes acumulan durante un tiempo.",
+            "<strong>Fase C:</strong> el \"spring\" o sacudida final que limpia los últimos stops por debajo del rango.",
+            "<strong>Fase D:</strong> la demanda toma el control; el precio empieza a subir dentro del rango con más fuerza.",
+            "<strong>Fase E:</strong> ruptura al alza; comienza la nueva tendencia alcista fuera del rango."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Distribución: vender en la euforia"
+        },
+        {
+          "type": "p",
+          "html": "La <strong>distribución</strong> es la imagen espejo: ocurre tras una tendencia alcista, en una <strong>zona de precios alta</strong>. Las manos fuertes venden poco a poco a la masa eufórica dentro de un rango lateral. Cuando han colocado todo su papel, el precio rompe a la baja. Aquí la sacudida engañosa suele ir hacia arriba (el \"upthrust\"), atrapando a los que compran tarde antes del desplome."
+        },
+        {
+          "type": "callout",
+          "title": "¿En qué fase está el mercado?",
+          "html": "Antes de operar, pregúntate siempre: <strong>¿esto es acumulación o distribución?</strong> Un rango lateral en zona baja tras caída sugiere acumulación (prepárate para comprar). Un rango lateral en zona alta tras subida sugiere distribución (prepárate para vender o ponerte corto). No confundas las fases: ahí se pierden o se ganan las grandes operaciones."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Diagnóstico de rango",
+          "text": "Describe un gráfico en rango lateral indicando: tendencia previa, zona de precios (alta/baja), comportamiento del volumen y posibles sacudidas. Ayúdame a clasificarlo como acumulación o distribución según las fases A-E de Wyckoff, sin darme señales ni predicciones."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Sistemas de Especulación en Bolsa — José Luis Cava",
+          "desc": "Apartado sobre acumulación y distribución: cómo operan las manos fuertes en los rangos.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Esquema de fases A-E de acumulación y distribución",
+          "desc": "Diagrama visual con spring, upthrust y prueba secundaria para identificar cada fase.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de Alex Ruiz (@AlexRuiiz)",
+          "desc": "Ejemplos divulgativos de rangos de acumulación y distribución en distintos activos.",
+          "icon": "link"
+        },
+        {
+          "kind": "spark",
+          "title": "Checklist: ¿acumulación o distribución?",
+          "desc": "Lista de comprobación rápida para clasificar un rango antes de tomar decisiones.",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Dónde suele producirse un proceso de acumulación?",
+          "options": [
+            "En zona de precios alta tras una tendencia alcista",
+            "En zona de precios baja tras una tendencia bajista",
+            "Únicamente en mercados sin tendencia previa",
+            "Siempre justo en máximos históricos"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La acumulación ocurre en zona baja tras una caída, donde el profesional compra sin disparar el precio.",
+            "bad": "La acumulación se da en zona baja tras una tendencia bajista; la distribución es la que ocurre en zona alta."
+          }
+        },
+        {
+          "q": "¿Qué describe la fase C en un rango de acumulación?",
+          "options": [
+            "La ruptura definitiva al alza fuera del rango",
+            "El inicio de la tendencia bajista previa",
+            "El spring o sacudida que limpia los stops por debajo",
+            "El periodo más largo de construcción de causa"
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Eso es. La fase C es el spring, la sacudida final que limpia stops antes del giro al alza.",
+            "bad": "La fase C corresponde al spring: la sacudida que barre los stops por debajo del rango."
+          }
+        },
+        {
+          "q": "¿Cuál es el objetivo práctico de identificar la fase del mercado?",
+          "options": [
+            "Predecir el precio exacto del próximo día",
+            "Posicionarse con el dinero inteligente, no contra él",
+            "Operar siempre en contra de la tendencia mayor",
+            "Garantizar una rentabilidad fija en cada trade"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Reconocer la fase nos permite alinearnos con las manos fuertes, no enfrentarnos a ellas.",
+            "bad": "El objetivo es posicionarse con el dinero inteligente; no se trata de predecir precios ni de garantizar rentabilidad."
+          }
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "title": "Los principios técnicos de Donchian",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Richard Donchian es considerado el <strong>padre del seguimiento de tendencia</strong> (trend following). Mientras Wyckoff nos enseña a leer la huella del dinero inteligente, Donchian aporta lo contrario en estilo: un enfoque <strong>mecánico y disciplinado</strong>, con reglas claras que eliminan la emoción de la ecuación. Su lema podría resumirse en una idea: deja correr la tendencia."
+        },
+        {
+          "type": "p",
+          "html": "Para Cava, la disciplina de Donchian es el complemento perfecto del análisis: una cosa es entender el mercado y otra es <strong>tener un sistema con reglas que se cumplan sí o sí</strong>, sin dudar en el momento de la verdad."
+        },
+        {
+          "type": "h2",
+          "text": "El canal de Donchian"
+        },
+        {
+          "type": "p",
+          "html": "El <strong>canal de Donchian</strong> es un indicador muy simple: dibuja el <strong>máximo y el mínimo de los últimos N períodos</strong>. La banda superior es el precio más alto de las últimas N sesiones; la inferior, el más bajo. La regla básica de ruptura es directa:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Comprar</strong> cuando el precio supera el máximo de las últimas N sesiones (rompe la banda superior).",
+            "<strong>Vender o ponerse corto</strong> cuando el precio perfora el mínimo de las últimas N sesiones (rompe la banda inferior).",
+            "El valor de N (por ejemplo 20 sesiones) define la sensibilidad: N pequeño reacciona rápido pero da más señales falsas; N grande filtra ruido pero entra más tarde.",
+            "La banda media (promedio del máximo y el mínimo) suele usarse como referencia de salida o como zona de soporte/resistencia dinámica."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Reglas mecánicas y disciplina"
+        },
+        {
+          "type": "p",
+          "html": "La fortaleza del sistema Donchian está en su <strong>carácter mecánico</strong>: las señales no se interpretan, se ejecutan. Esto convierte sus principios en la base de muchos <strong>sistemas automáticos tendenciales</strong>, incluido el famoso experimento de las \"Tortugas\" (Turtle Traders), que bebía directamente de estas ideas de ruptura de canal."
+        },
+        {
+          "type": "p",
+          "html": "El precio de esta disciplina es asumir que <strong>habrá muchas señales falsas</strong> en mercados laterales. El sistema gana porque, cuando aparece una gran tendencia, la deja correr y captura un movimiento enorme que compensa las pequeñas pérdidas anteriores. La clave psicológica es <strong>no abandonar las reglas</strong> en la racha de pérdidas."
+        },
+        {
+          "type": "callout",
+          "title": "Dejar correr la tendencia",
+          "html": "El error más común al usar canales de Donchian es <strong>cortar las ganancias demasiado pronto</strong> por miedo. El sistema funciona precisamente porque deja correr los aciertos y corta rápido los errores. Si manipulas las reglas a mano cada vez que sientes nervios, destruyes la ventaja estadística que hace rentable el sistema a largo plazo."
+        },
+        {
+          "type": "blockquote",
+          "text": "Corta tus pérdidas y deja correr tus ganancias; las reglas existen precisamente para que la emoción no decida por ti.",
+          "cite": "— Principio del seguimiento de tendencia"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Sistemas de Especulación en Bolsa — José Luis Cava",
+          "desc": "Sección dedicada a Richard Donchian y sus principios técnicos de seguimiento de tendencia.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Cómo configurar un canal de Donchian",
+          "desc": "Guía para elegir el período N y aplicar las reglas de ruptura de máximos y mínimos.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
+          "desc": "Comentarios sobre disciplina, reglas mecánicas y seguimiento de tendencia.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué dibuja el canal de Donchian?",
+          "options": [
+            "La media móvil exponencial de 200 sesiones",
+            "El máximo y el mínimo de los últimos N períodos",
+            "El volumen acumulado de la última semana",
+            "Las bandas de desviación estándar del precio"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El canal traza el máximo y el mínimo de las últimas N sesiones como bandas.",
+            "bad": "El canal de Donchian se construye con el máximo y el mínimo de los últimos N períodos, no con medias ni volumen."
+          }
+        },
+        {
+          "q": "Según la regla básica, ¿cuándo se generaría una señal de compra?",
+          "options": [
+            "Cuando el precio perfora el mínimo de N sesiones",
+            "Cuando el volumen cae por debajo de su media",
+            "Cuando el precio supera el máximo de N sesiones",
+            "Cuando el precio toca la banda media del canal"
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Eso es. La compra se activa al superar el máximo de las últimas N sesiones (ruptura alcista).",
+            "bad": "Se compra al superar el máximo de N sesiones; perforar el mínimo sería señal de venta o corto."
+          }
+        },
+        {
+          "q": "¿Por qué es esencial respetar las reglas mecánicas del sistema?",
+          "options": [
+            "Porque garantizan beneficios en cada operación",
+            "Porque eliminan por completo las señales falsas",
+            "Porque la ventaja surge de dejar correr las grandes tendencias",
+            "Porque predicen el techo y el suelo exactos del mercado"
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Exacto. El sistema gana dejando correr las grandes tendencias que compensan las pequeñas pérdidas.",
+            "bad": "La ventaja no está en eliminar señales falsas ni en predecir; está en dejar correr las grandes tendencias con disciplina."
+          }
+        }
+      ]
+    }
+  ]
+}

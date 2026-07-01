@@ -1,0 +1,282 @@
+{
+  "lessons": [
+    {
+      "id": "3.1",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El mercado no es una hoja de cálculo fría: es una <strong>multitud de seres humanos</strong> que compran y venden movidos por dos emociones primarias, la <strong>codicia</strong> y el <strong>miedo</strong>. Entender cómo respira esa masa es entender por qué el precio se mueve como se mueve." },
+        { "type": "h2", "text": "Las emociones se imprimen en el precio" },
+        { "type": "p", "html": "Cava lo repite una y otra vez: las emociones de la masa <strong>se manifiestan en el precio</strong>. Cuando domina la codicia, los inversores compran sin mirar la valoración; cuando domina el miedo, venden a cualquier precio. Y como el mercado está dominado por estas dos fuerzas, <strong>siempre reacciona de forma exagerada</strong>, tanto al alza como a la baja." },
+        { "type": "blockquote", "text": "La naturaleza humana no cambia, por eso lo que pasó en el pasado vuelve a pasar.", "cite": "— Jesse Livermore" },
+        { "type": "p", "html": "Esta frase de Livermore es la base de todo. Si la naturaleza humana fuera distinta en cada generación, los gráficos del pasado no nos servirían de nada. Pero la avaricia y el pánico de 1929, de 2000 o de 2008 son los mismos de hoy: por eso los <strong>patrones se repiten</strong>." },
+        { "type": "h2", "text": "La reflexividad de Soros" },
+        { "type": "p", "html": "George Soros lo explicó en <em>The Alchemy of Finance</em>: bajo la apariencia de análisis sesudos, en realidad se imponen <strong>percepciones erróneas</strong> que los inversores aceptan como verdad. Esas percepciones ponen en marcha procesos que <strong>magnifican los errores</strong> y terminan creando burbujas." },
+        { "type": "ul", "items": [
+          "La percepción de la masa altera el propio precio, y el precio confirma la percepción: un bucle que se retroalimenta.",
+          "Suele dispararse en momentos de fuerte crecimiento de la oferta monetaria, cuando sobra dinero buscando dónde colocarse.",
+          "El ejemplo clásico es la burbuja tecnológica de 1999: cualquier empresa con '.com' subía, no por sus beneficios, sino por la euforia colectiva.",
+          "Cuando la percepción errónea se rompe, el proceso se invierte con la misma violencia: del optimismo al pánico."
+        ]},
+        { "type": "callout", "title": "La idea clave", "html": "No operamos contra una máquina racional, sino contra una <strong>multitud emocional</strong>. Tu ventaja no es predecir el futuro, sino reconocer cuándo la masa está atrapada en codicia o en miedo extremos, porque ahí es donde el precio se aleja más de su valor." },
+        { "type": "p", "html": "En las próximas lecciones veremos cómo <strong>medir</strong> ese sentimiento (con el VIX) y cómo posicionarnos frente a la mayoría <strong>sin caer en la temeridad</strong>." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Capítulos sobre psicología de la masa y reacción exagerada del precio.", "icon": "doc" },
+        { "kind": "doc", "title": "Reflexividad de Soros — resumen", "desc": "Síntesis del concepto de The Alchemy of Finance aplicado a las burbujas.", "icon": "doc" },
+        { "kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos donde explica cómo las emociones se imprimen en el precio.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "Según el método, ¿cómo reacciona el mercado dominado por la codicia y el miedo?",
+          "options": [
+            "De forma siempre racional y proporcionada",
+            "Siempre de forma exagerada, al alza y a la baja",
+            "Solo exagera en las caídas, nunca en las subidas",
+            "De forma aleatoria, sin relación con la emoción"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. La masa, movida por codicia y miedo, reacciona siempre de forma exagerada en ambas direcciones.",
+            "bad": "Recuerda: las emociones llevan al mercado a exagerar tanto en euforia como en pánico."
+          }
+        },
+        {
+          "q": "¿Qué describe la reflexividad de Soros?",
+          "options": [
+            "Que el precio refleja siempre el valor real de los activos",
+            "Que percepciones erróneas se aceptan, magnifican errores y crean burbujas",
+            "Que los fundamentales son lo único que mueve el mercado",
+            "Que la oferta monetaria no influye en las burbujas"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Bajo apariencia de análisis se imponen percepciones erróneas que alimentan burbujas.",
+            "bad": "La reflexividad explica cómo las percepciones erróneas se retroalimentan con el precio y generan burbujas."
+          }
+        },
+        {
+          "q": "¿Por qué afirma Livermore que 'lo que pasó en el pasado vuelve a pasar'?",
+          "options": [
+            "Porque la naturaleza humana no cambia",
+            "Porque los gráficos están manipulados",
+            "Porque la economía es cíclica por ley",
+            "Porque los bancos centrales lo deciden"
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Así es. Al no cambiar la naturaleza humana, las emociones de la masa se repiten y con ellas los patrones.",
+            "bad": "La clave está en la naturaleza humana: como no cambia, los mismos patrones emocionales se repiten."
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Si las emociones mueven el mercado, sería muy útil tener un <strong>termómetro</strong> que mida el miedo de la masa. Ese termómetro existe y se llama <strong>VIX</strong>." },
+        { "type": "h2", "text": "Qué es el VIX" },
+        { "type": "p", "html": "El VIX mide la <strong>volatilidad implícita</strong> de las opciones sobre el S&P 500; es decir, cuánta turbulencia esperan los inversores en las próximas semanas. Por eso se le conoce como el <strong>'índice del miedo'</strong>: cuanto más nerviosa está la masa, más pagan por protegerse y más sube el VIX." },
+        { "type": "ul", "items": [
+          "VIX muy alto = pánico, todo el mundo quiere cubrirse a la vez.",
+          "VIX muy bajo = complacencia, nadie teme una caída y la masa está confiada.",
+          "No es una predicción: es una fotografía del sentimiento actual de la multitud."
+        ]},
+        { "type": "h2", "text": "Los extremos y lo que suelen anticipar" },
+        { "type": "p", "html": "Aquí está la parte interesante para el especulador. Como la masa exagera, los extremos del VIX suelen coincidir con giros del mercado, pero <strong>al revés de lo que dicta la intuición</strong>:" },
+        { "type": "ul", "items": [
+          "Un VIX disparado (pánico) suele aparecer cerca de los SUELOS de mercado: cuando todos venden aterrorizados, el precio ya está muy castigado.",
+          "Un VIX muy bajo (complacencia) suele aparecer cerca de los TECHOS: cuando nadie tiene miedo, ya no queda quien siga comprando con euforia."
+        ]},
+        { "type": "blockquote", "text": "Cuando todo el mundo tiene miedo, el riesgo ya está casi todo descontado en el precio.", "cite": "— Idea recurrente en el método Cava" },
+        { "type": "callout", "title": "Cómo usarlo bien", "html": "El VIX <strong>no es una señal de entrada por sí solo</strong>. Es un indicador de sentimiento que te avisa de cuándo la masa está en un extremo emocional. Lo combinas con tu sistema: un VIX en pánico te dice 'no vendas con la manada', pero la <strong>señal de compra te la sigue dando tu sistema</strong>, no el VIX." },
+        { "type": "p", "html": "En la siguiente lección veremos precisamente cómo aprovechar estos extremos para <strong>no comprar euforia ni vender pánico</strong>, sin convertirte en un kamikaze del mercado." }
+      ],
+      "resources": [
+        { "kind": "doc", "title": "Guía rápida del VIX", "desc": "Cómo leer el índice del miedo y sus rangos típicos de pánico y complacencia.", "icon": "doc" },
+        { "kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Secciones sobre indicadores de sentimiento y extremos de mercado.", "icon": "doc" },
+        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Explicaciones divulgativas sobre volatilidad y sentimiento de mercado.", "icon": "link" },
+        { "kind": "spark", "title": "Checklist de extremos de VIX", "desc": "Recordatorio de qué observar cuando el VIX toca pánico o complacencia.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué mide el VIX?",
+          "options": [
+            "El volumen negociado en el S&P 500",
+            "La volatilidad implícita, como termómetro del miedo de la masa",
+            "El beneficio medio de las empresas tecnológicas",
+            "El tipo de interés de los bancos centrales"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El VIX mide la volatilidad implícita y funciona como índice del miedo.",
+            "bad": "El VIX es la volatilidad implícita de las opciones del S&P 500, el llamado índice del miedo."
+          }
+        },
+        {
+          "q": "Un VIX muy alto (pánico extremo) suele coincidir con...",
+          "options": [
+            "Techos de mercado",
+            "Suelos de mercado",
+            "Mercados laterales sin emoción",
+            "El inicio de una burbuja"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cuando la masa entra en pánico, el precio ya suele estar muy castigado: cerca de un suelo.",
+            "bad": "Recuerda: pánico extremo (VIX alto) suele aparecer cerca de los suelos, no de los techos."
+          }
+        },
+        {
+          "q": "¿Cómo debe usarse el VIX dentro del método?",
+          "options": [
+            "Como señal de entrada automática por sí solo",
+            "Como indicador de sentimiento que se combina con la señal del sistema",
+            "Como sustituto del análisis de la tendencia",
+            "Como predicción exacta del próximo movimiento"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Bien. El VIX informa del sentimiento; la señal de entrada la da tu sistema.",
+            "bad": "El VIX no es una señal de entrada por sí mismo: mide sentimiento y se combina con tu sistema."
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "Conocer la opinión de la mayoría es valioso, pero no para imitarla: es para <strong>no quedarte atrapado justo en un extremo de mercado</strong>. Aquí está la diferencia entre el contrarian con criterio y el operador que se inmola." },
+        { "type": "h2", "text": "Para qué sirve saber qué piensa la mayoría" },
+        { "type": "p", "html": "El objetivo de medir el sentimiento no es llevar la contraria por sistema. Es <strong>evitar comprar cuando todos compran eufóricos</strong> (un techo probable) y <strong>evitar vender cuando todos venden aterrorizados</strong> (un suelo probable). Conocer a la masa te protege de entrar en el peor momento." },
+        { "type": "blockquote", "text": "Si tu sistema va en contra de lo que piensa la mayoría, mucho mejor.", "cite": "— José Luis Cava" },
+        { "type": "p", "html": "Cava insiste en que debes <strong>sentirte cómodo cumpliendo tu sistema</strong> aunque vaya contra el consenso. La incomodidad de ir contra la manada es, a menudo, la señal de que estás en el lado correcto: donde está el valor y no la euforia." },
+        { "type": "h2", "text": "Contrarian con criterio vs. suicidio operativo" },
+        { "type": "p", "html": "Ser contrarian <strong>no es ser temerario</strong>. La diferencia es enorme y conviene tenerla muy clara:" },
+        { "type": "ul", "items": [
+          "Contrarian con criterio: actúa en EXTREMOS de sentimiento, esperando CONFIRMACIÓN y la señal de su sistema. No compra el pánico a ciegas: espera a que el precio confirme el giro.",
+          "Suicidio operativo: ir contra una tendencia fuerte SIN señal, solo porque 'ya ha subido mucho' o 'ya ha caído demasiado'. Eso es pelearse con el mercado.",
+          "La tendencia manda: no se trata de adivinar el techo o el suelo exacto, sino de no sumarte a la euforia ni al pánico de la masa.",
+          "La paciencia es la herramienta: esperar la señal del sistema separa al especulador del apostador."
+        ]},
+        { "type": "callout", "title": "La regla de oro", "html": "No compres euforia ni vendas pánico, pero <strong>nunca operes contra la tendencia sin la señal de tu sistema</strong>. El contrarian inteligente espera el extremo Y la confirmación; el temerario solo tiene una opinión y la defiende hasta arruinarse." },
+        { "type": "prompt", "label": "Prompt · Autoevaluación", "text": "Antes de mi próxima operación contrarian, ¿estoy en un extremo real de sentimiento, tengo confirmación de precio y señal de mi sistema, o solo estoy llevando la contraria porque 'me parece' que ha subido o caído demasiado?" },
+        { "type": "p", "html": "Esta lección cierra la parte teórica del módulo. En la 3.4 repasaremos con un <strong>quiz</strong> los conceptos clave de psicología de la masa y sentimiento." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Pasajes sobre operar contra la mayoría con criterio y respetar la tendencia.", "icon": "doc" },
+        { "kind": "list", "title": "Contrarian con criterio vs. temeridad", "desc": "Tabla comparativa para no confundir disciplina con kamikaze operativo.", "icon": "list" },
+        { "kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos sobre sentirse cómodo cumpliendo el sistema frente al consenso.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Para qué conviene conocer la opinión de la mayoría?",
+          "options": [
+            "Para imitarla siempre y seguir al consenso",
+            "Para no adoptar posiciones justo en un extremo de mercado",
+            "Para predecir el cierre exacto de la sesión",
+            "Para ignorar por completo el sentimiento"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Saber qué piensa la masa te evita comprar euforia o vender pánico en un extremo.",
+            "bad": "El sentido de medir el sentimiento es no quedarte atrapado en un extremo, no copiar a la mayoría."
+          }
+        },
+        {
+          "q": "¿Qué diferencia al contrarian con criterio del suicidio operativo?",
+          "options": [
+            "El contrarian con criterio actúa en extremos y con confirmación; el temerario va contra la tendencia sin señal",
+            "No hay ninguna diferencia, ambos llevan la contraria",
+            "El temerario espera siempre la señal del sistema",
+            "El contrarian con criterio nunca respeta la tendencia"
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Exacto. Contrarian con criterio = extremo + confirmación + señal; temerario = ir contra la tendencia sin señal.",
+            "bad": "El contrarian con criterio espera extremo y confirmación; el temerario pelea contra la tendencia sin señal."
+          }
+        },
+        {
+          "q": "Según Cava, si tu sistema va en contra de lo que piensa la mayoría...",
+          "options": [
+            "Debes abandonar la operación de inmediato",
+            "Mucho mejor: siéntete cómodo cumpliendo tu sistema",
+            "Significa que tu sistema está roto",
+            "Debes esperar a que la mayoría cambie de opinión"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Así es. Ir contra el consenso, con tu sistema dando señal, suele ser buena señal.",
+            "bad": "Cava lo dice claro: si va en contra de la mayoría, mucho mejor; cumple tu sistema con comodidad."
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Cerramos el módulo repasando las ideas que de verdad importan sobre <strong>psicología de la masa y sentimiento</strong>. Si interiorizas estos tres pilares, tendrás la base para no dejarte arrastrar por la multitud." },
+        { "type": "h2", "text": "Los tres pilares del módulo" },
+        { "type": "ul", "items": [
+          "Las emociones de la masa (codicia y miedo) se imprimen en el precio, que SIEMPRE reacciona de forma exagerada. La naturaleza humana no cambia: los patrones se repiten (Livermore) y las percepciones erróneas crean burbujas (reflexividad de Soros).",
+          "El VIX es el índice del miedo: muy alto = pánico, suele coincidir con suelos; muy bajo = complacencia, suele coincidir con techos. Es sentimiento, no señal de entrada.",
+          "Conocer a la mayoría sirve para no operar en un extremo. Ser contrarian con criterio (extremo + confirmación + señal) no es ser temerario (ir contra la tendencia sin señal)."
+        ]},
+        { "type": "blockquote", "text": "No compres euforia ni vendas pánico; espera siempre la señal de tu sistema.", "cite": "— Síntesis del módulo" },
+        { "type": "callout", "title": "Antes del quiz", "html": "Repasa mentalmente: ¿qué le ocurre al VIX en un suelo? ¿Por qué llevar la contraria al consenso puede ser buena señal? ¿Dónde está la línea entre disciplina y temeridad? Responde el <strong>quiz</strong> y confirma que dominas el sentimiento de la masa." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Lectura de repaso de los capítulos sobre masa, miedo y sentimiento.", "icon": "doc" },
+        { "kind": "list", "title": "Resumen del Módulo 3", "desc": "Los tres pilares del sentimiento de la masa en una sola hoja.", "icon": "list" },
+        { "kind": "spark", "title": "Tarjetas de repaso", "desc": "Preguntas rápidas sobre VIX, reflexividad y contrarian con criterio.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "Un VIX muy bajo (complacencia) suele coincidir con...",
+          "options": [
+            "Suelos de mercado",
+            "Techos de mercado",
+            "El inicio de un pánico",
+            "Ningún momento concreto"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Cuando nadie tiene miedo, ya no queda euforia que sostenga la subida: cerca de un techo.",
+            "bad": "VIX bajo = complacencia = nadie teme caídas: suele aparecer cerca de los techos."
+          }
+        },
+        {
+          "q": "¿Qué afirma la reflexividad de Soros sobre las burbujas?",
+          "options": [
+            "Que nacen de fundamentales sólidos y duraderos",
+            "Que percepciones erróneas aceptadas por los inversores magnifican errores",
+            "Que son imposibles si crece la oferta monetaria",
+            "Que el precio siempre refleja el valor real"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Las percepciones erróneas se retroalimentan con el precio y forman la burbuja.",
+            "bad": "La reflexividad explica que percepciones erróneas aceptadas por la masa magnifican errores y crean burbujas."
+          }
+        },
+        {
+          "q": "¿Cuál es la línea entre el contrarian con criterio y la temeridad?",
+          "options": [
+            "El contrarian con criterio espera extremo, confirmación y señal; el temerario va contra la tendencia sin señal",
+            "El contrarian con criterio nunca usa un sistema",
+            "El temerario solo opera en extremos confirmados",
+            "No existe ninguna diferencia entre ambos"
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Bien. Disciplina = extremo + confirmación + señal del sistema; temeridad = pelear la tendencia sin señal.",
+            "bad": "Recuerda: el contrarian con criterio espera confirmación y señal; el temerario ignora la tendencia y la señal."
+          }
+        }
+      ]
+    }
+  ]
+}

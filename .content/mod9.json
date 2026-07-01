@@ -1,0 +1,160 @@
+{
+  "lessons": [
+    {
+      "id": "9.1",
+      "title": "Tamaño de posición y capital circulante",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "El especulador profesional no empieza preguntándose <strong>cuánto puedo ganar</strong>, sino <strong>cuánto estoy dispuesto a perder</strong> en cada operación. El tamaño de posición no es una corazonada: es un cálculo que parte del riesgo que aceptas y de la distancia a tu stop."},
+        {"type": "h2", "text": "La regla del 1-2% por operación"},
+        {"type": "p", "html": "La regla habitual del especulador prudente es arriesgar entre el <strong>1% y el 2%</strong> de su capital en una sola operación. Si tu cuenta es de 10.000 euros y arriesgas el 1%, tu pérdida máxima por operación es de 100 euros. Ese número, y no el tamaño del lote, es el punto de partida."},
+        {"type": "p", "html": "El tamaño de la posición se deduce de dos datos: <strong>el riesgo en euros</strong> que aceptas y <strong>la distancia desde tu entrada hasta tu stop</strong>. Si arriesgas 100 euros y tu stop está a 50 céntimos de la entrada, tu posición es de 200 acciones. Cambia la distancia al stop y cambia el tamaño, no al revés."},
+        {"type": "h2", "text": "Capital circulante y la racha máxima"},
+        {"type": "ul", "items": [
+          "Todo sistema, por bueno que sea, tiene <strong>rachas de pérdidas consecutivas</strong>.",
+          "Debes conocer la racha máxima histórica de tu sistema (por ejemplo, 8 pérdidas seguidas).",
+          "El capital circulante necesario es el que te permite soportar esa racha completa sin quebrar ni sin que el miedo te saque del sistema.",
+          "Si arriesgas el 2% y tu racha máxima es de 10 operaciones, una mala racha te puede llevar a un -20%: planifícalo antes, no durante."
+        ]},
+        {"type": "blockquote", "text": "El especulador que no sabe cuánto puede perder en una racha mala está jugando, no especulando.", "cite": "— Idea recurrente en el método de José Luis Cava"},
+        {"type": "callout", "title": "La cuenta manda sobre el ego", "html": "Reduce el tamaño cuando vayas mal y mantenlo estable cuando vayas bien. <strong>El objetivo número uno es seguir en el juego</strong>: una cuenta que sobrevive a la racha mala vuelve a operar; una que quiebra, no."},
+        {"type": "p", "html": "Calcular el tamaño antes de entrar convierte cada operación en una decisión fría. <strong>El riesgo se decide una sola vez: antes de pulsar el botón.</strong>"}
+      ],
+      "resources": [
+        {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Lectura del capítulo sobre gestión de capital y supervivencia del especulador.", "icon": "doc"},
+        {"kind": "spark", "title": "Calculadora de tamaño de posición", "desc": "Plantilla para deducir el número de acciones o contratos a partir del riesgo y la distancia al stop.", "icon": "spark"},
+        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos donde explica con ejemplos el dimensionado de posiciones.", "icon": "link"}
+      ],
+      "quiz": [
+        {"q": "¿De qué dos datos depende principalmente el tamaño de una posición?", "options": ["Del beneficio esperado y del horario de mercado", "Del riesgo en euros aceptado y de la distancia al stop", "Del número de seguidores del activo y del volumen", "De la intuición del trader y de las noticias"], "correct": 1, "feedback": {"good": "Exacto: riesgo aceptado dividido por la distancia al stop da el tamaño.", "bad": "El tamaño se deduce del riesgo en euros y de la distancia hasta el stop, no de la expectativa de ganancia."}},
+        {"q": "¿Para qué sirve conocer la racha máxima de pérdidas consecutivas?", "options": ["Para predecir la próxima operación ganadora", "Para dimensionar el capital circulante que soporta esa racha sin quebrar", "Para decidir el horario de operativa", "Para elegir el bróker más barato"], "correct": 1, "feedback": {"good": "Correcto: define cuánto capital necesitas para sobrevivir a la peor secuencia.", "bad": "La racha máxima te dice qué capital necesitas para aguantarla sin quebrar."}},
+        {"q": "¿Cuál es la regla habitual de riesgo por operación del especulador prudente?", "options": ["Entre el 1% y el 2% del capital", "El 10% del capital", "Todo el capital disponible", "Un importe fijo sin relación con la cuenta"], "correct": 0, "feedback": {"good": "Así es: 1-2% mantiene cada operación dentro de un riesgo asumible.", "bad": "La referencia clásica es arriesgar solo entre el 1% y el 2% del capital por operación."}}
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "El stop: tu única certeza",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "En un mercado donde nada está garantizado, el especulador tiene <strong>una sola certeza</strong>: el stop. Es lo único que controlas por completo. Su función no es acertar, sino <strong>impedir que una pérdida pequeña se convierta en una pérdida grande</strong>."},
+        {"type": "h2", "text": "Para qué sirve realmente el stop"},
+        {"type": "p", "html": "El stop no existe para que ganes: existe para que <strong>no te arruines</strong>. Una operación con stop bien colocado limita el daño a una cantidad conocida de antemano. El especulador que opera sin stop confía en que el mercado se dará la vuelta, y esa esperanza es exactamente lo que destruye cuentas."},
+        {"type": "h2", "text": "Dónde se coloca: lo dice el sistema, no el miedo"},
+        {"type": "ul", "items": [
+          "Bajo el <strong>soporte</strong> relevante en una posición larga.",
+          "Por encima de la <strong>resistencia</strong> relevante en una posición corta.",
+          "En el <strong>nivel técnico</strong> que tu sistema define como invalidación de la idea.",
+          "Nunca a una distancia inventada para 'que entre el tamaño que quiero'."
+        ]},
+        {"type": "p", "html": "Si el precio toca tu stop, significa que <strong>tu idea se ha invalidado</strong>. No es un fracaso personal: es información. Cancelar la posición cuando el sistema lo dice, no cuando lo sientes, es la marca del profesional."},
+        {"type": "blockquote", "text": "El stop se coloca con la cabeza fría antes de entrar; jamás se mueve con la cabeza caliente una vez dentro.", "cite": "— Disciplina del especulador según Cava"},
+        {"type": "callout", "title": "La regla de oro del stop", "html": "<strong>Nunca alejes un stop por miedo o por esperanza.</strong> Mover el stop en contra para 'darle margen' transforma una pérdida controlada en una catástrofe. El único movimiento legítimo es acercarlo para proteger beneficios."},
+        {"type": "p", "html": "Aceptar el stop es aceptar que <strong>no controlas el mercado, solo tu riesgo</strong>. Y controlar el riesgo, repetido miles de veces, es lo que permite sobrevivir y prosperar."}
+      ],
+      "resources": [
+        {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Pasajes sobre el stop como única certeza y la disciplina para respetarlo.", "icon": "doc"},
+        {"kind": "list", "title": "Checklist de colocación de stops", "desc": "Lista de verificación: soporte, resistencia, nivel de invalidación y distancia coherente.", "icon": "list"},
+        {"kind": "link", "title": "Ejemplos prácticos de stops (@JoseLuisCavatv)", "desc": "Vídeos con casos reales de colocación de stops bajo soporte y sobre resistencia.", "icon": "link"}
+      ],
+      "quiz": [
+        {"q": "¿Cuál es la verdadera función del stop?", "options": ["Garantizar beneficios", "Impedir que una pérdida pequeña se vuelva grande", "Predecir el giro del mercado", "Aumentar el tamaño de la posición"], "correct": 1, "feedback": {"good": "Correcto: el stop protege, no predice.", "bad": "El stop existe para limitar el daño, no para garantizar ganancias ni adivinar giros."}},
+        {"q": "¿Cuándo es legítimo mover un stop?", "options": ["Cuando sentimos miedo de la pérdida", "Cuando esperamos que el precio se dé la vuelta", "Para acercarlo y proteger beneficios ya logrados", "Para alejarlo y dar más margen a la operación"], "correct": 2, "feedback": {"good": "Así es: acercarlo para proteger beneficios es el único movimiento legítimo.", "bad": "Solo es legítimo acercar el stop para proteger beneficios; alejarlo por miedo o esperanza es un error grave."}},
+        {"q": "Si el precio toca tu stop, ¿qué significa?", "options": ["Que el mercado está manipulado", "Que tu idea se ha invalidado y debes salir", "Que debes promediar y comprar más", "Que el sistema ha fallado para siempre"], "correct": 1, "feedback": {"good": "Exacto: es información, tu idea quedó invalidada y sales según el plan.", "bad": "Tocar el stop indica que la idea se invalidó; la respuesta es salir, no promediar."}}
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "Cortar pérdidas, dejar correr ganancias",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "Si tuviéramos que resumir toda la especulación en una sola frase, sería esta: <strong>corta las pérdidas y deja correr las ganancias</strong>. Parece simple, pero va contra todos nuestros instintos, y por eso casi nadie lo cumple."},
+        {"type": "h2", "text": "Por qué cuesta tanto"},
+        {"type": "p", "html": "El cerebro humano tiende a hacer justo lo contrario: <strong>cortamos las ganancias pronto</strong> por miedo a perderlas, y <strong>dejamos correr las pérdidas</strong> con la esperanza de que vuelvan. El resultado son muchas ganancias pequeñas anuladas por unas pocas pérdidas enormes."},
+        {"type": "h2", "text": "El error fatal: promediar a la baja"},
+        {"type": "ul", "items": [
+          "Promediar perdedores es <strong>añadir capital a una posición que ya va en contra</strong>.",
+          "Convierte una pérdida pequeña y controlada en una posición grande y peligrosa.",
+          "Fue uno de los errores que <strong>arruinó a Jesse Livermore más de una vez</strong>, pese a su talento.",
+          "El sistema dice cuándo salir; nunca dice 'compra más de lo que ya pierde'."
+        ]},
+        {"type": "p", "html": "Dejar correr las ganancias significa <strong>no tocar al ganador mientras el sistema no diga salir</strong>. La tentación de cobrar pronto es enorme, pero las grandes operaciones son las que pagan todas las pequeñas pérdidas del año."},
+        {"type": "blockquote", "text": "Las grandes fortunas en bolsa no se hicieron entrando y saliendo, sino sentándose en las posiciones ganadoras y dejándolas correr.", "cite": "— Idea atribuida a la tradición especuladora, recogida por Cava"},
+        {"type": "callout", "title": "Asimetría a tu favor", "html": "El objetivo es que <strong>tus ganadoras sean mucho mayores que tus perdedoras</strong>. Con perdedoras pequeñas y ganadoras grandes, puedes acertar menos de la mitad de las veces y aun así ganar dinero. Esa asimetría es el corazón del método."},
+        {"type": "p", "html": "Cortar y dejar correr no es una técnica: es una <strong>disciplina diaria</strong> contra tus propios impulsos. Quien la domina, domina el juego."}
+      ],
+      "resources": [
+        {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Capítulos sobre cortar pérdidas, dejar correr ganancias y el peligro de promediar.", "icon": "doc"},
+        {"kind": "doc", "title": "Caso de estudio: los errores de Livermore", "desc": "Resumen de cómo promediar perdedores arruinó al gran especulador más de una vez.", "icon": "doc"},
+        {"kind": "link", "title": "Gestión de la operación ganadora (@AlexRuiiz)", "desc": "Vídeos sobre cómo dejar correr ganancias sin romper las reglas del sistema.", "icon": "link"}
+      ],
+      "quiz": [
+        {"q": "¿Qué significa 'promediar a la baja'?", "options": ["Reducir el tamaño de una posición ganadora", "Añadir capital a una posición que ya va en pérdidas", "Cerrar la mitad de un ganador", "Mover el stop a beneficios"], "correct": 1, "feedback": {"good": "Correcto: es añadir a una posición perdedora, el error que arruinó a Livermore.", "bad": "Promediar a la baja es comprar más de algo que ya pierde, agravando el riesgo."}},
+        {"q": "¿Por qué la asimetría ganadoras/perdedoras es clave?", "options": ["Permite ganar aun acertando menos de la mitad de las veces", "Garantiza acertar el 90% de las operaciones", "Elimina la necesidad de usar stops", "Hace innecesario el tamaño de posición"], "correct": 0, "feedback": {"good": "Exacto: ganadoras grandes y perdedoras pequeñas hacen rentable un sistema sin alto acierto.", "bad": "La asimetría permite ser rentable sin acertar la mayoría; no garantiza un acierto altísimo."}},
+        {"q": "¿Qué tiende a hacer el trader por instinto, al revés de lo correcto?", "options": ["Dejar correr ganancias y cortar pérdidas", "Cortar ganancias pronto y dejar correr las pérdidas", "Usar siempre stops ajustados", "Reducir tamaño en rachas malas"], "correct": 1, "feedback": {"good": "Así es: el instinto nos lleva a cobrar pronto y aguantar pérdidas, justo lo opuesto.", "bad": "El instinto humano corta ganancias y deja correr pérdidas; el método exige lo contrario."}}
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "Cuentas fondeadas y gestión multi-cuenta",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "El enfoque moderno permite operar <strong>capital de una firma</strong> en lugar del propio. Las llamadas cuentas fondeadas o <em>prop firms</em> entregan capital al trader que demuestra disciplina superando un <strong>challenge</strong>, y reparten parte de los beneficios."},
+        {"type": "h2", "text": "Las reglas duras de una cuenta fondeada"},
+        {"type": "ul", "items": [
+          "<strong>Pérdida máxima diaria (daily drawdown):</strong> si la superas en un día, pierdes la cuenta.",
+          "<strong>Pérdida máxima total (max drawdown):</strong> el límite global que no puedes cruzar nunca.",
+          "<strong>Objetivo de beneficio (profit target):</strong> la cifra que debes alcanzar para pasar o cobrar.",
+          "Reglas de consistencia, días mínimos de operativa y horarios permitidos según la firma."
+        ]},
+        {"type": "p", "html": "Estas reglas son <strong>innegociables</strong>: la firma las aplica automáticamente. Por eso la disciplina del especulador de Cava encaja como un guante con el modelo de prop firms. Quien ya respeta su stop y su 1-2% de riesgo, respeta sin esfuerzo el daily drawdown."},
+        {"type": "h2", "text": "Gestión multi-cuenta para escalar"},
+        {"type": "p", "html": "Una vez dominas el sistema en una cuenta, puedes <strong>replicarlo en varias</strong> para escalar el capital gestionado. La clave: cada cuenta mantiene su propio control de riesgo y sus propios límites. No se trata de arriesgar más, sino de aplicar el mismo método disciplinado en paralelo."},
+        {"type": "blockquote", "text": "La firma no te paga por acertar mucho, te paga por no romper las reglas. Disciplina y supervivencia, otra vez.", "cite": "— Enfoque práctico de cuentas fondeadas (@AlexRuiiz)"},
+        {"type": "callout", "title": "El drawdown diario manda tu jornada", "html": "Calcula tu riesgo por operación de forma que <strong>una mala racha del día no toque el daily drawdown</strong>. Si tu límite diario es 500 euros y arriesgas 100 por operación, una serie de 3-4 pérdidas debe activar tu regla de parada antes de acercarte al límite."},
+        {"type": "p", "html": "Operar capital de terceros no cambia el método: cambia las consecuencias de romperlo. Las reglas duras <strong>premian al disciplinado y expulsan al impulsivo</strong>."}
+      ],
+      "resources": [
+        {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Fundamentos de disciplina y riesgo que sostienen cualquier operativa, también la fondeada.", "icon": "doc"},
+        {"kind": "list", "title": "Comparativa de reglas de prop firms", "desc": "Tabla con daily drawdown, max drawdown y profit target de modelos habituales.", "icon": "list"},
+        {"kind": "link", "title": "Cuentas fondeadas paso a paso (@AlexRuiiz)", "desc": "Vídeos sobre cómo superar un challenge y gestionar varias cuentas con el mismo sistema.", "icon": "link"}
+      ],
+      "quiz": [
+        {"q": "¿Qué es el daily drawdown en una cuenta fondeada?", "options": ["El objetivo de beneficio diario", "La pérdida máxima permitida en un solo día", "El número de operaciones diarias", "La comisión que cobra la firma"], "correct": 1, "feedback": {"good": "Correcto: superarlo en un día suele costar la cuenta.", "bad": "El daily drawdown es el límite de pérdida diaria, no un objetivo ni una comisión."}},
+        {"q": "¿Por qué la disciplina de Cava encaja con las prop firms?", "options": ["Porque permite ignorar los stops", "Porque quien respeta su stop y su 1-2% respeta sin esfuerzo los límites de la firma", "Porque elimina el profit target", "Porque garantiza pasar el challenge"], "correct": 1, "feedback": {"good": "Exacto: la disciplina del riesgo se traduce directamente en cumplir las reglas duras.", "bad": "Encaja porque el control de riesgo disciplinado cumple de forma natural el daily y max drawdown."}},
+        {"q": "¿Cuál es la idea central de la gestión multi-cuenta?", "options": ["Arriesgar mucho más en una sola cuenta", "Replicar el mismo sistema disciplinado en varias cuentas, cada una con su control de riesgo", "Operar sin reglas para escalar rápido", "Promediar pérdidas entre cuentas"], "correct": 1, "feedback": {"good": "Así es: escalar replicando el método, respetando el riesgo de cada cuenta.", "bad": "Multi-cuenta es replicar el mismo sistema en paralelo, no aumentar el riesgo ni saltarse reglas."}}
+      ]
+    },
+    {
+      "id": "9.5",
+      "title": "Taller: tu plan de gestión de riesgo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "Todo lo aprendido en este módulo no sirve de nada si vive solo en tu cabeza. En este taller vas a <strong>escribir tu plan de gestión de riesgo</strong>, ese documento de una página que separa al especulador disciplinado del jugador impulsivo."},
+        {"type": "h2", "text": "Los cuatro pilares de tu plan"},
+        {"type": "ul", "items": [
+          "<strong>Riesgo por operación:</strong> el porcentaje (1-2%) y su equivalente en euros para tu cuenta.",
+          "<strong>Riesgo máximo diario:</strong> el límite total que aceptas perder en una jornada.",
+          "<strong>Número máximo de operaciones:</strong> cuántas entradas permites al día para no sobreoperar.",
+          "<strong>Regla de parada:</strong> cuándo dejas de operar el día o la semana (alcanzado el límite o tras X pérdidas seguidas)."
+        ]},
+        {"type": "p", "html": "Un plan escrito y firmado por ti tiene una fuerza que la intención no tiene. Cuando llega la racha mala, <strong>no improvisas: ejecutas lo que tu yo sereno decidió</strong> en frío."},
+        {"type": "h2", "text": "Diséñalo con ayuda de Claude"},
+        {"type": "p", "html": "Vas a usar el siguiente prompt para construir un primer borrador completo y luego ajustarlo a tu realidad. Recuerda: la herramienta organiza tus decisiones, pero <strong>las cifras y el compromiso son tuyos</strong>."},
+        {"type": "prompt", "label": "Prompt · Diseña tu plan de gestión de riesgo", "text": "Actúa como mentor de especulación siguiendo el método de José Luis Cava (cortar pérdidas, dejar correr ganancias, el stop como única certeza, no promediar perdedores). Ayúdame a redactar un PLAN DE GESTIÓN DE RIESGO de una página a partir de mis datos: capital total = [____ euros]; riesgo por operación que acepto = [1% o 2%]; racha máxima de pérdidas consecutivas de mi sistema = [____ operaciones]; tipo de cuenta = [propia / fondeada con daily drawdown de ____ y max drawdown de ____]. Devuélveme: (1) riesgo por operación en euros y tamaño de posición de ejemplo según una distancia al stop dada; (2) riesgo máximo diario y semanal; (3) número máximo de operaciones por día; (4) una REGLA DE PARADA clara y mis 3 reglas innegociables. No prometas rentabilidad ni des señales; céntrate en la disciplina y la supervivencia del capital."},
+        {"type": "callout", "title": "Imprímelo y fírmalo", "html": "Un plan que no se cumple no es un plan. <strong>Imprime tu documento, fírmalo con la fecha y tenlo visible</strong> en tu mesa de operativa. Revísalo cada mes con tu diario de operaciones y ajústalo solo en frío, nunca en mitad de una racha."},
+        {"type": "p", "html": "Cuando termines el taller tendrás tu propio plan en una página. A partir de ahí, tu trabajo no es predecir el mercado: es <strong>cumplir tu plan operación tras operación</strong>."}
+      ],
+      "resources": [
+        {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Referencia para anclar tu plan en los principios de disciplina y control del riesgo.", "icon": "doc"},
+        {"kind": "doc", "title": "Plantilla: Plan de gestión de riesgo (1 página)", "desc": "Documento editable con los cuatro pilares listo para rellenar y firmar.", "icon": "doc"},
+        {"kind": "spark", "title": "Prompt para diseñar tu plan con Claude", "desc": "Copia el prompt del taller y genera tu borrador personalizado en minutos.", "icon": "spark"},
+        {"kind": "link", "title": "Rutina y disciplina diaria (@AlexRuiiz)", "desc": "Vídeos sobre reglas de parada y cómo sostener el plan en el día a día.", "icon": "link"}
+      ],
+      "quiz": [
+        {"q": "¿Cuáles son los cuatro pilares de un plan de gestión de riesgo?", "options": ["Indicadores, gráficos, noticias y horarios", "Riesgo por operación, riesgo máximo diario, número máximo de operaciones y regla de parada", "Bróker, comisiones, apalancamiento y fiscalidad", "Soporte, resistencia, tendencia y volumen"], "correct": 1, "feedback": {"good": "Correcto: esos cuatro pilares definen tu disciplina diaria.", "bad": "Los pilares son riesgo por operación, riesgo diario, máximo de operaciones y regla de parada."}},
+        {"q": "¿Para qué sirve la regla de parada?", "options": ["Para predecir el cierre del mercado", "Para decidir cuándo dejar de operar el día o la semana", "Para aumentar el tamaño tras una pérdida", "Para elegir el activo del día"], "correct": 1, "feedback": {"good": "Exacto: define cuándo paras, evitando seguir operando en mal momento.", "bad": "La regla de parada marca cuándo dejas de operar, no predice nada ni aumenta riesgo."}},
+        {"q": "¿Por qué conviene escribir y firmar el plan?", "options": ["Porque garantiza beneficios", "Porque en la racha mala ejecutas lo decidido en frío en lugar de improvisar", "Porque obliga al bróker a respetarlo", "Porque sustituye al uso del stop"], "correct": 1, "feedback": {"good": "Así es: el plan escrito te ancla a tus decisiones serenas cuando llega la presión.", "bad": "Se escribe para cumplirlo bajo presión, ejecutando lo decidido en frío; no garantiza beneficios."}}
+      ]
+    }
+  ]
+}

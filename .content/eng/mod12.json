@@ -1,0 +1,162 @@
+{
+  "lessons": [
+    {
+      "id": "12.1",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {"type": "p", "html": "Llegaste al módulo final, y es el más especial: vas a convertir a <strong>Claude</strong> (la IA de Anthropic) en tu tutor de inglés personal, disponible las 24 horas. Durante todo el curso has aprendido el método del <em>Inglés Básico</em> (Ogden/Ghio): unas 850 palabras que te permiten comunicarte de verdad. Ahora viene la pieza que faltaba: la <strong>práctica constante</strong>. Y para eso, una IA paciente que nunca se cansa es el mejor compañero posible."},
+        {"type": "h2", "text": "Qué puede hacer Claude por tu inglés"},
+        {"type": "p", "html": "Piensa en Claude como un profesor particular que está siempre disponible, no te juzga y te explica las cosas en tu idioma. Estas son sus cuatro grandes habilidades para ti:"},
+        {"type": "ul", "items": [
+          "<strong>Conversar</strong> contigo en inglés sencillo, a tu nivel, sobre cualquier tema cotidiano.",
+          "<strong>Corregir</strong> tus errores y explicarte <em>en español</em> por qué algo está mal.",
+          "<strong>Explicar</strong> gramática, vocabulario y expresiones de forma clara y con ejemplos.",
+          "<strong>Crear ejercicios</strong> a medida: huecos, traducciones, flashcards, mini-tests."
+        ]},
+        {"type": "h2", "text": "Qué NO debes esperar de Claude"},
+        {"type": "p", "html": "Ser honesto contigo mismo acelera tu progreso. Claude es una herramienta poderosa, pero tiene límites: no es un hablante nativo con audio perfecto (no confíes en él para entrenar tu oído como lo harías con audio real de nativos), y <strong>no sustituye la práctica</strong>. Leer sobre natación no te enseña a nadar; tienes que meterte al agua. Claude te da el agua ilimitada, pero nadar te toca a ti."},
+        {"type": "blockquote", "html": "<em>“Practice makes progress.”</em> — La práctica genera progreso. (No buscamos perfección, buscamos avanzar un poco cada día.)"},
+        {"type": "h2", "text": "El secreto: darle contexto a Claude"},
+        {"type": "p", "html": "La diferencia entre una respuesta genérica y una respuesta hecha para ti es el <strong>contexto</strong>. Si le dices a Claude quién eres, qué nivel tienes y qué quieres lograr, sus respuestas se ajustarán a ti. Por eso vamos a crear un <strong>“perfil de estudiante”</strong>: un texto que pegas al inicio de tu conversación para que Claude sepa con quién habla."},
+        {"type": "prompt", "label": "Prompt · Perfil de estudiante (pégalo al empezar)", "text": "Hola Claude. Quiero que seas mi tutor de inglés. Este es mi perfil:\n- Nivel: principiante (A1).\n- Lengua materna: español.\n- Mi vocabulario base son las 850 palabras del Inglés Básico.\n- Objetivo: poder mantener conversaciones cotidianas sencillas (viajes, restaurante, presentarme).\n- Tiempo disponible: unos 15 minutos al día.\n\nReglas para ti:\n1) Háblame en inglés sencillo, frases cortas.\n2) Cuando yo escriba en inglés, corrígeme SIEMPRE de verdad: no me alabes solo por intentarlo.\n3) Explícame los errores EN ESPAÑOL.\n4) Si uso una palabra demasiado difícil, sugiéreme una más simple.\n\n¿Listo? Empecemos con un saludo sencillo."},
+        {"type": "callout", "title": "Sin vergüenza", "html": "Con Claude <strong>no da vergüenza equivocarse</strong>. No hay nadie mirándote ni riéndose. Equivocarte aquí es justo lo que necesitas: cada error corregido es una lección que se queda contigo. Atrévete a escribir aunque no estés seguro."},
+        {"type": "prompt", "label": "Prompt · Pedir que corrija de verdad", "text": "Importante: no quiero que me digas \"¡muy bien!\" si hay errores. Prefiero que me corrijas con cariño pero con firmeza. Mi meta es mejorar, no que me hagas sentir bien. Cuando algo esté mal, marca el error, da la versión correcta y explícame por qué en español."}
+      ],
+      "resources": [
+        {"kind": "spark", "title": "Perfil de estudiante (plantilla)", "desc": "Texto listo para pegar al inicio de cada conversación con Claude.", "icon": "spark"},
+        {"kind": "link", "title": "Acceso a Claude (claude.ai)", "desc": "Cómo crear tu cuenta y empezar a chatear con tu tutor de IA.", "icon": "link"},
+        {"kind": "pdf", "title": "Guía: qué sí y qué no pedirle a Claude", "desc": "Resumen de capacidades y límites para usar la IA con criterio.", "icon": "doc"}
+      ],
+      "quiz": [
+        {"q": "¿Por qué conviene darle a Claude un “perfil de estudiante” al empezar?", "options": ["Porque sin él Claude no funciona", "Porque así ajusta sus respuestas a tu nivel y objetivos", "Porque traduce más rápido", "Porque te corrige menos"], "correct": 1, "feedback": {"good": "Exacto: el contexto hace que las respuestas sean para ti.", "bad": "El perfil sirve para que Claude adapte el nivel y el enfoque a ti."}},
+        {"q": "¿Cuál de estas NO es algo que Claude haga bien como tutor de inglés?", "options": ["Corregir tus frases", "Explicar en español", "Sustituir tu práctica diaria", "Crear ejercicios"], "correct": 2, "feedback": {"good": "Así es: la práctica la pones tú; Claude solo te la facilita.", "bad": "Claude da práctica ilimitada, pero no puede practicar por ti."}},
+        {"q": "Para que Claude te ayude de verdad, en el prompt conviene pedirle que...", "options": ["Solo te felicite", "Te corrija de verdad y explique los errores en español", "Use vocabulario muy avanzado", "Hable siempre en español"], "correct": 1, "feedback": {"good": "Correcto: pide corrección honesta, no solo halagos.", "bad": "La clave es pedir corrección real explicada en tu idioma."}}
+      ]
+    },
+    {
+      "id": "12.2",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        {"type": "p", "html": "Hablar es lo que más miedo da y, a la vez, lo que más te hace avanzar. La buena noticia: con Claude puedes <strong>ensayar conversaciones reales</strong> tantas veces como quieras antes de vivirlas de verdad. Hoy vas a aprender a montar <em>role-plays</em> (juegos de rol) donde Claude hace de personaje y tú practicas situaciones del día a día."},
+        {"type": "h2", "text": "¿Qué es un role-play con Claude?"},
+        {"type": "p", "html": "Un role-play es una conversación simulada: tú eres tu mismo y Claude actúa como otra persona (un empleado del aeropuerto, un camarero, un vecino). Así practicas frases reales en un contexto concreto. Lo mejor es que puedes pedirle que use solo vocabulario sencillo y que suba la dificultad poco a poco."},
+        {"type": "ul", "items": [
+          "<strong>En el aeropuerto</strong>: facturar, preguntar por la puerta de embarque (‘Where is gate 5?’ — ¿Dónde está la puerta 5?).",
+          "<strong>En el restaurante</strong>: pedir comida y la cuenta (‘Can I have the bill, please?’ — ¿Me trae la cuenta, por favor?).",
+          "<strong>Presentarse</strong>: decir tu nombre, de dónde eres, a qué te dedicas (‘My name is… I am from…’ — Me llamo… Soy de…)."
+        ]},
+        {"type": "h2", "text": "Tu primer role-play: el restaurante"},
+        {"type": "p", "html": "Pégale este prompt a Claude. Fíjate que le pedimos tres cosas clave: que <strong>se quede en el personaje</strong>, que use <strong>vocabulario simple</strong> y que <strong>no salte a corregir</strong> en mitad de la charla (eso lo dejaremos para el final, para no cortar el flujo)."},
+        {"type": "prompt", "label": "Prompt · Role-play: pedir en un restaurante", "text": "Quiero practicar inglés con un role-play. Tú eres un camarero amable en un restaurante pequeño. Yo soy un cliente.\n\nReglas:\n- Habla solo en inglés sencillo (vocabulario del Inglés Básico, frases cortas).\n- Mantén tu papel de camarero todo el tiempo.\n- Empieza tú saludando y preguntándome qué quiero.\n- NO me corrijas durante la conversación; deja que fluya.\n- Cuando yo escriba \"FIN\", sal del personaje y dame en español un resumen de mis 3 errores principales con la versión correcta.\n\nEmpecemos."},
+        {"type": "h2", "text": "Sube la dificultad poco a poco"},
+        {"type": "p", "html": "Cuando una situación te resulte fácil, pide a Claude que la complique un poco: que el camarero te diga que no queda un plato, que el empleado del aeropuerto te haga una pregunta inesperada. Así entrenas para lo imprevisto sin agobiarte."},
+        {"type": "prompt", "label": "Prompt · Role-play: en el aeropuerto (con giro)", "text": "Role-play nuevo. Tú eres un empleado del mostrador de una aerolínea. Yo soy un pasajero que va a facturar su maleta.\n\nReglas:\n- Inglés sencillo, frases cortas.\n- A mitad de la conversación, introduce UN pequeño problema inesperado (por ejemplo, mi maleta pesa demasiado), para que yo tenga que reaccionar.\n- Mantén el personaje hasta que yo escriba \"FIN\".\n- Al final, en español, dime qué hice bien y qué puedo mejorar.\n\nEmpieza saludando."},
+        {"type": "callout", "title": "Habla en voz alta", "html": "Aunque escribas a Claude, <strong>lee tus respuestas en voz alta</strong> antes de enviarlas. Tu boca también necesita entrenar. Es la forma más fácil de convertir una práctica de escritura en práctica de habla."},
+        {"type": "blockquote", "html": "El miedo a hablar se cura hablando. Cada role-play es un ensayo seguro para la vida real."}
+      ],
+      "resources": [
+        {"kind": "spark", "title": "Pack de role-plays cotidianos", "desc": "Prompts listos: aeropuerto, restaurante, tienda, presentarse, pedir indicaciones.", "icon": "spark"},
+        {"kind": "doc", "title": "Frases útiles por situación", "desc": "Listado de frases del Inglés Básico para cada escenario de role-play.", "icon": "list"},
+        {"kind": "spark", "title": "Prompt: subir dificultad", "desc": "Cómo pedir a Claude que añada giros inesperados a la conversación.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "En un role-play, ¿por qué conviene pedirle a Claude que NO corrija durante la charla?", "options": ["Porque Claude no sabe corregir", "Para no cortar el flujo de la conversación; se corrige al final", "Porque los errores no importan", "Para que la charla sea más corta"], "correct": 1, "feedback": {"good": "Exacto: dejas fluir la conversación y revisas los errores al terminar.", "bad": "La idea es no interrumpir el flujo; las correcciones se ven al final."}},
+        {"q": "¿Qué le pides a Claude para que el role-play esté a tu nivel?", "options": ["Que use vocabulario muy técnico", "Que hable solo en español", "Que use inglés sencillo y frases cortas", "Que escriba párrafos largos"], "correct": 2, "feedback": {"good": "Así es: vocabulario simple y frases cortas mantienen la práctica accesible.", "bad": "Para tu nivel conviene pedir inglés sencillo y frases cortas."}},
+        {"q": "Una buena forma de convertir la práctica escrita en práctica de habla es...", "options": ["Escribir más rápido", "Leer tus respuestas en voz alta antes de enviarlas", "Usar solo emojis", "Copiar y pegar frases"], "correct": 1, "feedback": {"good": "Correcto: leer en voz alta entrena tu pronunciación.", "bad": "Leer en voz alta tus frases entrena la boca, no solo los dedos."}}
+      ]
+    },
+    {
+      "id": "12.3",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "Equivocarse es parte de aprender; lo importante es <strong>aprender del error</strong>. En esta lección vas a usar a Claude como un corrector paciente que detecta tus fallos repetidos, te los explica en español y te enseña cómo lo diría un nativo. También veremos cómo orientarte con la pronunciación."},
+        {"type": "h2", "text": "Detectar tus errores recurrentes"},
+        {"type": "p", "html": "Todos tenemos errores que repetimos sin darnos cuenta: confundir <em>do</em> y <em>make</em>, olvidar la ‘s’ de la tercera persona, traducir literalmente del español. Claude puede analizar varias frases tuyas a la vez y señalar el <strong>patrón</strong> que más repites, que es justo lo que más te conviene corregir."},
+        {"type": "prompt", "label": "Prompt · Corrección con explicación en español", "text": "Te voy a escribir una frase (o varias) en inglés. Para cada una:\n1) Dime si está bien o mal.\n2) Si está mal, marca exactamente el error.\n3) Explícame en ESPAÑOL por qué es un error.\n4) Dame la versión natural, como lo diría un nativo.\n5) Si ves un error que parece típico de hispanohablantes, avísame.\n\nMi frase: [escribe aquí tu frase en inglés]"},
+        {"type": "h2", "text": "De ‘correcto’ a ‘natural’"},
+        {"type": "p", "html": "Una frase puede ser gramaticalmente correcta y aún así sonar rara. Por ejemplo, <em>‘I have 30 years’</em> (traducción literal de ‘tengo 30 años’) se entiende, pero un nativo dice <em>‘I am 30 years old’</em>. Pide siempre a Claude la <strong>versión natural</strong>, no solo la correcta."},
+        {"type": "blockquote", "html": "<em>Wrong:</em> I have hunger. → <em>Natural:</em> I am hungry. (Tengo hambre.)"},
+        {"type": "h2", "text": "Orientar tu pronunciación"},
+        {"type": "p", "html": "Claude no produce audio nativo, pero sí puede darte <strong>pronunciación figurada</strong> (cómo sonaría en letras que tú ya conoces) y avisarte de palabras tramposas. Por ejemplo, <em>through</em> suena parecido a “zíru” (con la ‘th’ suave) y <em>comfortable</em> se dice más como “kámf-ter-bl”, no letra por letra."},
+        {"type": "prompt", "label": "Prompt · Guía de pronunciación figurada", "text": "Quiero ayuda con la pronunciación. Te doy palabras o una frase en inglés y tú:\n1) Me das la pronunciación FIGURADA usando letras como las leería un hispanohablante.\n2) Me marcas qué sílaba lleva la fuerza (acento).\n3) Me avisas si tiene algún sonido difícil para nosotros (como la 'th' o la 'r' inglesa) y cómo intentarlo.\n\nEmpieza con estas palabras: [escribe aquí las palabras]"},
+        {"type": "callout", "title": "Tu lista negra de errores", "html": "Cada vez que Claude te corrija algo, apúntalo en una <strong>lista de “mis errores típicos”</strong>. Revísala una vez por semana. Lo que se mide y se repasa, se corrige. Es tu mapa personal de mejora."},
+        {"type": "p", "html": "Recuerda: la pronunciación figurada es una <strong>ayuda inicial</strong>, no el sonido exacto. Para afinar el oído de verdad, combina esto con escuchar audio real de nativos (canciones, series con subtítulos)."}
+      ],
+      "resources": [
+        {"kind": "spark", "title": "Prompt corrector “de verdad”", "desc": "Plantilla para que Claude marque el error, lo explique en español y dé la versión natural.", "icon": "spark"},
+        {"kind": "doc", "title": "Errores típicos de hispanohablantes", "desc": "Lista de fallos frecuentes (falsos amigos, ‘have/am’, la ‘s’ de tercera persona).", "icon": "list"},
+        {"kind": "spark", "title": "Prompt de pronunciación figurada", "desc": "Pide a Claude cómo suena una palabra usando letras del español.", "icon": "spark"}
+      ],
+      "quiz": [
+        {"q": "¿Por qué pedir la “versión natural” y no solo la “correcta”?", "options": ["Porque la correcta no existe", "Porque una frase puede ser correcta pero sonar rara para un nativo", "Porque Claude no sabe gramática", "Porque es más rápido"], "correct": 1, "feedback": {"good": "Exacto: ‘I have 30 years’ es ‘correcto’ pero un nativo dice ‘I am 30 years old’.", "bad": "Algo puede ser gramatical y aún sonar raro; por eso pides lo natural."}},
+        {"q": "Sobre la pronunciación, ¿qué puede hacer Claude?", "options": ["Reproducir audio nativo perfecto", "Darte pronunciación figurada y avisar de sonidos difíciles", "Enseñarte a cantar", "Nada relacionado con sonidos"], "correct": 1, "feedback": {"good": "Así es: figurada y avisos, aunque no sustituye el audio real.", "bad": "Claude da pronunciación figurada y avisos, no audio nativo perfecto."}},
+        {"q": "¿Qué conviene hacer con los errores que Claude te corrige?", "options": ["Ignorarlos", "Apuntarlos en una lista y repasarla", "Borrarlos enseguida", "Repetir el error a propósito"], "correct": 1, "feedback": {"good": "Correcto: una lista de errores típicos repasada cada semana acelera la mejora.", "bad": "Lo que se anota y se repasa se corrige; lleva tu lista de errores."}}
+      ]
+    },
+    {
+      "id": "12.4",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {"type": "p", "html": "Las 850 palabras del Inglés Básico son tu base sólida, pero con el tiempo querrás añadir vocabulario nuevo según tus intereses. En esta lección Claude se convierte en tu <strong>máquina de memorización</strong>: genera flashcards, frases de ejemplo, familias de palabras y mini-tests para que lo nuevo se quede de verdad."},
+        {"type": "h2", "text": "Flashcards a tu medida"},
+        {"type": "p", "html": "Una flashcard (tarjeta de memoria) tiene la palabra por un lado y su significado por otro. Claude puede crearte tarjetas con la palabra en inglés, su traducción, una frase de ejemplo y la pronunciación figurada. Así memorizas en contexto, que es mucho más eficaz que memorizar listas sueltas."},
+        {"type": "prompt", "label": "Prompt · Crear flashcards", "text": "Crea flashcards de vocabulario para mí. Te doy una lista de palabras en inglés que se me resisten. Para cada palabra, dame una tarjeta con este formato:\n\nPALABRA (inglés) | Traducción | Pronunciación figurada | Frase de ejemplo sencilla (con su traducción)\n\nUsa frases cortas y vocabulario simple. Mis palabras: [escribe aquí tus palabras]"},
+        {"type": "h2", "text": "Familias de palabras"},
+        {"type": "p", "html": "Aprender una palabra aislada rinde poco; aprender su <strong>familia</strong> multiplica tu vocabulario. De <em>help</em> (ayudar) salen <em>helper</em> (ayudante), <em>helpful</em> (útil), <em>helpless</em> (indefenso). Pide a Claude que te muestre estas familias para que una palabra te abra la puerta a varias."},
+        {"type": "ul", "items": [
+          "<strong>help</strong> → helper, helpful, helpless (ayudar, ayudante, útil, indefenso).",
+          "<strong>use</strong> → useful, useless, user (usar, útil, inútil, usuario).",
+          "<strong>care</strong> → careful, careless (cuidar, cuidadoso, descuidado)."
+        ]},
+        {"type": "h2", "text": "Repaso espaciado: la clave para no olvidar"},
+        {"type": "p", "html": "El cerebro olvida lo que no repasa. El <strong>repaso espaciado</strong> consiste en revisar una palabra justo antes de olvidarla: hoy, mañana, en 3 días, en una semana. Puedes pedirle a Claude que lleve un registro y te pregunte las palabras según ese calendario."},
+        {"type": "prompt", "label": "Prompt · Quiz de vocabulario con repaso espaciado", "text": "Quiero un quiz de vocabulario. Estas son las palabras que estoy aprendiendo: [lista de palabras].\n\nHazme un test así:\n- 5 preguntas, una palabra cada una.\n- Mezcla formatos: a veces me das la palabra en inglés y pides la traducción; otras veces me das la traducción y pides la palabra; otras me das una frase con un hueco.\n- Corrige cada respuesta al momento y, al final, dime cuáles debo repasar mañana y cuáles puedo dejar para dentro de una semana.\n\nEmpieza con la primera pregunta."},
+        {"type": "callout", "title": "Pocas palabras, bien aprendidas", "html": "No intentes memorizar 50 palabras de golpe. <strong>5 palabras nuevas al día</strong>, bien practicadas en frases, son 35 a la semana y más de 1.800 al año. La constancia gana a la prisa siempre."},
+        {"type": "blockquote", "html": "Una palabra en una frase vale por diez palabras en una lista."}
+      ],
+      "resources": [
+        {"kind": "spark", "title": "Generador de flashcards", "desc": "Prompt para crear tarjetas con traducción, pronunciación y ejemplo.", "icon": "spark"},
+        {"kind": "spark", "title": "Quiz de vocabulario", "desc": "Prompt de mini-test con repaso espaciado integrado.", "icon": "spark"},
+        {"kind": "doc", "title": "Familias de palabras del Inglés Básico", "desc": "Listado de raíces frecuentes y sus derivados más útiles.", "icon": "list"}
+      ],
+      "quiz": [
+        {"q": "¿Por qué es mejor memorizar palabras dentro de frases de ejemplo?", "options": ["Porque ocupa menos sitio", "Porque las aprendes en contexto y se fijan mejor", "Porque es más rápido escribir", "Porque Claude lo exige"], "correct": 1, "feedback": {"good": "Exacto: el contexto ayuda a recordar y a usar bien la palabra.", "bad": "El contexto de una frase fija el vocabulario mucho mejor que una lista."}},
+        {"q": "¿Qué es el “repaso espaciado”?", "options": ["Repasar todo una vez al mes", "Revisar cada palabra justo antes de olvidarla, en intervalos crecientes", "Estudiar solo el día del examen", "No repasar nunca"], "correct": 1, "feedback": {"good": "Así es: hoy, mañana, en 3 días, en una semana…", "bad": "Es repasar en intervalos crecientes para no olvidar."}},
+        {"q": "Aprender la “familia” de una palabra (help, helper, helpful) sirve para...", "options": ["Confundirte más", "Multiplicar tu vocabulario con poco esfuerzo", "Olvidar la palabra original", "Practicar pronunciación solamente"], "correct": 1, "feedback": {"good": "Correcto: una raíz te abre la puerta a varias palabras.", "bad": "Las familias de palabras amplian tu vocabulario de forma eficiente."}}
+      ]
+    },
+    {
+      "id": "12.5",
+      "videoTime": "00:00 / 20:00",
+      "body": [
+        {"type": "p", "html": "Has llegado al final del curso, y todo se reduce a una palabra: <strong>constancia</strong>. No necesitas estudiar horas; necesitas practicar un poco <em>cada día</em>. En esta última lección vas a montar tu rutina de 15 minutos con Claude y a realizar tu <strong>proyecto final</strong> para obtener el certificado."},
+        {"type": "h2", "text": "Tu rutina diaria de 15 minutos"},
+        {"type": "p", "html": "Quince minutos bien usados valen más que tres horas un domingo al mes. Esta es la rutina que recomendamos, toda con Claude como compañero:"},
+        {"type": "ul", "items": [
+          "<strong>5 min – Conversación</strong>: un mini role-play o charla libre en inglés sencillo.",
+          "<strong>5 min – Corrección</strong>: pides a Claude que revise lo que escribiste y te explique los errores en español.",
+          "<strong>5 min – Vocabulario</strong>: aprendes 5 palabras nuevas con flashcards y un mini-quiz."
+        ]},
+        {"type": "prompt", "label": "Prompt · Sesión diaria de 15 minutos", "text": "Vamos a hacer mi práctica diaria de inglés (15 minutos). Recuerda mi perfil: principiante, lengua materna español, 850 palabras base.\n\nHazlo en 3 partes:\n1) CONVERSACIÓN (5 min): elige un tema cotidiano y charlemos en inglés sencillo.\n2) CORRECCIÓN (5 min): repasa lo que escribí, marca mis errores y explícalos en español con la versión natural.\n3) VOCABULARIO (5 min): enséñame 5 palabras nuevas útiles con ejemplo y hazme un mini-quiz.\n\nEmpieza por la parte 1."},
+        {"type": "h2", "text": "Proyecto final: tu conversación de 10 turnos"},
+        {"type": "p", "html": "Para cerrar el curso vas a demostrar lo aprendido con un reto real: mantener una <strong>conversación de 10 turnos</strong> (10 mensajes tuyos) en inglés sobre un tema cotidiano — tu día, un viaje, tu comida favorita— usando vocabulario y estructuras de varios módulos del curso."},
+        {"type": "prompt", "label": "Prompt · Proyecto final (conversación evaluada)", "text": "Quiero hacer mi PROYECTO FINAL de inglés. Vamos a tener una conversación en inglés sencillo sobre un tema cotidiano (puedes proponer tú el tema).\n\nReglas:\n- La conversación dura 10 turnos míos.\n- Habla en inglés sencillo y mantén la charla natural.\n- NO me corrijas durante la conversación.\n- Al terminar los 10 turnos, sal del modo charla.\n\nEmpieza saludando y proponiendo un tema."},
+        {"type": "h2", "text": "Pide tu informe de progreso"},
+        {"type": "p", "html": "Cuando termines los 10 turnos, pide a Claude un <strong>informe de progreso</strong> honesto. Ese informe es tu evaluación: te dirá qué dominas y qué te toca repasar. <strong>Criterio de aprobación</strong>: se te entiende sin esfuerzo y usas estructuras de varios módulos (presente, pasado simple, preguntas, vocabulario básico). Si lo logras, ¡obtienes tu certificado!"},
+        {"type": "prompt", "label": "Prompt · Informe de progreso", "text": "La conversación terminó. Ahora dame un INFORME DE PROGRESO honesto en español:\n\n1) Nivel aproximado que muestro (A1, A2…) y por qué.\n2) Mis 3 puntos fuertes.\n3) Mis 3 errores más importantes, con la versión natural correcta.\n4) ¿Se me entiende con facilidad? ¿Uso estructuras de varios temas (presente, pasado, preguntas)?\n5) Veredicto: ¿superaría el criterio del proyecto final (se me entiende y uso estructuras variadas)? Sí o no, y por qué.\n6) Mis 3 prioridades para seguir mejorando.\n\nSé honesto: prefiero la verdad antes que un halago."},
+        {"type": "callout", "title": "Esto no termina aquí", "html": "El certificado no es la meta, es el punto de partida. Sigue con tus 15 minutos diarios y, en unos meses, mirarás atrás sorprendido. <strong>No hay fluidez mágica</strong>; hay constancia que, día a día, te lleva lejos. ¡Enhorabuena por llegar hasta aquí!"},
+        {"type": "blockquote", "html": "<em>“Little by little, day by day.”</em> — Poco a poco, día a día. Así se aprende un idioma."}
+      ],
+      "resources": [
+        {"kind": "spark", "title": "Prompt de sesión diaria (15 min)", "desc": "Tu rutina lista para pegar: conversación + corrección + 5 palabras.", "icon": "spark"},
+        {"kind": "spark", "title": "Prompt de informe de progreso", "desc": "Pide a Claude una evaluación honesta de tu nivel tras el proyecto final.", "icon": "spark"},
+        {"kind": "pdf", "title": "Guía del proyecto final + certificado", "desc": "Criterios de aprobación y cómo presentar tu conversación de 10 turnos.", "icon": "doc"}
+      ],
+      "quiz": [
+        {"q": "¿Cuál es la clave del progreso según esta lección?", "options": ["Estudiar muchas horas un día al mes", "La constancia: practicar un poco cada día", "Aprender 50 palabras de golpe", "Esperar la fluidez mágica"], "correct": 1, "feedback": {"good": "Exacto: 15 minutos diarios vencen a las maratones esporádicas.", "bad": "El progreso viene de la constancia diaria, no de los atracones."}},
+        {"q": "¿En qué consiste el proyecto final del curso?", "options": ["Escribir un ensayo de 1.000 palabras", "Mantener una conversación de 10 turnos en inglés y pedir un informe de progreso", "Memorizar las 850 palabras", "Traducir un libro"], "correct": 1, "feedback": {"good": "Así es: 10 turnos de conversación + informe de progreso de Claude.", "bad": "El proyecto es una conversación de 10 turnos y un informe de progreso."}},
+        {"q": "¿Cuál es el criterio para aprobar el proyecto final?", "options": ["Hablar como un nativo perfecto", "Que se te entienda y uses estructuras de varios módulos", "No cometer ningún error", "Usar palabras muy avanzadas"], "correct": 1, "feedback": {"good": "Correcto: comprensión y uso de estructuras variadas, no perfección.", "bad": "No se busca perfección: que se te entienda y combines estructuras de varios temas."}}
+      ]
+    }
+  ]
+}

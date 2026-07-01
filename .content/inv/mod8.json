@@ -1,0 +1,720 @@
+{
+  "lessons": [
+    {
+      "id": "8.1",
+      "title": "Por qué las situaciones cambiantes baten al mercado",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Bienvenido al bonus avanzado del curso. Aquí entramos en el terreno favorito de <strong>Joel Greenblatt</strong>, autor de <em>You Can Be a Stock Market Genius</em>, un inversor que durante años logró rendimientos extraordinarios buscando algo muy concreto: empresas que están <strong>cambiando de forma</strong>. Antes de nada, una advertencia honesta: estas ideas son más avanzadas y conllevan <strong>riesgo real</strong>. No son para poner todo tu capital, sino para entender un mundo donde el pequeño inversor tiene ventaja."
+        },
+        {
+          "type": "p",
+          "html": "La intuición de la mayoría es equivocada. Creemos que lo seguro y estable es lo mejor. Pero para <strong>encontrar gangas</strong>, la estabilidad es justo el enemigo."
+        },
+        {
+          "type": "h2",
+          "text": "Cuando todo es estable, el mercado acierta el precio"
+        },
+        {
+          "type": "p",
+          "html": "Una empresa grande, conocida y sin cambios lleva años siendo analizada por miles de profesionales. Todo lo que se puede saber ya se sabe, y ese conocimiento está <strong>incorporado en el precio</strong>. A eso se le llama que el mercado es <strong>eficiente</strong>: es muy difícil que tú, con menos recursos, veas algo que se les escapa a los grandes fondos. En terreno estable, casi nunca hay ganga."
+        },
+        {
+          "type": "h2",
+          "text": "Cuando se barajan las cartas, el precio se retrasa"
+        },
+        {
+          "type": "p",
+          "html": "Todo cambia cuando la empresa <strong>se transforma</strong>: se parte en dos, sale de una bancarrota, es comprada, se reorganiza. En ese momento las reglas viejas ya no sirven, y el mercado <strong>tarda en poner el precio correcto</strong>. Nadie tiene todavía un modelo claro de lo nuevo. Es un vacío temporal de información, y en ese vacío nacen las oportunidades."
+        },
+        {
+          "type": "h2",
+          "text": "Por qué el inversor pequeño gana aquí"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Eres ágil:</strong> puedes comprar una posición diminuta que a un fondo gigante no le mueve la aguja, así que ellos ni la miran.",
+            "<strong>No tienes reglas rígidas:</strong> muchos fondos están obligados a vender las acciones que reciben en una división corporativa, generando ventas mecánicas que hunden el precio artificialmente.",
+            "<strong>Puedes esperar:</strong> no rindes cuentas trimestrales a nadie, así que aguantas hasta que el valor aflora."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La idea central de Greenblatt",
+          "html": "El dinero no se gana donde todos miran, sino donde <strong>casi nadie quiere o puede mirar</strong>. Las situaciones especiales son ese rincón: complejas, aburridas de analizar y despreciadas por los grandes. Justo por eso el precio va por detrás del valor. Eso sí: analizar cada caso exige trabajo y aceptar que a veces te equivocarás."
+        },
+        {
+          "type": "blockquote",
+          "text": "Si buscas donde otros no miran, encontrarás lo que otros no ven.",
+          "cite": "— Espíritu de Joel Greenblatt"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Detectar situaciones cambiantes",
+          "text": "Explícame, con lenguaje sencillo y sin recomendarme comprar nada, qué tipo de eventos corporativos (divisiones, fusiones, salidas de bancarrota, reorganizaciones) suelen hacer que el mercado tarde en fijar el precio correcto de una empresa. Añade siempre qué riesgo tiene cada tipo de situación."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "You Can Be a Stock Market Genius — Joel Greenblatt",
+          "desc": "El libro fundacional de las situaciones especiales, explicado para el inversor particular.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Checklist: ¿es una situación especial?",
+          "desc": "Guía para identificar si una empresa está atravesando un cambio que el mercado aún no ha valorado.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Recursos sobre eventos corporativos",
+          "desc": "Dónde seguir divisiones, fusiones y reestructuraciones de empresas cotizadas.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué en una empresa grande, estable y muy conocida es difícil encontrar una ganga?",
+          "options": [
+            "Porque nunca cambian de precio",
+            "Porque el mercado es eficiente: todo lo conocido ya está en el precio",
+            "Porque están prohibidas para el pequeño inversor",
+            "Porque siempre están sobrevaloradas por definición"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. En terreno estable, miles de analistas ya han incorporado todo al precio; hay poca ineficiencia que aprovechar.",
+            "bad": "La razón es la eficiencia: en empresas estables y muy seguidas, todo lo conocido ya está en el precio."
+          }
+        },
+        {
+          "q": "¿Qué ventaja tiene el inversor pequeño frente a los grandes fondos en las situaciones especiales?",
+          "options": [
+            "Tiene más información privilegiada",
+            "Puede mover el precio a su favor",
+            "Es ágil y puede comprar posiciones pequeñas que a los grandes no les interesan",
+            "Paga menos impuestos siempre"
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Tu agilidad y tu tamaño pequeño te permiten entrar donde los grandes ni miran.",
+            "bad": "La ventaja es la agilidad: puedes comprar posiciones diminutas que a un fondo gigante no le compensan."
+          }
+        },
+        {
+          "q": "¿Por qué el mercado tarda en fijar el precio correcto tras un cambio corporativo?",
+          "options": [
+            "Porque nadie tiene aún un modelo claro de la empresa nueva",
+            "Porque las bolsas cierran durante esos eventos",
+            "Porque los precios se congelan por ley",
+            "Porque los cambios no afectan nunca al valor"
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Eso es. Al barajarse las cartas hay un vacío temporal de información, y ahí aparece la oportunidad.",
+            "bad": "El motivo es el vacío de información: tras el cambio nadie tiene todavía un modelo claro de lo nuevo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "Spin-offs: el caso Lionsgate/Starz",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "El <strong>spin-off</strong> (o escisión) es la situación especial preferida de Greenblatt, y con razón: los estudios históricos muestran que, como grupo, los spin-offs han tendido a <strong>batir al mercado</strong> en los años posteriores a la separación. Veamos por qué, y usemos un caso ilustrativo para entenderlo."
+        },
+        {
+          "type": "h2",
+          "text": "¿Qué es un spin-off?"
+        },
+        {
+          "type": "p",
+          "html": "Un spin-off ocurre cuando una empresa <strong>se divide en dos que cotizan por separado</strong>. Imagina una compañía con dos negocios muy distintos bajo el mismo techo. La dirección decide separarlos: entrega a los accionistas actuales acciones de la nueva empresa \"hija\", y a partir de ese día cada una vive su propia vida en bolsa. Ya no es un solo billete, sino dos."
+        },
+        {
+          "type": "h2",
+          "text": "Por qué el mercado suele malvalorar las partes"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Ventas forzadas:</strong> muchos fondos reciben acciones de la empresa hija que no encajan en su mandato (por tamaño, sector o índice) y las venden en masa sin mirar el valor. Esa presión hunde el precio al principio.",
+            "<strong>Desinterés:</strong> la empresa hija suele ser pequeña y aún no tiene analistas que la sigan. Es huérfana informativa durante meses.",
+            "<strong>Incentivos alineados:</strong> a menudo los directivos reciben acciones o incentivos en la nueva empresa, así que tienen motivos para que rinda bien una vez separada."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "El caso Lionsgate / Starz (ilustrativo)"
+        },
+        {
+          "type": "p",
+          "html": "Tomemos como ejemplo la separación entre <strong>Lionsgate</strong> (el estudio de cine y televisión) y <strong>Starz</strong> (el negocio de canales y streaming). Durante el proceso de reorganización, el mercado tuvo enormes dificultades para valorar cada pieza por separado. En algunos momentos, <strong>una de las partes llegó a cotizar a un precio casi regalado</strong> respecto a lo que valía su negocio real. Preséntalo siempre como ilustración del fenómeno, no como una recomendación ni con cifras exactas: la enseñanza es que la confusión de la separación creó una brecha entre precio y valor."
+        },
+        {
+          "type": "callout",
+          "title": "El riesgo también es real",
+          "html": "Que los spin-offs batan al mercado <strong>como grupo</strong> no significa que cada uno gane. Muchas empresas se escinden precisamente para <strong>deshacerse del negocio malo</strong>, y ese negocio malo puede seguir perdiendo dinero. Tu trabajo es distinguir la joya escondida de la carga que nadie quería. Analiza cada caso: la deuda, la calidad del negocio y por qué se separan."
+        },
+        {
+          "type": "blockquote",
+          "text": "Las empresas no se escinden por capricho: casi siempre alguien saldrá ganando, y tu tarea es descubrir quién.",
+          "cite": "— Espíritu de Joel Greenblatt"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Analizar un spin-off",
+          "text": "Explícame cómo estudiar una escisión (spin-off) reciente sin recomendarme comprar: qué preguntas hacerme sobre cada una de las dos empresas resultantes (calidad del negocio, deuda, motivo de la separación, incentivos de los directivos) y qué señales indican que una parte podría estar malvalorada, señalando también los riesgos."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Guía de spin-offs para el inversor particular",
+          "desc": "Cómo funcionan las escisiones y por qué históricamente han batido al mercado como grupo.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla: analizar las dos partes de una escisión",
+          "desc": "Cuadro para comparar negocio, deuda e incentivos de la empresa madre y la empresa hija.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Calendarios de spin-offs anunciados",
+          "desc": "Recursos para seguir escisiones corporativas próximas y ya ejecutadas.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es un spin-off?",
+          "options": [
+            "La quiebra ordenada de una empresa",
+            "Una empresa que se divide en dos que cotizan por separado",
+            "La compra de una empresa por otra mayor",
+            "Un dividendo extraordinario en efectivo"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. En un spin-off la compañía se parte en dos y cada una cotiza de forma independiente.",
+            "bad": "Un spin-off es una escisión: la empresa se divide en dos que pasan a cotizar por separado."
+          }
+        },
+        {
+          "q": "¿Por qué la empresa hija de un spin-off suele malvalorarse al principio?",
+          "options": [
+            "Porque siempre es un negocio ruinoso",
+            "Porque muchos fondos la venden en masa sin mirar su valor y casi nadie la sigue aún",
+            "Porque está prohibido comprarla el primer año",
+            "Porque paga demasiados dividendos"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Las ventas forzadas de fondos y el desinterés inicial hunden el precio pese al valor real.",
+            "bad": "El motivo son las ventas forzadas de fondos y el desinterés inicial: hay presión vendedora sin relación con el valor."
+          }
+        },
+        {
+          "q": "¿Qué riesgo debes tener presente al invertir en un spin-off?",
+          "options": [
+            "Que los spin-offs nunca baten al mercado",
+            "Que la parte escindida puede ser el negocio malo que sigue perdiendo dinero",
+            "Que es imposible venderlos después",
+            "Que no pagan impuestos"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. A veces se escinde justo el negocio malo; hay que distinguir la joya de la carga.",
+            "bad": "El riesgo real es que la parte separada sea el negocio malo: batir al mercado es un promedio del grupo, no una garantía individual."
+          }
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "title": "Fusiones y adquisiciones",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Otra fuente clásica de situaciones especiales son las <strong>fusiones y adquisiciones</strong> (en inglés, M&A): empresas que <strong>compran</strong> a otras o que <strong>son compradas</strong>. Cuando una compañía anuncia que va a adquirir a otra, o cuando corre el rumor de que alguien la quiere comprar, se abre una ventana de oportunidad, pero también de riesgo. Vamos a entenderla con calma."
+        },
+        {
+          "type": "h2",
+          "text": "Cómo nace la oportunidad"
+        },
+        {
+          "type": "p",
+          "html": "Cuando una empresa quiere comprar a otra, casi siempre ofrece pagar <strong>por encima del precio de mercado</strong>. A eso se le llama <strong>prima de adquisición</strong>: es el extra que el comprador paga para convencer a los accionistas de que vendan. Por eso, el día que se anuncia una compra, la acción de la empresa <strong>comprada</strong> suele subir de golpe hacia el precio ofrecido. El que ya la tenía antes del anuncio se lleva una alegría."
+        },
+        {
+          "type": "h2",
+          "text": "Qué es el arbitraje de fusión"
+        },
+        {
+          "type": "p",
+          "html": "Aquí aparece una estrategia más avanzada: el <strong>arbitraje de fusión</strong> (merger arbitrage). La idea es la siguiente: tras el anuncio, la acción de la empresa comprada casi nunca sube hasta <strong>exactamente</strong> el precio ofrecido; se queda un poco por debajo. Ese pequeño hueco existe porque el acuerdo <strong>todavía no está cerrado</strong>. Quien compra en ese momento apuesta a que la operación se completará y a embolsarse esa diferencia cuando el trato se firme."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Precio ofrecido:</strong> lo que el comprador promete pagar por cada acción.",
+            "<strong>Precio de mercado tras el anuncio:</strong> suele quedar un poco por debajo del ofrecido.",
+            "<strong>El hueco:</strong> esa diferencia es la posible ganancia... si el acuerdo se cierra."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "El riesgo principal: que el trato se caiga"
+        },
+        {
+          "type": "p",
+          "html": "El gran peligro del arbitraje de fusión es que <strong>el acuerdo no se cierre</strong>. Las operaciones pueden romperse por muchas razones: los reguladores no la aprueban (por competencia), los accionistas la rechazan, aparecen problemas en las cuentas o cambia el entorno económico. Si el trato se cae, la acción de la empresa comprada <strong>se desploma</strong> de vuelta hacia donde estaba, o más abajo. Ganas poco si sale bien y puedes perder mucho si sale mal: es una apuesta asimétrica que exige juicio."
+        },
+        {
+          "type": "callout",
+          "title": "Regla de honestidad",
+          "html": "El arbitraje de fusión <strong>no es dinero gratis</strong>. Ese hueco entre precio ofrecido y precio de mercado es exactamente la <strong>prima de riesgo</strong> de que la operación fracase. Cuanto mayor es el hueco, más dudas tiene el propio mercado. Para un principiante, entender esta situación es valioso; participar en ella exige experiencia y aceptar que a veces se pierde."
+        },
+        {
+          "type": "blockquote",
+          "text": "En una fusión, la parte más importante del análisis no es cuánto ganarás, sino qué probabilidad hay de que el trato se cierre.",
+          "cite": "— Espíritu de Joel Greenblatt"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Entender una fusión",
+          "text": "Explícame, sin recomendarme operar, cómo se genera la oportunidad cuando se anuncia la compra de una empresa: qué es la prima de adquisición, qué es el hueco entre el precio ofrecido y el de mercado, y cuáles son los principales motivos por los que un acuerdo de fusión puede caerse. Insiste en los riesgos."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Fusiones y adquisiciones explicadas paso a paso",
+          "desc": "Cómo funciona una operación de compra y por qué crea oportunidades y riesgos.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Checklist: ¿se cerrará este acuerdo?",
+          "desc": "Preguntas clave sobre reguladores, accionistas y condiciones antes de valorar un arbitraje de fusión.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Seguimiento de operaciones de M&A",
+          "desc": "Dónde consultar anuncios de fusiones y adquisiciones en curso.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es la prima de adquisición?",
+          "options": [
+            "Un impuesto sobre las fusiones",
+            "El extra sobre el precio de mercado que el comprador paga para convencer a los accionistas",
+            "La comisión del bróker",
+            "El dividendo que reparte la empresa comprada"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. La prima es el sobreprecio que ofrece el comprador; por eso la acción comprada suele subir tras el anuncio.",
+            "bad": "La prima de adquisición es el extra sobre el precio de mercado que paga el comprador para que los accionistas vendan."
+          }
+        },
+        {
+          "q": "En el arbitraje de fusión, ¿por qué la acción comprada suele quedar por debajo del precio ofrecido?",
+          "options": [
+            "Porque el comprador engaña siempre",
+            "Porque el acuerdo aún no está cerrado y existe riesgo de que se caiga",
+            "Porque las bolsas limitan la subida por ley",
+            "Porque nadie quiere esas acciones"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Ese hueco es la prima de riesgo de que la operación no llegue a completarse.",
+            "bad": "El hueco existe porque el trato todavía no está cerrado: refleja el riesgo de que la operación fracase."
+          }
+        },
+        {
+          "q": "¿Cuál es el riesgo principal del arbitraje de fusión?",
+          "options": [
+            "Que la acción suba demasiado rápido",
+            "Que el acuerdo no se cierre y la acción se desplome",
+            "Que se paguen demasiados dividendos",
+            "Que la fusión tarde solo unos días"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Si el trato se cae, la acción cae con fuerza: se gana poco si sale bien y se pierde mucho si sale mal.",
+            "bad": "El riesgo clave es que el acuerdo no se cierre; entonces la acción se desploma hacia donde estaba o más abajo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "title": "Empresas saliendo de la bancarrota",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "La palabra <strong>bancarrota</strong> (o quiebra) asusta, y por eso la mayoría de los inversores huye de estas empresas sin mirarlas. Precisamente ese miedo generalizado crea una de las situaciones especiales más interesantes de Greenblatt: las compañías que <strong>salen</strong> de una bancarrota. Con una advertencia clara desde el principio: aquí el riesgo es alto, y hay que separar muy bien el grano de la paja."
+        },
+        {
+          "type": "h2",
+          "text": "La bancarrota no siempre mata: a veces limpia"
+        },
+        {
+          "type": "p",
+          "html": "Cuando una empresa entra en un proceso de bancarrota ordenada (como el famoso <em>Chapter 11</em> en Estados Unidos), no siempre desaparece. Muchas veces el proceso sirve para <strong>borrar o reducir drásticamente la deuda</strong>: los acreedores aceptan cobrar menos, o se convierten en nuevos dueños, y la empresa <strong>renace limpia</strong>, sin la mochila de préstamos que la ahogaba. Sale más ligera, y con frecuencia el mercado sigue tratándola con desprecio por el estigma."
+        },
+        {
+          "type": "h2",
+          "text": "Por qué el mercado la sigue despreciando"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Estigma:</strong> mucha gente ve la palabra \"quiebra\" y ni se acerca, aunque la empresa ya esté saneada.",
+            "<strong>Huérfana de análisis:</strong> tras salir del proceso, casi ningún analista la sigue todavía.",
+            "<strong>Nueva estructura confusa:</strong> las acciones antiguas suelen desaparecer y nacen otras nuevas, lo que despista al mercado durante un tiempo."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Un ejemplo ilustrativo"
+        },
+        {
+          "type": "p",
+          "html": "Piensa en una <strong>empresa energética</strong> cargada de deuda que entra en bancarrota. Durante el proceso, esa deuda se reduce enormemente. Cuando vuelve a cotizar, sigue teniendo sus centrales, sus contratos y sus ingresos, pero <strong>sin la deuda que la hundía</strong>. Con el tiempo, el mercado reconoce que ahora es una empresa viable y su acción sube. Preséntalo así, como ilustración del mecanismo, sin cifras concretas: la enseñanza es que la bancarrota borró la deuda y dejó al descubierto un negocio que aún funcionaba."
+        },
+        {
+          "type": "callout",
+          "title": "El riesgo que no puedes ignorar",
+          "html": "Quitar la deuda no arregla un <strong>negocio malo</strong>. Si la empresa quebró porque su producto ya no interesa a nadie, saldrá limpia de deuda pero <strong>seguirá perdiendo dinero</strong> y volverá a hundirse. La pregunta decisiva es: ¿quebró por exceso de deuda sobre un buen negocio, o porque el negocio en sí ya no vale? Solo el primer caso es interesante. Muchas de estas empresas fracasan de nuevo."
+        },
+        {
+          "type": "blockquote",
+          "text": "La bancarrota puede curar una deuda, pero jamás cura un mal negocio.",
+          "cite": "— Espíritu de Joel Greenblatt"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Empresa que sale de quiebra",
+          "text": "Sin recomendarme invertir, explícame cómo evaluar una empresa que acaba de salir de un proceso de bancarrota: cómo saber si la reestructuración eliminó de verdad la deuda, y sobre todo cómo distinguir si el negocio subyacente es bueno (solo estaba endeudado) o malo (quebró porque ya nadie lo quiere). Recalca los riesgos."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Empresas que renacen: invertir tras una quiebra",
+          "desc": "Cómo la bancarrota puede limpiar la deuda y por qué el mercado tarda en revalorar a la empresa.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Checklist: ¿buen negocio o mal negocio?",
+          "desc": "Preguntas para distinguir una empresa saneada con futuro de una condenada a quebrar otra vez.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Recursos sobre reestructuraciones (Chapter 11)",
+          "desc": "Dónde seguir empresas que están saliendo de procesos de bancarrota.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué una empresa puede ser interesante justo al salir de una bancarrota?",
+          "options": [
+            "Porque siempre suben tras la quiebra",
+            "Porque el proceso suele borrar o reducir mucho su deuda y renace más ligera",
+            "Porque dejan de pagar impuestos para siempre",
+            "Porque el Estado garantiza su recuperación"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. La bancarrota puede reducir drásticamente la deuda, dejando un negocio más saneado que el mercado aún desprecia.",
+            "bad": "La clave es que el proceso suele limpiar la deuda: la empresa renace más ligera, aunque el mercado tarde en reconocerlo."
+          }
+        },
+        {
+          "q": "¿Cuál es la pregunta decisiva antes de invertir en una empresa que sale de quiebra?",
+          "options": [
+            "¿Quebró por exceso de deuda sobre un buen negocio, o porque el negocio ya no vale?",
+            "¿Cuántos empleados tiene?",
+            "¿En qué país cotiza?",
+            "¿Cuándo reparte el próximo dividendo?"
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Correcto. Solo interesa cuando el negocio era bueno y el problema era la deuda; si el negocio es malo, volverá a caer.",
+            "bad": "La pregunta clave es si el negocio subyacente era bueno: quitar deuda no salva a una empresa cuyo producto ya no interesa."
+          }
+        },
+        {
+          "q": "¿Qué NO arregla una bancarrota?",
+          "options": [
+            "El exceso de deuda",
+            "Un negocio malo cuyo producto ya no interesa",
+            "Los acreedores demasiado exigentes",
+            "Una estructura de capital pesada"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La bancarrota cura la deuda, pero jamás cura un mal negocio; ese riesgo sigue intacto.",
+            "bad": "Recuerda: la bancarrota puede borrar la deuda, pero no arregla un negocio que ya nadie quiere."
+          }
+        }
+      ]
+    },
+    {
+      "id": "8.5",
+      "title": "Catalizadores: recompras, dividendos y cambios de cotización",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Un <strong>catalizador</strong> es un acontecimiento que puede hacer que el mercado <strong>por fin reconozca</strong> el valor de una empresa que estaba dormida y barata. Encontrar una empresa infravalorada es solo la mitad del trabajo; la otra mitad es que exista una <strong>chispa</strong> que despierte al mercado. En esta lección vemos tres catalizadores clásicos que a Greenblatt le gusta vigilar."
+        },
+        {
+          "type": "h2",
+          "text": "Recompras de acciones"
+        },
+        {
+          "type": "p",
+          "html": "Cuando una empresa usa su propio dinero para <strong>recomprar sus acciones</strong> en el mercado, está enviando un mensaje fuerte: la propia dirección cree que la acción está <strong>infravalorada</strong>. Además, al retirar acciones de circulación, cada acción que queda representa una porción mayor del negocio, así que el beneficio por acción sube. Es una señal de confianza que suele gustar al mercado, siempre que la empresa no se esté endeudando de forma peligrosa para hacerlo."
+        },
+        {
+          "type": "h2",
+          "text": "Subidas de dividendo"
+        },
+        {
+          "type": "p",
+          "html": "Cuando una empresa <strong>sube su dividendo</strong> (el pago periódico a los accionistas), está diciendo al mundo que confía en tener beneficios estables y crecientes en el futuro; de lo contrario no se comprometería a pagar más. Una subida sostenida de dividendo suele atraer a nuevos inversores que buscan rentas, y esa demanda adicional puede empujar el precio al alza."
+        },
+        {
+          "type": "h2",
+          "text": "Cambios de cotización (uplisting)"
+        },
+        {
+          "type": "p",
+          "html": "Este es un catalizador menos conocido pero muy potente. Ocurre cuando una empresa <strong>salta de un mercado pequeño a uno mayor</strong>, por ejemplo pasando de una bolsa secundaria como Frankfurt a un mercado grande como el <strong>Nasdaq</strong>. El efecto es doble."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Más visibilidad:</strong> de pronto muchos más inversores y analistas pueden verla y estudiarla.",
+            "<strong>Demanda mecánica:</strong> los fondos indexados y muchos inversores institucionales solo pueden comprar acciones que coticen en mercados grandes; el salto crea compradores nuevos casi obligados.",
+            "<strong>Revaloración:</strong> ese chorro de demanda adicional obliga al mercado a poner de nuevo precio a la empresa, y a menudo al alza."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Barato + catalizador",
+          "html": "Un catalizador por sí solo no basta, y una empresa barata sin catalizador puede seguir barata durante años (la temida <em>trampa de valor</em>). La combinación ganadora es <strong>infravaloración + una chispa que despierte al mercado</strong>. Aun así, ningún catalizador garantiza nada: son probabilidades a tu favor, no certezas."
+        },
+        {
+          "type": "blockquote",
+          "text": "Estar barato no es suficiente; hace falta una razón para que el mercado deje de ignorarte.",
+          "cite": "— Espíritu de Joel Greenblatt"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Buscar catalizadores",
+          "text": "Explícame, sin darme recomendaciones de compra, qué señales debo vigilar como posibles catalizadores en una empresa (recompras de acciones, subidas de dividendo, saltos de un mercado pequeño a uno mayor). Aclárame por qué cada una puede despertar al mercado y qué límites o riesgos tiene cada catalizador."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Guía de catalizadores para el inversor en valor",
+          "desc": "Recompras, dividendos y cambios de mercado: qué son y por qué pueden despertar el precio.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla: rastrear catalizadores de una empresa",
+          "desc": "Cuadro para anotar recompras, política de dividendos y posibles cambios de cotización.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Anuncios de recompras y uplistings",
+          "desc": "Dónde encontrar noticias de recompras, subidas de dividendo y saltos de mercado.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué suele indicar que una empresa recompre sus propias acciones?",
+          "options": [
+            "Que va a quebrar pronto",
+            "Que la dirección cree que la acción está infravalorada",
+            "Que reparte demasiado dividendo",
+            "Que va a dejar de cotizar"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Recomprar acciones es una señal de que la propia dirección considera barata su empresa.",
+            "bad": "Una recompra suele indicar que la dirección cree que la acción está infravalorada; además sube el beneficio por acción."
+          }
+        },
+        {
+          "q": "¿Por qué un salto de un mercado pequeño a uno mayor (uplisting) puede revalorizar una empresa?",
+          "options": [
+            "Porque las acciones se vuelven más caras por ley",
+            "Porque gana visibilidad y muchos fondos que solo compran en mercados grandes crean demanda nueva",
+            "Porque deja de pagar impuestos",
+            "Porque el precio se congela"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El salto trae visibilidad y demanda mecánica de fondos que antes no podían comprarla.",
+            "bad": "El uplisting revaloriza por la nueva visibilidad y por la demanda de fondos que solo operan en mercados grandes."
+          }
+        },
+        {
+          "q": "¿Por qué no basta con que una empresa esté barata?",
+          "options": [
+            "Porque las empresas baratas están prohibidas",
+            "Porque sin un catalizador puede seguir barata años (trampa de valor)",
+            "Porque barato siempre significa mala empresa",
+            "Porque el precio nunca cambia"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La combinación ganadora es infravaloración más un catalizador que despierte al mercado.",
+            "bad": "Sin catalizador, una empresa barata puede quedarse barata mucho tiempo: es la trampa de valor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "8.6",
+      "title": "Negocio bueno + negocio malo (Astronova)",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cerramos el módulo con una de las situaciones más satisfactorias de encontrar: la empresa con un <strong>negocio excelente escondido detrás de un negocio malo</strong>. El mercado, al ver el conjunto, se fija en lo malo y castiga a toda la compañía. Pero cuando la parte mala se vende o se cierra, el valor de la parte buena <strong>aflora de golpe</strong>. Como siempre, con honestidad sobre los riesgos."
+        },
+        {
+          "type": "h2",
+          "text": "El problema de mirar la empresa en bloque"
+        },
+        {
+          "type": "p",
+          "html": "Muchas empresas tienen varias divisiones. Imagina una con dos negocios: uno <strong>estupendo</strong>, que crece y gana dinero, y otro <strong>flojo</strong>, que pierde y consume caja. Cuando el inversor promedio mira la cuenta de resultados <strong>total</strong>, ve unos números mediocres, porque el negocio malo <strong>tapa</strong> al bueno. El precio castiga al conjunto, y la joya queda escondida entre la maleza."
+        },
+        {
+          "type": "h2",
+          "text": "El catalizador: separar las partes"
+        },
+        {
+          "type": "p",
+          "html": "La oportunidad se materializa cuando la dirección decide <strong>vender o cerrar la parte mala</strong>. Al desaparecer el lastre, los números del negocio bueno quedan a la vista sin distorsión, y el mercado por fin lo valora por lo que realmente es. Es la unión de dos ideas del módulo: una parte oculta (como en los spin-offs) y un catalizador (la venta o cierre) que obliga a revalorar."
+        },
+        {
+          "type": "h2",
+          "text": "El caso Astronova (ilustrativo)"
+        },
+        {
+          "type": "p",
+          "html": "Tomemos como ejemplo <strong>Astronova</strong>, una empresa con dos almas: una parte <strong>aeronáutica</strong> de alta calidad (equipos para aviación, un negocio robusto y con márgenes atractivos) y una parte <strong>industrial</strong> más débil que arrastraba los resultados. Mientras las dos convivían, el mercado veía el conjunto y no premiaba la joya aeronáutica. La tesis ilustrativa es que, al reducir o desprenderse de la parte débil, el valor del buen negocio quedaría al descubierto. Preséntalo como ejemplo del mecanismo, sin cifras exactas ni como recomendación."
+        },
+        {
+          "type": "callout",
+          "title": "El riesgo real de esta tesis",
+          "html": "Aquí el peligro es doble. Primero, la separación <strong>puede no ocurrir nunca</strong>: si la dirección se aferra al negocio malo, tu tesis no se materializa y esperas en vano. Segundo, quizá el negocio bueno <strong>no sea tan bueno</strong> como creías una vez aislado. Por eso hay que estimar cuánto vale cada parte por separado y no fiarlo todo a que la venta llegue. Muchas de estas tesis tardan años o fracasan."
+        },
+        {
+          "type": "blockquote",
+          "text": "A veces la mejor empresa está escondida dentro de una empresa mediocre, esperando a que alguien retire lo que sobra.",
+          "cite": "— Espíritu de Joel Greenblatt"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Valorar por partes",
+          "text": "Sin recomendarme comprar, enséñame a valorar una empresa que tiene un negocio bueno y otro malo bajo el mismo techo: cómo estimar por separado cuánto vale cada división, qué señales sugieren que la dirección podría vender o cerrar la parte mala, y qué riesgos asumo si esa separación no llega a ocurrir."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Valoración por partes (sum-of-the-parts)",
+          "desc": "Cómo separar el valor de cada división para descubrir joyas escondidas tras un negocio malo.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla: negocio bueno vs negocio malo",
+          "desc": "Cuadro para estimar el valor de cada división y detectar el potencial catalizador de venta o cierre.",
+          "icon": "list"
+        },
+        {
+          "kind": "spark",
+          "title": "Ideas de empresas con partes ocultas",
+          "desc": "Cómo rastrear compañías con una división excelente escondida tras una débil.",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué el mercado suele infravalorar una empresa con un negocio bueno y otro malo?",
+          "options": [
+            "Porque el negocio bueno no existe",
+            "Porque mira los números totales y el negocio malo tapa al bueno",
+            "Porque siempre son fraudes",
+            "Porque no pagan dividendos"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Al mirar el conjunto, la parte mala distorsiona los números y esconde el valor de la buena.",
+            "bad": "El mercado castiga el conjunto porque el negocio malo tapa los buenos números del negocio excelente."
+          }
+        },
+        {
+          "q": "¿Qué catalizador hace aflorar el valor de la parte buena?",
+          "options": [
+            "Un dividendo extraordinario",
+            "Que la empresa venda o cierre la parte mala",
+            "Que suba el precio del petróleo",
+            "Que cambie de nombre"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Al desprenderse del lastre, los números del buen negocio quedan a la vista y el mercado los valora.",
+            "bad": "El catalizador es vender o cerrar la parte mala: entonces el valor del buen negocio queda al descubierto."
+          }
+        },
+        {
+          "q": "¿Cuál es un riesgo real de esta tesis del \"negocio bueno + negocio malo\"?",
+          "options": [
+            "Que la separación no ocurra nunca o que el buen negocio no sea tan bueno aislado",
+            "Que sea imposible calcular su valor",
+            "Que esté prohibida por la ley",
+            "Que siempre funcione en pocos días"
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Eso es. La dirección puede no separar nunca las partes, y el negocio bueno podría decepcionar una vez aislado.",
+            "bad": "El riesgo es que la separación no llegue (esperas en vano) o que el buen negocio decepcione al quedar solo."
+          }
+        }
+      ]
+    }
+  ]
+}

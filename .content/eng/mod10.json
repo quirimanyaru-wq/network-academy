@@ -1,0 +1,235 @@
+{
+  "lessons": [
+    {
+      "id": "10.1",
+      "title": "La interrogación inglesa (do / did)",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Aquí viene uno de los grandes <strong>cambios de chip</strong> para el hispanohablante. En español preguntamos cambiando solo la entonación: <em>¿Trabajas?</em>. El inglés casi nunca hace eso: necesita un <strong>auxiliar</strong> al frente de la pregunta. Ese auxiliar es <strong>do/does</strong> en presente y <strong>did</strong> en pasado." },
+        { "type": "h2", "text": "Preguntas en presente: Do / Does al frente" },
+        { "type": "p", "html": "Para preguntar en presente, ponemos <strong>Do</strong> (o <strong>Does</strong> con he/she/it) al principio, y el verbo se queda en su forma base." },
+        { "type": "ul", "items": [
+          "<strong>Do you work?</strong> — ¿Trabajas?",
+          "<strong>Do they live here?</strong> — ¿Viven aquí?",
+          "<strong>Does he speak English?</strong> — ¿Él habla inglés?",
+          "<strong>Does she like coffee?</strong> — ¿A ella le gusta el café?",
+          "<strong>Do we have time?</strong> — ¿Tenemos tiempo?"
+        ] },
+        { "type": "h2", "text": "Preguntas en pasado: Did al frente" },
+        { "type": "p", "html": "En pasado el auxiliar es siempre <strong>Did</strong> (igual para todos los sujetos). Lo importante: el verbo <strong>vuelve a su forma base</strong>, no va en pasado." },
+        { "type": "ul", "items": [
+          "<strong>Did you go?</strong> — ¿Fuiste? (NO <s>Did you went?</s>)",
+          "<strong>Did she call?</strong> — ¿Llamó ella?",
+          "<strong>Did they eat?</strong> — ¿Comieron?",
+          "<strong>Did he see it?</strong> — ¿Él lo vio?"
+        ] },
+        { "type": "callout", "title": "El verbo no se conjuga dos veces", "html": "El auxiliar ya marca el tiempo y la persona, así que el verbo principal va <strong>en base</strong>. Por eso se dice <strong>Does she like?</strong> (no <s>Does she likes?</s>) y <strong>Did you go?</strong> (no <s>Did you went?</s>). Una sola marca de tiempo por pregunta." },
+        { "type": "blockquote", "html": "Regla de oro: en presente, <em>do/does</em> + sujeto + verbo base. En pasado, <em>did</em> + sujeto + verbo base. El auxiliar carga con el tiempo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Esquema do / does / did", "desc": "Una hoja con la estructura de la pregunta en presente y pasado, con ejemplos traducidos.", "icon": "table" },
+        { "kind": "doc", "title": "La interrogación en Inglés Básico", "desc": "Notas de Inglés Básico (Ogden/Ghio) sobre el auxiliar do/did explicadas en español.", "icon": "file-text" },
+        { "kind": "link", "title": "Práctica de preguntas con do/did", "desc": "Ejercicios de relleno para fijar el verbo en base tras el auxiliar.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se pregunta '¿Él habla inglés?' en presente?",
+          "options": ["Do he speak English?", "Does he speaks English?", "Does he speak English?", "He speaks English?"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. Con he/she/it se usa 'Does' y el verbo va en base: Does he speak?", "bad": "Con he/she/it se usa 'Does' + verbo base: Does he speak English?" }
+        },
+        {
+          "q": "Completa la pregunta en pasado: '___ you go to school?'",
+          "options": ["Do", "Does", "Did", "Are"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. En pasado el auxiliar es 'Did' para todos los sujetos.", "bad": "Para preguntar en pasado se usa 'Did': Did you go to school?" }
+        },
+        {
+          "q": "¿Cuál pregunta en pasado es CORRECTA?",
+          "options": ["Did she went?", "Did she go?", "Does she went?", "She did go?"],
+          "correct": 1,
+          "feedback": { "good": "Bien. Tras 'Did' el verbo vuelve a base: Did she go?", "bad": "Tras 'Did' el verbo va en base, no en pasado: Did she go? (no 'went')." }
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "title": "Preguntar con will, would, may, to be y to have",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "No todas las preguntas usan <strong>do/did</strong>. Cuando ya hay un <strong>modal</strong> (will, would, can, may…) o un <strong>verbo especial</strong> como <strong>to be</strong> y <strong>to have</strong>, no añadimos do: simplemente <strong>invertimos el orden</strong> y ponemos ese verbo delante del sujeto." },
+        { "type": "h2", "text": "Con modales: el modal va primero" },
+        { "type": "p", "html": "Los modales ya funcionan como auxiliares. Para preguntar, basta con adelantarlos: <strong>modal + sujeto + verbo base</strong>." },
+        { "type": "ul", "items": [
+          "<strong>Will you come?</strong> — ¿Vendrás?",
+          "<strong>Would you help me?</strong> — ¿Me ayudarías?",
+          "<strong>Can I sit here?</strong> — ¿Puedo sentarme aquí?",
+          "<strong>May I come in?</strong> — ¿¿Puedo pasar? (más formal)",
+          "<strong>Should we go now?</strong> — ¿Deberíamos irnos ya?"
+        ] },
+        { "type": "h2", "text": "Con to be: se invierte am/is/are/was/were" },
+        { "type": "p", "html": "Con el verbo <strong>to be</strong> no se usa do nunca. Se pone la forma de be al frente." },
+        { "type": "ul", "items": [
+          "<strong>Are you ready?</strong> — ¿Estás listo?",
+          "<strong>Is she at home?</strong> — ¿¿Está ella en casa?",
+          "<strong>Was it cold?</strong> — ¿Hacía frío?",
+          "<strong>Were they happy?</strong> — ¿¿Estaban felices?"
+        ] },
+        { "type": "h2", "text": "Con to have (auxiliar): have/has al frente" },
+        { "type": "p", "html": "Cuando <strong>have/has</strong> es auxiliar del presente perfecto, también se invierte sin do." },
+        { "type": "ul", "items": [
+          "<strong>Have you seen it?</strong> — ¿Lo has visto?",
+          "<strong>Has she finished?</strong> — ¿Ha terminado ella?",
+          "<strong>Have they arrived?</strong> — ¿¿Han llegado?"
+        ] },
+        { "type": "callout", "title": "Regla simple: ¿ya hay auxiliar? No metas do", "html": "Si la frase ya tiene un modal (<em>will, can, would, may, should</em>) o el verbo <strong>to be</strong> o <strong>have</strong> auxiliar, NO uses do: solo invierte. Se dice <strong>Are you ready?</strong> (no <s>Do you be ready?</s>) y <strong>Can you swim?</strong> (no <s>Do you can swim?</s>)." },
+        { "type": "blockquote", "html": "Truco: do/does/did solo aparecen cuando el verbo es 'normal' y está solo. Si ya hay un ayudante en la frase, ese ayudante se adelanta." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Inversión para preguntar", "desc": "Tabla con modales, to be y to have mostrando cómo se adelantan en la pregunta.", "icon": "table" },
+        { "kind": "doc", "title": "Modales y verbos especiales (Ogden/Ghio)", "desc": "Apuntes de Inglés Básico (Ogden/Ghio) sobre por qué estos verbos no usan do, en español.", "icon": "file-text" },
+        { "kind": "spark", "title": "Tarjetas de preguntas rápidas", "desc": "Flashcards Will you…? Are you…? Have you…? para automatizar la inversión.", "icon": "zap" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se pregunta '¿Puedes nadar?' correctamente?",
+          "options": ["Do you can swim?", "Can you swim?", "Can do you swim?", "You can swim?"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Con un modal se invierte sin do: Can you swim?", "bad": "Con un modal (can) no se usa do; se invierte: Can you swim?" }
+        },
+        {
+          "q": "Completa: '___ you seen the film?' (presente perfecto)",
+          "options": ["Do", "Did", "Have", "Are"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. Con have auxiliar se invierte: Have you seen it?", "bad": "El presente perfecto usa 'have' al frente: Have you seen the film?" }
+        },
+        {
+          "q": "¿Cuál pregunta con 'to be' es CORRECTA?",
+          "options": ["Do you be ready?", "Does you ready?", "Are you ready?", "Be you ready?"],
+          "correct": 2,
+          "feedback": { "good": "Bien. To be nunca usa do; se invierte: Are you ready?", "bad": "Con to be no se usa do. Lo correcto: Are you ready?" }
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "title": "Palabras interrogativas: who, what, where, when, why, how",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Hasta ahora hacíamos preguntas de <em>sí o no</em>. Para pedir <strong>información</strong> usamos las <strong>wh- questions</strong>: palabras que empiezan (casi todas) por <em>wh-</em> y van al principio de la pregunta. Son la llave para preguntar qué, quién, dónde, cuándo, por qué y cómo." },
+        { "type": "h2", "text": "Las seis palabras esenciales" },
+        { "type": "p", "html": "Memoriza primero estas seis. Con ellas cubres la gran mayoría de las preguntas de información." },
+        { "type": "ul", "items": [
+          "<strong>who</strong> — quién: <em>Who is she?</em> (¿quién es ella?)",
+          "<strong>what</strong> — qué: <em>What do you want?</em> (¿qué quieres?)",
+          "<strong>where</strong> — dónde: <em>Where do you live?</em> (¿dónde vives?)",
+          "<strong>when</strong> — cuándo: <em>When do they arrive?</em> (¿cuándo llegan?)",
+          "<strong>why</strong> — por qué: <em>Why are you sad?</em> (¿por qué estás triste?)",
+          "<strong>how</strong> — cómo: <em>How do you do it?</em> (¿cómo lo haces?)"
+        ] },
+        { "type": "h2", "text": "La estructura: wh- + auxiliar + sujeto + verbo" },
+        { "type": "p", "html": "La palabra interrogativa va <strong>delante</strong>, y detrás sigue la misma pregunta que ya conoces (con do/did o con el verbo invertido)." },
+        { "type": "ul", "items": [
+          "<strong>Where do you live?</strong> — ¿Dónde vives?",
+          "<strong>What did she say?</strong> — ¿Qué dijo ella?",
+          "<strong>When are you ready?</strong> — ¿Cuándo estarás listo?",
+          "<strong>Why did they leave?</strong> — ¿Por qué se fueron?",
+          "<strong>How does it work?</strong> — ¿Cómo funciona?"
+        ] },
+        { "type": "h2", "text": "También: which y whom" },
+        { "type": "p", "html": "Dos más que conviene conocer: <strong>which</strong> (cuál, para elegir entre opciones) y <strong>whom</strong> (a quién, forma más formal de who como objeto)." },
+        { "type": "ul", "items": [
+          "<strong>Which one do you want?</strong> — ¿Cuál quieres?",
+          "<strong>Which is better?</strong> — ¿Cuál es mejor?",
+          "<strong>Whom did you see?</strong> — ¿A quién viste? (formal)"
+        ] },
+        { "type": "callout", "title": "what (qué) vs which (cuál)", "html": "Usa <strong>what</strong> cuando las opciones son abiertas: <em>What do you want?</em> (¿qué quieres?). Usa <strong>which</strong> cuando eliges dentro de un grupo limitado: <em>Which color, red or blue?</em> (¿qué color, rojo o azul?). Y ojo: la wh- no sustituye al auxiliar; <strong>Where do you live?</strong> conserva el 'do'." },
+        { "type": "prompt", "html": "Escribe en inglés una pregunta con cada una de las seis palabras (who, what, where, when, why, how) sobre tu día de hoy." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Las wh- questions de un vistazo", "desc": "Póster con who/what/where/when/why/how + which/whom y su traducción.", "icon": "list" },
+        { "kind": "doc", "title": "Wh- questions según Ogden/Ghio", "desc": "Material de Inglés Básico (Ogden/Ghio) con la estructura wh- + auxiliar + sujeto + verbo, en español.", "icon": "file-text" },
+        { "kind": "link", "title": "Práctica de preguntas de información", "desc": "Ejercicios para construir wh- questions correctamente.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué palabra significa 'dónde'?",
+          "options": ["when", "where", "why", "who"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. 'where' = dónde.", "bad": "'where' significa dónde. 'when' es cuándo y 'why' es por qué." }
+        },
+        {
+          "q": "Ordena correctamente la pregunta '¿Dónde vives?':",
+          "options": ["Where you do live?", "Where live you?", "Where do you live?", "Do where you live?"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. wh- + auxiliar + sujeto + verbo: Where do you live?", "bad": "La estructura es wh- + auxiliar + sujeto + verbo: Where do you live?" }
+        },
+        {
+          "q": "Para elegir entre rojo o azul, ¿qué palabra usas?",
+          "options": ["what (rojo o azul)", "which (rojo o azul)", "how (rojo o azul)", "who (rojo o azul)"],
+          "correct": 1,
+          "feedback": { "good": "Bien. Al elegir dentro de un grupo limitado se usa 'which' (cuál).", "bad": "Cuando eliges entre opciones concretas se usa 'which': Which color, red or blue?" }
+        }
+      ]
+    },
+    {
+      "id": "10.4",
+      "title": "There is / there are · yes e if",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "Para decir que algo <strong>existe</strong> o <strong>hay</strong> en algún sitio, el inglés usa <strong>there is</strong> y <strong>there are</strong>. Y al final repasamos dos palabras cortas que se confunden mucho: <strong>yes</strong> (sí) y <strong>if</strong> (si condicional), que NO significan lo mismo." },
+        { "type": "h2", "text": "there is (singular) / there are (plural)" },
+        { "type": "p", "html": "Ambas se traducen como <strong>hay</strong>. La diferencia es el número: <strong>there is</strong> para uno, <strong>there are</strong> para varios." },
+        { "type": "ul", "items": [
+          "<strong>There is a book on the table.</strong> — Hay un libro en la mesa.",
+          "<strong>There is a problem.</strong> — Hay un problema.",
+          "<strong>There are two cats.</strong> — Hay dos gatos.",
+          "<strong>There are many people here.</strong> — Hay mucha gente aquí."
+        ] },
+        { "type": "h2", "text": "Preguntas y negativas" },
+        { "type": "p", "html": "Para preguntar, se invierte: <strong>Is there…?</strong> / <strong>Are there…?</strong>. Para negar: <strong>There isn't…</strong> / <strong>There aren't…</strong>." },
+        { "type": "ul", "items": [
+          "<strong>Is there a problem?</strong> — ¿Hay algún problema?",
+          "<strong>Are there any questions?</strong> — ¿Hay preguntas?",
+          "<strong>There isn't time.</strong> — No hay tiempo.",
+          "<strong>There aren't any seats.</strong> — No hay asientos."
+        ] },
+        { "type": "h2", "text": "yes (sí) e if (si): ¡no son lo mismo!" },
+        { "type": "p", "html": "En español <em>sí</em> (afirmación) y <em>si</em> (condición) suenan casi igual. En inglés son palabras totalmente distintas: <strong>yes</strong> = sí (respuesta afirmativa), <strong>if</strong> = si (condición). <strong>if NO significa 'sí'.</strong>" },
+        { "type": "ul", "items": [
+          "<strong>Yes, I am.</strong> — Sí, lo estoy.",
+          "<strong>Yes, there is.</strong> — Sí, hay.",
+          "<strong>If it rains, we stay home.</strong> — Si llueve, nos quedamos en casa.",
+          "<strong>I don't know if he is here.</strong> — No sé si él está aquí."
+        ] },
+        { "type": "callout", "title": "El error clásico: confundir if con yes", "html": "Para responder afirmativamente di siempre <strong>yes</strong>, nunca <s>if</s>. La palabra <strong>if</strong> solo introduce una condición (<em>si pasa esto…</em>). Memoriza: <strong>yes = sí</strong>, <strong>if = si (condición)</strong>." },
+        { "type": "blockquote", "html": "Truco: si puedes sustituir por 'ísimo' afirmando con la cabeza, es <em>yes</em>. Si abre una condición («si ocurre…»), es <em>if</em>." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "there is / there are: afirmar, preguntar, negar", "desc": "Cuadro con las tres formas en singular y plural, con ejemplos traducidos.", "icon": "table" },
+        { "kind": "doc", "title": "yes vs if en Inglés Básico", "desc": "Nota de Inglés Básico (Ogden/Ghio) aclarando la diferencia entre 'yes' (sí) e 'if' (si), en español.", "icon": "file-text" },
+        { "kind": "link", "title": "Práctica de there is / there are", "desc": "Ejercicios para elegir singular o plural y formar preguntas y negativas.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "Completa: '___ two books on the desk.'",
+          "options": ["There is", "There are", "It is", "Have"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Con plural (two books) se usa 'There are'.", "bad": "Con un plural (two books) se usa 'There are': There are two books." }
+        },
+        {
+          "q": "¿Cómo se pregunta '¿Hay algún problema?'?",
+          "options": ["There is a problem?", "Is there a problem?", "Are there a problem?", "Do there a problem?"],
+          "correct": 1,
+          "feedback": { "good": "Exacto. Se invierte: Is there a problem?", "bad": "Para preguntar se invierte: Is there a problem? (singular)." }
+        },
+        {
+          "q": "¿Qué palabra significa 'sí' (respuesta afirmativa)?",
+          "options": ["if", "yes", "is", "there"],
+          "correct": 1,
+          "feedback": { "good": "Bien. 'yes' = sí. 'if' es 'si' de condición, no afirmación.", "bad": "'yes' significa sí. Ojo: 'if' es 'si' condicional, no una respuesta afirmativa." }
+        }
+      ]
+    }
+  ]
+}

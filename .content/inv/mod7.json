@@ -1,0 +1,362 @@
+{
+  "lessons": [
+    {
+      "id": "7.1",
+      "title": "Las 6 categorías de Lynch",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Peter Lynch, el legendario gestor del fondo Magellan, decía que el error más común del inversor principiante es tratar a todas las acciones por igual. En su libro <em>One Up on Wall Street</em> propone algo tan simple como poderoso: antes de comprar, pregúntate <strong>qué tipo de empresa</strong> tienes delante. Porque cada tipo se compra por razones distintas, se vigila con métricas distintas y se vende en momentos distintos." },
+        { "type": "h2", "text": "Por qué clasificar antes de comprar" },
+        { "type": "p", "html": "Si no sabes qué esperas de una acción, no sabrás cuándo has ganado ni cuándo te has equivocado. Clasificar te da una \"historia\" clara: sabes qué tiene que pasar para que la inversión funcione. Lynch resume esto en una frase: <em>conoce lo que tienes y por qué lo tienes</em>. La categoría es el primer paso de esa historia." },
+        { "type": "h2", "text": "Las seis familias" },
+        { "type": "ul", "items": [
+          "<strong>Crecimiento lento (slow growers):</strong> empresas grandes y maduras que crecen poco pero suelen pagar dividendos estables.",
+          "<strong>Estables (stalwarts):</strong> gigantes sólidos que crecen a ritmo moderado; buenos para proteger la cartera en tiempos difíciles.",
+          "<strong>Crecimiento rápido (fast growers):</strong> pequeñas y agresivas, con el mayor potencial de multiplicar tu dinero... y el mayor riesgo.",
+          "<strong>Cíclicas:</strong> suben y bajan con la economía (autos, aerolíneas, materias primas). El momento de compra lo es todo.",
+          "<strong>Turnarounds (recuperación):</strong> empresas golpeadas que podrían renacer. Alto potencial si aciertas la recuperación.",
+          "<strong>De activos (asset plays):</strong> valen más por lo que poseen (inmuebles, caja, filiales) que por lo que el mercado les asigna."
+        ]},
+        { "type": "h2", "text": "La misma empresa puede cambiar de familia" },
+        { "type": "p", "html": "Una fast grower que madura se convierte en stalwart; una stalwart en crisis puede volverse un turnaround. La categoría no es una etiqueta permanente: es una foto del momento actual. Revisarla cada cierto tiempo forma parte de seguir la historia de tu inversión." },
+        { "type": "blockquote", "text": "Sabiendo en qué categoría encaja una acción, tienes una idea bastante clara de lo que puedes esperar de ella.", "cite": "Peter Lynch, One Up on Wall Street" },
+        { "type": "callout", "title": "Ojo con esto", "html": "Ninguna categoría es \"mejor\" que otra en abstracto. Una cíclica comprada en el momento equivocado puede arruinarte; una slow grower aburrida puede protegerte. Lo importante no es la etiqueta, sino <strong>comprar cada tipo por las razones correctas</strong>." },
+        { "type": "prompt", "label": "Tu turno", "text": "Piensa en 3 empresas que conozcas de tu país y trata de asignarlas a una categoría. ¿Cuál te costó más clasificar y por qué?" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Mapa de las 6 categorías de Lynch", "desc": "Una hoja con las seis familias, sus señales y qué vigilar en cada una.", "icon": "doc" },
+        { "kind": "doc", "title": "Plantilla: clasifica una acción", "desc": "Formato paso a paso para asignar categoría a cualquier empresa que analices.", "icon": "list" },
+        { "kind": "link", "title": "One Up on Wall Street (referencia)", "desc": "El libro donde Lynch explica el sistema completo. Léelo con calma.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "Según Lynch, ¿por qué conviene clasificar una acción antes de comprarla?",
+          "options": [
+            "Porque así pagas menos comisiones",
+            "Porque cada tipo se compra, vigila y vende de forma distinta",
+            "Porque el broker lo exige",
+            "Porque las categorías garantizan ganancias"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. La categoría define qué esperas de la inversión y cuándo sabrás si funciona.",
+            "bad": "No es por comisiones ni por normas: clasificar te dice qué esperar de cada acción."
+          }
+        },
+        {
+          "q": "¿Cuál de estas NO es una de las seis categorías de Lynch?",
+          "options": [
+            "Crecimiento rápido (fast grower)",
+            "Cíclica",
+            "Acción garantizada",
+            "De activos (asset play)"
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. No existe una categoría de 'acción garantizada'; ninguna inversión lo está.",
+            "bad": "Revisa las seis familias: no existe la 'acción garantizada'. Ninguna acción está garantizada."
+          }
+        },
+        {
+          "q": "¿Puede una empresa cambiar de categoría con el tiempo?",
+          "options": [
+            "No, la etiqueta es permanente",
+            "Sí, por ejemplo una fast grower madura puede volverse stalwart",
+            "Solo si cambia de país",
+            "Solo si cambia de nombre"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Así es. La categoría es una foto del momento; conviene revisarla periódicamente.",
+            "bad": "La categoría no es permanente: cambia con la madurez y la situación de la empresa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "title": "Fast growers: las que multiplican x10",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Las <strong>empresas de crecimiento rápido</strong> son las favoritas de muchos inversores por una razón: son las que pueden convertirse en un <em>ten-bagger</em>, palabra que Lynch usa para una acción que multiplica tu dinero por 10. Suelen ser compañías pequeñas o medianas, ambiciosas, que crecen sus ventas y beneficios a ritmos altos año tras año. El potencial es enorme, pero también lo es el riesgo de tropezar." },
+        { "type": "h2", "text": "Qué es un ten-bagger" },
+        { "type": "p", "html": "Un ten-bagger no aparece de la noche a la mañana: nace de una empresa que crece de forma sostenida durante años. No necesitas acertar decenas de ellas; con una o dos en una cartera bien diversificada puedes compensar varias inversiones mediocres. Pero cazarlas exige paciencia y verificar que el crecimiento es <strong>real</strong>." },
+        { "type": "h2", "text": "Que el crecimiento sea real y sostenible" },
+        { "type": "ul", "items": [
+          "¿De dónde viene el crecimiento? Mejor si vienen de vender más producto, no de trucos contables.",
+          "¿Puede repetirse? Un buen negocio que aún tiene mercado por conquistar puede seguir creciendo.",
+          "¿El crecimiento se está acelerando o desacelerando? La desaceleración es una señal de alerta temprana."
+        ]},
+        { "type": "h2", "text": "Balance sano y valoración razonable" },
+        { "type": "p", "html": "Una fast grower con mucha deuda es frágil: si el crecimiento se frena, la deuda la asfixia. Vigila que tenga finanzas ordenadas. Y sobre todo, <strong>no pagues cualquier precio</strong>. Lynch usa la idea de comparar el crecimiento con el PER: si una empresa crece al 20% anual, pagar un PER de 20 puede ser razonable; pagar un PER de 60 por ese mismo crecimiento es apostar a que todo salga perfecto." },
+        { "type": "blockquote", "text": "El mayor error es pagar de más por una empresa de crecimiento rápido cuyo crecimiento está a punto de frenarse.", "cite": "Idea central de Peter Lynch sobre fast growers" },
+        { "type": "callout", "title": "Ojo con esto", "html": "El principal peligro no es que la empresa quiebre, sino que <strong>dejes de crecer y hayas pagado un precio de expectativas altísimas</strong>. Cuando una fast grower decepciona, la caída suele ser brutal porque el mercado la castiga por partida doble: menos crecimiento y menos optimismo." },
+        { "type": "prompt", "label": "Tu turno", "text": "Elige una empresa de crecimiento rápido que te interese. Escribe en una frase de dónde viene su crecimiento y qué tendría que pasar para que se frenara." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Checklist de una fast grower", "desc": "Preguntas para verificar que el crecimiento es real, sostenible y no sobrevalorado.", "icon": "doc" },
+        { "kind": "doc", "title": "Guía: crecimiento vs. valoración", "desc": "Cómo comparar la tasa de crecimiento con el PER sin pagar de más.", "icon": "list" },
+        { "kind": "spark", "title": "Ejercicio: caza tu ten-bagger", "desc": "Analiza una empresa candidata siguiendo los criterios de Lynch.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué significa 'ten-bagger' en el lenguaje de Lynch?",
+          "options": [
+            "Una acción que paga 10% de dividendo",
+            "Una acción que multiplica tu inversión por 10",
+            "Una empresa con 10 años de historia",
+            "Una cartera de 10 acciones"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Es una acción que multiplica por diez tu dinero, el gran atractivo de las fast growers.",
+            "bad": "No es un dividendo ni una antigüedad: un ten-bagger multiplica tu inversión por 10."
+          }
+        },
+        {
+          "q": "¿Cuál es el mayor riesgo al comprar una fast grower?",
+          "options": [
+            "Que reparta demasiados dividendos",
+            "Que el crecimiento se frene después de haber pagado un precio muy alto",
+            "Que sea una empresa demasiado grande",
+            "Que no tenga deuda"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Si el crecimiento se frena y pagaste caro, el castigo del mercado suele ser doble.",
+            "bad": "El peligro es pagar caro por un crecimiento que luego se frena; ahí llega el castigo del mercado."
+          }
+        },
+        {
+          "q": "¿Por qué preocupa una fast grower con mucha deuda?",
+          "options": [
+            "Porque la deuda siempre es ilegal",
+            "Porque si el crecimiento se frena, la deuda puede asfixiar a la empresa",
+            "Porque la deuda impide pagar dividendos",
+            "Porque reduce el número de acciones"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La deuda vuelve frágil a una empresa que depende de seguir creciendo.",
+            "bad": "La deuda no es ilegal, pero hace frágil a la empresa si su crecimiento se detiene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "title": "Turnarounds: empresas que renacen",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Un <strong>turnaround</strong> es una empresa golpeada, a veces al borde del abismo, que podría recuperarse. Son de las inversiones más emocionantes porque su recuperación no suele moverse al mismo ritmo que el mercado: una empresa que renace puede subir con fuerza aunque la bolsa esté plana. Pero cuidado: por cada turnaround que renace, hay varias que terminan de hundirse. El reto es <strong>separar la joya del cadáver</strong>." },
+        { "type": "h2", "text": "Alto potencial, alto riesgo" },
+        { "type": "p", "html": "El atractivo es claro: si compras una empresa muy castigada y logra estabilizarse, la revalorización puede ser grande. El peligro también: si el diagnóstico está equivocado, puedes perder gran parte o toda tu inversión. Aquí no hay medias tintas, por eso el análisis debe ser especialmente frío." },
+        { "type": "h2", "text": "Mira la deuda primero" },
+        { "type": "p", "html": "La primera pregunta de Lynch ante un turnaround es de supervivencia: <strong>¿tiene deuda que la pueda matar antes de recuperarse?</strong> Una empresa puede tener un buen plan, pero si sus vencimientos de deuda llegan antes de que el negocio mejore, no le da tiempo. Mucha caja y poca deuda dan margen para renacer; lo contrario es una cuenta atrás." },
+        { "type": "h2", "text": "La causa del problema y el plan" },
+        { "type": "ul", "items": [
+          "<strong>¿Cuál fue la causa?</strong> Un problema puntual y solucionable (un mal año, un producto fallido) es más recuperable que un declive estructural del sector.",
+          "<strong>¿Hay un plan creíble?</strong> Recortes reales, venta de negocios que no funcionan, nueva dirección con historial. Un plan concreto vale más que promesas.",
+          "<strong>¿Se ve alguna mejora ya?</strong> Señales tempranas (menos pérdidas, más caja) confirman que el plan empieza a funcionar."
+        ]},
+        { "type": "h2", "text": "Paciencia y tamaño de la apuesta" },
+        { "type": "p", "html": "Los turnarounds tardan. Y como el desenlace es incierto, conviene que no representen una parte enorme de tu cartera. Es preferible una posición modesta en varias historias sólidas que apostar tu patrimonio a una sola recuperación." },
+        { "type": "blockquote", "text": "Lo mejor de invertir en empresas en recuperación es que sus subidas y bajadas dependen menos del mercado general.", "cite": "Peter Lynch, sobre los turnarounds" },
+        { "type": "callout", "title": "Ojo con esto", "html": "\"Está tan barata que no puede caer más\" es una de las frases más peligrosas en bolsa. Una acción que ha caído 80% <strong>todavía puede caer otro 100%</strong> hasta cero. Barato no es lo mismo que seguro." },
+        { "type": "prompt", "label": "Tu turno", "text": "Piensa en una empresa que haya pasado por una crisis reciente. ¿Su problema parece puntual o estructural? ¿Qué necesitarías ver para creer en su recuperación?" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía del turnaround", "desc": "Cómo separar la joya del cadáver: deuda, causa del problema y plan de recuperación.", "icon": "doc" },
+        { "kind": "doc", "title": "Checklist de supervivencia", "desc": "Preguntas sobre deuda y caja para saber si la empresa aguanta hasta recuperarse.", "icon": "list" },
+        { "kind": "link", "title": "Cómo leer un plan de reestructuración", "desc": "Qué buscar en los anuncios de recortes y cambios de dirección.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la primera pregunta clave de Lynch ante un turnaround?",
+          "options": [
+            "¿Paga dividendos?",
+            "¿Tiene deuda que la pueda matar antes de recuperarse?",
+            "¿Cuántos empleados tiene?",
+            "¿En qué país cotiza?"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La supervivencia va primero: sin margen de deuda, no hay tiempo para renacer.",
+            "bad": "Antes que dividendos o tamaño, importa si la deuda la mata antes de que pueda recuperarse."
+          }
+        },
+        {
+          "q": "¿Por qué es peligrosa la frase 'está tan barata que no puede caer más'?",
+          "options": [
+            "Porque las acciones baratas no existen",
+            "Porque una acción muy caída todavía puede caer hasta cero",
+            "Porque baratas siempre significa fraude",
+            "Porque el precio no importa"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Barato no es seguro: una acción caída puede seguir cayendo hasta desaparecer.",
+            "bad": "El peligro es creer que barato equivale a suelo: siempre puede caer más, incluso a cero."
+          }
+        },
+        {
+          "q": "¿Qué tipo de problema hace más probable una recuperación?",
+          "options": [
+            "Un declive estructural de todo el sector",
+            "Un problema puntual y solucionable",
+            "La quiebra de la competencia",
+            "Un cambio de logotipo"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Un problema puntual es más recuperable que un declive estructural.",
+            "bad": "Un declive estructural es difícil de revertir; un problema puntual y solucionable es mejor señal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "7.4",
+      "title": "Cíclicas: el momento lo es todo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Las <strong>empresas cíclicas</strong> son las que suben y bajan con la economía: fabricantes de autos, aerolíneas, acereras, petroleras, productoras de materias primas. Cuando la economía va bien, sus beneficios se disparan; cuando llega una recesión, se desploman. Aquí Lynch da uno de sus consejos más contraintuitivos y valiosos: en las cíclicas, <strong>el momento en que compras importa más que casi cualquier otra cosa</strong>." },
+        { "type": "h2", "text": "La trampa del PER bajo" },
+        { "type": "p", "html": "En la mayoría de acciones, un PER bajo suele ser buena señal. En las cíclicas ocurre lo contrario y esto confunde a muchos principiantes: <strong>un PER muy bajo suele coincidir con el pico del ciclo</strong>. ¿Por qué? Porque en lo alto del ciclo los beneficios están inflados; al dividir el precio entre esos beneficios altos, el PER sale pequeño y la acción parece barata... justo antes de que el ciclo se dé la vuelta y los beneficios caigan." },
+        { "type": "h2", "text": "El PER alto puede ser la oportunidad" },
+        { "type": "p", "html": "Y al revés: en el fondo del ciclo, cuando los beneficios están hundidos o son casi nulos, el PER se dispara o pierde sentido, y la acción parece \"cara\". Pero es ahí, en el pesimismo máximo, donde a menudo está la oportunidad, porque el ciclo tarde o temprano se recupera. Suena al revés de la intuición, y por eso hay que entenderlo bien." },
+        { "type": "h2", "text": "Cómo leer el ciclo del sector" },
+        { "type": "ul", "items": [
+          "<strong>Sigue el negocio, no solo la acción:</strong> inventarios, precios de la materia prima, demanda, capacidad de las fábricas.",
+          "<strong>Escucha el ánimo:</strong> cuando todos dan por muerto al sector, suele estar cerca del fondo; cuando todos lo aman, cerca del pico.",
+          "<strong>Vigila la deuda:</strong> una cíclica muy endeudada puede no sobrevivir a la parte baja del ciclo."
+        ]},
+        { "type": "blockquote", "text": "En las cíclicas, un PER bajo no siempre es bueno: puede significar que estás comprando en el pico.", "cite": "Peter Lynch, sobre las cíclicas" },
+        { "type": "callout", "title": "Ojo con esto", "html": "Acertar el momento exacto es imposible, y nadie lo hace de forma consistente. No se trata de adivinar el fondo perfecto, sino de <strong>no comprar en plena euforia</strong> pensando que una cíclica en su pico es una ganga por su PER bajo. Ese es el error clásico." },
+        { "type": "prompt", "label": "Tu turno", "text": "Elige un sector cíclico que conozcas (autos, petróleo, aerolíneas). ¿En qué parte del ciclo crees que está hoy y en qué señales te basas?" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Cómo leer el ciclo de un sector", "desc": "Señales de pico y de fondo: inventarios, precios, ánimo del mercado y deuda.", "icon": "doc" },
+        { "kind": "doc", "title": "El PER en las cíclicas", "desc": "Por qué el PER bajo puede engañar y cómo interpretarlo correctamente.", "icon": "list" },
+        { "kind": "spark", "title": "Ejercicio: ubica el ciclo", "desc": "Analiza un sector cíclico y argumenta en qué fase se encuentra.", "icon": "spark" }
+      ],
+      "quiz": [
+        {
+          "q": "En una empresa cíclica, ¿qué suele indicar un PER muy bajo?",
+          "options": [
+            "Que es una ganga segura",
+            "Que puedes estar comprando cerca del pico del ciclo",
+            "Que la empresa va a quebrar",
+            "Que no paga impuestos"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. En las cíclicas, el PER bajo suele coincidir con beneficios inflados en el pico.",
+            "bad": "En las cíclicas es al revés: un PER bajo suele señalar el pico, no una ganga."
+          }
+        },
+        {
+          "q": "¿Cuándo suele estar la oportunidad en una cíclica?",
+          "options": [
+            "Cuando el PER es bajísimo y todos la aman",
+            "En el fondo del ciclo, con pesimismo y beneficios hundidos",
+            "Cuando acaba de repartir dividendo",
+            "Nunca, son ininvertibles"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. El pesimismo máximo y los beneficios hundidos suelen marcar el fondo del ciclo.",
+            "bad": "La oportunidad suele estar en el fondo del ciclo, no en la euforia con PER bajo."
+          }
+        },
+        {
+          "q": "¿Qué NO deberías hacer con una cíclica?",
+          "options": [
+            "Vigilar los inventarios y la demanda del sector",
+            "Comprar en plena euforia creyendo que su PER bajo la hace barata",
+            "Revisar su nivel de deuda",
+            "Seguir el negocio y no solo el precio"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Comprar en euforia por un PER bajo es el error clásico en las cíclicas.",
+            "bad": "El error es comprar en euforia por un PER bajo; lo demás sí conviene hacerlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "7.5",
+      "title": "Asset plays: el valor escondido",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        { "type": "p", "html": "Un <strong>asset play</strong> (empresa de activos) es una compañía que vale más por lo que <em>tiene</em> que por lo que el mercado le asigna en bolsa. Piensa en inmuebles, terrenos, mucha caja, patentes, marcas valiosas o filiales que el precio de la acción no refleja. Lynch llamaba a esto \"valor escondido\": algo que está ahí, en el balance o fuera de él, pero que el mercado por distracción no está contando." },
+        { "type": "h2", "text": "Valor que el mercado ignora" },
+        { "type": "p", "html": "A veces una empresa aburrida, con un negocio mediocre, posee terrenos comprados hace décadas que hoy valen una fortuna, o una filial poco visible que sola valdría más que toda la compañía en bolsa. El inversor atento puede detectar esa diferencia entre lo que la empresa <strong>vale</strong> y lo que <strong>cotiza</strong>." },
+        { "type": "h2", "text": "Dónde suele esconderse el valor" },
+        { "type": "ul", "items": [
+          "<strong>Inmuebles y terrenos:</strong> registrados en el balance a su precio de compra antiguo, muy por debajo de su valor actual.",
+          "<strong>Caja neta:</strong> a veces la empresa tiene tanto efectivo que representa buena parte de su valor en bolsa.",
+          "<strong>Filiales o participaciones:</strong> una parte del negocio que sola valdría más que el conjunto.",
+          "<strong>Intangibles:</strong> marcas, licencias o patentes cuyo valor no aparece claramente en las cuentas."
+        ]},
+        { "type": "h2", "text": "El problema del catalizador" },
+        { "type": "p", "html": "Aquí está la parte honesta y difícil: el valor escondido puede seguir escondido durante años. Para que aflore suele hacer falta un <strong>catalizador</strong>: la venta de esos activos, una reestructuración, un cambio de dirección, o que alguien intente comprar la empresa. Sin catalizador, puedes tener razón sobre el valor y aun así esperar mucho tiempo sin que el precio lo reconozca." },
+        { "type": "h2", "text": "Paciencia como estrategia" },
+        { "type": "p", "html": "Los asset plays premian la paciencia y el conocimiento de detalle. Requieren leer el balance con cuidado y, muchas veces, conocer bien un sector o una región. No son inversiones de emoción, sino de estudio tranquilo." },
+        { "type": "blockquote", "text": "Aquí lo que cuenta es saber lo que la empresa posee, incluso cuando el mercado parece haberlo olvidado.", "cite": "Peter Lynch, sobre los asset plays" },
+        { "type": "callout", "title": "Ojo con esto", "html": "Tener razón sobre el valor no basta. Sin un catalizador que lo saque a la luz, el mercado puede ignorar ese valor durante <strong>años</strong>. Pregúntate siempre: ¿qué evento haría que este valor aflore, y es realista que ocurra?" },
+        { "type": "prompt", "label": "Tu turno", "text": "Imagina una empresa con activos valiosos que el mercado ignora. ¿Qué catalizador tendría que ocurrir para que ese valor por fin se reflejara en el precio?" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía de asset plays", "desc": "Dónde buscar valor escondido en el balance y por qué hace falta un catalizador.", "icon": "doc" },
+        { "kind": "doc", "title": "Checklist del valor escondido", "desc": "Inmuebles, caja, filiales e intangibles: qué revisar y cómo estimarlos.", "icon": "list" },
+        { "kind": "link", "title": "Leer el balance con ojo de Lynch", "desc": "Cómo detectar activos infravalorados en las cuentas de una empresa.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué caracteriza a un asset play?",
+          "options": [
+            "Crece a gran velocidad cada año",
+            "Vale más por lo que posee que por lo que cotiza",
+            "Solo existe en sectores tecnológicos",
+            "Nunca tiene deuda"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Es una empresa con valor escondido en sus activos que el mercado no refleja.",
+            "bad": "No se trata de crecimiento: un asset play vale más por sus activos que por su cotización."
+          }
+        },
+        {
+          "q": "¿Por qué a veces hace falta un catalizador en un asset play?",
+          "options": [
+            "Porque sin él el valor escondido puede seguir ignorado durante años",
+            "Porque los catalizadores reducen impuestos",
+            "Porque obligan a pagar dividendos",
+            "Porque aumentan la deuda"
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Exacto. Sin un evento que lo saque a la luz, el mercado puede ignorar el valor mucho tiempo.",
+            "bad": "El catalizador no es fiscal: es lo que hace que un valor escondido por fin aflore en el precio."
+          }
+        },
+        {
+          "q": "¿Dónde suele esconderse el valor en un asset play?",
+          "options": [
+            "En el número de empleados",
+            "En inmuebles, caja, filiales o intangibles",
+            "En el color del logotipo",
+            "En la fecha de fundación"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Terrenos, caja neta, filiales y marcas son escondites típicos del valor.",
+            "bad": "El valor se esconde en activos como inmuebles, caja, filiales o intangibles, no en detalles superficiales."
+          }
+        }
+      ]
+    }
+  ]
+}

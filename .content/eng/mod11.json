@@ -1,0 +1,193 @@
+{
+  "lessons": [
+    {
+      "id": "11.1",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Bienvenido al último módulo. Aquí descubrirás uno de los secretos más ingeniosos del <em>Basic English</em>: no necesitas memorizar miles de verbos. En español usamos verbos muy específicos («apoyar», «alistar», «mejorar»), pero en inglés básico tomamos un puñado de verbos sencillos y los <strong>combinamos</strong> con otras palabras para expresar las mismas ideas." },
+        { "type": "h2", "text": "La gran idea: combinar en vez de memorizar" },
+        { "type": "p", "html": "Charles Ogden notó que con unos pocos verbos operadores (como <em>get, give, make, take, do, put, go, come</em>) más un sustantivo, adjetivo o preposición, se puede decir casi todo. En lugar de aprender un verbo nuevo, reutilizas los que ya conoces." },
+        { "type": "ul", "items": [
+          "<strong>Give support.</strong> — Dar apoyo (apoyar).",
+          "<strong>Make ready.</strong> — Dejar listo (alistar).",
+          "<strong>Get better.</strong> — Ponerse mejor (mejorar).",
+          "<strong>Take a look.</strong> — Echar un vistazo (mirar).",
+          "<strong>Have a rest.</strong> — Tomar un descanso (descansar)."
+        ]},
+        { "type": "p", "html": "Fíjate en el patrón: <strong>verbo básico + palabra</strong>. El verbo aporta la acción general y la otra palabra le da el significado preciso." },
+        { "type": "h2", "text": "Cómo pensar en combinaciones" },
+        { "type": "p", "html": "Cuando no sepas un verbo, pregúntate: «¿qué verbo simple + qué palabra dice esto?». Para «aumentar» piensa <em>make bigger</em>; para «empezar» piensa <em>get started</em>. Esta estrategia te deja hablar con muy pocas palabras." },
+        { "type": "callout", "title": "Consejo clave", "html": "No traduzcas el verbo exacto del español. Busca la <strong>idea</strong> y arma la combinación con un verbo básico. Así un vocabulario pequeño rinde muchísimo." },
+        { "type": "blockquote", "html": "<em>I will give you help and we will make it ready.</em> — Te daré ayuda y lo dejaremos listo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Inglés Básico (Ogden/Ghio): los 18 verbos operadores", "desc": "Lista de los verbos básicos que se combinan para formar cientos de expresiones.", "icon": "book" },
+        { "kind": "doc", "title": "Tabla de combinaciones verbales", "desc": "Verbo básico + palabra y su equivalente en español para repasar.", "icon": "table" },
+        { "kind": "link", "title": "Ejercicio: di esto sin verbo nuevo", "desc": "Convierte verbos del español en combinaciones del inglés básico.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es la idea central del Basic English respecto a los verbos?",
+          "options": ["Memorizar miles de verbos", "Combinar pocos verbos básicos con otras palabras", "Evitar los verbos por completo", "Usar solo verbos en pasado"],
+          "correct": 1,
+          "feedback": { "good": "Exacto: combinar verbos simples rinde muchísimo.", "bad": "La clave es combinar unos pocos verbos básicos con otras palabras." }
+        },
+        {
+          "q": "¿Qué combinación expresa la idea de «mejorar»?",
+          "options": ["make ready", "get better", "give support", "take a look"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: get better = ponerse mejor.", "bad": "«Mejorar» se dice get better (ponerse mejor)." }
+        }
+      ]
+    },
+    {
+      "id": "11.2",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Las preposiciones son palabras pequeñas con un trabajo enorme: indican <strong>lugar, tiempo y dirección</strong>. En el inglés básico son fundamentales porque, combinadas con verbos, crean muchísimos significados. Veamos las esenciales." },
+        { "type": "h2", "text": "Las preposiciones esenciales" },
+        { "type": "ul", "items": [
+          "<strong>in</strong> — en (dentro): <em>in the box</em> — en la caja.",
+          "<strong>on</strong> — sobre, encima: <em>on the table</em> — sobre la mesa.",
+          "<strong>at</strong> — en (un punto): <em>at the door</em> — en la puerta.",
+          "<strong>to</strong> — a, hacia: <em>go to school</em> — ir a la escuela.",
+          "<strong>from</strong> — de, desde: <em>from Spain</em> — de España.",
+          "<strong>with</strong> — con: <em>with my friend</em> — con mi amigo.",
+          "<strong>by</strong> — por, junto a: <em>by the window</em> — junto a la ventana.",
+          "<strong>for</strong> — para, por: <em>a gift for you</em> — un regalo para ti.",
+          "<strong>of</strong> — de (posesión): <em>a friend of mine</em> — un amigo mío.",
+          "<strong>about</strong> — sobre, acerca de: <em>talk about it</em> — hablar de ello."
+        ]},
+        { "type": "h2", "text": "Lugar y tiempo: in, on, at" },
+        { "type": "p", "html": "Para el tiempo, una regla útil: <em>in</em> con meses y años (<em>in May</em>), <em>on</em> con días (<em>on Monday</em>), <em>at</em> con horas (<em>at five</em>). Para el lugar funcionan igual: de lo grande a lo pequeño, in → on → at." },
+        { "type": "blockquote", "html": "<em>I am at home on Sunday in the morning.</em> — Estoy en casa el domingo por la mañana." },
+        { "type": "callout", "title": "Cuidado con la traducción literal", "html": "No traduzcas palabra por palabra. En español decimos «pensar en», pero en inglés es <em>think <strong>about</strong></em>. Decimos «depende de», pero es <em>depend <strong>on</strong></em>. Aprende cada combinación como un bloque." },
+        { "type": "p", "html": "Errores típicos: decir <em>in Monday</em> (correcto: <em>on Monday</em>) o <em>think in</em> (correcto: <em>think about</em>). Memoriza las parejas verbo+preposición tal como suenan." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Inglés Básico (Ogden/Ghio): las preposiciones de dirección", "desc": "Las preposiciones que el método considera esenciales y sus usos.", "icon": "book" },
+        { "kind": "spark", "title": "Mapa visual de in / on / at", "desc": "Imagen que muestra cuándo usar cada una con lugar y tiempo.", "icon": "image" },
+        { "kind": "link", "title": "Quiz de preposiciones", "desc": "Completa frases con la preposición correcta.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué preposición usamos con los días de la semana? «___ Monday».",
+          "options": ["in", "at", "on", "to"],
+          "correct": 2,
+          "feedback": { "good": "Sí: on Monday.", "bad": "Con días se usa on: on Monday." }
+        },
+        {
+          "q": "«Pensar en algo» en inglés es...",
+          "options": ["think in something", "think about something", "think on something", "think at something"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: think about something.", "bad": "Es think about something, no traducción literal de «en»." }
+        },
+        {
+          "q": "¿Cuál indica dirección «hacia un lugar»?",
+          "options": ["of", "with", "to", "by"],
+          "correct": 2,
+          "feedback": { "good": "Sí: to indica dirección (go to school).", "bad": "La dirección se marca con to: go to school." }
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Ahora juntamos lo aprendido: un <strong>phrasal verb</strong> es un verbo básico + una preposición o adverbio que, juntos, forman un significado nuevo. Son el corazón del inglés cotidiano y, una vez que ves el patrón, se vuelven muy lógicos." },
+        { "type": "h2", "text": "Los más útiles del día a día" },
+        { "type": "ul", "items": [
+          "<strong>Get up early.</strong> — Levántate temprano.",
+          "<strong>Look for your keys.</strong> — Busca tus llaves.",
+          "<strong>Put on your coat.</strong> — Ponte el abrigo.",
+          "<strong>Give up smoking.</strong> — Deja (de fumar) / ríndete.",
+          "<strong>Come back soon.</strong> — Vuelve pronto.",
+          "<strong>Turn on the light.</strong> — Enciende la luz."
+        ]},
+        { "type": "h2", "text": "Por qué la preposición cambia el significado" },
+        { "type": "p", "html": "El mismo verbo cambia totalmente según la preposición. <em>Get up</em> es «levantarse», pero <em>get on</em> es «subir(se)» y <em>get off</em> es «bajarse». La preposición es la que le da el sentido final, así que hay que aprenderlos como una sola pieza." },
+        { "type": "blockquote", "html": "<em>I get up, put on my shoes and look for the bus.</em> — Me levanto, me pongo los zapatos y busco el autobús." },
+        { "type": "callout", "title": "Aprende el bloque completo", "html": "No memorices «get» y «up» por separado. Memoriza <strong>get up = levantarse</strong> como una unidad, igual que aprendiste una palabra nueva. Así suenan naturales al hablar." },
+        { "type": "p", "html": "Empieza por los cinco o seis más comunes de esta lección; los usarás todos los días. Poco a poco irás reconociendo más con el mismo patrón verbo + preposición." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Inglés Básico (Ogden/Ghio): combinaciones con preposición", "desc": "Cómo el método forma significados nuevos combinando verbos y preposiciones.", "icon": "book" },
+        { "kind": "doc", "title": "20 phrasal verbs imprescindibles", "desc": "Lista con traducción y un ejemplo de cada uno para el día a día.", "icon": "list" },
+        { "kind": "link", "title": "Práctica de phrasal verbs", "desc": "Une cada phrasal verb con su significado en español.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué significa «look for»?",
+          "options": ["mirar", "buscar", "cuidar", "parecerse"],
+          "correct": 1,
+          "feedback": { "good": "Correcto: look for = buscar.", "bad": "Look for significa buscar." }
+        },
+        {
+          "q": "«Ponte el abrigo» se dice...",
+          "options": ["Put on your coat.", "Put off your coat.", "Put up your coat.", "Put in your coat."],
+          "correct": 0,
+          "feedback": { "good": "Sí: put on = ponerse.", "bad": "Es put on your coat (ponerse)." }
+        },
+        {
+          "q": "¿Por qué es importante aprender el phrasal verb completo?",
+          "options": ["Porque la preposición no importa", "Porque la preposición cambia el significado", "Porque siempre es literal", "Porque solo se usa en pasado"],
+          "correct": 1,
+          "feedback": { "good": "Exacto: la preposición define el significado.", "bad": "La preposición cambia el significado, por eso se aprende como bloque." }
+        }
+      ]
+    },
+    {
+      "id": "11.4",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Llegamos al cierre del curso. Para entender los tiempos perfectos necesitas el <strong>participio pasado</strong>, y luego veremos cómo encajan todos los tiempos que has aprendido. ¡Has recorrido un largo camino!" },
+        { "type": "h2", "text": "El participio pasado" },
+        { "type": "p", "html": "El participio pasado es la forma del verbo que usamos con <em>have</em> (perfecto) y en la voz pasiva. En los verbos regulares es igual que el pasado: se añade <strong>-ed</strong>. Los irregulares hay que aprenderlos." },
+        { "type": "ul", "items": [
+          "<strong>work → worked.</strong> — trabajar → trabajado (regular).",
+          "<strong>go → gone.</strong> — ir → ido (irregular).",
+          "<strong>do → done.</strong> — hacer → hecho (irregular).",
+          "<strong>see → seen.</strong> — ver → visto (irregular).",
+          "<strong>take → taken.</strong> — tomar → tomado (irregular)."
+        ]},
+        { "type": "blockquote", "html": "<em>I have seen it and I have done my work.</em> — Lo he visto y he hecho mi trabajo." },
+        { "type": "h2", "text": "Visión de conjunto: cómo encajan los tiempos" },
+        { "type": "p", "html": "Repasemos todo el sistema verbal que ya manejas. Cada tiempo responde a una pregunta distinta sobre <em>cuándo</em> ocurre la acción:" },
+        { "type": "ul", "items": [
+          "<strong>Presente:</strong> <em>I work.</em> — Trabajo (rutina, hechos).",
+          "<strong>Pasado:</strong> <em>I worked.</em> — Trabajé (acción terminada).",
+          "<strong>Futuro:</strong> <em>I will work.</em> — Trabajaré (lo que viene).",
+          "<strong>Continuo:</strong> <em>I am working.</em> — Estoy trabajando (ahora mismo).",
+          "<strong>Perfecto:</strong> <em>I have worked.</em> — He trabajado (pasado con efecto en el presente)."
+        ]},
+        { "type": "callout", "title": "El mapa completo", "html": "Tiempo (presente/pasado/futuro) + aspecto (simple/continuo/perfecto) = todos los tiempos. Con tus 850 palabras y estos patrones ya puedes hablar de cualquier momento. ¡Felicidades por terminar el curso!" },
+        { "type": "p", "html": "Sigue practicando: combina verbos básicos, usa preposiciones y elige el tiempo según el momento. Lo demás vendrá con el uso. Has construido una base sólida." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Inglés Básico (Ogden/Ghio): el sistema verbal", "desc": "Resumen del participio y de cómo el método organiza los tiempos.", "icon": "book" },
+        { "kind": "doc", "title": "Tabla de participios irregulares", "desc": "Los participios pasados irregulares más frecuentes con traducción.", "icon": "table" },
+        { "kind": "spark", "title": "Mapa de tiempos verbales", "desc": "Esquema visual con presente, pasado, futuro, continuo y perfecto.", "icon": "image" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el participio pasado de «see»?",
+          "options": ["saw", "seed", "seen", "sawn"],
+          "correct": 2,
+          "feedback": { "good": "Correcto: see → seen.", "bad": "El participio de see es seen." }
+        },
+        {
+          "q": "¿Qué tiempo expresa una acción que ocurre ahora mismo?",
+          "options": ["I work.", "I worked.", "I am working.", "I will work."],
+          "correct": 2,
+          "feedback": { "good": "Sí: el continuo (am working) es la acción en curso.", "bad": "El continuo «I am working» indica acción ahora mismo." }
+        },
+        {
+          "q": "El presente perfecto «I have worked» se forma con...",
+          "options": ["will + verbo", "have + participio pasado", "am + verbo-ing", "did + verbo"],
+          "correct": 1,
+          "feedback": { "good": "Exacto: have + participio pasado.", "bad": "El perfecto usa have + participio pasado." }
+        }
+      ]
+    }
+  ]
+}

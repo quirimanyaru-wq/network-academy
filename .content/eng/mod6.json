@@ -1,0 +1,240 @@
+{
+  "lessons": [
+    {
+      "id": "6.1",
+      "title": "El verbo to be a fondo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El verbo <strong>to be</strong> (ser/estar) es el más importante del inglés. No solo significa <em>ser</em> y <em>estar</em>, sino que además funciona como <strong>verbo auxiliar</strong> para construir otros tiempos. Dominarlo a fondo te abre la puerta a casi toda la gramática del Inglés Básico." },
+        { "type": "h2", "text": "Las formas del presente: am / is / are" },
+        { "type": "p", "html": "En presente, <strong>to be</strong> cambia según el sujeto. Hay tres formas y ninguna se puede mezclar." },
+        { "type": "ul", "items": [
+          "<strong>I am here.</strong> — Yo estoy aquí.",
+          "<strong>He is a teacher.</strong> — Él es profesor.",
+          "<strong>She is happy.</strong> — Ella está feliz.",
+          "<strong>It is cold.</strong> — Hace frío. (lit. Está frío.)",
+          "<strong>We are friends.</strong> — Nosotros somos amigos.",
+          "<strong>You are right.</strong> — Tú tienes razón. (lit. Estás en lo cierto.)",
+          "<strong>They are at home.</strong> — Ellos están en casa."
+        ] },
+        { "type": "h2", "text": "El pasado: was / were" },
+        { "type": "p", "html": "En pasado solo hay <strong>dos</strong> formas. <strong>was</strong> para I/he/she/it, y <strong>were</strong> para you/we/they." },
+        { "type": "ul", "items": [
+          "<strong>I was tired.</strong> — Yo estaba cansado.",
+          "<strong>She was a doctor.</strong> — Ella era médica.",
+          "<strong>We were here yesterday.</strong> — Estuvimos aquí ayer.",
+          "<strong>They were young.</strong> — Ellos eran jóvenes."
+        ] },
+        { "type": "h2", "text": "To be como auxiliar y las contracciones" },
+        { "type": "p", "html": "Además de su significado propio, <strong>to be</strong> ayuda a formar otros tiempos, como el presente continuo (<em>I am working</em> — estoy trabajando). En el habla diaria casi siempre se usa la forma contraída." },
+        { "type": "ul", "items": [
+          "<strong>I'm</strong> = I am — yo soy/estoy.",
+          "<strong>He's / She's / It's</strong> = he is / she is / it is — él/ella/ello es/está.",
+          "<strong>You're / We're / They're</strong> = you are / we are / they are.",
+          "<strong>isn't / aren't / wasn't / weren't</strong> — formas negativas: no es, no son, no era, no eran."
+        ] },
+        { "type": "callout", "title": "Cuidado: to be donde el español usa 'tener'", "html": "El inglés usa <strong>to be</strong> en muchas expresiones donde el español dice <em>tener</em>. <strong>I am hungry</strong> = tengo hambre (NO <s>I have hunger</s>). También: <strong>I am thirsty</strong> (tengo sed), <strong>I am cold</strong> (tengo frío), <strong>I am 20 years old</strong> (tengo 20 años), <strong>I am afraid</strong> (tengo miedo)." },
+        { "type": "blockquote", "html": "Si dudas entre <em>to be</em> y <em>to have</em>, recuerda: para edad, hambre, sed, frío, calor y miedo, el inglés usa <strong>to be</strong>." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Tabla completa de to be", "desc": "Presente, pasado y contracciones en una sola hoja para imprimir.", "icon": "table" },
+        { "kind": "doc", "title": "To be vs tener: lista de expresiones", "desc": "Basado en Inglés Básico (Ogden/Ghio): las frases donde el inglés usa 'be' y el español 'tener'.", "icon": "file-text" },
+        { "kind": "link", "title": "Práctica interactiva de am/is/are", "desc": "Ejercicios de relleno para fijar las formas del presente.", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cómo se dice 'Tengo hambre' en inglés?",
+          "options": ["I have hunger.", "I am hungry.", "I have hungry.", "I am hunger."],
+          "correct": 1,
+          "feedback": { "good": "Exacto. El inglés usa 'to be' + adjetivo: I am hungry.", "bad": "Recuerda: el inglés dice 'I am hungry' (soy/estoy hambriento), no 'I have hunger'." }
+        },
+        {
+          "q": "Completa: 'We ___ at home yesterday.'",
+          "options": ["was", "is", "were", "are"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. Con 'we' en pasado se usa 'were'.", "bad": "En pasado, 'we' lleva 'were'. 'Was' es solo para I/he/she/it." }
+        },
+        {
+          "q": "¿Cuál es la contracción correcta de 'they are'?",
+          "options": ["they're", "their", "they's", "theyre"],
+          "correct": 0,
+          "feedback": { "good": "Bien. 'They are' se contrae como 'they're'.", "bad": "La contracción de 'they are' es 'they're' (con apóstrofo)." }
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "title": "El presente perfecto (compuesto)",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El <strong>presente perfecto</strong> conecta el pasado con el presente. Se forma con <strong>have/has + participio pasado</strong> y sirve para hablar de acciones pasadas que tienen relevancia ahora. En español equivale a menudo al pretérito perfecto compuesto: <em>he hecho, ha llegado</em>." },
+        { "type": "h2", "text": "La fórmula: have / has + participio" },
+        { "type": "p", "html": "Usamos <strong>have</strong> con I/you/we/they y <strong>has</strong> con he/she/it. Después va el participio pasado del verbo." },
+        { "type": "ul", "items": [
+          "<strong>I have finished.</strong> — He terminado.",
+          "<strong>She has gone.</strong> — Ella se ha ido.",
+          "<strong>We have done it.</strong> — Lo hemos hecho.",
+          "<strong>They have seen the film.</strong> — Han visto la película.",
+          "<strong>He has eaten.</strong> — Él ha comido."
+        ] },
+        { "type": "h2", "text": "¿Para qué se usa?" },
+        { "type": "p", "html": "Para una acción del pasado cuyo <strong>resultado importa ahora</strong>, sin decir exactamente cuándo ocurrió. El foco está en el presente." },
+        { "type": "ul", "items": [
+          "<strong>I have lost my keys.</strong> — He perdido mis llaves. (y ahora no las tengo)",
+          "<strong>She has learned English.</strong> — Ella ha aprendido inglés. (y ahora lo sabe)",
+          "<strong>We have just arrived.</strong> — Acabamos de llegar."
+        ] },
+        { "type": "h2", "text": "Contraste con el pasado simple" },
+        { "type": "p", "html": "El <strong>pasado simple</strong> (I finished) habla de un momento terminado y concreto; el <strong>presente perfecto</strong> (I have finished) conecta con el ahora y no menciona cuándo." },
+        { "type": "ul", "items": [
+          "<strong>I finished my work yesterday.</strong> — Terminé mi trabajo ayer. (momento concreto)",
+          "<strong>I have finished my work.</strong> — He terminado mi trabajo. (importa el resultado ahora)"
+        ] },
+        { "type": "callout", "title": "Las contracciones de have/has", "html": "En el habla diaria: <strong>I've</strong> = I have, <strong>he's / she's</strong> = he has / she has, <strong>they've</strong> = they have. Ojo: <em>she's</em> puede ser <em>she is</em> o <em>she has</em>; el participio que sigue te lo aclara: <strong>She's gone</strong> = ella se ha ido." },
+        { "type": "blockquote", "html": "Regla rápida: si dices <em>cuándo</em> (yesterday, last year), usa pasado simple. Si no lo dices y el efecto sigue, usa presente perfecto." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Participios pasados frecuentes", "desc": "Lista de verbos clave con su participio (go-gone, do-done, see-seen, eat-eaten).", "icon": "list" },
+        { "kind": "doc", "title": "Presente perfecto vs pasado simple", "desc": "Material de apoyo de Inglés Básico (Ogden/Ghio) con la diferencia explicada en español.", "icon": "file-text" },
+        { "kind": "spark", "title": "Tarjetas de práctica", "desc": "Flashcards para repasar have/has + participio.", "icon": "zap" }
+      ],
+      "quiz": [
+        {
+          "q": "Completa: 'She ___ gone to the shop.'",
+          "options": ["have", "has", "is", "are"],
+          "correct": 1,
+          "feedback": { "good": "Correcto. Con 'she' se usa 'has' + participio.", "bad": "Con he/she/it se usa 'has', no 'have'. Lo correcto: She has gone." }
+        },
+        {
+          "q": "¿Cuál frase es presente perfecto?",
+          "options": ["I finished it.", "I have finished it.", "I am finishing it.", "I finish it."],
+          "correct": 1,
+          "feedback": { "good": "Exacto. have + participio = presente perfecto.", "bad": "El presente perfecto es 'have/has + participio': I have finished it." }
+        },
+        {
+          "q": "Para decir 'Terminé mi trabajo ayer' (momento concreto) usamos...",
+          "options": ["pasado simple: I finished my work yesterday.", "presente perfecto: I have finished yesterday.", "presente continuo: I am finishing yesterday.", "presente simple: I finish yesterday."],
+          "correct": 0,
+          "feedback": { "good": "Bien. Con un tiempo concreto (yesterday) se usa el pasado simple.", "bad": "Al decir 'cuándo' (yesterday) se usa pasado simple, no presente perfecto." }
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "title": "To be + -ing: el presente continuo",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El <strong>presente continuo</strong> describe lo que ocurre <strong>justo ahora</strong>. Aquí <strong>to be</strong> vuelve a aparecer como auxiliar: se forma con <strong>am/is/are + verbo terminado en -ing</strong>. Equivale al español <em>estar + gerundio</em>: estoy trabajando." },
+        { "type": "h2", "text": "La fórmula: am / is / are + verbo-ing" },
+        { "type": "p", "html": "Eliges am/is/are según el sujeto (igual que con to be) y añades el verbo con la terminación <strong>-ing</strong>." },
+        { "type": "ul", "items": [
+          "<strong>I am working.</strong> — Estoy trabajando.",
+          "<strong>She is reading.</strong> — Ella está leyendo.",
+          "<strong>They are eating.</strong> — Ellos están comiendo.",
+          "<strong>We are learning English.</strong> — Estamos aprendiendo inglés.",
+          "<strong>He is sleeping.</strong> — Él está durmiendo."
+        ] },
+        { "type": "h2", "text": "¿Cuándo se usa?" },
+        { "type": "p", "html": "Para una acción en <strong>curso en este momento</strong> o un periodo actual. A menudo lo acompañan palabras como <em>now</em> (ahora) o <em>at the moment</em> (en este momento)." },
+        { "type": "ul", "items": [
+          "<strong>Look! It is raining.</strong> — ¡Mira! Está lloviendo.",
+          "<strong>I am studying now.</strong> — Estoy estudiando ahora.",
+          "<strong>What are you doing?</strong> — ¿Qué estás haciendo?"
+        ] },
+        { "type": "h2", "text": "Contraste: hábito vs ahora" },
+        { "type": "p", "html": "El <strong>presente simple</strong> es para hábitos y verdades generales; el <strong>presente continuo</strong> es para lo que pasa en este instante." },
+        { "type": "ul", "items": [
+          "<strong>I work every day.</strong> — Trabajo todos los días. (hábito)",
+          "<strong>I am working now.</strong> — Estoy trabajando ahora. (este momento)",
+          "<strong>She drinks coffee.</strong> — Ella bebe café. (en general)",
+          "<strong>She is drinking coffee.</strong> — Ella está bebiendo café. (ahora mismo)"
+        ] },
+        { "type": "callout", "title": "Pequeños cambios de ortografía al añadir -ing", "html": "Algunos verbos cambian al añadir -ing: si terminan en <strong>-e</strong> muda, esta cae (<em>make → making</em>, <em>write → writing</em>). Si terminan en consonante corta acentuada, esta se duplica (<em>run → running</em>, <em>sit → sitting</em>, <em>get → getting</em>)." },
+        { "type": "prompt", "html": "Mira a tu alrededor y describe en inglés tres acciones que estén ocurriendo ahora usando <strong>am/is/are + -ing</strong>." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Reglas del -ing", "desc": "Cómo formar el gerundio y los cambios de ortografía con ejemplos.", "icon": "edit" },
+        { "kind": "link", "title": "Presente simple vs continuo", "desc": "Ejercicios para distinguir hábito (presente simple) de ahora (continuo).", "icon": "link" },
+        { "kind": "doc", "title": "El continuo en Inglés Básico", "desc": "Notas de Inglés Básico (Ogden/Ghio) sobre to be + -ing explicadas en español.", "icon": "file-text" }
+      ],
+      "quiz": [
+        {
+          "q": "Completa: 'They ___ eating now.'",
+          "options": ["am", "is", "are", "be"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. Con 'they' se usa 'are' + verbo-ing.", "bad": "Con 'they' se usa 'are': They are eating now." }
+        },
+        {
+          "q": "¿Cuál frase describe un hábito (no algo de ahora mismo)?",
+          "options": ["I am working now.", "I work every day.", "Look! It is raining.", "She is drinking coffee."],
+          "correct": 1,
+          "feedback": { "good": "Exacto. 'I work every day' es presente simple, un hábito.", "bad": "El hábito se expresa con presente simple: I work every day." }
+        },
+        {
+          "q": "¿Cuál es el -ing correcto del verbo 'run'?",
+          "options": ["runing", "running", "running de runn", "runeing"],
+          "correct": 1,
+          "feedback": { "good": "Bien. La consonante final se duplica: running.", "bad": "En 'run' la consonante final se duplica: running." }
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "title": "Plurales irregulares y la terminación -er/-or",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "La mayoría de los plurales en inglés se forman añadiendo <strong>-s</strong> (book → books). Pero hay un grupo de palabras muy comunes con <strong>plurales irregulares</strong> que no siguen esa regla y conviene memorizar. Después veremos cómo formar el nombre de quien hace algo con <strong>-er/-or</strong>." },
+        { "type": "h2", "text": "Plurales irregulares clave" },
+        { "type": "p", "html": "Estos plurales cambian la palabra por dentro o de forma especial. Son de uso diario, así que merecen aprenderse de memoria." },
+        { "type": "ul", "items": [
+          "<strong>man → men</strong> — hombre → hombres.",
+          "<strong>woman → women</strong> — mujer → mujeres.",
+          "<strong>child → children</strong> — niño → niños.",
+          "<strong>foot → feet</strong> — pie → pies.",
+          "<strong>tooth → teeth</strong> — diente → dientes.",
+          "<strong>mouse → mice</strong> — ratón → ratones.",
+          "<strong>person → people</strong> — persona → personas."
+        ] },
+        { "type": "h2", "text": "La terminación -er / -or: el que hace algo" },
+        { "type": "p", "html": "Para nombrar a la <strong>persona o cosa que realiza una acción</strong>, el inglés suele añadir <strong>-er</strong> (a veces <strong>-or</strong>) al verbo. Es una forma muy productiva de crear vocabulario." },
+        { "type": "ul", "items": [
+          "<strong>work → worker</strong> — trabajar → trabajador.",
+          "<strong>teach → teacher</strong> — enseñar → profesor.",
+          "<strong>play → player</strong> — jugar → jugador.",
+          "<strong>drive → driver</strong> — conducir → conductor.",
+          "<strong>act → actor</strong> — actuar → actor.",
+          "<strong>visit → visitor</strong> — visitar → visitante."
+        ] },
+        { "type": "h2", "text": "-er o -or, ¿cuál uso?" },
+        { "type": "p", "html": "La mayoría de los casos llevan <strong>-er</strong>. La terminación <strong>-or</strong> aparece en un grupo más reducido de palabras (muchas de origen latino) como <em>actor</em>, <em>doctor</em>, <em>visitor</em>. Lo más seguro es memorizar las de -or como excepciones." },
+        { "type": "callout", "title": "No añadas -s a los plurales irregulares", "html": "Es un error muy común decir <s>childs</s>, <s>foots</s> o <s>mans</s>. Lo correcto es <strong>children</strong>, <strong>feet</strong> y <strong>men</strong>. Estos plurales ya están completos: no llevan -s adicional." },
+        { "type": "blockquote", "html": "Truco para -er: si quitas -er a la palabra y queda un verbo que reconoces (teach, work, play), casi seguro va con -er." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Plurales irregulares más usados", "desc": "Lista para memorizar con su singular, plural y traducción.", "icon": "list" },
+        { "kind": "doc", "title": "Formar nombres con -er/-or", "desc": "Material de Inglés Básico (Ogden/Ghio): cómo derivar el agente de un verbo, en español.", "icon": "file-text" },
+        { "kind": "spark", "title": "Tarjetas de plurales", "desc": "Flashcards man/men, child/children, foot/feet para repaso rápido.", "icon": "zap" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el plural correcto de 'child'?",
+          "options": ["childs", "childes", "children", "childrens"],
+          "correct": 2,
+          "feedback": { "good": "Correcto. El plural irregular es 'children'.", "bad": "El plural de 'child' es 'children', sin -s adicional." }
+        },
+        {
+          "q": "Forma el nombre de quien enseña (teach) con -er:",
+          "options": ["teachor", "teacher", "teaching", "teachman"],
+          "correct": 1,
+          "feedback": { "good": "Bien. teach + -er = teacher (profesor).", "bad": "Se añade -er al verbo: teach → teacher." }
+        },
+        {
+          "q": "¿Cuál de estos plurales es CORRECTO?",
+          "options": ["foots", "mans", "feet", "tooths"],
+          "correct": 2,
+          "feedback": { "good": "Exacto. El plural de 'foot' es 'feet'.", "bad": "El plural irregular de 'foot' es 'feet'. Los otros son incorrectos." }
+        }
+      ]
+    }
+  ]
+}

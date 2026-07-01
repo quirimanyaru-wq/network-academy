@@ -1,0 +1,586 @@
+{
+  "lessons": [
+    {
+      "id": "2.1",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Antes de operar nada, hay que responder a una sola pregunta: <strong>¿en qué dirección se mueve este mercado?</strong> Definir la tendencia no es un detalle estético, es la decisión que condiciona todo lo demás. Como repite José Luis Cava, <em>la tendencia es tu aliada</em>: operar a su favor es nadar con la corriente; operar en contra es nadar contracorriente."
+        },
+        {
+          "type": "h2",
+          "text": "La definición clásica de Dow"
+        },
+        {
+          "type": "p",
+          "html": "Charles Dow nos dejó la definición más sencilla y más útil. Un mercado está en tendencia <strong>alcista</strong> cuando dibuja <strong>máximos y mínimos crecientes</strong>: cada techo es más alto que el anterior y cada suelo también. Está en tendencia <strong>bajista</strong> cuando dibuja <strong>máximos y mínimos decrecientes</strong>. No hay misterio: se trata de leer la sucesión de techos y suelos."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Alcista.</strong> Suelos crecientes y techos crecientes; el precio respeta la estructura al alza.",
+            "<strong>Bajista.</strong> Techos decrecientes y suelos decrecientes; cada rebote se queda más abajo.",
+            "<strong>Lateral.</strong> Máximos y mínimos en un rango horizontal; el mercado no decide y conviene esperar."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "La trampa que Dow no ve: la pauta plana de Elliott"
+        },
+        {
+          "type": "p",
+          "html": "Aquí está el matiz que separa al aficionado del operador formado. Tras una <strong>fuerte caída</strong>, ver dos suelos crecientes y dos techos crecientes parece un giro alcista según Dow. Pero puede ser una <strong>pauta plana</strong> de Elliott: una figura de <strong>continuación bajista</strong>, no de giro. El mercado solo está descansando antes de seguir cayendo, y quien compra por leer Dow de forma literal queda atrapado."
+        },
+        {
+          "type": "callout",
+          "title": "La idea clave",
+          "html": "Dow es el punto de partida, no el punto final. Se <strong>mejora con Elliott, las medias móviles, el momento (MACD) y el volumen</strong>. Cuatro confirmaciones que evitan confundir una pausa con un giro."
+        },
+        {
+          "type": "p",
+          "html": "Por eso el sentido común manda: si tras un desplome aparece un rebote que respeta una directriz bajista, que no genera volumen y donde el MACD no acompaña, lo más probable es que estemos ante continuación, no ante cambio de tendencia. <em>Una golondrina no hace verano</em>, y dos suelos crecientes no hacen, por sí solos, una tendencia alcista."
+        },
+        {
+          "type": "blockquote",
+          "text": "La tendencia permanece vigente hasta que aparecen pruebas claras de que ha terminado.",
+          "cite": "— Principio clásico de la Teoría de Dow"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Guía: identificar techos y suelos crecientes",
+          "desc": "Plantilla paso a paso para clasificar una tendencia según Dow sobre cualquier gráfico.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Extracto comentado de 'El Arte de Especular' (Cava)",
+          "desc": "Páginas donde Cava explica cómo Elliott corrige las falsas señales de Dow tras una caída fuerte.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de YouTube de José Luis Cava (@JoseLuisCavatv)",
+          "desc": "Vídeos donde aplica Dow y Elliott a índices y valores en tiempo real.",
+          "icon": "link"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt: clasifica una tendencia",
+          "desc": "Pide a Claude que te guíe para decidir si una secuencia de precios es alcista, bajista o lateral.",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Según la Teoría de Dow, ¿qué define una tendencia alcista?",
+          "options": [
+            "Que el precio esté por encima de cualquier media móvil",
+            "Una sucesión de máximos y mínimos crecientes",
+            "Que el RSI supere el nivel 70",
+            "Que haya tres velas verdes consecutivas"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. La estructura de techos y suelos crecientes es la firma de una tendencia alcista.",
+            "bad": "Repasa: Dow se basa en la sucesión de máximos y mínimos, no en un indicador puntual."
+          }
+        },
+        {
+          "q": "Tras una fuerte caída aparecen dos suelos y dos techos crecientes. ¿Qué advierte Cava?",
+          "options": [
+            "Que es un giro alcista confirmado y hay que comprar ya",
+            "Que puede ser una pauta plana de Elliott, figura de continuación bajista",
+            "Que la tendencia siempre se ha vuelto lateral para siempre",
+            "Que el volumen ya no aporta información"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Puede ser continuación bajista disfrazada de giro; conviene confirmar antes de actuar.",
+            "bad": "Cuidado: dos suelos crecientes tras un desplome pueden ser una pauta plana de continuación, no un giro."
+          }
+        },
+        {
+          "q": "¿Con qué herramientas propone Cava mejorar la lectura de Dow?",
+          "options": [
+            "Solo con noticias macroeconómicas",
+            "Con Elliott, las medias móviles, el momento (MACD) y el volumen",
+            "Únicamente con la media de 200 sesiones",
+            "Con el calendario de resultados empresariales"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Cuatro confirmaciones que evitan confundir una pausa con un cambio de tendencia.",
+            "bad": "Recuerda: Elliott, medias, momento y volumen son las cuatro confirmaciones que completan a Dow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Si Dow nos dice <em>qué</em> es la tendencia, las medias móviles nos dicen <em>cómo de sana</em> está. En el método de Cava trabajamos con dos medias móviles <strong>exponenciales</strong>: la de <strong>10</strong> y la de <strong>55 sesiones</strong>. No son números arbitrarios: el 55 pertenece a la <strong>serie de Fibonacci</strong>, presente de forma recurrente en el comportamiento de los mercados."
+        },
+        {
+          "type": "h2",
+          "text": "Posición del precio respecto a la media de 55"
+        },
+        {
+          "type": "p",
+          "html": "La media de 55 actúa como el termómetro de fondo. Con el <strong>precio por encima</strong> de ella, el sesgo es alcista; con el <strong>precio por debajo</strong>, el sesgo es bajista. La de 10, mucho más rápida, sirve para afinar y para confirmar mediante el cruce con la de 55."
+        },
+        {
+          "type": "h2",
+          "text": "La pendiente manda"
+        },
+        {
+          "type": "p",
+          "html": "Aquí está la enseñanza central de la lección: <strong>la pendiente de la media importa tanto como la posición del precio</strong>. Un precio por encima de la media de 55 con <em>pendiente positiva o plana</em> revela predisposición alcista. Un precio por debajo de la media con <em>pendiente negativa</em> revela predisposición bajista. Una media plana avisa de indecisión."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Predisposición alcista.</strong> Precio sobre la media de 55 y pendiente positiva o plana.",
+            "<strong>Predisposición bajista.</strong> Precio bajo la media de 55 y pendiente negativa.",
+            "<strong>Señal de duda.</strong> Media completamente plana y precio cruzándola una y otra vez: mejor esperar.",
+            "<strong>Confirmación.</strong> Cruce de la media de 10 por encima de la de 55 (alcista) o por debajo (bajista)."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La idea clave",
+          "html": "Una media plana con el precio justo encima no es lo mismo que una media inclinada al alza. <strong>Sin pendiente no hay tendencia robusta</strong>: la inclinación es la que confirma que el mercado tiene impulso real."
+        },
+        {
+          "type": "p",
+          "html": "El cruce de la de 10 sobre la de 55 funciona como confirmación añadida, pero nunca como única razón para operar: llega tarde por definición. Lo usamos para validar lo que ya nos dicen la posición del precio y la pendiente, no para sustituirlas."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · análisis de medias",
+          "text": "Actúa como tutor de análisis técnico clásico. Te describo la posición del precio respecto a una media exponencial de 55 sesiones y su pendiente. Dime si la predisposición es alcista, bajista o de duda y por qué, sin darme señales de compra ni venta."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Ficha: medias exponenciales 10 y 55",
+          "desc": "Cómo configurarlas y leerlas; ejemplos de pendiente positiva, plana y negativa.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "'El Arte de Especular' (Cava): el papel de la media de 55",
+          "desc": "Selección de pasajes donde Cava razona el uso de la serie de Fibonacci en las medias.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Vídeo de Alex Ruiz (@AlexRuiiz) sobre pendiente de medias",
+          "desc": "Explicación divulgativa de por qué la inclinación de la media confirma la tendencia.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué se usa precisamente la media de 55 sesiones?",
+          "options": [
+            "Porque es el número de semanas de medio año bursátil",
+            "Porque pertenece a la serie de Fibonacci",
+            "Porque coincide con el RSI de 55",
+            "Porque la impone el regulador de los mercados"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El 55 es un número de Fibonacci, recurrente en el comportamiento de los mercados.",
+            "bad": "Recuerda: el 55 se elige por pertenecer a la serie de Fibonacci."
+          }
+        },
+        {
+          "q": "¿Qué situación refleja una predisposición claramente alcista?",
+          "options": [
+            "Precio bajo la media de 55 con pendiente negativa",
+            "Precio sobre la media de 55 con pendiente positiva o plana",
+            "Media de 55 totalmente plana con el precio cruzándola sin parar",
+            "Precio muy alejado por debajo de la media de 10"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Precio por encima y pendiente positiva o plana indican sesgo alcista.",
+            "bad": "Repasa: la predisposición alcista exige precio sobre la media de 55 y pendiente positiva o plana."
+          }
+        },
+        {
+          "q": "¿Qué papel juega el cruce de la media de 10 sobre la de 55?",
+          "options": [
+            "Es la única razón válida para operar",
+            "Sirve como confirmación, nunca como motivo único",
+            "Anula la importancia de la pendiente",
+            "Predice el precio exacto del próximo techo"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El cruce confirma, pero llega tarde; no sustituye a la pendiente ni a la posición del precio.",
+            "bad": "Cuidado: el cruce es confirmación, no la única razón para operar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Operar sin mirar el marco temporal correcto es como conducir mirando solo el retrovisor. La regla de oro de Cava es <strong>mirar siempre del marco grande al pequeño</strong>: primero el <strong>mensual</strong>, luego el <strong>semanal</strong>, después el <strong>diario</strong> y, por último, el <strong>intradía</strong> (horario, 30m, 15m, 5m). El gran error del principiante es enamorarse del gráfico de 5 minutos sin saber dónde está el barco entero."
+        },
+        {
+          "type": "h2",
+          "text": "El MACD como medidor de momento"
+        },
+        {
+          "type": "p",
+          "html": "El <strong>MACD</strong> mide el <em>momento</em>, es decir, la fuerza y la dirección del impulso. No predice el futuro: nos dice si la inercia actual acelera o se frena. En las temporalidades altas, ese momento define el escenario de fondo sobre el que operaremos."
+        },
+        {
+          "type": "h2",
+          "text": "Mensual y semanal: el marco de fondo"
+        },
+        {
+          "type": "p",
+          "html": "El <strong>MACD mensual</strong> y el <strong>MACD semanal</strong> definen la <strong>tendencia de fondo</strong>. Si ambos están alineados al alza, el viento de cola sopla a favor de las posiciones largas; si están alineados a la baja, el escenario favorece la cautela o los cortos. El <strong>diario</strong> no decide el fondo: sirve para <em>afinar la entrada</em> dentro del escenario que marcan los marcos superiores."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Mensual.</strong> Da la dirección estructural; cambia despacio y filtra el ruido.",
+            "<strong>Semanal.</strong> Confirma o matiza el mensual; es el marco de trabajo de fondo.",
+            "<strong>Diario.</strong> Afina la entrada y el momento concreto, siempre a favor del fondo.",
+            "<strong>Intradía.</strong> Pule el punto exacto de ejecución, no la dirección."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La idea clave",
+          "html": "El fondo lo mandan <strong>mensual y semanal</strong>; el diario y el intradía solo afinan. Nunca dejes que un MACD de 5 minutos te haga operar contra el MACD mensual."
+        },
+        {
+          "type": "p",
+          "html": "Cuando el mensual y el semanal coinciden, hay <strong>coherencia de marcos</strong> y las probabilidades juegan a tu favor. Cuando se contradicen (por ejemplo, mensual alcista pero semanal girándose a la baja), toca prudencia: el mercado está en transición y conviene reducir exposición o esperar a que se resuelva la divergencia."
+        },
+        {
+          "type": "blockquote",
+          "text": "Del marco grande al pequeño: primero saber dónde estás, después decidir cuándo entras.",
+          "cite": "— Enfoque multitemporal del método Cava"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Checklist multitemporal: mensual a intradía",
+          "desc": "Orden de revisión de gráficos y qué buscar en cada marco antes de operar.",
+          "icon": "list"
+        },
+        {
+          "kind": "doc",
+          "title": "'El Arte de Especular' (Cava): momento y MACD",
+          "desc": "Pasajes sobre cómo interpretar el MACD en las distintas temporalidades.",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava (@JoseLuisCavatv): análisis semanal",
+          "desc": "Repasos de mercado donde combina MACD mensual y semanal sobre índices.",
+          "icon": "link"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt: coherencia de marcos",
+          "desc": "Pide a Claude que te ayude a comprobar si tus marcos temporales están alineados.",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿En qué orden recomienda Cava revisar los gráficos?",
+          "options": [
+            "Del pequeño al grande: 5m, diario, semanal, mensual",
+            "Del grande al pequeño: mensual, semanal, diario, intradía",
+            "Solo el diario, que resume todo lo demás",
+            "Indiferente, el orden no afecta a la decisión"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Primero el marco grande para ubicarse, luego el pequeño para afinar.",
+            "bad": "Repasa: siempre del marco grande al pequeño, del mensual al intradía."
+          }
+        },
+        {
+          "q": "¿Qué define el marco de fondo o tendencia de fondo?",
+          "options": [
+            "El MACD de 5 minutos",
+            "El MACD mensual y el semanal",
+            "El volumen del último día",
+            "El precio de apertura de hoy"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Mensual y semanal marcan el fondo; el diario afina la entrada.",
+            "bad": "Recuerda: el marco de fondo lo definen el MACD mensual y el semanal."
+          }
+        },
+        {
+          "q": "¿Qué función cumple el gráfico diario en este enfoque?",
+          "options": [
+            "Decidir la tendencia estructural por sí solo",
+            "Afinar la entrada dentro del escenario que marcan los marcos superiores",
+            "Sustituir por completo al mensual",
+            "Predecir el cierre del año"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El diario afina; no decide el fondo.",
+            "bad": "Cuidado: el diario sirve para afinar la entrada, no para definir la tendencia de fondo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava describe el mercado con una imagen muy gráfica: es como un <strong>fluido que busca su cauce</strong>. El agua siempre encuentra el camino de <strong>menor resistencia</strong>, y el precio hace lo mismo. Nuestra misión es identificar esa línea y operar a su favor, no inventarnos una dirección propia."
+        },
+        {
+          "type": "h2",
+          "text": "La línea de menor resistencia"
+        },
+        {
+          "type": "p",
+          "html": "Cuando el precio rompe un <strong>punto pivote</strong> tras una consolidación, avanza con <strong>poca fricción</strong> en esa dirección. Esa es la línea de menor resistencia: el camino por el que el mercado fluye sin apenas oposición. Operar en su contra es ponerse delante de la corriente."
+        },
+        {
+          "type": "h2",
+          "text": "Soportes y resistencias según la tendencia"
+        },
+        {
+          "type": "p",
+          "html": "Los soportes y resistencias se interpretan <strong>según la tendencia dominante</strong>, no de forma aislada. En tendencia alcista, los soportes son zonas de incorporación; en tendencia bajista, las resistencias son zonas de venta o de poner cortos."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Tendencia alcista.</strong> Comprar en los retrocesos hacia el soporte, con el stop ligeramente por debajo de ese soporte.",
+            "<strong>Tendencia bajista.</strong> Vender o ponerse corto en los rebotes hacia la resistencia, con el stop ligeramente por encima.",
+            "<strong>Stop ajustado.</strong> Si el precio pierde el soporte (o supera la resistencia), la idea se invalida y se sale sin discutir.",
+            "<strong>Sin tendencia clara.</strong> Mejor esperar a que se defina la línea de menor resistencia."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La idea clave",
+          "html": "<strong>Definida la tendencia, la misión es incorporarse cuando se agota el retroceso</strong>, no perseguir el precio en plena subida. Se compra el miedo del retroceso, no la euforia del impulso."
+        },
+        {
+          "type": "p",
+          "html": "El retroceso es nuestro amigo: ofrece un punto de entrada con riesgo medido (el stop justo al otro lado del soporte) y a favor de la tendencia. Perseguir el precio cuando ya ha corrido obliga a poner stops lejanos y empeora la relación riesgo/beneficio. <em>La paciencia para esperar el retroceso es parte del método.</em>"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · plan de incorporación",
+          "text": "Eres tutor de análisis técnico clásico. Te indico la tendencia de un valor y un nivel de soporte. Ayúdame a razonar dónde tendría sentido situar un stop por debajo del soporte y por qué el retroceso es preferible a perseguir el precio. No me des señales de compra."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Mapa de soportes y resistencias",
+          "desc": "Cómo trazar niveles y puntos pivote y leerlos según la tendencia dominante.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "'El Arte de Especular' (Cava): la línea de menor resistencia",
+          "desc": "Pasajes donde Cava compara el mercado con un fluido que busca su cauce.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Vídeo de Alex Ruiz (@AlexRuiiz): comprar el retroceso",
+          "desc": "Explicación práctica de por qué incorporarse en el agotamiento del retroceso.",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué representa la 'línea de menor resistencia'?",
+          "options": [
+            "El nivel donde el precio siempre se gira",
+            "La dirección por la que el precio avanza con poca fricción tras romper un pivote",
+            "La media móvil de 200 sesiones",
+            "El precio medio del año"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Es el cauce por el que el mercado fluye con menos oposición.",
+            "bad": "Recuerda: es la dirección de menor fricción que sigue el precio, como un fluido."
+          }
+        },
+        {
+          "q": "En una tendencia alcista, ¿dónde busca incorporarse el método Cava?",
+          "options": [
+            "En plena subida vertical, persiguiendo el precio",
+            "En los retrocesos hacia el soporte, con stop ligeramente por debajo",
+            "En los rebotes hacia la resistencia",
+            "Solo cuando el precio pierde el soporte"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Se compra el retroceso hacia el soporte, con el stop justo por debajo.",
+            "bad": "Repasa: en tendencia alcista se entra en el retroceso al soporte, no persiguiendo el impulso."
+          }
+        },
+        {
+          "q": "¿Cuál es la misión una vez definida la tendencia?",
+          "options": [
+            "Adivinar el techo exacto del movimiento",
+            "Incorporarse cuando se agota el retroceso",
+            "Operar siempre en contra para diversificar",
+            "Cerrar la posición en cuanto haya beneficio mínimo"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La paciencia para esperar el agotamiento del retroceso es parte del método.",
+            "bad": "Cuidado: la misión es incorporarse cuando se agota el retroceso, no perseguir el precio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Hasta ahora hemos aprendido a leer la tendencia. Esta lección añade el <em>dónde</em>: una vez sabes hacia dónde va el mercado, hay que elegir <strong>el mejor caballo de la carrera</strong>. Operar a favor de la tendencia no es solo ir largo o corto, es ir al activo correcto dentro de la dirección correcta."
+        },
+        {
+          "type": "h2",
+          "text": "Sector fuerte, valor fuerte"
+        },
+        {
+          "type": "p",
+          "html": "La regla es directa. Si las bolsas son <strong>alcistas</strong>, ve al <strong>sector más fuerte</strong> y, dentro de él, al <strong>valor más fuerte</strong>. Si las bolsas son <strong>bajistas</strong>, ve al <strong>sector más débil</strong> y, dentro de él, al <strong>valor más débil</strong>. La fuerza relativa señala dónde está el dinero institucional."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Mercado alcista.</strong> Sector líder + valor líder dentro de ese sector.",
+            "<strong>Mercado bajista.</strong> Sector más débil + valor más débil para posiciones cortas.",
+            "<strong>Fuerza relativa.</strong> Compara el comportamiento del valor frente a su sector y del sector frente al índice.",
+            "<strong>Evita el rezagado.</strong> El valor débil en mercado alcista suele decepcionar; el fuerte tiende a seguir liderando."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Cuando la bolsa regala el dinero"
+        },
+        {
+          "type": "p",
+          "html": "Cava señala que en las tendencias muy fuertes <em>la bolsa regala el dinero</em>: el mercado sube con tal claridad que operar a favor resulta sencillo. Observa además que estos tramos potentes suelen coincidir con el <strong>tercer año del ciclo presidencial</strong> estadounidense, un patrón histórico recurrente, aunque nunca garantizado."
+        },
+        {
+          "type": "callout",
+          "title": "La idea clave",
+          "html": "No basta con acertar la tendencia: hay que montarse en el <strong>sector fuerte y el valor fuerte</strong>. Acertar la dirección y elegir el rezagado es desperdiciar una buena lectura del mercado."
+        },
+        {
+          "type": "p",
+          "html": "Ojo: <strong>un patrón histórico no es una promesa</strong>. El ciclo presidencial describe una tendencia estadística, no una certeza, y no exime de aplicar el método: medias, momento, soportes y gestión del riesgo siguen mandando. La fuerza relativa hay que comprobarla en el gráfico, no darla por supuesta."
+        },
+        {
+          "type": "blockquote",
+          "text": "Compra fortaleza en mercado alcista y vende debilidad en mercado bajista.",
+          "cite": "— Principio de fuerza relativa del método Cava"
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "Guía de fuerza relativa: sector y valor",
+          "desc": "Cómo comparar valor vs. sector y sector vs. índice para localizar al líder.",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "'El Arte de Especular' (Cava): operar a favor de la tendencia",
+          "desc": "Pasajes sobre la elección del sector y el valor más fuertes.",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava (@JoseLuisCavatv): ciclo presidencial",
+          "desc": "Explicación del patrón del tercer año del ciclo presidencial y sus matices.",
+          "icon": "link"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt: detectar fuerza relativa",
+          "desc": "Pide a Claude un guion para comparar la fuerza de un valor frente a su sector e índice.",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "En un mercado alcista, ¿qué activo conviene elegir según Cava?",
+          "options": [
+            "El sector y el valor más débiles, esperando que reboten",
+            "El sector más fuerte y, dentro de él, el valor más fuerte",
+            "Cualquier valor al azar dentro del índice",
+            "Solo bonos, para reducir riesgo"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. La fuerza relativa señala al líder; el fuerte tiende a seguir liderando.",
+            "bad": "Repasa: en mercado alcista se va al sector fuerte y al valor fuerte."
+          }
+        },
+        {
+          "q": "¿Qué significa que 'la bolsa regala el dinero'?",
+          "options": [
+            "Que la rentabilidad está garantizada sin riesgo",
+            "Que en tendencias muy fuertes operar a favor resulta especialmente sencillo",
+            "Que se puede operar sin stop ni gestión del riesgo",
+            "Que conviene operar contra la tendencia"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. En tramos muy potentes operar a favor es más fácil, pero el método sigue mandando.",
+            "bad": "Cuidado: significa que operar a favor es más sencillo en tendencias fuertes, no que haya beneficio garantizado."
+          }
+        },
+        {
+          "q": "¿Cómo debe entenderse el patrón del tercer año del ciclo presidencial?",
+          "options": [
+            "Como una garantía absoluta de subidas",
+            "Como una tendencia estadística histórica, no una certeza",
+            "Como un indicador técnico de entrada exacta",
+            "Como una regla que sustituye a las medias y al momento"
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Es un patrón estadístico recurrente que no exime de aplicar el método.",
+            "bad": "Recuerda: es una tendencia histórica, no una promesa; la gestión del riesgo sigue siendo imprescindible."
+          }
+        }
+      ]
+    }
+  ]
+}

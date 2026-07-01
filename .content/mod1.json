@@ -1,0 +1,373 @@
+{
+  "lessons": [
+    {
+      "id": "1.1",
+      "videoTime": "00:00 / 14:05",
+      "body": [
+        {
+          "type": "p",
+          "html": "Antes de hablar de medias, MACD o pautas de Elliott, hay que entender en qué consiste realmente el oficio. Cava lo resume así: <strong>los especuladores de éxito se limitan a aplicar, de forma recurrente, sistemas sencillos de especulación</strong>. No buscan el análisis más brillante; buscan repetir, una y otra vez, una operación con ventaja estadística."
+        },
+        {
+          "type": "h2",
+          "text": "Qué hace de verdad un especulador de éxito"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Opera productos muy líquidos</strong> y de amplia participación pública (índices, divisas, grandes valores). La liquidez es lo que permite entrar y salir sin pelearse con el precio.",
+            "<strong>Usa una técnica que funciona</strong>: gana en más del 60% de las ocasiones y, cuando pierde, pierde poco.",
+            "<strong>La aplica de forma mecánica</strong>, cada vez que se dan las condiciones, sin discutir consigo mismo.",
+            "<strong>Asume la responsabilidad total</strong> de sus operaciones: no se siente víctima del mercado."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Pronosticar es gratis; especular cuesta disciplina"
+        },
+        {
+          "type": "p",
+          "html": "Cualquiera puede opinar sobre si la bolsa subirá. Eso es pronosticar, y no compromete a nada. Especular es otra cosa: es <strong>actuar</strong> según un sistema, asumiendo un riesgo definido. La frase que debes tatuarte: el objetivo no es hacer análisis fabulosos, sino obtener beneficios fabulosos. Veremos qué es exactamente un sistema en la próxima lección."
+        },
+        {
+          "type": "callout",
+          "title": "Esto es una maratón, no un sprint",
+          "html": "Al empezar nadie gana de inmediato: también los grandes especuladores pasaron por ahí. La regla de Cava para la fase de aprendizaje es <strong>operar con cantidades pequeñas</strong>, de modo que si cometes errores al principio, las pérdidas no afecten a tu nivel de vida. Aprender a especular se parece a aprender a montar en bici: entiendes la teoría rápido, pero necesitas repeticiones hasta hacerlo de forma mecánica."
+        },
+        {
+          "type": "p",
+          "html": "En este primer módulo construimos los cimientos: qué es un sistema, qué tipos hay, y la psicología que separa al que sobrevive del que se arruina. Sin estos cimientos, ningún indicador te salvará."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Cap. I (intro)",
+          "desc": "Qué buscan los especuladores de éxito",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava",
+          "desc": "YouTube · @JoseLuisCavatv",
+          "icon": "link"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de Alex Ruiz",
+          "desc": "YouTube · @AlexRuiiz",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué caracteriza, según Cava, a los especuladores de éxito?",
+          "options": [
+            "Hacen pronósticos muy elaborados sobre la dirección del mercado.",
+            "Aplican de forma recurrente y mecánica sistemas sencillos sobre productos líquidos.",
+            "Operan muchos productos distintos al mismo tiempo.",
+            "Buscan la operación perfecta y esperan meses por ella."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Repetir un sistema sencillo con ventaja, de forma mecánica y sobre productos líquidos, es la esencia del oficio.",
+            "bad": "La clave no es el pronóstico brillante, sino aplicar de forma recurrente y disciplinada un sistema sencillo."
+          }
+        },
+        {
+          "q": "¿Cuál es la recomendación de Cava para la fase de aprendizaje?",
+          "options": [
+            "Operar grande para aprender rápido.",
+            "No usar stops hasta dominar el sistema.",
+            "Operar con cantidades pequeñas para que los errores no afecten tu nivel de vida.",
+            "Copiar las operaciones de otros traders."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Es una maratón: tamaño pequeño mientras aprendes, para que los errores iniciales no te hagan daño.",
+            "bad": "Recuerda: al principio se opera pequeño. Aprender tiene un coste y conviene que sea barato."
+          }
+        }
+      ],
+      "videoUrl": "assets/video/tata-intro.mp4"
+    },
+    {
+      "id": "1.3",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "No todos los sistemas sirven para todo. La primera gran división es entre sistemas <strong>tendenciales</strong> (siguen la tendencia) y <strong>no-tendenciales</strong> (trabajan cuando no hay tendencia). La segunda es entre <strong>automáticos</strong> y <strong>manuales</strong>. Elegir mal la herramienta para el momento del mercado es una de las causas más comunes de pérdidas."
+        },
+        {
+          "type": "h2",
+          "text": "Sistemas automáticos"
+        },
+        {
+          "type": "p",
+          "html": "Son planes impersonales, con reglas tan rígidas que pueden programarse: el propio programa dispara las órdenes sin intervención humana. <strong>Funcionan muy bien cuando la tendencia es acusada.</strong> Su talón de Aquiles: en mercados sin tendencia generan multitud de señales falsas y, si las sigues, harás rico a tu bróker en comisiones."
+        },
+        {
+          "type": "h2",
+          "text": "Sistemas no-automáticos (discrecionales con reglas)"
+        },
+        {
+          "type": "p",
+          "html": "Mantienen reglas claras, pero dejan un margen de juicio al operador para filtrar señales según el contexto. Son útiles precisamente cuando la tendencia es débil o el mercado se mueve lateral."
+        },
+        {
+          "type": "callout",
+          "title": "La regla práctica de Cava",
+          "html": "Si la tendencia es fuerte, usa <strong>sistemas de seguimiento de tendencia</strong>. Si la tendencia es débil o el mercado va lateral, los sistemas tendenciales dan señales falsas: ahí encajan mejor los <strong>sistemas no-tendenciales</strong>, como la venta de opciones cerca de soportes y resistencias (lo vemos en el módulo 10)."
+        },
+        {
+          "type": "h2",
+          "text": "Primero diagnostica, luego elige"
+        },
+        {
+          "type": "p",
+          "html": "Por eso el flujo correcto es: <strong>1)</strong> diagnostica si hay tendencia y de qué fuerza (módulo 2); <strong>2)</strong> elige el tipo de sistema que encaja con ese diagnóstico. Un mismo operador puede tener un sistema tendencial para los tramos fuertes y otro no-tendencial para los laterales."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Cap. I (1.2)",
+          "desc": "Clases de sistemas de especulación",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Tabla: qué sistema según el mercado",
+          "desc": "Tendencia fuerte vs débil vs lateral",
+          "icon": "list"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuándo brillan los sistemas automáticos de seguimiento de tendencia?",
+          "options": [
+            "En mercados laterales o sin tendencia.",
+            "Cuando la tendencia es acusada y sostenida.",
+            "Solo en gráficos de 5 minutos.",
+            "Cuando hay muchas noticias."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. En tendencias fuertes capturan el movimiento; en laterales generan señales falsas y comisiones.",
+            "bad": "Al revés: los tendenciales sufren en laterales. Brillan cuando hay tendencia fuerte."
+          }
+        },
+        {
+          "q": "En un mercado lateral y sin tendencia, lo más coherente es:",
+          "options": [
+            "Insistir con el sistema tendencial aunque dé señales falsas.",
+            "Aumentar el tamaño de las posiciones.",
+            "Usar un sistema no-tendencial (p. ej. venta de opciones cerca de soportes/resistencias).",
+            "Dejar de mirar el gráfico."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Eso es. Cada régimen de mercado pide su herramienta; en laterales encajan los no-tendenciales.",
+            "bad": "Forzar un tendencial en lateral es buscar señales falsas. Cambia a un enfoque no-tendencial."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava es tajante: <strong>el enemigo es uno mismo</strong>. La técnica se aprende; lo difícil es gobernar las emociones que aparecen con dinero en juego. Esta lección es sobre la fortaleza psicológica que sostiene cualquier sistema."
+        },
+        {
+          "type": "h2",
+          "text": "Ecuanimidad estable"
+        },
+        {
+          "type": "p",
+          "html": "El buen especulador cultiva la <strong>ecuanimidad estable</strong>: un estado de ánimo sereno, equidistante entre la euforia desbordada y el abatimiento. No se hunde con una pérdida ni se cree un genio con una ganancia. Esa estabilidad nace de confiar en un sistema probado, no en corazonadas."
+        },
+        {
+          "type": "h2",
+          "text": "Humildad: el antídoto contra sobreoperar"
+        },
+        {
+          "type": "p",
+          "html": "Cuando acertamos y ganamos, tendemos a <strong>sobreoperar</strong>: nos creemos más listos. Cava lo desmonta sin piedad — tras una racha buena \"somos los mismos que antes, pero con algo más de dinero, nada más\". La humildad, aplicada a la especulación, además de virtud, te hace ganar dinero porque te frena."
+        },
+        {
+          "type": "h2",
+          "text": "Fortaleza: vencer el temor sin caer en la temeridad"
+        },
+        {
+          "type": "p",
+          "html": "La fortaleza consiste en vencer el miedo y, a la vez, huir de la temeridad. En la práctica: <strong>es preferible dejar escapar una oportunidad que anticiparse e incurrir en una pérdida.</strong> El que se adelanta a su señal por ansiedad acaba pagándolo."
+        },
+        {
+          "type": "callout",
+          "title": "La definición de error",
+          "html": "Para Cava, <strong>un especulador de éxito es el que comete menos errores</strong>. Y error tiene una definición precisa: incumplir alguna de las reglas de tu sistema. No es perder una operación (eso es parte del negocio); es romper la disciplina."
+        },
+        {
+          "type": "p",
+          "html": "Detalle práctico: este oficio exige concentración. Si tienes un problema personal que te impide concentrarte, lo mejor es <strong>no operar ese día</strong>. Forzarlo es regalar errores."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Aspectos psicológicos",
+          "desc": "Ecuanimidad, humildad y fortaleza",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt: coach de disciplina (módulo 12)",
+          "desc": "Que Claude te frene antes de operar por emoción",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué es la 'ecuanimidad estable' en el especulador?",
+          "options": [
+            "Operar siempre con el máximo tamaño posible.",
+            "Un ánimo sereno, equidistante entre la euforia y el abatimiento.",
+            "No sentir nunca ninguna emoción.",
+            "Cambiar de sistema cada semana."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Ni euforia tras ganar ni hundimiento tras perder: serenidad apoyada en un sistema probado.",
+            "bad": "No es ausencia de emoción, sino un equilibrio sereno entre euforia y abatimiento."
+          }
+        },
+        {
+          "q": "Según Cava, ¿qué es cometer un 'error' en especulación?",
+          "options": [
+            "Tener una operación perdedora.",
+            "No ganar todos los días.",
+            "Incumplir alguna de las reglas de tu propio sistema.",
+            "Usar stops demasiado amplios."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Perder cumpliendo el sistema no es un error; romper las reglas sí lo es.",
+            "bad": "Una pérdida con el sistema cumplido es parte del negocio. El error es saltarse las reglas."
+          }
+        },
+        {
+          "q": "Tras una buena racha de ganancias, el riesgo psicológico principal es:",
+          "options": [
+            "Volverse demasiado prudente.",
+            "Sobreoperar por exceso de confianza ('creerse un genio').",
+            "Dejar de mirar el mercado.",
+            "Reducir el tamaño en exceso."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. La humildad frena el impulso de sobreoperar: sigues siendo el mismo, con algo más de dinero.",
+            "bad": "El peligro tras ganar es crecerse y sobreoperar. La humildad es el antídoto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "videoTime": "00:00 / 14:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cierras el módulo construyendo algo tangible: <strong>las reglas de tu primer sistema en una sola página</strong>. Si no cabe en una página y no es verificable, todavía no es un sistema."
+        },
+        {
+          "type": "h2",
+          "text": "Las tres preguntas que tu sistema debe responder"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Entrada:</strong> ¿qué tiene que verse en el gráfico, exactamente, para abrir una posición?",
+            "<strong>Salida / toma de beneficio:</strong> ¿qué señal cierra la operación cuando va a favor?",
+            "<strong>Stop:</strong> ¿dónde se sale si va en contra, y por qué ahí?"
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Un ejemplo sencillo al estilo Cava"
+        },
+        {
+          "type": "p",
+          "html": "Para empezar, un sistema tendencial básico sobre un producto líquido: <em>predisposición alcista cuando el precio está sobre la media de 55 con pendiente positiva; entrada cuando, tras un retroceso a la media, el MACD diario cruza al alza por encima de cero; salida cuando el MACD cruza a la baja; stop por debajo del último mínimo relevante.</em> Es un punto de partida — tu trabajo es ajustarlo y, sobre todo, probarlo."
+        },
+        {
+          "type": "callout",
+          "title": "Pruébalo antes de arriesgar",
+          "html": "Ninguna regla entra en producción sin haberse probado sobre el papel durante <strong>cuatro a seis meses</strong>. Anota cada señal como si la operaras y mide dos números: tu <strong>% de acierto</strong> y tu <strong>racha máxima de pérdidas</strong>. Esos números deciden si el sistema es operable y cuánto capital necesitas."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Formaliza tu sistema con Claude",
+          "text": "Actúa como mentor de trading riguroso formado en el método de José Luis Cava.\nQuiero formalizar mi primer sistema. Mi idea es: [describe tu idea].\nAyúdame a escribirlo en una página con:\n1) Condición(es) exactas de entrada (verificables en el gráfico).\n2) Condición de salida / toma de beneficio.\n3) Dónde va el stop y por qué.\n4) En qué tipo de mercado este sistema FALLARÁ.\nHazme las preguntas que falten y no me adules."
+        },
+        {
+          "type": "p",
+          "html": "Guarda esa página: la usarás en el módulo 9 (gestión de riesgo) y en el módulo 12 para auditarla con Claude. Has terminado los fundamentos."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Plantilla: mi primer sistema (1 página)",
+          "desc": "Entrada · salida · stop",
+          "icon": "list"
+        },
+        {
+          "kind": "doc",
+          "title": "Hoja de registro 'sobre el papel'",
+          "desc": "Para medir % acierto y racha de pérdidas",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt para formalizar el sistema",
+          "desc": "Llévalo al módulo 12",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué tres elementos mínimos debe definir tu sistema?",
+          "options": [
+            "Indicador, color del gráfico y bróker.",
+            "Condición de entrada, condición de salida y stop.",
+            "Solo la entrada; lo demás se improvisa.",
+            "El número de operaciones diarias."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Entrada, salida y stop, todo verificable. Si no cabe en una página, aún no es un sistema.",
+            "bad": "Lo esencial es entrada, salida y stop, definidos sin ambigüedad."
+          }
+        },
+        {
+          "q": "Antes de operar tu sistema con dinero real, Cava recomienda:",
+          "options": [
+            "Probarlo sobre el papel 4–6 meses y medir % de acierto y racha máxima de pérdidas.",
+            "Operarlo directamente para no perder oportunidades.",
+            "Esperar a que el mercado esté tranquilo.",
+            "Pedir la opinión de un foro."
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Correcto. Esos dos números deciden si el sistema es operable y cuánto capital necesitas.",
+            "bad": "Nada entra en producción sin probarse sobre el papel y medir acierto y racha de pérdidas."
+          }
+        }
+      ]
+    }
+  ]
+}

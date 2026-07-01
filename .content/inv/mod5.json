@@ -1,0 +1,426 @@
+{
+  "lessons": [
+    {
+      "id": "5.1",
+      "title": "La valoración determina tu rendimiento a 10 años",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Hay una idea que separa a quien invierte con cabeza de quien solo persigue empresas de moda: <strong>el precio que pagas hoy decide, en buena medida, cuánto vas a ganar dentro de diez años</strong>. Una empresa puede ser excelente y aun así ser una mala inversión si la compras demasiado cara. En este módulo aprenderemos a responder una pregunta muy práctica: ¿esta acción está cara o barata? Y empezamos por entender <em>por qué</em> esa pregunta importa tanto." },
+        { "type": "h2", "text": "Corto plazo: el precio manda por el humor del mercado" },
+        { "type": "p", "html": "A un año, el precio de una acción se mueve por miles de cosas que no puedes controlar: noticias, tipos de interés, miedo, euforia. Por eso, <strong>a corto plazo la valoración de entrada casi no explica tu resultado</strong>. Puedes comprar barato y ver la acción caer, o comprar caro y verla subir. Eso confunde a mucha gente y le hace pensar que la valoración no sirve. Es una trampa." },
+        { "type": "h2", "text": "Largo plazo: la valoración se impone" },
+        { "type": "p", "html": "Cuando estiramos el horizonte a <strong>diez años</strong>, el panorama cambia por completo. En ese plazo, el ruido se diluye y lo que queda es el negocio real y el precio al que entraste. Varios bancos de inversión, entre ellos <strong>JP Morgan</strong>, publican estudios que muestran una relación clara: cuanto más cara compras una bolsa o una acción, <strong>menor tiende a ser tu rendimiento anual a diez años</strong>; cuanto más barata, mayor. No es una ley perfecta ni una garantía, pero la tendencia se repite década tras década." },
+        { "type": "ul", "items": [
+          "<strong>Comprar caro</strong> no significa que pierdas seguro, pero pone el viento en contra de tu rendimiento futuro.",
+          "<strong>Comprar barato</strong> no garantiza ganar, pero pone parte del viento a tu favor.",
+          "La valoración es una <strong>probabilidad</strong>, no una certeza: inclina la balanza, no decide el partido."
+        ]},
+        { "type": "blockquote", "text": "El precio que pagas determina tu rentabilidad futura. Puedes tener razón sobre el negocio y perder dinero si pagaste de más.", "cite": "— Principio clásico del value investing" },
+        { "type": "callout", "title": "Ejemplo ILUSTRATIVO (cifras inventadas)", "html": "Imagina dos inversores que compran la <strong>misma empresa ficticia</strong>. Uno paga cuando cotiza a un precio muy alto respecto a sus beneficios; el otro espera y entra un 30 % más barato. A un año, ambos pueden ir parecido. Pero si a diez años la empresa gana lo mismo en ambos casos, <strong>quien pagó menos habrá multiplicado más su dinero</strong>, simplemente porque su punto de partida era mejor. Estas cifras son solo un ejemplo para ilustrar la idea, no datos reales." },
+        { "type": "prompt", "label": "Para pensar", "text": "Recuerda una compra reciente (una acción, o incluso un producto de consumo). ¿Te fijaste solo en la calidad, o también en si el precio era razonable? Escribe en una frase por qué el precio de entrada cambia el resultado a largo plazo." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Guía: por qué la valoración decide tu retorno a 10 años", "desc": "Corto plazo vs. largo plazo, explicado simple", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: valoración de entrada = rendimiento futuro", "desc": "Los tres matices que debes recordar", "icon": "list" },
+        { "kind": "link", "title": "Estudios de mercado de grandes bancos", "desc": "Ejemplo: publicaciones de JP Morgan Asset Management", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "Según los estudios de largo plazo, ¿qué relación hay entre la valoración de entrada y el rendimiento a 10 años?",
+          "options": [
+            "Ninguna: el precio de entrada nunca importa.",
+            "Cuanto más caro compras, menor tiende a ser tu rendimiento a 10 años.",
+            "Cuanto más caro compras, mayor es siempre tu rendimiento.",
+            "Solo importa en el primer año tras la compra."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. A diez años la tendencia es clara: pagar caro reduce el rendimiento esperado, y pagar barato lo mejora.",
+            "bad": "A largo plazo la valoración sí importa: comprar caro tiende a rebajar tu rendimiento a diez años."
+          }
+        },
+        {
+          "q": "¿Por qué a corto plazo parece que la valoración no sirve?",
+          "options": [
+            "Porque el corto plazo lo domina el humor del mercado, no el negocio real.",
+            "Porque los estudios están equivocados.",
+            "Porque las empresas caras siempre suben.",
+            "Porque a corto plazo el precio nunca cambia."
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Correcto. A un año pesan noticias, miedo y euforia; el precio de entrada casi no explica el resultado.",
+            "bad": "A corto plazo manda el ruido del mercado, y por eso la valoración parece no importar. Pero a diez años se impone."
+          }
+        },
+        {
+          "q": "¿Qué significa que la valoración es una \"probabilidad\" y no una \"certeza\"?",
+          "options": [
+            "Que comprar barato garantiza ganar dinero.",
+            "Que comprar caro asegura perder dinero.",
+            "Que inclina la balanza a tu favor o en contra, pero no decide el resultado por sí sola.",
+            "Que no debes fijarte nunca en el precio."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Eso es. La valoración pone el viento a favor o en contra, pero el resultado depende también del negocio.",
+            "bad": "La valoración no garantiza nada: inclina la probabilidad, pero no decide el resultado por sí sola."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "El PER (precio / beneficio) explicado",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "El <strong>PER</strong> es, con diferencia, el múltiplo de valoración más famoso. Sus siglas vienen del inglés <em>Price to Earnings Ratio</em>, o sea <strong>precio entre beneficio</strong>. Suena técnico, pero la idea es de lo más sencilla: te dice <strong>cuántos años de beneficio de la empresa estás pagando</strong> por comprarla hoy. Vamos a desmontarlo paso a paso." },
+        { "type": "h2", "text": "Qué es exactamente el PER" },
+        { "type": "p", "html": "El PER se calcula dividiendo el <strong>precio de la acción</strong> entre el <strong>beneficio por acción</strong> (lo que gana la empresa dividido entre el número de acciones). Piénsalo así: si compraras un pequeño negocio de barrio que gana 10.000 al año y te lo venden por 150.000, estás pagando 15 veces su beneficio anual. Su PER sería <strong>15</strong>. En bolsa es idéntico, solo que con acciones. <em>(Estas cifras son ilustrativas.)</em>" },
+        { "type": "h2", "text": "PER actual vs. PER futuro (forward)" },
+        { "type": "ul", "items": [
+          "<strong>PER actual (o trailing):</strong> usa el beneficio de los últimos doce meses, algo ya conocido y real.",
+          "<strong>PER futuro (o forward):</strong> usa el beneficio <em>estimado</em> para el próximo año. Es más útil para mirar hacia delante, pero depende de una previsión que puede fallar.",
+          "Regla práctica: mira ambos. Si el forward es mucho menor que el actual, el mercado espera que los beneficios crezcan con fuerza."
+        ]},
+        { "type": "h2", "text": "Cómo interpretarlo (y sus límites)" },
+        { "type": "p", "html": "En general, un <strong>PER bajo</strong> sugiere que la acción está barata y uno <strong>alto</strong> que está cara. Pero cuidado: un PER bajo puede esconder una empresa en problemas, y un PER alto puede estar justificado si la empresa crece muchísimo. El PER <strong>no sirve solo</strong>: hay que compararlo con su sector, con su historia y con su crecimiento. Además, se distorsiona con beneficios extraordinarios o pérdidas puntuales, y no tiene en cuenta la deuda (eso lo veremos en la próxima lección)." },
+        { "type": "blockquote", "text": "El PER te dice cuántos años de beneficio pagas por una empresa. Es un termómetro útil, pero un solo termómetro no hace un diagnóstico.", "cite": "— Idea central de la lección" },
+        { "type": "callout", "title": "No compares peras con manzanas", "html": "Un PER de 25 puede ser <strong>caro</strong> para un banco tradicional y <strong>barato</strong> para una empresa tecnológica que crece a gran velocidad. Comparar el PER de dos empresas de sectores muy distintos lleva a conclusiones falsas. Compara siempre <strong>dentro del mismo tipo de negocio</strong>." },
+        { "type": "prompt", "label": "Ejercicio rápido", "text": "Una empresa ficticia cotiza a 60 por acción y gana 4 por acción al año. Calcula su PER (pista: divide precio entre beneficio). Luego escribe: ¿te parece alto o bajo, y qué te faltaría saber para decidirlo de verdad?" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "El PER explicado sin fórmulas complicadas", "desc": "Qué es, cómo se calcula y cómo leerlo", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: PER actual vs. PER forward", "desc": "Cuándo usar cada uno y sus trampas", "icon": "list" },
+        { "kind": "link", "title": "Buscadores de datos financieros gratuitos", "desc": "Dónde consultar el PER de una empresa", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué te dice exactamente el PER?",
+          "options": [
+            "Cuánta deuda tiene la empresa.",
+            "Cuántos años de beneficio estás pagando por comprar la empresa.",
+            "Cuánto crecerá la empresa el año que viene.",
+            "El precio mínimo al que puedes comprar la acción."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. PER = precio entre beneficio, es decir, cuántos años de ganancias pagas por la empresa.",
+            "bad": "El PER es precio dividido entre beneficio: los años de beneficio que pagas. No mide deuda ni predice crecimiento."
+          }
+        },
+        {
+          "q": "¿Cuál es la diferencia entre PER actual y PER forward?",
+          "options": [
+            "El actual usa beneficios pasados y el forward usa beneficios estimados a futuro.",
+            "El actual es siempre más fiable en cualquier situación.",
+            "El forward usa el precio del año pasado.",
+            "No hay ninguna diferencia real entre ambos."
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Eso es. El forward mira hacia delante con estimaciones; el actual usa beneficios ya conocidos.",
+            "bad": "El actual usa beneficios ya conocidos; el forward usa beneficios estimados para el futuro."
+          }
+        },
+        {
+          "q": "¿Por qué el PER no debe usarse solo?",
+          "options": [
+            "Porque siempre está mal calculado.",
+            "Porque un PER bajo puede esconder problemas y uno alto puede estar justificado por el crecimiento.",
+            "Porque solo funciona en empresas tecnológicas.",
+            "Porque cambia cada minuto y no sirve de nada."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. El PER hay que leerlo junto al sector, la historia y el crecimiento; solo, engaña.",
+            "bad": "El PER puede engañar: un valor bajo puede ser una trampa y uno alto puede estar justificado. Hay que contextualizarlo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "EV/EBITDA y cuándo usarlo",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "El PER es genial, pero tiene un punto ciego: <strong>ignora la deuda</strong>. Dos empresas pueden tener el mismo PER y ser muy distintas si una está llena de deuda y la otra tiene la caja repleta. Para corregir eso existe otro múltiplo, con un nombre que asusta pero una lógica muy clara: el <strong>EV/EBITDA</strong>. Vamos a traducirlo a idioma humano." },
+        { "type": "h2", "text": "Qué es el Enterprise Value (EV)" },
+        { "type": "p", "html": "El <strong>Enterprise Value</strong> o <em>valor de empresa</em> responde a una pregunta muy honesta: <strong>¿cuánto costaría comprar el negocio entero de verdad?</strong> No basta con pagar por las acciones; también heredas su deuda, y a cambio te quedas su caja. Por eso: <strong>EV = valor de las acciones + deuda − caja</strong>. Es el precio real de adueñarte del negocio completo, no solo de sus acciones." },
+        { "type": "h2", "text": "Qué es el EBITDA" },
+        { "type": "p", "html": "El <strong>EBITDA</strong> es el beneficio de la empresa <em>antes</em> de restar intereses, impuestos y las amortizaciones (el desgaste contable de sus máquinas y activos). En cristiano: es una foto de <strong>cuánto dinero genera el negocio con su actividad pura</strong>, antes de cómo esté financiado o cuántos impuestos pague. No es perfecto —ignora inversiones reales necesarias— pero permite comparar negocios sin que la deuda o la fiscalidad ensucien la foto." },
+        { "type": "h2", "text": "Cuándo el EV/EBITDA es mejor que el PER" },
+        { "type": "ul", "items": [
+          "<strong>Empresas con mucha deuda:</strong> el EV la incluye, así que ves el precio real del negocio, no solo de las acciones.",
+          "<strong>Infraestructuras, telecos, autopistas, industria pesada:</strong> negocios intensivos en activos y financiación, donde la deuda es parte del juego.",
+          "<strong>Cíclicas y comparaciones internacionales:</strong> al ignorar impuestos y financiación, se comparan mejor empresas de distintos países o momentos del ciclo."
+        ]},
+        { "type": "blockquote", "text": "El PER mira solo el precio de las acciones; el EV/EBITDA mira el precio del negocio entero, deuda incluida.", "cite": "— Idea central de la lección" },
+        { "type": "callout", "title": "Regla de bolsillo (con matiz honesto)", "html": "Cuando compares empresas <strong>con niveles de deuda muy distintos</strong>, el EV/EBITDA suele dar una foto más justa que el PER. Pero ojo: el EBITDA <strong>no es caja de verdad</strong>, porque ignora las inversiones que la empresa necesita para seguir funcionando. Warren Buffett ha criticado precisamente eso. Úsalo como una herramienta más, no como la verdad absoluta." },
+        { "type": "prompt", "label": "Para reflexionar", "text": "Piensa en dos empresas ficticias del mismo sector con idéntico PER, pero una con mucha deuda y otra sin ninguna. ¿Cuál te parece más arriesgada y por qué el EV/EBITDA ayudaría a verlo? Escribe tu razonamiento en tres líneas." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "EV/EBITDA para principiantes", "desc": "Enterprise Value y EBITDA sin jerga", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: cuándo usar EV/EBITDA en vez de PER", "desc": "Deuda, infraestructuras y cíclicas", "icon": "list" },
+        { "kind": "link", "title": "Dónde consultar deuda y caja de una empresa", "desc": "El balance en los informes anuales", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Qué representa el Enterprise Value (EV)?",
+          "options": [
+            "Solo el valor de las acciones de la empresa.",
+            "El precio de comprar el negocio entero: acciones más deuda menos caja.",
+            "El beneficio anual de la empresa.",
+            "El precio de la acción dividido entre el beneficio."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El EV suma la deuda y resta la caja, porque adueñarte del negocio implica heredar ambas.",
+            "bad": "El EV es el precio del negocio completo: acciones + deuda − caja. No es solo el valor de las acciones."
+          }
+        },
+        {
+          "q": "¿Qué es el EBITDA?",
+          "options": [
+            "El beneficio después de pagar todo, incluidos impuestos e intereses.",
+            "El beneficio antes de intereses, impuestos y amortizaciones.",
+            "La deuda total de la empresa.",
+            "El número de acciones en circulación."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. El EBITDA muestra el dinero que genera la actividad pura, antes de financiación y fiscalidad.",
+            "bad": "EBITDA = beneficio antes de intereses, impuestos y amortizaciones. Es la actividad pura del negocio."
+          }
+        },
+        {
+          "q": "¿En qué caso el EV/EBITDA suele ser mejor que el PER?",
+          "options": [
+            "Cuando comparas empresas con niveles de deuda muy distintos.",
+            "Cuando la empresa no tiene ninguna deuda ni caja.",
+            "Cuando quieres ignorar por completo el balance.",
+            "Nunca; el PER siempre es superior."
+          ],
+          "correct": 0,
+          "feedback": {
+            "good": "Exacto. Al incluir la deuda, el EV/EBITDA da una foto más justa entre empresas con endeudamiento diferente.",
+            "bad": "El EV/EBITDA brilla justo cuando la deuda difiere entre empresas, porque el EV la tiene en cuenta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "title": "Crecimiento + valoración: el equilibrio",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Hasta ahora hemos mirado el precio. Pero falta la otra mitad de la historia: <strong>el crecimiento</strong>. Aquí está uno de los conceptos más liberadores de la inversión: una empresa que <em>parece</em> cara puede salir barata si crece mucho, y una que <em>parece</em> barata puede ser una trampa si no crece nada. El truco es <strong>juntar precio y crecimiento en la misma balanza</strong>." },
+        { "type": "h2", "text": "La empresa \"cara\" que en realidad es barata" },
+        { "type": "p", "html": "Imagina una empresa ficticia con un PER de 30 (a primera vista, cara). Pero sus beneficios crecen un 25 % al año. En pocos años, ese beneficio se multiplica y el PER \"efectivo\" que pagaste se desploma. Pagaste caro para el beneficio de hoy, pero <strong>barato para el beneficio de mañana</strong>. El crecimiento, si es real y sostenible, justifica pagar más. <em>(Cifras ilustrativas.)</em>" },
+        { "type": "h2", "text": "La trampa de valor" },
+        { "type": "p", "html": "Ahora al revés: una empresa con PER de 6 parece una ganga. Pero si sus beneficios <strong>caen año tras año</strong>, ese PER bajo no es una oportunidad, es una <strong>trampa de valor</strong>. El precio es bajo <em>porque el negocio se está muriendo</em>, y comprarlo solo por barato puede costarte caro. Barato sin futuro no es barato: es un descuento por una buena razón." },
+        { "type": "h2", "text": "El PEG: precio, beneficio y crecimiento juntos" },
+        { "type": "ul", "items": [
+          "El <strong>PEG</strong> divide el PER entre el crecimiento esperado de los beneficios (en %).",
+          "Regla popular (orientativa, no ley): un <strong>PEG cercano a 1</strong> sugiere un equilibrio razonable entre precio y crecimiento.",
+          "Un <strong>PEG muy por debajo de 1</strong> puede indicar oportunidad; muy por encima de 1, que pagas de más por el crecimiento.",
+          "Aviso honesto: el PEG depende de <strong>estimaciones de crecimiento</strong>, que a menudo fallan. Úsalo como brújula, no como GPS."
+        ]},
+        { "type": "blockquote", "text": "Comprar barato lo que no crece es una trampa; comprar caro lo que crece de verdad puede ser una ganga.", "cite": "— Filosofía de crecimiento a precio razonable (GARP)" },
+        { "type": "callout", "title": "Crecimiento razonable a un precio razonable", "html": "Este enfoque tiene nombre: <strong>GARP</strong> (crecimiento a precio razonable). No es cazar gangas a ciegas ni pagar cualquier precio por una empresa de moda: es buscar el <strong>equilibrio</strong>. La clave está en la palabra <em>sostenible</em>: un crecimiento que se pueda mantener años, no un pico de un solo trimestre que luego se desinfla." },
+        { "type": "prompt", "label": "Ejercicio", "text": "Empresa A: PER 30, crece al 30 % anual. Empresa B: PER 8, sus beneficios caen cada año. Calcula el PEG de A (PER entre crecimiento) y escribe en dos frases cuál te atrae más y por qué el PER, a solas, te habría engañado." }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Precio + crecimiento: el equilibrio explicado", "desc": "Empresas caras baratas y trampas de valor", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: cómo leer el PEG (y sus límites)", "desc": "PER entre crecimiento, con honestidad", "icon": "list" },
+        { "kind": "link", "title": "Introducción al enfoque GARP", "desc": "Crecimiento a un precio razonable", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué una empresa con PER alto puede ser realmente barata?",
+          "options": [
+            "Porque el PER siempre miente.",
+            "Porque si crece mucho, el beneficio futuro abarata el precio que pagaste hoy.",
+            "Porque las empresas caras nunca bajan.",
+            "Porque el crecimiento no influye en la valoración."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Un crecimiento real y sostenible justifica pagar más: compras caro hoy, barato para el mañana.",
+            "bad": "Si el crecimiento es real, el beneficio futuro abarata el precio de entrada. Por eso 'caro' puede ser 'barato'."
+          }
+        },
+        {
+          "q": "¿Qué es una \"trampa de valor\"?",
+          "options": [
+            "Una empresa cara que sigue subiendo.",
+            "Una empresa con PER bajo pero cuyos beneficios caen: barata porque el negocio se deteriora.",
+            "Cualquier empresa con PER alto.",
+            "Una empresa que reparte muchos dividendos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El precio es bajo por una mala razón: el negocio se está deteriorando. Barato sin futuro no es barato.",
+            "bad": "La trampa de valor es una empresa aparentemente barata cuyos beneficios caen: el descuento tiene una mala razón."
+          }
+        },
+        {
+          "q": "¿Qué combina el PEG?",
+          "options": [
+            "El precio y la deuda de la empresa.",
+            "El PER con el crecimiento esperado de los beneficios.",
+            "El EBITDA con la caja.",
+            "El dividendo con el precio."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. El PEG divide el PER entre el crecimiento, para juntar precio y crecimiento en una sola cifra.",
+            "bad": "El PEG relaciona el PER con el crecimiento esperado. Recuerda: depende de estimaciones, úsalo como brújula."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "title": "Valorar comparando con competidores",
+      "videoTime": "00:00 / 18:00",
+      "body": [
+        { "type": "p", "html": "Existe un método de valoración que es sencillo, práctico y usado por muchísimos inversores divulgadores: <strong>valorar por comparables</strong>. La idea es de sentido común: para saber si el precio de una casa es justo, miras a cuánto se venden las casas parecidas de la misma calle. En bolsa es igual: <strong>miras a cuánto cotizan empresas similares</strong> y detectas si la tuya está con descuento o con prima." },
+        { "type": "h2", "text": "En qué consiste el método" },
+        { "type": "p", "html": "Eliges un grupo de empresas <strong>comparables</strong> (mismo sector, tamaño y tipo de negocio) y miras sus múltiplos: PER, EV/EBITDA u otros. Sacas una referencia del grupo —por ejemplo, la media o la mediana— y la comparas con la empresa que analizas. Si tu empresa cotiza a un múltiplo <strong>menor</strong> que sus pares, está con <strong>descuento</strong>. Si cotiza <strong>más alto</strong>, con <strong>prima</strong>." },
+        { "type": "h2", "text": "Descuento y prima no son buenos ni malos por sí solos" },
+        { "type": "ul", "items": [
+          "<strong>Descuento:</strong> puede ser una oportunidad… o una señal de que el mercado ve un problema real.",
+          "<strong>Prima:</strong> puede ser exceso de optimismo… o estar justificada por mayor calidad y crecimiento.",
+          "La pregunta clave siempre es: <strong>¿está justificada esa diferencia?</strong>"
+        ]},
+        { "type": "h2", "text": "Ajustar por calidad y crecimiento" },
+        { "type": "p", "html": "Aquí está el arte del método. Una empresa <strong>merece</strong> cotizar más cara que sus pares si crece más, gana más margen o tiene menos deuda. Por eso no basta con decir \"está más barata que la media\": hay que preguntarse <strong>por qué</strong>. Si la empresa es mejor que sus comparables y aun así cotiza más barata, ahí puede haber una oportunidad genuina. Si es peor y cotiza más barata, quizá el descuento sea merecido." },
+        { "type": "blockquote", "text": "No compares el precio a secas: compara precio ajustado por calidad y crecimiento. Un descuento sin razón es oportunidad; con razón, es una advertencia.", "cite": "— Idea central de la lección" },
+        { "type": "callout", "title": "El método favorito de muchos divulgadores", "html": "La valoración por comparables es tan popular porque <strong>no exige matemáticas complicadas</strong> ni proyectar flujos a veinte años. Es transparente y rápido. Su límite honesto: si <strong>todo el sector está caro</strong> (una burbuja), tu empresa puede parecer 'barata' comparada con sus pares y aun así estar cara en términos absolutos. Comparar es útil, pero no olvides mirar también la valoración histórica del propio sector." },
+        { "type": "prompt", "label": "Ejercicio", "text": "Imagina tres empresas ficticias del mismo sector con PER 12, 15 y 18 (media = 15). Tu empresa cotiza a PER 10 pero crece más y tiene menos deuda que las demás. Escribe en tres líneas: ¿está con descuento o prima?, ¿te parece justificado?, ¿qué más querrías saber antes de decidir?" }
+      ],
+      "resources": [
+        { "kind": "pdf", "title": "Valoración por comparables paso a paso", "desc": "Cómo elegir pares y leer descuento o prima", "icon": "doc" },
+        { "kind": "doc", "title": "Ficha: ajustar por calidad y crecimiento", "desc": "Por qué una empresa merece cotizar más cara", "icon": "list" },
+        { "kind": "link", "title": "Herramientas para comparar empresas del mismo sector", "desc": "Pantallas de múltiplos por industria", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "¿En qué consiste valorar por comparables?",
+          "options": [
+            "En proyectar los flujos de caja a 30 años.",
+            "En mirar a cuánto cotizan empresas similares y detectar descuento o prima.",
+            "En comprar solo empresas con el PER más bajo del mercado.",
+            "En ignorar por completo a los competidores."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Comparas los múltiplos de tu empresa con los de sus pares para ver si está barata o cara.",
+            "bad": "El método de comparables mira los múltiplos de empresas similares para detectar descuento o prima."
+          }
+        },
+        {
+          "q": "Tu empresa cotiza más barata que la media de su sector. ¿Qué debes preguntarte?",
+          "options": [
+            "Nada: barato es siempre comprar.",
+            "Si ese descuento está justificado o esconde un problema real.",
+            "Si el sector va a desaparecer mañana.",
+            "Cuántas acciones tiene en circulación, y nada más."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. El descuento puede ser oportunidad o advertencia; la clave es saber si está justificado.",
+            "bad": "Un descuento no es bueno por sí solo: hay que preguntarse si está justificado por la calidad del negocio."
+          }
+        },
+        {
+          "q": "¿Cuál es un límite honesto del método de comparables?",
+          "options": [
+            "Que requiere matemáticas muy avanzadas.",
+            "Que si todo el sector está caro, tu empresa puede parecer barata y no estarlo.",
+            "Que nunca lo usan los inversores reales.",
+            "Que solo funciona con empresas sin competidores."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. En una burbuja sectorial, 'barato frente a los pares' puede seguir siendo caro en absoluto.",
+            "bad": "Su límite es la burbuja de sector: comparar con pares caros puede hacer parecer barata a una empresa cara."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.6",
+      "title": "Taller: pon precio justo a una empresa",
+      "videoTime": "00:00 / 16:00",
+      "body": [
+        { "type": "p", "html": "Ha llegado el momento de juntar todo. En este taller vamos a <strong>ponerle un precio justo a una empresa</strong> de principio a fin, usando lo aprendido en el módulo. Trabajaremos con una empresa <strong>totalmente ficticia</strong> llamada <em>\"Cafeterías del Sur\"</em>, y <strong>todas las cifras son inventadas</strong> con fines didácticos. No es una recomendación de compra ni datos reales: es un ejercicio para que domines el proceso." },
+        { "type": "h2", "text": "Paso 1 · Estimar el beneficio futuro" },
+        { "type": "p", "html": "Nuestra empresa ficticia gana hoy <strong>10 millones</strong> al año y crece de forma estable. Estimamos, con prudencia, que dentro de un año ganará alrededor de <strong>11 millones</strong> (un crecimiento del 10 %). Este es el número más importante y el más incierto: por eso conviene ser <strong>conservador</strong> y, si dudamos, usar un rango en vez de una cifra única. <em>(Cifras inventadas.)</em>" },
+        { "type": "h2", "text": "Paso 2 · Elegir un múltiplo razonable por comparables" },
+        { "type": "ul", "items": [
+          "Miramos otras cadenas de cafeterías ficticias del sector: cotizan a PER <strong>14, 16 y 18</strong> (mediana ≈ 16).",
+          "Nuestra empresa crece algo <strong>menos</strong> y tiene un poco más de deuda que la mejor del grupo, así que no merece la prima más alta.",
+          "Elegimos un múltiplo <strong>prudente de 15</strong>: en línea con el sector, con un pequeño ajuste a la baja por calidad."
+        ]},
+        { "type": "h2", "text": "Paso 3 · Obtener el rango de precio justo" },
+        { "type": "p", "html": "Multiplicamos el beneficio estimado por el múltiplo: <strong>11 millones × 15 = 165 millones</strong> de valoración justa para toda la empresa. Si dividimos entre su número de acciones (supongamos <strong>10 millones</strong> de acciones), sale un <strong>precio justo de 16,5 por acción</strong>. Como el futuro es incierto, mejor dar un <strong>rango</strong>: usando múltiplos de 14 a 16, el precio justo estaría entre <strong>15,4 y 17,6 por acción</strong>." },
+        { "type": "h2", "text": "Paso 4 · Compararlo con el precio actual y exigir margen" },
+        { "type": "p", "html": "Si la acción cotiza hoy a <strong>13</strong>, está por debajo de nuestro rango justo: hay margen de seguridad, posible oportunidad. Si cotiza a <strong>20</strong>, está por encima: cara según nuestro cálculo, mejor esperar. La regla de oro del value: <strong>no compres al precio justo, compra con descuento sobre él</strong>, porque tus estimaciones pueden fallar." },
+        { "type": "blockquote", "text": "Beneficio futuro estimado × múltiplo razonable = valor justo. Luego exige un descuento sobre ese valor: ahí vive el margen de seguridad.", "cite": "— Resumen del método del taller" },
+        { "type": "callout", "title": "Aviso imprescindible", "html": "Todas las cifras de este taller son <strong>inventadas y solo ilustrativas</strong>. En la vida real, tus estimaciones de beneficio y de múltiplo pueden equivocarse, y por eso <strong>nunca</strong> se compra exactamente al precio justo calculado: se exige un <strong>margen de seguridad</strong> (comprar bastante por debajo). La valoración es una <strong>estimación con incertidumbre</strong>, no una verdad exacta. Esto no es asesoramiento financiero." },
+        { "type": "prompt", "label": "Tu turno", "text": "Inventa tu propia empresa ficticia. Paso 1: dale un beneficio estimado a un año. Paso 2: elige un múltiplo razonable (di por qué). Paso 3: multiplícalos y divide entre un número de acciones inventado para sacar el precio justo. Paso 4: decide a qué precio de mercado la comprarías, exigiendo margen de seguridad. Escribe los cuatro pasos con tus números." }
+      ],
+      "resources": [
+        { "kind": "spark", "title": "Plantilla del taller: precio justo en 4 pasos", "desc": "Beneficio × múltiplo = valor, con margen de seguridad", "icon": "spark" },
+        { "kind": "doc", "title": "Hoja de ejercicio: valora tu empresa ficticia", "desc": "Espacios para tus cuatro pasos", "icon": "list" },
+        { "kind": "link", "title": "Recordatorio: el margen de seguridad", "desc": "Por qué comprar por debajo del precio justo", "icon": "link" }
+      ],
+      "quiz": [
+        {
+          "q": "En el taller, ¿cómo se obtiene el valor justo de la empresa?",
+          "options": [
+            "Sumando su deuda y su caja.",
+            "Multiplicando el beneficio futuro estimado por un múltiplo razonable.",
+            "Dividiendo el precio actual entre el número de acciones.",
+            "Copiando el múltiplo más alto del sector."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Beneficio futuro estimado × múltiplo razonable = valor justo del negocio.",
+            "bad": "El valor justo sale de multiplicar el beneficio futuro estimado por un múltiplo razonable elegido por comparables."
+          }
+        },
+        {
+          "q": "¿Por qué es mejor dar un rango de precio justo en vez de una sola cifra?",
+          "options": [
+            "Porque el rango siempre es más alto.",
+            "Porque las estimaciones son inciertas y un rango refleja mejor esa incertidumbre.",
+            "Porque así se puede comprar a cualquier precio.",
+            "Porque el precio justo nunca cambia."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. El futuro es incierto; un rango es más honesto que una cifra única de falsa precisión.",
+            "bad": "Un rango refleja la incertidumbre de las estimaciones mejor que un número exacto que da falsa precisión."
+          }
+        },
+        {
+          "q": "Tras calcular el precio justo, ¿qué exige la regla del margen de seguridad?",
+          "options": [
+            "Comprar exactamente al precio justo calculado.",
+            "Comprar con descuento sobre el precio justo, por si las estimaciones fallan.",
+            "Comprar solo cuando la acción esté por encima del precio justo.",
+            "No comprar nunca ninguna acción."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Se compra por debajo del valor justo: ese colchón te protege si tus cálculos se equivocan.",
+            "bad": "El margen de seguridad significa comprar por debajo del precio justo, porque tus estimaciones pueden fallar."
+          }
+        }
+      ]
+    }
+  ]
+}
