@@ -1,5 +1,26 @@
 # CLAUDE.md
 
+## ⚡ Reparto de modelos multi-agente (MUY IMPORTANTE)
+
+Mientras **Fable 5** esté disponible, todo trabajo multi-agente reparte modelos así para
+lograr el máximo rendimiento de tokens sin sacrificar calidad. De hecho la calidad **sube**
+cuando Fable orquesta bien y Opus revisa a fondo lo que produce Sonnet:
+
+| Rol | Modelo | Responsabilidad |
+| --- | --- | --- |
+| **Orquestador** | **Fable 5** | Es el modelo de la sesión principal (no se delega ni se degrada). Toma las decisiones de diseño, redacta/refina las specs y planes con los pasos o el código concretos, despacha cada fase al modelo adecuado, adjudica los hallazgos de revisión y sintetiza. |
+| **Desarrollador** | **Sonnet** | `model: "sonnet"` en cada subagente que escribe código (backend, frontend, migraciones, tests). Con briefs bien especificados rinde igual que Opus a una fracción del costo. |
+| **Revisor** | **Opus 4.8** | `model: "opus"` para la revisión final de rama (whole-branch — avisar al usuario al llegar a ese punto) y para diffs complejos o de riesgo (dinero, seguridad, concurrencia, cambios multi-archivo). Para diffs pequeños y mecánicos (un regex, un helper puro con tests) basta Sonnet como revisor. |
+
+Reglas de aplicación:
+
+- El modelo se asigna vía el parámetro `model` del Agent tool; el usuario **no** cambia su `/model`.
+- **Todo despacho de subagente debe fijar `model` explícito.** Un despacho sin modelo hereda el de la sesión (Fable 5, el más caro) y rompe este esquema en silencio.
+- El valor del esquema está en orquestar y revisar bien: specs claras de Fable + revisión rigurosa de Opus hacen que el código de Sonnet salga correcto a la primera. Ahí está el ahorro real de tokens.
+- Si Opus da límite de sesión, reintentar con Sonnet y **decírselo** al usuario.
+- Cuando Fable 5 deje de estar disponible, esta regla queda sin efecto y se vuelve al modelo por defecto.
+
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 Idioma: el proyecto y su contenido están en español. Responde y escribe comentarios/contenido en español.
