@@ -2,7 +2,7 @@
 
 ## ⚡ Cuándo delegar y reparto de modelos (MUY IMPORTANTE)
 
-**Primero decide si delegar.** La sesión principal (Fable 5; si no está, Opus 4.8) edita
+**Primero decide si delegar.** La sesión principal (Fable 5; si no está, Opus) edita
 directo, sin subagentes, cuando:
 
 - el cambio toca **≤ 2 archivos**, o es UI / copy / config / un bug localizado;
