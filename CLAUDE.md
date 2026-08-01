@@ -91,3 +91,30 @@ Replica el patrón en todos estos puntos: entrada en `COURSES` (`data.js`); un `
 - `Network Academy - Standalone.html` está **desactualizado** (bundle viejo, sin `content.js`); no es fuente de verdad. Solo `Network Academy.html` / `index.html` y el regenerado `Network Academy - App.html` reflejan todo.
 - Los `instructor` de los cursos son placeholder ("Mesa Network Academy") — renombrar al publicar. Recursos/PDF de lecciones son enlaces de pega, no archivos reales.
 - Guiones de videos-resumen del avatar en `.content/guiones-video/`.
+
+---
+
+## 🔎 codebase-memory-mcp — la memoria del código (usar SIEMPRE primero)
+
+Este proyecto está indexado en **codebase-memory-mcp** (grafo de conocimiento del código) con el
+nombre `D-Network-IA-Solutions-Repos-Network-Solutions-NetworkAcademy` y raíz `D:/Network IA Solutions/Repos/Network Solutions/NetworkAcademy`. **Antes de explorar o buscar código, usar el grafo**;
+Grep/Glob/Read quedan para texto libre, configs, documentación y archivos no-código — y siempre
+Read antes de editar un archivo.
+
+- `search_graph` — encontrar funciones/clases/rutas por nombre, label o qualified-name.
+- `trace_path` — cadenas de llamadas y data-flow (`direction="both"`; `outbound` se pierde los
+  llamadores cross-service).
+- `get_code_snippet` — fuente exacta de un símbolo por qualified-name.
+- `get_architecture` — estructura del proyecto. `search_code` — grep aumentado por grafo.
+- `query_graph` — patrones Cypher complejos.
+
+Reglas:
+
+- **Re-indexar tras cambios grandes** (módulos nuevos, refactors amplios, merges a la rama
+  principal): `index_repository` con `repo_path="D:/Network IA Solutions/Repos/Network Solutions/NetworkAcademy"`, `mode="moderate"` y
+  `name="D-Network-IA-Solutions-Repos-Network-Solutions-NetworkAcademy"` — el nombre explícito evita crear un proyecto duplicado.
+- `detect_changes` avisa si el índice quedó desactualizado (drift) y mapea el diff a los símbolos
+  afectados: útil antes de una revisión de rama.
+- `index_status` para confirmar que el `head_sha` del índice coincide con el HEAD de git; si no
+  coincide, el grafo está viejo — re-indexar antes de fiarse de él.
+- Al despachar subagentes que tocan código existente, indicarles que usen el grafo primero.
