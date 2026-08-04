@@ -1,5 +1,25 @@
 # CLAUDE.md
 
+## 🎯 Proactividad: hallazgos que corrigen lo ya hecho
+
+**Si aparece un dato que contradice o invalida trabajo ya entregado, actúa sobre él en el
+momento**: impleméntalo, pruébalo y cuéntalo hecho. No lo dejes como "posible mejora" ni
+preguntes si conviene. El usuario no revisa el código línea a línea: un hallazgo que solo se
+menciona no se convierte en corrección, y lo entregado se queda mal.
+
+No es barra libre: aplica a lo que **corrige o completa el trabajo en curso**, no a abrir frentes
+nuevos ni a refactors "ya que estoy". El listón de calidad del proyecto (tests, revisión, sus
+convenciones) se mantiene igual — ir rápido no es saltárselo.
+
+Las decisiones que son **del usuario** se siguen preguntando: gastar o arriesgar dinero,
+desactivar salvaguardas, borrar o sobrescribir datos, publicar o enviar algo al exterior, y
+cualquier cosa difícil de revertir.
+
+Y proactividad **no significa traer buenas noticias**: significa medir y reportar el resultado
+entero, también cuando la premisa del usuario era falsa o cuando lo que pidió no se puede hacer
+como lo pidió. Un "esto no funciona y aquí está la evidencia" vale más que un resultado bonito
+que no se sostiene.
+
 ## ⚡ Cuándo delegar y reparto de modelos (MUY IMPORTANTE)
 
 **Primero decide si delegar.** La sesión principal (Fable 5; si no está, Opus) edita
