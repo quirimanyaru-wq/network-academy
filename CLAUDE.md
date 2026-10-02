@@ -20,34 +20,35 @@ entero, también cuando la premisa del usuario era falsa o cuando lo que pidió 
 como lo pidió. Un "esto no funciona y aquí está la evidencia" vale más que un resultado bonito
 que no se sostiene.
 
-## ⚡ Cuándo delegar y reparto de modelos (MUY IMPORTANTE)
+## ⚡ Flujo de trabajo: superpowers (OBLIGATORIO)
 
-**Primero decide si delegar.** La sesión principal (Fable 5; si no está, Opus) edita
-directo, sin subagentes, cuando:
+**Antes de cualquier tarea, comprobar qué skill de superpowers aplica** e invocarla. Son
+flujos obligatorios, no sugerencias. Donde un skill choque con otra regla de este archivo
+(ramas, merge, despliegue), **manda este archivo**.
 
-- el cambio toca **≤ 2 archivos**, o es UI / copy / config / un bug localizado;
-- es un ajuste o corrección sobre trabajo hecho en esta misma sesión;
-- ya sabe qué archivos tocar sin necesidad de explorar.
+| Cambio | Flujo |
+|---|---|
+| **Breve**: ≤ 2 archivos, bug localizado, UI/copy/config, o ajuste sobre trabajo de esta misma sesión | Sin brainstorming ni plan. Bug → `systematic-debugging` primero. Luego `test-driven-development` → `verification-before-completion`. |
+| **Feature o cambio de comportamiento** | `brainstorming` (spec en `docs/superpowers/specs/`) → `writing-plans` (plan en `docs/superpowers/plans/`) → ejecutar el plan → `finishing-a-development-branch`. |
 
-Delegar sólo si hay **≥ 3 unidades de trabajo independientes** paralelizables, o hace falta
-explorar código que no está en contexto. Delegar un cambio pequeño cuesta más tiempo del que
-ahorra: el subagente arranca en frío y vuelve a leer todo desde cero.
-
-**Modelos (sólo al delegar):** desarrollo y exploración → `model: "sonnet"`. Nunca despachar
-un subagente sin `model` explícito — sin él hereda el de la sesión, el más caro.
-
-**Revisión con Opus** (`model: "opus"`) sólo en dos casos: la revisión final de rama antes de
-mergear (avisar al usuario al llegar ahí), y diffs que tocan dinero, auth/seguridad,
-concurrencia o aislamiento multi-tenant. Todo lo demás no se revisa con subagente: la sesión
-principal lee su propio diff.
-
-- Si Opus da límite de sesión, reintentar con Sonnet y **decírselo** al usuario.
-- El modelo se asigna vía el parámetro `model` del Agent tool; el usuario **no** cambia su `/model`.
-
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
-Idioma: el proyecto y su contenido están en español. Responde y escribe comentarios/contenido en español.
+- `test-driven-development` aplica SIEMPRE que se implementa: test que falla, verlo
+  fallar, código mínimo, verlo pasar, commit.
+- **Ejecutar un plan: `executing-plans` (en línea) por defecto**, con una revisión fresca
+  de toda la rama al final (`requesting-code-review`, subagente con `model: "opus"`).
+  **`subagent-driven-development` solo si** el plan toca dinero, auth/seguridad,
+  concurrencia o aislamiento multi-tenant, o hay **≥ 3 tareas independientes**
+  paralelizables. No presentar el menú de opciones de ejecución: decidir con esta regla y
+  anunciarlo. *Por qué:* cada subagente arranca en frío, carga este archivo y relee el
+  código; los hallazgos que importan los caza la revisión final, no las intermedias.
+- **Subagentes siempre con `model` explícito** (sin él heredan el de la sesión, el más
+  caro): desarrollo y exploración → `sonnet`; `opus` solo en la revisión final de rama y
+  en diffs de riesgo. Explore y Plan no cargan este archivo ni `.claude/rules/`: lo que
+  necesiten, va en su prompt. Si Opus da límite de sesión, reintentar con Sonnet y decirlo.
+- **`finishing-a-development-branch`**: si este archivo define cómo se cierra el trabajo
+  (merge directo, despliegue, verificación en producción), se sigue eso sin presentar el
+  menú de opciones.
+- Sesión que se porta raro (un skill que salta cuando no debe o calla cuando debe, trabajo
+  repetido, un plan ignorado, gasto alto) → `diagnosing-superpowers`.
 
 ## Qué es
 
