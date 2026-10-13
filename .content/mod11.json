@@ -21,7 +21,8 @@
         { "type": "prompt", "label": "Prompt · Definir tu sistema", "text": "Ayúdame a escribir en 5 líneas las reglas exactas de un sistema de cruce de medias en 5 minutos para [activo], incluyendo condición de entrada según sesgo, salida, stop técnico y un filtro para evitar mercados laterales." }
       ],
       "resources": [
-        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Operativa intradía real con sistemas simples como referencia práctica.", "icon": "link" },
+        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Operativa intradía real con sistemas simples como referencia práctica.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" },
         { "kind": "pdf", "title": "Ficha del sistema de cruce de medias", "desc": "Resumen visual de entrada, salida, stop y filtro de sesgo en una sola página.", "icon": "doc" },
         { "kind": "doc", "title": "Checklist de validación en demo", "desc": "Lista para registrar señales y comportamiento del sistema antes de operar real.", "icon": "list" }
       ],
@@ -68,7 +69,8 @@
       ],
       "resources": [
         { "kind": "doc", "title": "Plantilla de rutina diaria", "desc": "Estructura por fases: preparación, operativa, ejecución, registro y desconexión.", "icon": "list" },
-        { "kind": "link", "title": "Alex Ruiz en vivo (@AlexRuiiz)", "desc": "Observa cómo estructura preparación y franja horaria un daily trader.", "icon": "link" },
+        { "kind": "link", "title": "Alex Ruiz en vivo (@AlexRuiiz)", "desc": "Observa cómo estructura preparación y franja horaria un daily trader.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" },
         { "kind": "pdf", "title": "Guía de bitácora de operaciones", "desc": "Qué anotar en cada trade para revisar tu desempeño con datos.", "icon": "doc" },
         { "kind": "spark", "title": "Recordatorio: regla de parada", "desc": "Tarjeta con tus topes de objetivo y pérdida diaria a la vista.", "icon": "spark" }
       ],
@@ -110,7 +112,8 @@
       ],
       "resources": [
         { "kind": "doc", "title": "Plantilla: plan de trading en 1 página", "desc": "Documento editable con los seis apartados listos para rellenar.", "icon": "doc" },
-        { "kind": "link", "title": "Referencia práctica de Alex Ruiz (@AlexRuiiz)", "desc": "Cómo un daily trader define mercados, horario y gestión de riesgo.", "icon": "link" },
+        { "kind": "link", "title": "Referencia práctica de Alex Ruiz (@AlexRuiiz)", "desc": "Cómo un daily trader define mercados, horario y gestión de riesgo.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" },
         { "kind": "list", "title": "Checklist de coherencia del plan", "desc": "Verifica que tu riesgo por operación y diario sean compatibles.", "icon": "list" }
       ],
       "quiz": [
@@ -155,7 +158,8 @@
         { "type": "prompt", "label": "Prompt · Expectativas realistas", "text": "Ayúdame a escribir mis objetivos de trading para los próximos 6 meses centrados en el proceso (cumplir reglas, riesgo, rutina) en lugar de en una cifra de beneficio, con expectativas realistas y sin promesas de rentabilidad." }
       ],
       "resources": [
-        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "El mensaje de vivir del trading siendo una persona normal, con cuentas fondeadas.", "icon": "link" },
+        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "El mensaje de vivir del trading siendo una persona normal, con cuentas fondeadas.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" },
         { "kind": "doc", "title": "Guía de objetivos por proceso", "desc": "Plantilla para fijar metas centradas en disciplina, no en beneficio.", "icon": "doc" },
         { "kind": "pdf", "title": "Introducción a las cuentas fondeadas", "desc": "Qué son, cómo funcionan las evaluaciones y sus reglas, sin promesas.", "icon": "doc" },
         { "kind": "spark", "title": "Mantra: proteger primero", "desc": "Recordatorio de que la prioridad es no arruinarse, no ganar mucho.", "icon": "spark" }

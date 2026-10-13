@@ -23,7 +23,8 @@
       "resources": [
         {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Lectura del capítulo sobre gestión de capital y supervivencia del especulador.", "icon": "doc"},
         {"kind": "spark", "title": "Calculadora de tamaño de posición", "desc": "Plantilla para deducir el número de acciones o contratos a partir del riesgo y la distancia al stop.", "icon": "spark"},
-        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos donde explica con ejemplos el dimensionado de posiciones.", "icon": "link"}
+        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos donde explica con ejemplos el dimensionado de posiciones.", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv"}
       ],
       "quiz": [
         {"q": "¿De qué dos datos depende principalmente el tamaño de una posición?", "options": ["Del beneficio esperado y del horario de mercado", "Del riesgo en euros aceptado y de la distancia al stop", "Del número de seguidores del activo y del volumen", "De la intuición del trader y de las noticias"], "correct": 1, "feedback": {"good": "Exacto: riesgo aceptado dividido por la distancia al stop da el tamaño.", "bad": "El tamaño se deduce del riesgo en euros y de la distancia hasta el stop, no de la expectativa de ganancia."}},
@@ -54,7 +55,8 @@
       "resources": [
         {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Pasajes sobre el stop como única certeza y la disciplina para respetarlo.", "icon": "doc"},
         {"kind": "list", "title": "Checklist de colocación de stops", "desc": "Lista de verificación: soporte, resistencia, nivel de invalidación y distancia coherente.", "icon": "list"},
-        {"kind": "link", "title": "Ejemplos prácticos de stops (@JoseLuisCavatv)", "desc": "Vídeos con casos reales de colocación de stops bajo soporte y sobre resistencia.", "icon": "link"}
+        {"kind": "link", "title": "Ejemplos prácticos de stops (@JoseLuisCavatv)", "desc": "Vídeos con casos reales de colocación de stops bajo soporte y sobre resistencia.", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv"}
       ],
       "quiz": [
         {"q": "¿Cuál es la verdadera función del stop?", "options": ["Garantizar beneficios", "Impedir que una pérdida pequeña se vuelva grande", "Predecir el giro del mercado", "Aumentar el tamaño de la posición"], "correct": 1, "feedback": {"good": "Correcto: el stop protege, no predice.", "bad": "El stop existe para limitar el daño, no para garantizar ganancias ni adivinar giros."}},
@@ -85,7 +87,8 @@
       "resources": [
         {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Capítulos sobre cortar pérdidas, dejar correr ganancias y el peligro de promediar.", "icon": "doc"},
         {"kind": "doc", "title": "Caso de estudio: los errores de Livermore", "desc": "Resumen de cómo promediar perdedores arruinó al gran especulador más de una vez.", "icon": "doc"},
-        {"kind": "link", "title": "Gestión de la operación ganadora (@AlexRuiiz)", "desc": "Vídeos sobre cómo dejar correr ganancias sin romper las reglas del sistema.", "icon": "link"}
+        {"kind": "link", "title": "Gestión de la operación ganadora (@AlexRuiiz)", "desc": "Vídeos sobre cómo dejar correr ganancias sin romper las reglas del sistema.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz"}
       ],
       "quiz": [
         {"q": "¿Qué significa 'promediar a la baja'?", "options": ["Reducir el tamaño de una posición ganadora", "Añadir capital a una posición que ya va en pérdidas", "Cerrar la mitad de un ganador", "Mover el stop a beneficios"], "correct": 1, "feedback": {"good": "Correcto: es añadir a una posición perdedora, el error que arruinó a Livermore.", "bad": "Promediar a la baja es comprar más de algo que ya pierde, agravando el riesgo."}},
@@ -116,7 +119,8 @@
       "resources": [
         {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Fundamentos de disciplina y riesgo que sostienen cualquier operativa, también la fondeada.", "icon": "doc"},
         {"kind": "list", "title": "Comparativa de reglas de prop firms", "desc": "Tabla con daily drawdown, max drawdown y profit target de modelos habituales.", "icon": "list"},
-        {"kind": "link", "title": "Cuentas fondeadas paso a paso (@AlexRuiiz)", "desc": "Vídeos sobre cómo superar un challenge y gestionar varias cuentas con el mismo sistema.", "icon": "link"}
+        {"kind": "link", "title": "Cuentas fondeadas paso a paso (@AlexRuiiz)", "desc": "Vídeos sobre cómo superar un challenge y gestionar varias cuentas con el mismo sistema.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz"}
       ],
       "quiz": [
         {"q": "¿Qué es el daily drawdown en una cuenta fondeada?", "options": ["El objetivo de beneficio diario", "La pérdida máxima permitida en un solo día", "El número de operaciones diarias", "La comisión que cobra la firma"], "correct": 1, "feedback": {"good": "Correcto: superarlo en un día suele costar la cuenta.", "bad": "El daily drawdown es el límite de pérdida diaria, no un objetivo ni una comisión."}},
@@ -148,7 +152,8 @@
         {"kind": "doc", "title": "El Arte de Especular — José Luis Cava", "desc": "Referencia para anclar tu plan en los principios de disciplina y control del riesgo.", "icon": "doc"},
         {"kind": "doc", "title": "Plantilla: Plan de gestión de riesgo (1 página)", "desc": "Documento editable con los cuatro pilares listo para rellenar y firmar.", "icon": "doc"},
         {"kind": "spark", "title": "Prompt para diseñar tu plan con Claude", "desc": "Copia el prompt del taller y genera tu borrador personalizado en minutos.", "icon": "spark"},
-        {"kind": "link", "title": "Rutina y disciplina diaria (@AlexRuiiz)", "desc": "Vídeos sobre reglas de parada y cómo sostener el plan en el día a día.", "icon": "link"}
+        {"kind": "link", "title": "Rutina y disciplina diaria (@AlexRuiiz)", "desc": "Vídeos sobre reglas de parada y cómo sostener el plan en el día a día.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz"}
       ],
       "quiz": [
         {"q": "¿Cuáles son los cuatro pilares de un plan de gestión de riesgo?", "options": ["Indicadores, gráficos, noticias y horarios", "Riesgo por operación, riesgo máximo diario, número máximo de operaciones y regla de parada", "Bróker, comisiones, apalancamiento y fiscalidad", "Soporte, resistencia, tendencia y volumen"], "correct": 1, "feedback": {"good": "Correcto: esos cuatro pilares definen tu disciplina diaria.", "bad": "Los pilares son riesgo por operación, riesgo diario, máximo de operaciones y regla de parada."}},

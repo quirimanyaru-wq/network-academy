@@ -1,20 +1,78 @@
-// Network Academy — Course Detail (Especulación Financiera)
+// Network Academy — Course Detail
+
+// Minutos -> "1 h 12 min" / "48 min"
+const fmtMinutes = (min) => {
+  if (!min) return "0 min";
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  return h ? `${h} h ${m} min` : `${m} min`;
+};
+
+// Reproductor del tráiler en una capa modal. Antes "Ver tráiler" no hacía nada.
+const VideoModal = ({ url, title, onClose }) => {
+  React.useEffect(() => {
+    const onKey = (e) => { if (e.key === "Escape") onClose(); };
+    document.addEventListener("keydown", onKey);
+    document.body.classList.add("na-modal-open");
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.classList.remove("na-modal-open");
+    };
+  }, [onClose]);
+
+  return (
+    <div className="na-modal" role="dialog" aria-modal="true" aria-label={`Tráiler: ${title}`} onClick={onClose}>
+      <div className="na-modal-box" onClick={(e) => e.stopPropagation()}>
+        <div className="na-modal-hd">
+          <div>
+            <div className="eyebrow">Tráiler del curso</div>
+            <strong>{title}</strong>
+          </div>
+          <button className="na-modal-close" onClick={onClose} aria-label="Cerrar tráiler">
+            <Icon name="x" size={16} stroke={2.2} />
+          </button>
+        </div>
+        <video src={url} controls autoPlay playsInline style={{ width: "100%", display: "block", background: "#000" }} />
+        <div className="na-modal-note">
+          Bienvenida del curso, presentada por <strong>Tatiana</strong>, un avatar generado con IA.
+          El video se engancha declarando <code>introVideo</code> en el curso, dentro de <code>data.js</code>.
+        </div>
+      </div>
+    </div>
+  );
+};
+
 const CoursePage = ({ navigate, courseId }) => {
   const { COURSES, COURSE_MODULES } = window.NA_DATA;
   const course = COURSES.find(c => c.id === courseId) || COURSES[0];
-  const modules = COURSE_MODULES[course.id] || [];
+  const cid = course.id;
+  const modules = COURSE_MODULES[cid] || [];
   const isClaudeModule = (m) => m.n === course.modules; // el último módulo es el de Claude
   const [open, setOpen] = React.useState({ 1: true });
   const [tab, setTab] = React.useState("temario");
+  const [trailer, setTrailer] = React.useState(null);
 
-  const completed = modules.reduce((acc, m) => acc + m.lessons.filter(l => l.done).length, 0);
-  const total = modules.reduce((acc, m) => acc + m.lessons.length, 0);
-  const pct = Math.round((completed / total) * 100);
+  const stats = window.useNAProgress(cid);
 
-  // Lección "en curso" (para el botón Continuar)
-  let curMod = null, curLesson = null;
-  modules.forEach(m => m.lessons.forEach(l => { if (l.current) { curMod = m; curLesson = l; } }));
-  if (!curMod) { curMod = modules[0]; curLesson = modules[0].lessons[0]; }
+  // Lección "en curso" real: la primera sin completar (antes era un `current: true`
+  // fijo en data.js, así que el botón siempre apuntaba al mismo sitio).
+  const continueId = window.NA_PROGRESS.nextLessonId(cid);
+  let curMod = modules[0];
+  let curLesson = modules[0] && modules[0].lessons[0];
+  modules.forEach(m => m.lessons.forEach(l => {
+    if (l.id === continueId) { curMod = m; curLesson = l; }
+  }));
+
+  const courseContent = (window.NA_CONTENT && window.NA_CONTENT[cid]) || {};
+  const totalQuizzes = Object.values(courseContent).filter(c => (c.quiz || []).length > 0).length;
+  // El tráiler es la BIENVENIDA DEL CURSO, declarada con `introVideo` en data.js.
+  // Antes caía al primer video de lección que hubiera, y eso hacía pasar un video
+  // de lección por tráiler del curso. Si no existe, el botón lo dice.
+  const trailerUrl = course.introVideo || null;
+
+  const completed = stats.done;
+  const total = stats.total;
+  const pct = stats.pct;
 
   return (
     <div data-screen-label="02 Course detail">
@@ -23,7 +81,7 @@ const CoursePage = ({ navigate, courseId }) => {
           <div className="na-breadcrumb">
             <a onClick={() => navigate("home")}>Cursos</a>
             <span className="sep">/</span>
-            <a>{course.category}</a>
+            <a onClick={() => navigate("home")}>{course.category}</a>
             <span className="sep">/</span>
             <span className="current">{course.title}</span>
           </div>
@@ -57,11 +115,15 @@ const CoursePage = ({ navigate, courseId }) => {
               </div>
 
               <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-                <button className="na-btn na-btn-lg na-btn-accent" onClick={() => navigate("lesson", curLesson.id)}>
-                  {completed > 0 ? `Continuar · módulo ${curMod.n}` : "Empezar el curso"}
+                <button className="na-btn na-btn-lg na-btn-accent" onClick={() => navigate("lesson", cid, curLesson.id)}>
+                  {stats.done === 0 ? "Empezar el curso"
+                    : (stats.done >= total ? "Repasar el curso" : `Continuar · módulo ${curMod.n}`)}
                   <Icon name="arrow-right" size={16} />
                 </button>
-                <button className="na-btn na-btn-lg na-btn-ghost" style={{ background: "rgba(255,255,255,0.08)", color: "white", borderColor: "rgba(255,255,255,0.2)" }}>
+                <button className="na-btn na-btn-lg na-btn-ghost" style={{ background: "rgba(255,255,255,0.08)", color: "white", borderColor: "rgba(255,255,255,0.2)" }}
+                  onClick={() => trailerUrl
+                    ? setTrailer(trailerUrl)
+                    : naNotify("La bienvenida de este curso todavía no está producida. Hay 39 videos planificados y 38 por grabar: mira `.content/guiones-video/`.")}>
                   <Icon name="play" size={14} /> Ver tráiler
                 </button>
               </div>
@@ -116,7 +178,7 @@ const CoursePage = ({ navigate, courseId }) => {
               <div className="na-accordion">
                 {modules.map(m => {
                   const isOpen = open[m.n];
-                  const done = m.lessons.filter(l => l.done).length;
+                  const done = m.lessons.filter(l => window.NA_PROGRESS.isDone(cid, l.id)).length;
                   const isClaude = isClaudeModule(m);
                   return (
                     <div key={m.n} className={"na-mod" + (isOpen ? " open" : "") + (isClaude ? " na-mod-claude" : "")}>
@@ -132,22 +194,26 @@ const CoursePage = ({ navigate, courseId }) => {
                       <div className="na-mod-body">
                         <div>
                           <ul>
-                            {m.lessons.map(l => (
-                              <li key={l.id} className={l.done ? "done" : (l.current ? "current" : "")}
-                                onClick={() => navigate("lesson", l.id)} style={{ cursor: "pointer" }}>
-                                <span className="ln-ic">
-                                  {l.done ? <Icon name="check" size={12} stroke={2.5} /> : (l.current ? <Icon name="play" size={10} /> : <span style={{ fontSize: 11, fontWeight: 600 }}>{l.id}</span>)}
-                                </span>
-                                <span className="ln-main">
-                                  <span className="ln-title">{l.title}</span>
-                                  {l.desc && <span className="ln-desc">{l.desc}</span>}
-                                </span>
-                                <span className="ln-meta">
-                                  {l.duration}
-                                  {l.current && <span className="badge"> · EN CURSO</span>}
-                                </span>
-                              </li>
-                            ))}
+                            {m.lessons.map(l => {
+                              const isDone = window.NA_PROGRESS.isDone(cid, l.id);
+                              const isCurrent = l.id === continueId && stats.done < total;
+                              return (
+                                <li key={l.id} className={isDone ? "done" : (isCurrent ? "current" : "")}
+                                  onClick={() => navigate("lesson", cid, l.id)} style={{ cursor: "pointer" }}>
+                                  <span className="ln-ic">
+                                    {isDone ? <Icon name="check" size={12} stroke={2.5} /> : (isCurrent ? <Icon name="play" size={10} /> : <span style={{ fontSize: 11, fontWeight: 600 }}>{l.id}</span>)}
+                                  </span>
+                                  <span className="ln-main">
+                                    <span className="ln-title">{l.title}</span>
+                                    {l.desc && <span className="ln-desc">{l.desc}</span>}
+                                  </span>
+                                  <span className="ln-meta">
+                                    {l.duration}
+                                    {isCurrent && <span className="badge"> · EN CURSO</span>}
+                                  </span>
+                                </li>
+                              );
+                            })}
                           </ul>
                         </div>
                       </div>
@@ -171,15 +237,29 @@ const CoursePage = ({ navigate, courseId }) => {
 
                 <h3 style={{ fontFamily: "var(--font-display)", fontWeight: 400, fontSize: 26, marginTop: 32 }}>Fuentes del curso</h3>
                 <div className="na-resources" style={{ marginTop: 14 }}>
-                  {course.sources.map((s, i) => (
-                    <div key={i} className="na-resource">
-                      <span className={"ic " + (s.kind === "book" ? "" : "blue")}><Icon name={s.kind === "book" ? "book" : "link"} size={20} /></span>
-                      <div>
-                        <div className="nm">{s.title}</div>
-                        <div className="ds">{s.desc}</div>
-                      </div>
-                    </div>
-                  ))}
+                  {course.sources.map((s, i) => {
+                    const contenido = (
+                      <React.Fragment>
+                        <span className={"ic " + (s.kind === "book" ? "" : "blue")}>
+                          <Icon name={s.kind === "book" ? "book" : (s.kind === "spark" ? "spark" : "link")} size={20} />
+                        </span>
+                        <div>
+                          <div className="nm">{s.title}</div>
+                          <div className="ds">{s.desc}</div>
+                        </div>
+                      </React.Fragment>
+                    );
+                    // Las fuentes con url verificada se abren en otra pestaña; el
+                    // resto son libros de referencia (no hay enlace que dar).
+                    return s.url ? (
+                      <a key={i} className="na-resource static" href={s.url} target="_blank" rel="noopener noreferrer">
+                        {contenido}
+                        <span className="dl"><Icon name="arrow-right" size={14} /></span>
+                      </a>
+                    ) : (
+                      <div key={i} className="na-resource static">{contenido}</div>
+                    );
+                  })}
                 </div>
               </div>
             </>
@@ -202,18 +282,17 @@ const CoursePage = ({ navigate, courseId }) => {
 
           {tab === "reviews" && (
             <>
-              <h2>Reseñas · 4.9 / 5</h2>
-              <p className="sub">Lo que dicen los primeros estudiantes del curso.</p>
-              {course.reviews.map(rv => (
-                <div key={rv.n} style={{ padding: "22px 0", borderTop: "1px solid var(--na-line)" }}>
-                  <div style={{ display: "flex", gap: 10, alignItems: "center", marginBottom: 8 }}>
-                    <strong>{rv.n}</strong>
-                    <span style={{ color: "var(--na-muted)", fontSize: 12 }}>· {rv.role}</span>
-                    <span style={{ marginLeft: "auto", color: "var(--na-accent)" }}>★★★★★</span>
-                  </div>
-                  <p style={{ margin: 0, color: "var(--na-ink-soft)", lineHeight: 1.6 }}>{rv.r}</p>
+              <h2>Reseñas</h2>
+              {/* Antes esta pestaña mostraba "4.9 / 5" y tres testimonios inventados
+                  con nombres y ciudades ficticios. Se retiraron por ser publicidad
+                  engañosa; aquí queda el estado vacío hasta tener reseñas reales. */}
+              <div className="na-empty">
+                <span className="ic"><Icon name="users" size={22} /></span>
+                <div>
+                  <strong>Todavía no hay reseñas verificadas</strong>
+                  <span>Este curso aún no tiene estudiantes que hayan terminado y dejado su opinión. Las reseñas se publicarán solo de cuentas reales, sin editar y con la nota media calculada a partir de ellas — no con una cifra fija.</span>
                 </div>
-              ))}
+              </div>
             </>
           )}
         </div>
@@ -221,7 +300,9 @@ const CoursePage = ({ navigate, courseId }) => {
         {/* RIGHT RAIL */}
         <div>
           <div className="na-rail-card">
-            <span style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--na-accent)", fontWeight: 700 }}>Estás inscrito</span>
+            <span style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--na-accent)", fontWeight: 700 }}>
+              {stats.done === 0 ? "Sin empezar" : (stats.done >= total ? "Curso terminado" : "En curso")}
+            </span>
             <h3 style={{ marginTop: 6 }}>Tu progreso</h3>
             <div className="pgrow">
               <span>{completed} de {total} lecciones</span>
@@ -230,21 +311,35 @@ const CoursePage = ({ navigate, courseId }) => {
             <Progress value={pct} accent={true} />
 
             <div className="breakdown">
-              <div className="row"><span className="ic"><Icon name="clock" size={16} /></span>Tiempo dedicado <span className="val">28 min</span></div>
-              <div className="row"><span className="ic"><Icon name="trophy" size={16} /></span>Quizzes aprobados <span className="val">0 / 12</span></div>
-              <div className="row"><span className="ic"><Icon name="spark" size={16} /></span>Racha actual <span className="val">1 día</span></div>
+              <div className="row"><span className="ic"><Icon name="clock" size={16} /></span>Tiempo dedicado <span className="val">{fmtMinutes(stats.minutes)}</span></div>
+              <div className="row"><span className="ic"><Icon name="trophy" size={16} /></span>Quizzes aprobados <span className="val">{stats.quizzesPassed} / {totalQuizzes}</span></div>
+              <div className="row"><span className="ic"><Icon name="spark" size={16} /></span>Racha actual <span className="val">{stats.streak === 1 ? "1 día" : `${stats.streak} días`}</span></div>
             </div>
 
-            <button className="na-btn na-btn-primary" style={{ width: "100%" }} onClick={() => navigate("lesson", curLesson.id)}>
-              Continuar — Módulo {curMod.n} · Lección {curLesson.id}
+            <button className="na-btn na-btn-primary" style={{ width: "100%" }} onClick={() => navigate("lesson", cid, curLesson.id)}>
+              {stats.done === 0 ? "Empezar" : (stats.done >= total ? "Repasar" : "Continuar")} — Módulo {curMod.n} · Lección {curLesson.id}
               <Icon name="arrow-right" size={14} />
             </button>
+
+            {(stats.done > 0 || stats.seconds > 0) && (
+              <button className="na-btn na-btn-sm na-btn-ghost na-reset"
+                onClick={() => {
+                  window.NA_PROGRESS.resetCourse(cid);
+                  naNotify("Progreso de este curso borrado. Empiezas de cero.");
+                }}>
+                Reiniciar mi progreso
+              </button>
+            )}
 
             <div className="includes" style={{ marginTop: 24 }}>
               <h4>Este curso incluye</h4>
               <div className="breakdown">
                 {course.includes.map((it, i) => (
-                  <div key={i} className="row"><span className="ic"><Icon name={it.icon} size={14} /></span>{it.text}</div>
+                  <div key={i} className="row">
+                    <span className="ic"><Icon name={it.icon} size={14} /></span>
+                    {it.text}
+                    {it.soon && <span className="na-soon-tag" title="Todavía no existe">próximamente</span>}
+                  </div>
                 ))}
               </div>
             </div>
@@ -252,6 +347,7 @@ const CoursePage = ({ navigate, courseId }) => {
         </div>
       </section>
 
+      {trailer && <VideoModal url={trailer} title={course.title} onClose={() => setTrailer(null)} />}
       <Footer />
     </div>
   );

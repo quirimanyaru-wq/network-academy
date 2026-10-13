@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Network Academy</title>
+<meta name="description" content="Network Academy: cursos construidos sobre libros de referencia, con un módulo de práctica con IA en cada uno. Prototipo interno." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -1581,9 +1582,410 @@ body.dense .na-howit-inner { padding: 64px 32px; }
   .na-footer-inner { grid-template-columns: 1fr 1fr; }
 }
 
+/* ============================================================
+   Interfaz añadida en la revisión de producto:
+   buscador real, avisos de "próximamente", modal de tráiler,
+   barra de demo, progreso real y estados vacíos honestos.
+   ============================================================ */
+
+/* ---------- Barra de aviso de demo ---------- */
+/* Marca de forma explícita qué datos son marcadores de posición, para que
+   nadie confunda la demo con un producto en producción. */
+.na-demo-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 7px 20px;
+  background: var(--na-ink);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.4;
+}
+.na-demo-bar .tag {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--na-accent);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.na-demo-bar strong { font-weight: 700; }
+
+/* ---------- Elementos que avisan de "próximamente" ---------- */
+.na-soon { opacity: 0.55; cursor: help; }
+.na-soon:hover { opacity: 0.8; }
+
+.na-soon-tag {
+  margin-left: auto;
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--na-bg-alt);
+  border: 1px solid var(--na-line);
+  color: var(--na-muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.na-step-soon {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+/* ---------- Aviso flotante (toast) ---------- */
+.na-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translateX(-50%);
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(560px, calc(100vw - 40px));
+  padding: 13px 20px;
+  border-radius: 999px;
+  background: var(--na-ink);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  box-shadow: var(--sh-lg, 0 12px 30px rgba(10, 20, 55, 0.25));
+  animation: na-toast-in 0.18s ease-out;
+}
+.na-toast .ic {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--na-accent);
+  color: #fff;
+}
+@keyframes na-toast-in {
+  from { opacity: 0; transform: translate(-50%, 10px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* ---------- Buscador del header ---------- */
+.na-nav .na-search { position: relative; }
+
+.na-search-clear {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  flex: none;
+  border: none;
+  border-radius: 999px;
+  background: var(--na-bg-alt);
+  color: var(--na-muted);
+  cursor: pointer;
+}
+.na-search-clear:hover { background: var(--na-line); color: var(--na-ink); }
+
+.na-search-results {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 420px;
+  max-width: calc(100vw - 40px);
+  padding: 8px;
+  background: white;
+  border: 1px solid var(--na-line);
+  border-radius: var(--r-lg);
+  box-shadow: 0 18px 40px -12px rgba(10, 20, 55, 0.25);
+  z-index: 300;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+.na-search-empty {
+  padding: 16px 14px;
+  color: var(--na-muted);
+  font-size: 13px;
+  text-align: center;
+}
+.na-search-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: var(--r-md);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.na-search-item.active { background: var(--na-bg-alt); }
+.na-search-item .ic {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: var(--r-sm);
+  background: var(--na-primary-50);
+  color: var(--na-primary);
+}
+.na-search-item .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.na-search-item .ttl {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--na-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.na-search-item .sub {
+  font-size: 11.5px;
+  color: var(--na-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.na-search-item .tag {
+  flex: none;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--na-muted-soft);
+}
+
+/* ---------- Franja de cifras del catálogo ---------- */
+.na-factstrip-wrap {
+  background: white;
+  border-top: 1px solid var(--na-line);
+  border-bottom: 1px solid var(--na-line);
+}
+.na-factstrip {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  flex-wrap: wrap;
+}
+.na-factstrip > .lbl {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--na-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.na-factstrip .items {
+  display: flex;
+  gap: 40px;
+  flex: 1;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.na-fact { display: flex; align-items: baseline; gap: 8px; }
+.na-fact .n {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--na-primary);
+  line-height: 1;
+}
+.na-fact .l { font-size: 12.5px; color: var(--na-muted); font-weight: 600; }
+
+/* ---------- Progreso en las tarjetas de curso ---------- */
+.na-card-progress { margin-top: 14px; display: flex; flex-direction: column; gap: 7px; }
+.na-card-progress span { font-size: 11.5px; color: var(--na-muted); font-weight: 600; }
+
+/* ---------- Estado vacío honesto (reseñas) ---------- */
+.na-empty {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 26px;
+  border: 1px dashed var(--na-line);
+  border-radius: var(--r-lg);
+  background: var(--na-bg);
+}
+.na-empty .ic {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: var(--r-md);
+  background: white;
+  border: 1px solid var(--na-line);
+  color: var(--na-muted);
+}
+.na-empty strong { display: block; margin-bottom: 6px; color: var(--na-ink); font-size: 15px; }
+.na-empty span { color: var(--na-muted); font-size: 13.5px; line-height: 1.65; }
+
+/* ---------- Botón de reiniciar progreso ---------- */
+.na-reset { width: 100%; margin-top: 10px; color: var(--na-muted); }
+
+/* ---------- Marca de lección completada ---------- */
+.na-lesson-meta .item.done { color: var(--level-basico); font-weight: 600; }
+
+.na-lesson-complete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 18px 22px;
+  margin-bottom: 24px;
+  border: 1px solid var(--na-line);
+  border-radius: var(--r-lg);
+  background: white;
+}
+.na-lesson-complete strong { display: block; margin-bottom: 4px; color: var(--na-ink); }
+.na-lesson-complete span { color: var(--na-muted); font-size: 13px; }
+
+/* ---------- Botón "Copiar" del prompt ---------- */
+/* Era un <span> decorativo sin handler; ahora es un botón real. */
+button.na-prompt-copy {
+  margin-left: auto;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+button.na-prompt-copy:hover { background: rgba(255, 255, 255, 0.24); }
+button.na-prompt-copy.copied {
+  background: var(--level-basico);
+  border-color: var(--level-basico);
+}
+
+/* ---------- Recursos clicables ---------- */
+/* Los recursos pueden ser tres cosas, y cada una necesita su reset:
+   - <a> con url real  -> enlace externo, con feedback al pasar el ratón
+   - <button> sin url  -> marcador de posición, avisa al pulsar
+   - <div> (fuentes)   -> informativo, sin cursor de acción */
+a.na-resource {
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+button.na-resource {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+div.na-resource.static { cursor: default; }
+div.na-resource.static:hover { border-color: var(--na-line); box-shadow: none; transform: none; }
+
+/* ---------- Aviso de que el presentador es un avatar de IA ---------- */
+.na-ai-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(10, 20, 55, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  backdrop-filter: blur(4px);
+}
+
+/* ---------- Modal del tráiler ---------- */
+body.na-modal-open { overflow: hidden; }
+
+.na-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(6, 12, 34, 0.72);
+  backdrop-filter: blur(3px);
+}
+.na-modal-box {
+  width: min(880px, 100%);
+  background: white;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.6);
+}
+.na-modal-hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+}
+.na-modal-hd .eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--na-muted);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.na-modal-hd strong { font-size: 16px; color: var(--na-ink); }
+.na-modal-close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border: 1px solid var(--na-line);
+  border-radius: 999px;
+  background: white;
+  color: var(--na-ink);
+  cursor: pointer;
+}
+.na-modal-close:hover { background: var(--na-bg-alt); }
+.na-modal-note {
+  padding: 14px 22px 18px;
+  color: var(--na-muted);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+/* ---------- Sidebar de lección: botones accesibles ---------- */
+.na-lesson-sidebar .modlist li { width: 100%; }
+
+@media (max-width: 760px) {
+  .na-search-results { width: calc(100vw - 40px); right: auto; left: 0; }
+  .na-factstrip { gap: 20px; }
+  .na-factstrip .items { gap: 24px; justify-content: flex-start; }
+  .na-demo-bar { font-size: 11.5px; }
+}
+
 </style>
-<script src="https://unpkg.com/react@18.3.1/umd/react.development.js"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
 <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js"></script>
 <script>
 // Network Academy — Datos del curso
@@ -1650,7 +2052,6 @@ const COURSES = [
     modules: 12,
     lessons: 55,
     enrolled: true,
-    progress: 2,
     // El curso se apoya en DOS libros
     books: [BOOK_ARTE, BOOK_SISTEMAS],
     book: BOOK_ARTE, // portada principal (compatibilidad con componentes)
@@ -1678,24 +2079,24 @@ const COURSES = [
       ],
       why: "Construimos un curso sobre libros de hace 20 años porque las herramientas envejecen, pero la naturaleza humana no cambia: el mercado sigue moviéndose entre la codicia y el miedo. Lo clásico explica por qué; lo moderno — los canales y Claude — explica cómo aplicarlo hoy."
     },
-    reviews: [
-      { n: "Camilo R.", r: "Llegué buscando indicadores mágicos y salí con un sistema y una bitácora. El módulo de Cava sobre la M2 me cambió la forma de ver el mercado.", role: "Trader independiente · Medellín" },
-      { n: "Valentina S.", r: "El módulo de Claude es oro: ahora antes de cada entrada le paso mi checklist y me ha frenado de varias operaciones impulsivas.", role: "Cuenta fondeada · Bogotá" },
-      { n: "Andrés M.", r: "La parte de Elliott y Wyckoff por fin la entendí. Y el enfoque práctico estilo Alex Ruiz hace que no se quede en teoría.", role: "Aprendiz de daily trader · Cali" }
-    ],
+    // OJO: aquí había tres reseñas inventadas, con nombres, ciudades y resultados
+    // ficticios ("me ha frenado de varias operaciones impulsivas"). Fabricar
+    // testimonios es publicidad engañosa, así que se retiraron. La pestaña de
+    // reseñas muestra un estado vacío honesto hasta tener reseñas verificadas.
+    reviews: [],
     includes: [
       { icon: "play", text: "55 lecciones en video y texto" },
       { icon: "book", text: "Basado en los 2 libros de José Luis Cava" },
       { icon: "doc", text: "Plantillas: reglas de sistema, plan de riesgo y bitácora" },
       { icon: "spark", text: "Módulo exclusivo: tradear con ayuda de Claude" },
-      { icon: "users", text: "Comunidad privada de especuladores" },
-      { icon: "certificate", text: "Certificado verificable" }
+      { icon: "users", text: "Comunidad privada de especuladores", soon: true },
+      { icon: "certificate", text: "Certificado verificable", soon: true }
     ],
     sources: [
       { kind: "book", title: "El Arte de Especular — J. L. Cava", desc: "Libro base · técnicas e indicadores" },
       { kind: "book", title: "Sistemas de Especulación en Bolsa — J. L. Cava", desc: "Libro base · Elliott, Wyckoff y sistemas" },
-      { kind: "link", title: "Canal de José Luis Cava", desc: "YouTube · @JoseLuisCavatv" },
-      { kind: "link", title: "Canal de Alex Ruiz", desc: "YouTube · @AlexRuiiz" }
+      { kind: "link", title: "Canal de José Luis Cava", desc: "YouTube · @JoseLuisCavatv", url: "https://www.youtube.com/@JoseLuisCavatv" },
+      { kind: "link", title: "Canal de Alex Ruiz", desc: "YouTube · @AlexRuiiz", url: "https://www.youtube.com/@AlexRuiiz" }
     ]
   },
   {
@@ -1709,7 +2110,6 @@ const COURSES = [
     modules: 12,
     lessons: 50,
     enrolled: false,
-    progress: 0,
     books: [BOOK_INGLES],
     book: BOOK_INGLES,
     instructor: {
@@ -1736,22 +2136,19 @@ const COURSES = [
       ],
       why: "Construimos el curso sobre un método de hace décadas porque su intuición central es atemporal y hoy más cierta que nunca: no necesitas saberlo todo para comunicarte, necesitas dominar lo esencial y practicarlo. Lo clásico aporta el núcleo; Claude aporta la práctica ilimitada."
     },
-    reviews: [
-      { n: "Laura P.", r: "Llevaba años 'estudiando' inglés sin hablarlo. Con 850 palabras y el módulo de Claude por fin me suelto a conversar.", role: "Estudiante · Quito" },
-      { n: "Jorge M.", r: "La gramática explicada para hispanohablantes, sin rodeos. Y practicar con Claude cada noche me cambió el oído.", role: "Profesional en reconversión · Lima" },
-      { n: "Sofía R.", r: "Por fin un curso que no asume que ya sabes inglés. Empiezas de cero y avanzas de verdad.", role: "Principiante total · Bogotá" }
-    ],
+    // Reseñas inventadas retiradas (ver nota en el curso de Cava).
+    reviews: [],
     includes: [
       { icon: "play", text: "50 lecciones en video y texto" },
       { icon: "book", text: "Basado en 'Inglés Básico' (Ogden / Ghio)" },
       { icon: "doc", text: "Las 850 palabras del Basic English + exámenes" },
       { icon: "spark", text: "Módulo exclusivo: practica inglés con Claude" },
-      { icon: "users", text: "Comunidad de estudiantes" },
-      { icon: "certificate", text: "Certificado verificable" }
+      { icon: "users", text: "Comunidad de estudiantes", soon: true },
+      { icon: "certificate", text: "Certificado verificable", soon: true }
     ],
     sources: [
       { kind: "book", title: "Inglés Básico — Ogden & Ghio", desc: "Libro base · método Basic English" },
-      { kind: "link", title: "BasicEnglish.org", desc: "Las 850 palabras del Basic English" },
+      { kind: "link", title: "BasicEnglish.org", desc: "Las 850 palabras del Basic English", url: "https://www.basicenglish.org" },
       { kind: "spark", title: "Claude como tutor de inglés", desc: "Práctica de conversación y corrección" }
     ]
   },
@@ -1766,7 +2163,6 @@ const COURSES = [
     modules: 12,
     lessons: 64,
     enrolled: false,
-    progress: 0,
     books: [BOOK_LYNCH, BOOK_GRAHAM, BOOK_GREENBLATT],
     book: BOOK_LYNCH,
     instructor: {
@@ -1794,18 +2190,15 @@ const COURSES = [
       ],
       why: "Construimos el curso sobre libros de hace décadas porque los mercados cambian, pero los principios no: comprar buenos negocios por menos de lo que valen sigue funcionando. Lo clásico aporta el método y la disciplina; la IA aporta la velocidad para aplicarlo hoy con poco dinero."
     },
-    reviews: [
-      { n: "Daniela T.", r: "Llevaba años metiendo a un índice sin entender nada. Ahora sé leer un negocio y por fin invierto con criterio propio.", role: "Ahorradora · Medellín" },
-      { n: "Sebastián O.", r: "El módulo de situaciones especiales me abrió los ojos: los spin-offs eran un mundo que ni sabía que existía.", role: "Inversor principiante · Bogotá" },
-      { n: "Marcela V.", r: "Que el curso incluya la parte incómoda — iliquidez, costes, impuestos — es lo que lo hace honesto. Y analizar acciones con Claude es un antes y un después.", role: "Cuenta pequeña · Cali" }
-    ],
+    // Reseñas inventadas retiradas (ver nota en el curso de Cava).
+    reviews: [],
     includes: [
       { icon: "play", text: "64 lecciones en video y texto" },
       { icon: "book", text: "Basado en el canon del value investing (Lynch · Graham · Greenblatt)" },
       { icon: "doc", text: "Plantillas: checklist de análisis, valoración y bitácora" },
       { icon: "spark", text: "Módulo exclusivo: invertir con ayuda de Claude" },
-      { icon: "users", text: "Comunidad privada de inversores" },
-      { icon: "certificate", text: "Certificado verificable" }
+      { icon: "users", text: "Comunidad privada de inversores", soon: true },
+      { icon: "certificate", text: "Certificado verificable", soon: true }
     ],
     sources: [
       { kind: "book", title: "Un Paso por Delante de Wall Street — Peter Lynch", desc: "Libro base · la ventaja del inversor pequeño" },
@@ -1824,83 +2217,11 @@ const CAVA_MODULES = [
     n: 1, title: "Fundamentos: el oficio y el sistema",
     duration: "1 h 18 min",
     lessons: [
-      { id: "1.1", title: "Especular no es predecir", duration: "14 min", done: true,
+      { id: "1.1", title: "Especular no es predecir", duration: "14 min",
         desc: "El objetivo no es hacer análisis fabulosos sino beneficios fabulosos. Diferencia entre pronosticar y especular, y por qué cualquiera puede pronosticar pero pocos especulan bien." },
-      { id: "1.2", title: "Qué es un sistema de especulación", duration: "18 min", current: true,
+      { id: "1.2", title: "Qué es un sistema de especulación", duration: "18 min",
         desc: "Un sistema es el conjunto de reglas que gobiernan tus entradas y salidas. Sus características: acierta en >60% de las ocasiones, sus pérdidas son limitadas, y se aplica de forma mecánica.",
-        content: {
-          videoTime: "06:42 / 18:20",
-          videoUrl: "assets/video/tata-intro.mp4",
-          body: [
-            { type: "h2", text: "Pronosticar no es especular" },
-            { type: "p", html: "Cava lo dice sin rodeos: <strong>el objetivo no es hacer análisis fabulosos, sino obtener beneficios fabulosos</strong>. Cualquiera puede pronosticar hacia dónde irá el mercado — es gratis y no compromete a nada. Especular es otra cosa: exige un sistema, conocer el mercado para detectar las oportunidades, y una disciplina mental que te permita actuar de inmediato cuando se cumplen tus reglas." },
-            { type: "blockquote", text: "No hay nada nuevo en Wall Street ni en la especulación en bolsa. Lo que ha sucedido en el pasado volverá a suceder, porque la naturaleza humana no cambia.", cite: "— Jesse Livermore, citado por Cava" },
-            { type: "h2", text: "Un sistema es, simplemente, un conjunto de reglas" },
-            { type: "p", html: "Un sistema de especulación es el conjunto de normas que vas a seguir para operar: <strong>qué tiene que ocurrir para abrir una posición, qué tiene que ocurrir para cerrarla, y dónde va el stop</strong>. Nada más. El 90% de la industria del dinero usa algún tipo de sistema, porque sin reglas escritas operas con el estómago — y el estómago siempre vende abajo y compra arriba." },
-            { type: "h2", text: "Las características de un buen sistema" },
-            { type: "p", text: "Antes de confiarle dinero a un sistema, Cava lo mide por estos números. Conócelos de memoria:" },
-            { type: "ul", items: [
-              "<strong>Porcentaje de acierto.</strong> Una técnica útil gana en más del 60% de las ocasiones en que se aplica.",
-              "<strong>Pérdidas limitadas.</strong> Cuando falla, pierde poco — y esa pérdida máxima la define tu stop, no el azar.",
-              "<strong>Racha máxima de pérdidas consecutivas.</strong> Es el dato que determina cuánto capital circulante necesitas para no quebrar en una mala racha.",
-              "<strong>Operaciones ganadoras consecutivas.</strong> Útil para entender el comportamiento del sistema… y para no creerte un genio cuando vienen seguidas."
-            ]},
-            { type: "callout", title: "La regla de oro de Cava", html: "Cualquier regla que adoptes debe haberse probado sobre el papel durante <strong>cuatro a seis meses</strong> antes de operarla con dinero real. Y una vez en marcha, <strong>no se cambia sobre la marcha</strong> porque te invada el miedo. Especular es cumplir reglas establecidas de antemano, no improvisar con la emoción del momento." },
-            { type: "h2", text: "Por qué la disciplina lo es todo" },
-            { type: "p", html: "Imagina que al final del día has hecho cinco operaciones: tres con ganancia y dos con pérdida. <strong>¡Da igual!</strong> Si seguiste tu sistema a rajatabla, hiciste tu trabajo bien. Los beneficios llegan de aplicar el sistema de forma mecánica, una y otra vez, cada vez que el mercado te da una señal — no de acertar cada operación. El especulador de éxito no es el que más acierta: es el que comete menos errores, entendiendo por error incumplir sus propias reglas." },
-            { type: "p", html: "En la próxima lección veremos los dos grandes tipos de sistema — <em>tendenciales</em> y <em>no-tendenciales</em>, <em>automáticos</em> y <em>manuales</em> — y cuándo conviene cada uno." }
-          ],
-          resources: [
-            { kind: "pdf", title: "El Arte de Especular — Cap. I", desc: "Extracto · Qué es un sistema de especulación", icon: "doc" },
-            { kind: "doc", title: "Plantilla: reglas de mi sistema", desc: "Documento · entrada, salida y stop en 1 página", icon: "list" },
-            { kind: "link", title: "Canal de José Luis Cava", desc: "YouTube · @JoseLuisCavatv", icon: "link" },
-            { kind: "link", title: "Prompt para Claude (módulo 12)", desc: "Convierte estas reglas en un sistema verificable", icon: "spark" }
-          ],
-          quiz: [
-            {
-              q: "Según Cava, ¿cuál es la diferencia esencial entre pronosticar y especular?",
-              options: [
-                "Pronosticar requiere indicadores y especular no.",
-                "Pronosticar es opinar sobre el futuro; especular es aplicar un sistema de reglas con disciplina para obtener beneficios.",
-                "Especular solo se hace en intradía y pronosticar a largo plazo.",
-                "No hay diferencia real, son sinónimos."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Exacto. Cualquiera puede pronosticar; especular exige un sistema, detectar oportunidades y disciplina para ejecutar. El objetivo son beneficios, no análisis bonitos.",
-                bad: "Recuerda: el pronóstico es una opinión gratuita sobre el futuro. La especulación es aplicar reglas con disciplina para ganar dinero."
-              }
-            },
-            {
-              q: "Una técnica de especulación se considera razonablemente buena, según Cava, cuando:",
-              options: [
-                "Acierta el 100% de las veces.",
-                "Nunca genera pérdidas.",
-                "Gana en más del 60% de las ocasiones y, cuando pierde, las pérdidas son limitadas.",
-                "Genera muchas señales al día."
-              ],
-              correct: 2,
-              feedback: {
-                good: "Correcto. No existe el sistema perfecto: lo que buscamos es un sesgo favorable (>60%) con pérdidas controladas por el stop.",
-                bad: "Ningún sistema acierta siempre. La clave es ganar más del 60% de las veces con pérdidas limitadas cuando falla."
-              }
-            },
-            {
-              q: "Terminas el día con 3 operaciones ganadoras y 2 perdedoras, habiendo seguido tu sistema al pie de la letra. ¿Cómo deberías sentirte según el enfoque de Cava?",
-              options: [
-                "Mal, porque dos operaciones salieron perdedoras.",
-                "Bien, porque cumpliste tu sistema: hiciste tu trabajo correctamente.",
-                "Deberías cambiar el sistema de inmediato.",
-                "Deberías aumentar el tamaño para recuperar las dos pérdidas."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Eso es. El éxito se mide por cumplir el sistema, no por acertar cada operación. Las pérdidas controladas son parte del negocio.",
-                bad: "Cuidado: medir el día por el resultado de cada operación lleva a romper reglas. Si seguiste el sistema, hiciste tu trabajo bien."
-              }
-            }
-          ]
-        } },
+      },
       { id: "1.3", title: "Tendenciales vs no-tendenciales · automáticos vs manuales", duration: "16 min",
         desc: "Cuándo seguir la tendencia y cuándo no. Ventajas e inconvenientes de los sistemas automáticos y por qué en mercados sin tendencia generan señales falsas." },
       { id: "1.4", title: "La psicología del especulador de éxito", duration: "16 min",
@@ -2063,331 +2384,22 @@ const CAVA_MODULES = [
     lessons: [
       { id: "12.1", title: "Por qué Claude cambia tu forma de operar", duration: "16 min",
         desc: "Qué puede y qué NO puede hacer una IA por ti como trader. Claude como copiloto disciplinado, no como oráculo.",
-        content: {
-          videoTime: "00:00 / 16:10",
-          body: [
-            { type: "p", html: "Cava escribió sus libros cuando la herramienta más avanzada del especulador era una hoja de cálculo. Hoy tienes algo que ningún operador de su generación tuvo: un copiloto que razona, que nunca se cansa y que no tiene miedo ni codicia. Pero — y esto es lo más importante del módulo — <strong>Claude no es un oráculo que adivina el mercado. Es un copiloto que te ayuda a aplicar tu método con disciplina.</strong>" },
-            { type: "h2", text: "Lo que Claude SÍ hace excepcionalmente bien" },
-            { type: "ul", items: [
-              "<strong>Formalizar tu sistema:</strong> convertir ideas difusas (\"compro cuando rompe la media\") en reglas exactas, sin ambigüedad.",
-              "<strong>Leer un gráfico que le subes</strong> y describir tendencia, estructura, momento y pautas — aplicando el vocabulario de Cava.",
-              "<strong>Hacerte de filtro:</strong> revisar si una operación cumple TODAS tus reglas antes de que la ejecutes.",
-              "<strong>Analizar tu bitácora</strong> y encontrar patrones que tú no ves: a qué hora pierdes, qué setup te funciona, dónde se te fuga el dinero."
-            ]},
-            { type: "h2", text: "Lo que Claude NO hace (y nunca debes pedirle)" },
-            { type: "ul", items: [
-              "<strong>No tiene precios en tiempo real</strong> ni ejecuta órdenes. Tú operas; él piensa contigo.",
-              "<strong>No predice el futuro.</strong> Si le pides \"¿subirá el oro mañana?\", cualquier respuesta es una opinión sin valor. No lo hagas.",
-              "<strong>No sustituye tu gestión de riesgo.</strong> El stop y el tamaño los decides y los respetas tú.",
-              "<strong>No debe ser complaciente:</strong> por defecto querrá darte la razón. En este módulo aprenderás a pedirle explícitamente que sea estricto y te lleve la contraria."
-            ]},
-            { type: "callout", title: "La regla mental del módulo", html: "Usa a Claude para <strong>aplicar mejor tu método</strong>, no para reemplazarlo. Si una recomendación de Claude contradice tu sistema probado durante meses, gana tu sistema. La IA reduce tus errores de ejecución; no te regala una ventaja que no tienes." },
-            { type: "h2", text: "Cómo darle contexto (esto lo cambia todo)" },
-            { type: "p", html: "Claude es tan bueno como el contexto que le das. Antes de pedirle nada, dale tres cosas: <strong>quién eres como trader, cuál es tu sistema, y qué quieres exactamente</strong>. En la siguiente lección construiremos ese \"perfil de trader\" como un prompt reutilizable." }
-          ],
-          resources: [
-            { kind: "link", title: "Canal de José Luis Cava", desc: "YouTube · @JoseLuisCavatv", icon: "link" },
-            { kind: "link", title: "Canal de Alex Ruiz", desc: "YouTube · @AlexRuiiz", icon: "link" },
-            { kind: "doc", title: "Checklist: qué pedir y qué NO a la IA", desc: "Una página de referencia", icon: "list" }
-          ],
-          quiz: [
-            {
-              q: "¿Cuál es el rol correcto de Claude para un especulador, según este módulo?",
-              options: [
-                "Un oráculo que predice si el activo subirá o bajará mañana.",
-                "Un copiloto que ayuda a aplicar tu método con disciplina y a reducir errores de ejecución.",
-                "Un sistema que ejecuta las órdenes por ti automáticamente.",
-                "Un sustituto de tu plan de gestión de riesgo."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Exacto. Claude potencia la ejecución de TU método; no adivina el futuro ni reemplaza tu disciplina.",
-                bad: "Recuerda: Claude no predice ni ejecuta. Es un copiloto para aplicar tu sistema con más rigor."
-              }
-            },
-            {
-              q: "¿Cuál de estas peticiones a Claude es una MALA práctica?",
-              options: [
-                "\"Revisa si esta operación cumple mis 5 reglas de entrada.\"",
-                "\"Convierte estas ideas en reglas de sistema sin ambigüedad.\"",
-                "\"¿Subirá el EUR/USD mañana? Dime sí o no.\"",
-                "\"Analiza mi bitácora y dime a qué hora pierdo más.\""
-              ],
-              correct: 2,
-              feedback: {
-                good: "Correcto. Pedir una predicción direccional es pedir una opinión sin valor; Claude no tiene bola de cristal ni datos en vivo.",
-                bad: "La mala práctica es pedirle que prediga el futuro. Las otras tres son usos legítimos y potentes."
-              }
-            }
-          ]
-        } },
+      },
       { id: "12.2", title: "Construye tu sistema con Claude", duration: "22 min",
         desc: "Enfoque 1 — Sistema y backtesting: traduces el método Cava a reglas explícitas y haces backtesting conceptual con Claude antes de arriesgar dinero.",
-        content: {
-          videoTime: "00:00 / 22:30",
-          body: [
-            { type: "p", html: "Cava insiste: un sistema es un <strong>conjunto de reglas sin ambigüedad</strong>. El problema es que en tu cabeza las reglas suenan claras (\"compro cuando hay fuerza\") pero a la hora de operar son borrosas. Claude es brillante para forzarte a precisar: si una regla no se puede verificar mirando el gráfico, no es una regla." },
-            { type: "h2", text: "Paso 1 — Crea tu \"perfil de trader\"" },
-            { type: "p", html: "Empieza cada conversación con un bloque de contexto reutilizable. Pégalo siempre antes de tus preguntas:" },
-            { type: "prompt", label: "Prompt · Perfil de trader", text: "Actúa como un mentor de trading riguroso formado en el método de José Luis Cava.\nMi perfil:\n- Opero: [índices / oro / acciones] en gráfico de [diario / 1h / 5min].\n- Capital y riesgo: arriesgo máx. [1%] por operación.\n- Estilo: seguidor de tendencia con medias de 10 y 55 + MACD.\n- Mi nivel: [principiante / intermedio].\nReglas para ti: sé estricto, no me adules, y si algo no cumple mi sistema dímelo claramente. No predigas precios futuros." },
-            { type: "h2", text: "Paso 2 — Formaliza tus reglas" },
-            { type: "p", html: "Ahora pídele que convierta tu idea en reglas verificables, con condiciones de entrada, de salida y stop — exactamente la estructura que Cava exige." },
-            { type: "prompt", label: "Prompt · Formalizar el sistema", text: "Quiero formalizar este sistema: \"Compro cuando el precio está por encima de la media de 55 y el MACD cruza al alza por encima de cero.\"\nConviértelo en reglas SIN ambigüedad, con:\n1) Condición(es) exactas de entrada (qué debe verse en el gráfico).\n2) Condición de salida / toma de beneficio.\n3) Dónde va el stop y por qué.\n4) En qué tipo de mercado este sistema FALLARÁ.\nHazme las preguntas que falten antes de darme la versión final." },
-            { type: "callout", title: "El paso que casi todos saltan", html: "Pídele siempre <strong>\"¿en qué mercado fallará este sistema?\"</strong>. Cava lo enseña: los sistemas tendenciales se destrozan en mercados laterales. Conocer la debilidad de tu sistema de antemano es la mitad de la gestión de riesgo." },
-            { type: "h2", text: "Paso 3 — Backtesting conceptual" },
-            { type: "p", html: "Claude no tiene datos de mercado en vivo, pero sí puede hacer <strong>backtesting conceptual</strong>: le describes (o le pegas) una secuencia de precios o le subes un gráfico histórico y le pides que aplique tus reglas paso a paso, marcando dónde habría entrado, salido y por qué. Es la versión moderna del \"probar sobre el papel durante 4–6 meses\" que pide Cava." },
-            { type: "prompt", label: "Prompt · Backtesting conceptual", text: "Te voy a describir/subir el movimiento de un activo. Aplica mis reglas de sistema PASO A PASO, como si las operaras en tiempo real, sin mirar adelante:\n- Marca cada señal de entrada y de salida con el motivo.\n- Indica el resultado aproximado de cada operación.\n- Al final dime: nº de operaciones, % de aciertos estimado y la racha máxima de pérdidas.\nSé honesto si el sistema lo habría hecho mal." },
-            { type: "p", html: "Con eso obtienes justo los números que Cava te pide memorizar: porcentaje de acierto y racha máxima de pérdidas — antes de arriesgar un solo euro." }
-          ],
-          resources: [
-            { kind: "doc", title: "Plantilla: perfil de trader + reglas", desc: "Bloque de contexto reutilizable", icon: "list" },
-            { kind: "pdf", title: "El Arte de Especular — Cap. I", desc: "Características de un sistema", icon: "doc" },
-            { kind: "spark", title: "Los 3 prompts de esta lección", desc: "Perfil · Formalizar · Backtesting", icon: "spark" }
-          ],
-          quiz: [
-            {
-              q: "¿Por qué conviene pedirle a Claude \"en qué mercado fallará este sistema\"?",
-              options: [
-                "Para que el sistema deje de fallar.",
-                "Porque conocer la debilidad del sistema de antemano es parte esencial de la gestión de riesgo (los tendenciales fallan en laterales).",
-                "Porque Claude puede eliminar todas las pérdidas.",
-                "No tiene utilidad real."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Eso es. Saber cuándo tu sistema sufre — como un tendencial en mercado lateral — te permite no operarlo en esas condiciones.",
-                bad: "La clave es que ningún sistema gana siempre; conocer su talón de Aquiles es gestión de riesgo pura."
-              }
-            },
-            {
-              q: "El \"backtesting conceptual\" con Claude equivale, en el lenguaje de Cava, a:",
-              options: [
-                "Predecir el precio de mañana.",
-                "Probar el sistema sobre el papel antes de operarlo con dinero real.",
-                "Ejecutar órdenes automáticas.",
-                "Copiar las operaciones de otro trader."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Correcto. Es la versión moderna del 'probar sobre el papel 4–6 meses' que exige Cava antes de confiar en una regla.",
-                bad: "Recuerda: es probar el sistema sobre datos pasados, no predecir ni ejecutar."
-              }
-            }
-          ]
-        } },
+      },
       { id: "12.3", title: "Lee gráficos y activos con Claude", duration: "22 min",
         desc: "Enfoque 2 — Análisis: subes un gráfico y pides lectura de tendencia, soportes, momento y pautas de Elliott/Wyckoff aplicando el método.",
-        content: {
-          videoTime: "00:00 / 22:05",
-          body: [
-            { type: "p", html: "Puedes subirle a Claude una captura de un gráfico y pedirle una lectura técnica estructurada. No para que te diga \"compra\", sino para que <strong>aplique tu checklist de análisis con la disciplina de un examinador</strong> y tú decidas." },
-            { type: "h2", text: "Una lectura, en el orden de Cava" },
-            { type: "p", html: "Cava siempre va del marco grande al pequeño y de la tendencia al detalle. Pídele a Claude que siga ese mismo orden:" },
-            { type: "prompt", label: "Prompt · Lectura de gráfico", text: "Te subo el gráfico de [activo] en temporalidad [diaria/1h/5min].\nAnalízalo en este orden y SOLO con lo que se ve en la imagen (no inventes niveles):\n1) Tendencia dominante (alcista/bajista/lateral) y por qué.\n2) Posición respecto a las medias de 10 y 55 y su pendiente.\n3) Momento: qué sugiere la estructura (impulso/agotamiento).\n4) Soportes y resistencias visibles.\n5) ¿Hay alguna pauta de Elliott o señal tipo Wyckoff reconocible?\n6) Si NO hay nada claro, dilo: 'no hay setup'.\nNo me digas si comprar o vender; dame la lectura para que yo decida." },
-            { type: "callout", title: "Obliga a Claude a no inventar", html: "Los modelos a veces \"alucinan\" niveles concretos que no están en la imagen. La frase <strong>\"solo con lo que se ve en la imagen, no inventes niveles\"</strong> y <strong>\"si no hay nada claro, di 'no hay setup'\"</strong> son tus dos seguros. Un buen análisis a veces es \"aquí no hay nada que operar\" — justo lo que Cava llama saber esperar." },
-            { type: "h2", text: "Segunda opinión sobre TU lectura" },
-            { type: "p", html: "Aún más potente que pedir un análisis en frío: haz tú la lectura primero y usa a Claude como <strong>revisor crítico</strong>. Así entrenas tu ojo en vez de delegarlo." },
-            { type: "prompt", label: "Prompt · Revisor de tu análisis", text: "Esta es MI lectura del gráfico que te subo: [tu análisis].\nActúa como revisor crítico:\n- ¿Qué he interpretado bien?\n- ¿Qué se me ha escapado o he forzado?\n- ¿Mi conclusión es coherente con mi propio sistema (medias 10/55 + MACD)?\nSé directo aunque me lleves la contraria." },
-            { type: "p", html: "Repite esto cada día con un par de gráficos y en unas semanas tu lectura y la de Claude convergerán: señal de que tu ojo técnico está madurando." }
-          ],
-          resources: [
-            { kind: "doc", title: "Checklist de lectura de gráfico", desc: "Los 6 pasos en orden Cava", icon: "list" },
-            { kind: "pdf", title: "Sistemas de Especulación — Elliott/Wyckoff", desc: "Pautas y señales de referencia", icon: "doc" },
-            { kind: "spark", title: "Prompts de análisis", desc: "Lectura · Revisor crítico", icon: "spark" }
-          ],
-          quiz: [
-            {
-              q: "¿Por qué se incluye en el prompt \"si no hay nada claro, di 'no hay setup'\"?",
-              options: [
-                "Para que Claude siempre encuentre una operación.",
-                "Porque reconocer que no hay oportunidad es parte del método: saber esperar y no operar por operar.",
-                "Para acelerar la respuesta.",
-                "Porque Claude no sabe analizar gráficos."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Exacto. Cava enseña que no operar también es una decisión; forzar un setup inexistente es de los errores más caros.",
-                bad: "La idea es evitar inventar oportunidades: 'no hay setup' es una respuesta valiosa."
-              }
-            },
-            {
-              q: "¿Cuál es la forma MÁS formativa de usar a Claude para analizar gráficos?",
-              options: [
-                "Dejar que él analice todo y copiar su conclusión.",
-                "Hacer tú la lectura primero y usar a Claude como revisor crítico de tu análisis.",
-                "Pedirle el precio objetivo exacto.",
-                "Pedirle que opere por ti."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Correcto. Usarlo como revisor entrena tu ojo técnico en lugar de atrofiarlo delegando.",
-                bad: "Lo más formativo es analizar tú primero y que Claude critique; así aprendes en vez de delegar."
-              }
-            }
-          ]
-        } },
+      },
       { id: "12.4", title: "Claude como coach de disciplina: checklist anti-impulso", duration: "20 min",
         desc: "Enfoque 3 — Disciplina: antes de cada entrada, Claude valida si la operación cumple TODAS tus reglas y te frena si operas por emoción.",
-        content: {
-          videoTime: "00:00 / 20:15",
-          body: [
-            { type: "p", html: "Aquí está el mayor valor del módulo. Cava repite que <strong>el enemigo es uno mismo</strong>: la operación que rompe el sistema casi siempre nace de una emoción — miedo a quedarse fuera, ganas de recuperar una pérdida, exceso de confianza tras ganar. Claude puede ser el guardián que se interpone entre tu impulso y el botón de comprar." },
-            { type: "h2", text: "El semáforo pre-operación" },
-            { type: "p", html: "Antes de CADA entrada, pásale la operación a este prompt. La regla es simple: si no es verde, no operas." },
-            { type: "prompt", label: "Prompt · Semáforo pre-trade", text: "Soy yo otra vez. Quiero entrar en esta operación:\n- Activo / dirección: [largo en oro]\n- Motivo (mi señal): [precio sobre media 55 + MACD cruzó al alza]\n- Stop: [nivel]  ·  Riesgo: [% del capital]\n- Cómo me siento: [ansioso por recuperar la pérdida anterior]\n\nActúa como mi coach de disciplina, ESTRICTO. Revisa mi checklist:\n1) ¿Cumple TODAS mis reglas de entrada? (sí/no, una por una)\n2) ¿El stop y el riesgo están definidos y dentro de mi límite?\n3) ¿Detectas que estoy operando por emoción y no por señal?\nVeredicto: VERDE (cumple todo), ÁMBAR (falta algo) o ROJO (no operar). Si es rojo o ámbar, dime exactamente qué falla. No me consientas." },
-            { type: "callout", title: "Combate la complacencia de la IA", html: "Por defecto, Claude tiende a darte la razón. Las palabras <strong>\"estricto\", \"no me consientas\" y \"dime qué falla\"</strong> invierten ese sesgo. Si quieres ir más lejos, pídele: <em>\"asume que estoy a punto de cometer un error y demuéstrame lo contrario\"</em>." },
-            { type: "h2", text: "El diario del estado emocional" },
-            { type: "p", html: "Incluir <em>\"cómo me siento\"</em> no es decorativo. Cava habla de la <strong>ecuanimidad estable</strong>: operar desde un ánimo sereno, ni eufórico ni hundido. Cuando escribes tu estado emocional y Claude lo conecta con la calidad de la operación, empiezas a ver el patrón: tus peores trades nacen de tus peores estados." },
-            { type: "p", html: "Con el tiempo, el solo hecho de tener que justificarle la operación a un coach que no te consiente ya filtra la mitad de tus impulsos. Esa fricción es la disciplina." }
-          ],
-          resources: [
-            { kind: "doc", title: "Checklist pre-operación imprimible", desc: "Semáforo verde/ámbar/rojo", icon: "list" },
-            { kind: "pdf", title: "El Arte de Especular — Psicología", desc: "Ecuanimidad estable y disciplina", icon: "doc" },
-            { kind: "spark", title: "Prompt del semáforo pre-trade", desc: "Pégalo antes de cada entrada", icon: "spark" }
-          ],
-          quiz: [
-            {
-              q: "¿Para qué sirve incluir \"cómo me siento\" en el prompt pre-operación?",
-              options: [
-                "Para que Claude te anime.",
-                "Para conectar tu estado emocional con la calidad de la operación y detectar trades nacidos del impulso (ecuanimidad estable).",
-                "Es irrelevante para el trading.",
-                "Para que Claude prediga el mercado mejor."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Exacto. Cava habla de la ecuanimidad estable: tus peores operaciones suelen nacer de tus peores estados emocionales.",
-                bad: "El objetivo es vincular emoción y calidad de la operación, no recibir ánimos."
-              }
-            },
-            {
-              q: "¿Cómo se contrarresta la tendencia de Claude a darte la razón?",
-              options: [
-                "Confiando en que siempre acierta.",
-                "Pidiéndole explícitamente que sea estricto, que no te consienta y que te diga qué falla.",
-                "No se puede contrarrestar.",
-                "Pidiéndole que sea más amable."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Correcto. Instrucciones como 'sé estricto' y 'no me consientas' invierten el sesgo de complacencia.",
-                bad: "La clave es instruirlo para que sea crítico y estricto, no complaciente."
-              }
-            }
-          ]
-        } },
+      },
       { id: "12.5", title: "Bitácora inteligente: registra y analiza con Claude", duration: "22 min",
         desc: "Enfoque 4 — Bitácora: registras cada operación y Claude detecta tus patrones de error, tus mejores setups y tus fugas de rentabilidad.",
-        content: {
-          videoTime: "00:00 / 22:40",
-          body: [
-            { type: "p", html: "Cava manda llevar registro de todo: operaciones ganadoras y perdedoras consecutivas, pérdida máxima, qué reglas se incumplieron. La bitácora es el laboratorio donde el sistema mejora. Claude convierte ese registro de \"obligación aburrida\" en <strong>un analista personal que encuentra patrones que tú no ves</strong>." },
-            { type: "h2", text: "Registra cada operación con la misma estructura" },
-            { type: "p", html: "La clave es la consistencia: si cada entrada de la bitácora tiene los mismos campos, Claude puede analizarla. Usa esta plantilla por operación:" },
-            { type: "prompt", label: "Plantilla · Entrada de bitácora", text: "Fecha | Activo | Dirección (largo/corto) | Setup (qué regla disparó la entrada) | Entrada | Stop | Salida | Resultado (€/% o R) | ¿Seguí mi sistema? (sí/no) | Estado emocional | Nota de 1 línea" },
-            { type: "h2", text: "El análisis semanal" },
-            { type: "p", html: "Cada fin de semana, pégale tus operaciones de la semana y pídele el informe. Aquí es donde aparece el oro:" },
-            { type: "prompt", label: "Prompt · Informe semanal de bitácora", text: "Te pego mis operaciones de la semana (misma estructura cada fila):\n[pega aquí tu tabla]\n\nAnaliza como un coach de trading orientado a datos y dime:\n1) % de aciertos y resultado neto en R.\n2) Mi mejor setup y mi peor setup (por resultado).\n3) ¿Hay relación entre 'seguí mi sistema = no' y las pérdidas?\n4) ¿Hay relación entre mi estado emocional y los malos trades?\n5) ¿A qué hora / en qué activo lo hago mejor y peor?\n6) UNA sola cosa concreta para mejorar la semana que viene.\nSé honesto y específico, con números." },
-            { type: "callout", title: "El dato que más duele y más enseña", html: "La pregunta 3 — <strong>¿pierdo más cuando NO sigo mi sistema?</strong> — suele tener una respuesta demoledora: la mayoría de las grandes pérdidas vienen de operaciones que rompieron las reglas. Ver ese número en frío, semana tras semana, es lo que de verdad construye la disciplina que Cava predica." },
-            { type: "h2", text: "De los datos a la mejora del sistema" },
-            { type: "p", html: "Si el informe revela que tu peor setup pierde sistemáticamente, tienes evidencia para <strong>retirarlo del sistema</strong> — no por intuición, sino por datos. Así el sistema evoluciona como manda Cava: midiendo, no improvisando." }
-          ],
-          resources: [
-            { kind: "doc", title: "Plantilla de bitácora (hoja de cálculo)", desc: "Campos listos para analizar con Claude", icon: "list" },
-            { kind: "pdf", title: "El Arte de Especular — Registro", desc: "Qué medir en tu operativa", icon: "doc" },
-            { kind: "spark", title: "Prompt de informe semanal", desc: "Tu analista personal de bitácora", icon: "spark" }
-          ],
-          quiz: [
-            {
-              q: "¿Por qué es clave que cada entrada de la bitácora tenga la MISMA estructura de campos?",
-              options: [
-                "Por estética.",
-                "Porque la consistencia permite que Claude detecte patrones y los analice de forma fiable.",
-                "Porque Cava lo prohíbe de otra forma.",
-                "No es importante."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Exacto. Datos consistentes = análisis fiable. Sin estructura común, no hay patrones que extraer.",
-                bad: "La estructura constante es lo que hace posible el análisis de patrones."
-              }
-            },
-            {
-              q: "El análisis suele revelar que la mayoría de las grandes pérdidas vienen de:",
-              options: [
-                "Seguir el sistema demasiado al pie de la letra.",
-                "Operaciones en las que se incumplieron las reglas del sistema.",
-                "Operar con stops demasiado ajustados.",
-                "Usar medias móviles."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Correcto. Ver en frío que romper las reglas = pérdidas grandes es lo que construye la disciplina real.",
-                bad: "El patrón habitual: las grandes pérdidas nacen de saltarse el sistema, no de cumplirlo."
-              }
-            }
-          ]
-        } },
+      },
       { id: "12.6", title: "Biblioteca de prompts + Proyecto final y certificado", duration: "28 min",
         desc: "Plantillas de prompts listas para cada técnica de Cava, y tu proyecto final: un sistema completo documentado y auditado con Claude.",
-        content: {
-          videoTime: "00:00 / 28:00",
-          body: [
-            { type: "p", html: "Cierras el curso con dos cosas: una <strong>biblioteca de prompts</strong> lista para usar con las técnicas de Cava, y tu <strong>proyecto final</strong>." },
-            { type: "h2", text: "Biblioteca de prompts por técnica" },
-            { type: "prompt", label: "Prompt · Tendencia (Dow + medias)", text: "Con el gráfico que te subo, clasifica la tendencia según Dow (máximos/mínimos crecientes o decrecientes) y según la posición y pendiente de las medias de 10 y 55. ¿Es figura de continuación o de agotamiento? Solo con lo que se ve." },
-            { type: "prompt", label: "Prompt · Momento (MACD/RSI/estocástico)", text: "Interpreta el momento de este activo: ¿hay divergencias entre precio e indicador? ¿el MACD está sobre/bajo cero? ¿qué sugiere sobre la fuerza del movimiento actual? No me des señal de compra/venta, solo la lectura del momento." },
-            { type: "prompt", label: "Prompt · Macro (ciclo presidencial + M2)", text: "Explícame en qué año del ciclo presidencial estadounidense estamos [año actual] y qué sesgo estacional implica según Cava. Recuérdame qué vigilar en la política monetaria (M2, FED/BCE/BoJ) para el clima de mercado. No predigas; dame el marco." },
-            { type: "prompt", label: "Prompt · Gestión de riesgo", text: "Mi capital es [X] y arriesgo [1%] por operación. Para esta operación con entrada [E] y stop [S], calcula el tamaño de posición correcto y el riesgo en €. Avísame si el stop implica arriesgar más de mi límite." },
-            { type: "callout", title: "Cómo se usa la biblioteca", html: "Empieza SIEMPRE pegando tu <strong>perfil de trader</strong> (lección 12.2) y luego el prompt de la técnica que necesites. El contexto es lo que convierte una respuesta genérica en una respuesta útil para TU operativa." },
-            { type: "h2", text: "Proyecto final" },
-            { type: "p", html: "Entrega un documento — construido con ayuda de Claude — que contenga:" },
-            { type: "ul", items: [
-              "<strong>Tu sistema completo:</strong> reglas de entrada, salida y stop, sin ambigüedad, y en qué mercado falla.",
-              "<strong>Un backtesting conceptual</strong> con su % de acierto estimado y racha máxima de pérdidas.",
-              "<strong>Tu plan de gestión de riesgo:</strong> riesgo por operación, riesgo diario y reglas de parada.",
-              "<strong>Tu checklist pre-operación</strong> (el semáforo) y tu plantilla de bitácora.",
-              "<strong>Una reflexión</strong> de cómo usarás a Claude como copiloto en tu rutina."
-            ]},
-            { type: "callout", title: "Criterio de aprobación", html: "El proyecto se aprueba si tu sistema es <strong>verificable</strong> (otra persona podría operarlo igual que tú leyendo tus reglas) y si tu gestión de riesgo está definida con números. Al aprobarlo, recibes el <strong>certificado verificable</strong> del curso." },
-            { type: "p", html: "Has recorrido el método completo de Cava — del sistema y la psicología a Elliott, Wyckoff, los ciclos y el riesgo — y le has sumado algo que ningún libro tenía: un copiloto que te ayuda a aplicarlo con disciplina. Ahora el trabajo es el de siempre: aplicar tu sistema, una y otra vez, con paciencia. Buena especulación." }
-          ],
-          resources: [
-            { kind: "doc", title: "Biblioteca de prompts (completa)", desc: "Todas las técnicas de Cava + IA", icon: "list" },
-            { kind: "doc", title: "Plantilla del proyecto final", desc: "Estructura de entrega", icon: "doc" },
-            { kind: "link", title: "Comunidad del curso", desc: "Comparte tu sistema y recibe feedback", icon: "link" }
-          ],
-          quiz: [
-            {
-              q: "¿Con qué debe empezar SIEMPRE el uso de un prompt de la biblioteca?",
-              options: [
-                "Con una predicción de precio.",
-                "Pegando tu 'perfil de trader' para dar contexto antes de la petición concreta.",
-                "Con una pregunta sobre criptomonedas.",
-                "Con nada en particular."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Exacto. El contexto (tu perfil) es lo que convierte una respuesta genérica en una útil para tu operativa.",
-                bad: "Recuerda: el perfil de trader primero. Sin contexto, la respuesta es genérica."
-              }
-            },
-            {
-              q: "¿Qué hace que el proyecto final se considere aprobado?",
-              options: [
-                "Que el sistema garantice ganancias.",
-                "Que el sistema sea verificable (otro podría operarlo igual leyendo tus reglas) y que la gestión de riesgo esté definida con números.",
-                "Que tenga muchos indicadores.",
-                "Que prediga el mercado."
-              ],
-              correct: 1,
-              feedback: {
-                good: "Correcto. Un buen sistema es reproducible y con riesgo definido; ningún sistema garantiza ganancias.",
-                bad: "La clave es que sea verificable y con riesgo cuantificado, no que prometa ganancias."
-              }
-            }
-          ]
-        } }
+      }
     ]
   }
 ];
@@ -2398,7 +2410,7 @@ const INGLES_MODULES = [
     n: 1, title: "Bienvenida: el método y la pronunciación",
     duration: "44 min",
     lessons: [
-      { id: "1.1", title: "Qué es el Inglés Básico: 850 palabras", duration: "14 min", current: true,
+      { id: "1.1", title: "Qué es el Inglés Básico: 850 palabras", duration: "14 min",
         desc: "El sistema de Ogden: con 850 palabras bien elegidas puedes expresar casi todo. Por qué este método aprende al revés que los demás." },
       { id: "1.2", title: "Pronunciación: los sonidos del inglés", duration: "16 min",
         desc: "La pronunciación figurada del método y los sonidos que no existen en español (el sonido DZ, la vocal neutra @)." },
@@ -2574,7 +2586,7 @@ const INVERSION_MODULES = [
     n: 1, title: "Por qué invertir (y por qué con poco dinero tienes ventaja)",
     duration: "1 h 20 min",
     lessons: [
-      { id: "1.1", title: "Inversión vs especulación: dos juegos distintos", duration: "16 min", current: true,
+      { id: "1.1", title: "Inversión vs especulación: dos juegos distintos", duration: "16 min",
         desc: "Invertir es comprar un trozo de un negocio para años; especular es apostar al movimiento del precio. Por qué mezclarlos arruina a la gente." },
       { id: "1.2", title: "El interés compuesto: tu mayor aliado es el tiempo", duration: "16 min",
         desc: "La octava maravilla del mundo. Cómo pequeñas cantidades, con tiempo y un buen rendimiento, se convierten en patrimonio." },
@@ -2801,12 +2813,12 @@ window.NA_DATA = {
 </script>
 <script>
 // Network Academy - Contenido de lecciones (generado desde .content/).
-// Mapa NA_CONTENT[cursoId][leccionId]. lesson.jsx lo usa como fallback del contenido inline.
+// NO editar a mano: se sobrescribe. Edita .content/**/mod*.json y ejecuta
+// `python .content/build.py`. Mapa NA_CONTENT[cursoId][leccionId].
 window.NA_CONTENT = {
   "especulacion-cava": {
     "1.1": {
       "videoTime": "00:00 / 14:05",
-      "videoUrl": "assets/video/tata-intro.mp4",
       "body": [
         {
           "type": "p",
@@ -2854,13 +2866,15 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -2890,6 +2904,137 @@ window.NA_CONTENT = {
           "feedback": {
             "good": "Correcto. Es una maratón: tamaño pequeño mientras aprendes, para que los errores iniciales no te hagan daño.",
             "bad": "Recuerda: al principio se opera pequeño. Aprender tiene un coste y conviene que sea barato."
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "videoTime": "06:42 / 18:20",
+      "body": [
+        {
+          "type": "h2",
+          "text": "Pronosticar no es especular"
+        },
+        {
+          "type": "p",
+          "html": "Cava lo dice sin rodeos: <strong>el objetivo no es hacer análisis fabulosos, sino obtener beneficios fabulosos</strong>. Cualquiera puede pronosticar hacia dónde irá el mercado — es gratis y no compromete a nada. Especular es otra cosa: exige un sistema, conocer el mercado para detectar las oportunidades, y una disciplina mental que te permita actuar de inmediato cuando se cumplen tus reglas."
+        },
+        {
+          "type": "blockquote",
+          "text": "No hay nada nuevo en Wall Street ni en la especulación en bolsa. Lo que ha sucedido en el pasado volverá a suceder, porque la naturaleza humana no cambia.",
+          "cite": "— Jesse Livermore, citado por Cava"
+        },
+        {
+          "type": "h2",
+          "text": "Un sistema es, simplemente, un conjunto de reglas"
+        },
+        {
+          "type": "p",
+          "html": "Un sistema de especulación es el conjunto de normas que vas a seguir para operar: <strong>qué tiene que ocurrir para abrir una posición, qué tiene que ocurrir para cerrarla, y dónde va el stop</strong>. Nada más. El 90% de la industria del dinero usa algún tipo de sistema, porque sin reglas escritas operas con el estómago — y el estómago siempre vende abajo y compra arriba."
+        },
+        {
+          "type": "h2",
+          "text": "Las características de un buen sistema"
+        },
+        {
+          "type": "p",
+          "text": "Antes de confiarle dinero a un sistema, Cava lo mide por estos números. Conócelos de memoria:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Porcentaje de acierto.</strong> Una técnica útil gana en más del 60% de las ocasiones en que se aplica.",
+            "<strong>Pérdidas limitadas.</strong> Cuando falla, pierde poco — y esa pérdida máxima la define tu stop, no el azar.",
+            "<strong>Racha máxima de pérdidas consecutivas.</strong> Es el dato que determina cuánto capital circulante necesitas para no quebrar en una mala racha.",
+            "<strong>Operaciones ganadoras consecutivas.</strong> Útil para entender el comportamiento del sistema… y para no creerte un genio cuando vienen seguidas."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La regla de oro de Cava",
+          "html": "Cualquier regla que adoptes debe haberse probado sobre el papel durante <strong>cuatro a seis meses</strong> antes de operarla con dinero real. Y una vez en marcha, <strong>no se cambia sobre la marcha</strong> porque te invada el miedo. Especular es cumplir reglas establecidas de antemano, no improvisar con la emoción del momento."
+        },
+        {
+          "type": "h2",
+          "text": "Por qué la disciplina lo es todo"
+        },
+        {
+          "type": "p",
+          "html": "Imagina que al final del día has hecho cinco operaciones: tres con ganancia y dos con pérdida. <strong>¡Da igual!</strong> Si seguiste tu sistema a rajatabla, hiciste tu trabajo bien. Los beneficios llegan de aplicar el sistema de forma mecánica, una y otra vez, cada vez que el mercado te da una señal — no de acertar cada operación. El especulador de éxito no es el que más acierta: es el que comete menos errores, entendiendo por error incumplir sus propias reglas."
+        },
+        {
+          "type": "p",
+          "html": "En la próxima lección veremos los dos grandes tipos de sistema — <em>tendenciales</em> y <em>no-tendenciales</em>, <em>automáticos</em> y <em>manuales</em> — y cuándo conviene cada uno."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Cap. I",
+          "desc": "Extracto · Qué es un sistema de especulación",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla: reglas de mi sistema",
+          "desc": "Documento · entrada, salida y stop en 1 página",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava",
+          "desc": "YouTube · @JoseLuisCavatv",
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
+        },
+        {
+          "kind": "link",
+          "title": "Prompt para Claude (módulo 12)",
+          "desc": "Convierte estas reglas en un sistema verificable",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Según Cava, ¿cuál es la diferencia esencial entre pronosticar y especular?",
+          "options": [
+            "Pronosticar requiere indicadores y especular no.",
+            "Pronosticar es opinar sobre el futuro; especular es aplicar un sistema de reglas con disciplina para obtener beneficios.",
+            "Especular solo se hace en intradía y pronosticar a largo plazo.",
+            "No hay diferencia real, son sinónimos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cualquiera puede pronosticar; especular exige un sistema, detectar oportunidades y disciplina para ejecutar. El objetivo son beneficios, no análisis bonitos.",
+            "bad": "Recuerda: el pronóstico es una opinión gratuita sobre el futuro. La especulación es aplicar reglas con disciplina para ganar dinero."
+          }
+        },
+        {
+          "q": "Una técnica de especulación se considera razonablemente buena, según Cava, cuando:",
+          "options": [
+            "Acierta el 100% de las veces.",
+            "Nunca genera pérdidas.",
+            "Gana en más del 60% de las ocasiones y, cuando pierde, las pérdidas son limitadas.",
+            "Genera muchas señales al día."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. No existe el sistema perfecto: lo que buscamos es un sesgo favorable (>60%) con pérdidas controladas por el stop.",
+            "bad": "Ningún sistema acierta siempre. La clave es ganar más del 60% de las veces con pérdidas limitadas cuando falla."
+          }
+        },
+        {
+          "q": "Terminas el día con 3 operaciones ganadoras y 2 perdedoras, habiendo seguido tu sistema al pie de la letra. ¿Cómo deberías sentirte según el enfoque de Cava?",
+          "options": [
+            "Mal, porque dos operaciones salieron perdedoras.",
+            "Bien, porque cumpliste tu sistema: hiciste tu trabajo correctamente.",
+            "Deberías cambiar el sistema de inmediato.",
+            "Deberías aumentar el tamaño para recuperar las dos pérdidas."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. El éxito se mide por cumplir el sistema, no por acertar cada operación. Las pérdidas controladas son parte del negocio.",
+            "bad": "Cuidado: medir el día por el resultado de cada operación lleva a romper reglas. Si seguiste el sistema, hiciste tu trabajo bien."
           }
         }
       ]
@@ -3232,7 +3377,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de YouTube de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde aplica Dow y Elliott a índices y valores en tiempo real.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -3350,7 +3496,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Vídeo de Alex Ruiz (@AlexRuiiz) sobre pendiente de medias",
           "desc": "Explicación divulgativa de por qué la inclinación de la media confirma la tendencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -3462,7 +3609,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv): análisis semanal",
           "desc": "Repasos de mercado donde combina MACD mensual y semanal sobre índices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -3580,7 +3728,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Vídeo de Alex Ruiz (@AlexRuiiz): comprar el retroceso",
           "desc": "Explicación práctica de por qué incorporarse en el agotamiento del retroceso.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -3692,7 +3841,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv): ciclo presidencial",
           "desc": "Explicación del patrón del tercer año del ciclo presidencial y sus matices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -3814,7 +3964,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde explica cómo las emociones se imprimen en el precio.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -3932,7 +4083,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Explicaciones divulgativas sobre volatilidad y sentimiento de mercado.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -4059,7 +4211,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos sobre sentirse cómodo cumpliendo el sistema frente al consenso.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -4261,7 +4414,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -4491,7 +4645,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -4722,7 +4877,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -4959,7 +5115,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Análisis didácticos donde se observa el volumen en zonas críticas del precio.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -5086,7 +5243,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Explicaciones divulgativas sobre amplitud y divergencias en los índices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -5217,7 +5375,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Ejemplos prácticos de lectura de gaps en distintos contextos de mercado.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -5334,7 +5493,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -5561,7 +5721,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -5686,7 +5847,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -5930,7 +6092,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -6047,7 +6210,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde se comenta la acción del precio y el volumen en mercados reales.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -6160,7 +6324,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Ejemplos divulgativos de rangos de acumulación y distribución en distintos activos.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -6282,7 +6447,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Comentarios sobre disciplina, reglas mecánicas y seguimiento de tendencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -6867,7 +7033,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde explica con ejemplos el dimensionado de posiciones.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -6979,7 +7146,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Ejemplos prácticos de stops (@JoseLuisCavatv)",
           "desc": "Vídeos con casos reales de colocación de stops bajo soporte y sobre resistencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -7091,7 +7259,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Gestión de la operación ganadora (@AlexRuiiz)",
           "desc": "Vídeos sobre cómo dejar correr ganancias sin romper las reglas del sistema.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -7203,7 +7372,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Cuentas fondeadas paso a paso (@AlexRuiiz)",
           "desc": "Vídeos sobre cómo superar un challenge y gestionar varias cuentas con el mismo sistema.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -7321,7 +7491,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Rutina y disciplina diaria (@AlexRuiiz)",
           "desc": "Vídeos sobre reglas de parada y cómo sostener el plan en el día a día.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -7554,7 +7725,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -7787,7 +7959,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -7888,7 +8061,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Operativa intradía real con sistemas simples como referencia práctica.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "pdf",
@@ -8003,7 +8177,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Alex Ruiz en vivo (@AlexRuiiz)",
           "desc": "Observa cómo estructura preparación y franja horaria un daily trader.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "pdf",
@@ -8106,7 +8281,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Referencia práctica de Alex Ruiz (@AlexRuiiz)",
           "desc": "Cómo un daily trader define mercados, horario y gestión de riesgo.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "list",
@@ -8213,7 +8389,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "El mensaje de vivir del trading siendo una persona normal, con cuentas fondeadas.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "doc",
@@ -8275,6 +8452,609 @@ window.NA_CONTENT = {
           "feedback": {
             "good": "Correcto: permiten crecer en tamaño protegiendo tu colchón personal, bajo reglas de la firma.",
             "bad": "No son dinero gratis ni garantizan nada: sirven para escalar sin arriesgar tus ahorros."
+          }
+        }
+      ]
+    },
+    "12.1": {
+      "videoTime": "00:00 / 16:10",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava escribió sus libros cuando la herramienta más avanzada del especulador era una hoja de cálculo. Hoy tienes algo que ningún operador de su generación tuvo: un copiloto que razona, que nunca se cansa y que no tiene miedo ni codicia. Pero — y esto es lo más importante del módulo — <strong>Claude no es un oráculo que adivina el mercado. Es un copiloto que te ayuda a aplicar tu método con disciplina.</strong>"
+        },
+        {
+          "type": "h2",
+          "text": "Lo que Claude SÍ hace excepcionalmente bien"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Formalizar tu sistema:</strong> convertir ideas difusas (\"compro cuando rompe la media\") en reglas exactas, sin ambigüedad.",
+            "<strong>Leer un gráfico que le subes</strong> y describir tendencia, estructura, momento y pautas — aplicando el vocabulario de Cava.",
+            "<strong>Hacerte de filtro:</strong> revisar si una operación cumple TODAS tus reglas antes de que la ejecutes.",
+            "<strong>Analizar tu bitácora</strong> y encontrar patrones que tú no ves: a qué hora pierdes, qué setup te funciona, dónde se te fuga el dinero."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Lo que Claude NO hace (y nunca debes pedirle)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>No tiene precios en tiempo real</strong> ni ejecuta órdenes. Tú operas; él piensa contigo.",
+            "<strong>No predice el futuro.</strong> Si le pides \"¿subirá el oro mañana?\", cualquier respuesta es una opinión sin valor. No lo hagas.",
+            "<strong>No sustituye tu gestión de riesgo.</strong> El stop y el tamaño los decides y los respetas tú.",
+            "<strong>No debe ser complaciente:</strong> por defecto querrá darte la razón. En este módulo aprenderás a pedirle explícitamente que sea estricto y te lleve la contraria."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La regla mental del módulo",
+          "html": "Usa a Claude para <strong>aplicar mejor tu método</strong>, no para reemplazarlo. Si una recomendación de Claude contradice tu sistema probado durante meses, gana tu sistema. La IA reduce tus errores de ejecución; no te regala una ventaja que no tienes."
+        },
+        {
+          "type": "h2",
+          "text": "Cómo darle contexto (esto lo cambia todo)"
+        },
+        {
+          "type": "p",
+          "html": "Claude es tan bueno como el contexto que le das. Antes de pedirle nada, dale tres cosas: <strong>quién eres como trader, cuál es tu sistema, y qué quieres exactamente</strong>. En la siguiente lección construiremos ese \"perfil de trader\" como un prompt reutilizable."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava",
+          "desc": "YouTube · @JoseLuisCavatv",
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de Alex Ruiz",
+          "desc": "YouTube · @AlexRuiiz",
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
+        },
+        {
+          "kind": "doc",
+          "title": "Checklist: qué pedir y qué NO a la IA",
+          "desc": "Una página de referencia",
+          "icon": "list"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el rol correcto de Claude para un especulador, según este módulo?",
+          "options": [
+            "Un oráculo que predice si el activo subirá o bajará mañana.",
+            "Un copiloto que ayuda a aplicar tu método con disciplina y a reducir errores de ejecución.",
+            "Un sistema que ejecuta las órdenes por ti automáticamente.",
+            "Un sustituto de tu plan de gestión de riesgo."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Claude potencia la ejecución de TU método; no adivina el futuro ni reemplaza tu disciplina.",
+            "bad": "Recuerda: Claude no predice ni ejecuta. Es un copiloto para aplicar tu sistema con más rigor."
+          }
+        },
+        {
+          "q": "¿Cuál de estas peticiones a Claude es una MALA práctica?",
+          "options": [
+            "\"Revisa si esta operación cumple mis 5 reglas de entrada.\"",
+            "\"Convierte estas ideas en reglas de sistema sin ambigüedad.\"",
+            "\"¿Subirá el EUR/USD mañana? Dime sí o no.\"",
+            "\"Analiza mi bitácora y dime a qué hora pierdo más.\""
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Pedir una predicción direccional es pedir una opinión sin valor; Claude no tiene bola de cristal ni datos en vivo.",
+            "bad": "La mala práctica es pedirle que prediga el futuro. Las otras tres son usos legítimos y potentes."
+          }
+        }
+      ]
+    },
+    "12.2": {
+      "videoTime": "00:00 / 22:30",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava insiste: un sistema es un <strong>conjunto de reglas sin ambigüedad</strong>. El problema es que en tu cabeza las reglas suenan claras (\"compro cuando hay fuerza\") pero a la hora de operar son borrosas. Claude es brillante para forzarte a precisar: si una regla no se puede verificar mirando el gráfico, no es una regla."
+        },
+        {
+          "type": "h2",
+          "text": "Paso 1 — Crea tu \"perfil de trader\""
+        },
+        {
+          "type": "p",
+          "html": "Empieza cada conversación con un bloque de contexto reutilizable. Pégalo siempre antes de tus preguntas:"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Perfil de trader",
+          "text": "Actúa como un mentor de trading riguroso formado en el método de José Luis Cava.\nMi perfil:\n- Opero: [índices / oro / acciones] en gráfico de [diario / 1h / 5min].\n- Capital y riesgo: arriesgo máx. [1%] por operación.\n- Estilo: seguidor de tendencia con medias de 10 y 55 + MACD.\n- Mi nivel: [principiante / intermedio].\nReglas para ti: sé estricto, no me adules, y si algo no cumple mi sistema dímelo claramente. No predigas precios futuros."
+        },
+        {
+          "type": "h2",
+          "text": "Paso 2 — Formaliza tus reglas"
+        },
+        {
+          "type": "p",
+          "html": "Ahora pídele que convierta tu idea en reglas verificables, con condiciones de entrada, de salida y stop — exactamente la estructura que Cava exige."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Formalizar el sistema",
+          "text": "Quiero formalizar este sistema: \"Compro cuando el precio está por encima de la media de 55 y el MACD cruza al alza por encima de cero.\"\nConviértelo en reglas SIN ambigüedad, con:\n1) Condición(es) exactas de entrada (qué debe verse en el gráfico).\n2) Condición de salida / toma de beneficio.\n3) Dónde va el stop y por qué.\n4) En qué tipo de mercado este sistema FALLARÁ.\nHazme las preguntas que falten antes de darme la versión final."
+        },
+        {
+          "type": "callout",
+          "title": "El paso que casi todos saltan",
+          "html": "Pídele siempre <strong>\"¿en qué mercado fallará este sistema?\"</strong>. Cava lo enseña: los sistemas tendenciales se destrozan en mercados laterales. Conocer la debilidad de tu sistema de antemano es la mitad de la gestión de riesgo."
+        },
+        {
+          "type": "h2",
+          "text": "Paso 3 — Backtesting conceptual"
+        },
+        {
+          "type": "p",
+          "html": "Claude no tiene datos de mercado en vivo, pero sí puede hacer <strong>backtesting conceptual</strong>: le describes (o le pegas) una secuencia de precios o le subes un gráfico histórico y le pides que aplique tus reglas paso a paso, marcando dónde habría entrado, salido y por qué. Es la versión moderna del \"probar sobre el papel durante 4–6 meses\" que pide Cava."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Backtesting conceptual",
+          "text": "Te voy a describir/subir el movimiento de un activo. Aplica mis reglas de sistema PASO A PASO, como si las operaras en tiempo real, sin mirar adelante:\n- Marca cada señal de entrada y de salida con el motivo.\n- Indica el resultado aproximado de cada operación.\n- Al final dime: nº de operaciones, % de aciertos estimado y la racha máxima de pérdidas.\nSé honesto si el sistema lo habría hecho mal."
+        },
+        {
+          "type": "p",
+          "html": "Con eso obtienes justo los números que Cava te pide memorizar: porcentaje de acierto y racha máxima de pérdidas — antes de arriesgar un solo euro."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Plantilla: perfil de trader + reglas",
+          "desc": "Bloque de contexto reutilizable",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Cap. I",
+          "desc": "Características de un sistema",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Los 3 prompts de esta lección",
+          "desc": "Perfil · Formalizar · Backtesting",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué conviene pedirle a Claude \"en qué mercado fallará este sistema\"?",
+          "options": [
+            "Para que el sistema deje de fallar.",
+            "Porque conocer la debilidad del sistema de antemano es parte esencial de la gestión de riesgo (los tendenciales fallan en laterales).",
+            "Porque Claude puede eliminar todas las pérdidas.",
+            "No tiene utilidad real."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Saber cuándo tu sistema sufre — como un tendencial en mercado lateral — te permite no operarlo en esas condiciones.",
+            "bad": "La clave es que ningún sistema gana siempre; conocer su talón de Aquiles es gestión de riesgo pura."
+          }
+        },
+        {
+          "q": "El \"backtesting conceptual\" con Claude equivale, en el lenguaje de Cava, a:",
+          "options": [
+            "Predecir el precio de mañana.",
+            "Probar el sistema sobre el papel antes de operarlo con dinero real.",
+            "Ejecutar órdenes automáticas.",
+            "Copiar las operaciones de otro trader."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Es la versión moderna del 'probar sobre el papel 4–6 meses' que exige Cava antes de confiar en una regla.",
+            "bad": "Recuerda: es probar el sistema sobre datos pasados, no predecir ni ejecutar."
+          }
+        }
+      ]
+    },
+    "12.3": {
+      "videoTime": "00:00 / 22:05",
+      "body": [
+        {
+          "type": "p",
+          "html": "Puedes subirle a Claude una captura de un gráfico y pedirle una lectura técnica estructurada. No para que te diga \"compra\", sino para que <strong>aplique tu checklist de análisis con la disciplina de un examinador</strong> y tú decidas."
+        },
+        {
+          "type": "h2",
+          "text": "Una lectura, en el orden de Cava"
+        },
+        {
+          "type": "p",
+          "html": "Cava siempre va del marco grande al pequeño y de la tendencia al detalle. Pídele a Claude que siga ese mismo orden:"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Lectura de gráfico",
+          "text": "Te subo el gráfico de [activo] en temporalidad [diaria/1h/5min].\nAnalízalo en este orden y SOLO con lo que se ve en la imagen (no inventes niveles):\n1) Tendencia dominante (alcista/bajista/lateral) y por qué.\n2) Posición respecto a las medias de 10 y 55 y su pendiente.\n3) Momento: qué sugiere la estructura (impulso/agotamiento).\n4) Soportes y resistencias visibles.\n5) ¿Hay alguna pauta de Elliott o señal tipo Wyckoff reconocible?\n6) Si NO hay nada claro, dilo: 'no hay setup'.\nNo me digas si comprar o vender; dame la lectura para que yo decida."
+        },
+        {
+          "type": "callout",
+          "title": "Obliga a Claude a no inventar",
+          "html": "Los modelos a veces \"alucinan\" niveles concretos que no están en la imagen. La frase <strong>\"solo con lo que se ve en la imagen, no inventes niveles\"</strong> y <strong>\"si no hay nada claro, di 'no hay setup'\"</strong> son tus dos seguros. Un buen análisis a veces es \"aquí no hay nada que operar\" — justo lo que Cava llama saber esperar."
+        },
+        {
+          "type": "h2",
+          "text": "Segunda opinión sobre TU lectura"
+        },
+        {
+          "type": "p",
+          "html": "Aún más potente que pedir un análisis en frío: haz tú la lectura primero y usa a Claude como <strong>revisor crítico</strong>. Así entrenas tu ojo en vez de delegarlo."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Revisor de tu análisis",
+          "text": "Esta es MI lectura del gráfico que te subo: [tu análisis].\nActúa como revisor crítico:\n- ¿Qué he interpretado bien?\n- ¿Qué se me ha escapado o he forzado?\n- ¿Mi conclusión es coherente con mi propio sistema (medias 10/55 + MACD)?\nSé directo aunque me lleves la contraria."
+        },
+        {
+          "type": "p",
+          "html": "Repite esto cada día con un par de gráficos y en unas semanas tu lectura y la de Claude convergerán: señal de que tu ojo técnico está madurando."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Checklist de lectura de gráfico",
+          "desc": "Los 6 pasos en orden Cava",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "Sistemas de Especulación — Elliott/Wyckoff",
+          "desc": "Pautas y señales de referencia",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompts de análisis",
+          "desc": "Lectura · Revisor crítico",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué se incluye en el prompt \"si no hay nada claro, di 'no hay setup'\"?",
+          "options": [
+            "Para que Claude siempre encuentre una operación.",
+            "Porque reconocer que no hay oportunidad es parte del método: saber esperar y no operar por operar.",
+            "Para acelerar la respuesta.",
+            "Porque Claude no sabe analizar gráficos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cava enseña que no operar también es una decisión; forzar un setup inexistente es de los errores más caros.",
+            "bad": "La idea es evitar inventar oportunidades: 'no hay setup' es una respuesta valiosa."
+          }
+        },
+        {
+          "q": "¿Cuál es la forma MÁS formativa de usar a Claude para analizar gráficos?",
+          "options": [
+            "Dejar que él analice todo y copiar su conclusión.",
+            "Hacer tú la lectura primero y usar a Claude como revisor crítico de tu análisis.",
+            "Pedirle el precio objetivo exacto.",
+            "Pedirle que opere por ti."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Usarlo como revisor entrena tu ojo técnico en lugar de atrofiarlo delegando.",
+            "bad": "Lo más formativo es analizar tú primero y que Claude critique; así aprendes en vez de delegar."
+          }
+        }
+      ]
+    },
+    "12.4": {
+      "videoTime": "00:00 / 20:15",
+      "body": [
+        {
+          "type": "p",
+          "html": "Aquí está el mayor valor del módulo. Cava repite que <strong>el enemigo es uno mismo</strong>: la operación que rompe el sistema casi siempre nace de una emoción — miedo a quedarse fuera, ganas de recuperar una pérdida, exceso de confianza tras ganar. Claude puede ser el guardián que se interpone entre tu impulso y el botón de comprar."
+        },
+        {
+          "type": "h2",
+          "text": "El semáforo pre-operación"
+        },
+        {
+          "type": "p",
+          "html": "Antes de CADA entrada, pásale la operación a este prompt. La regla es simple: si no es verde, no operas."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Semáforo pre-trade",
+          "text": "Soy yo otra vez. Quiero entrar en esta operación:\n- Activo / dirección: [largo en oro]\n- Motivo (mi señal): [precio sobre media 55 + MACD cruzó al alza]\n- Stop: [nivel]  ·  Riesgo: [% del capital]\n- Cómo me siento: [ansioso por recuperar la pérdida anterior]\n\nActúa como mi coach de disciplina, ESTRICTO. Revisa mi checklist:\n1) ¿Cumple TODAS mis reglas de entrada? (sí/no, una por una)\n2) ¿El stop y el riesgo están definidos y dentro de mi límite?\n3) ¿Detectas que estoy operando por emoción y no por señal?\nVeredicto: VERDE (cumple todo), ÁMBAR (falta algo) o ROJO (no operar). Si es rojo o ámbar, dime exactamente qué falla. No me consientas."
+        },
+        {
+          "type": "callout",
+          "title": "Combate la complacencia de la IA",
+          "html": "Por defecto, Claude tiende a darte la razón. Las palabras <strong>\"estricto\", \"no me consientas\" y \"dime qué falla\"</strong> invierten ese sesgo. Si quieres ir más lejos, pídele: <em>\"asume que estoy a punto de cometer un error y demuéstrame lo contrario\"</em>."
+        },
+        {
+          "type": "h2",
+          "text": "El diario del estado emocional"
+        },
+        {
+          "type": "p",
+          "html": "Incluir <em>\"cómo me siento\"</em> no es decorativo. Cava habla de la <strong>ecuanimidad estable</strong>: operar desde un ánimo sereno, ni eufórico ni hundido. Cuando escribes tu estado emocional y Claude lo conecta con la calidad de la operación, empiezas a ver el patrón: tus peores trades nacen de tus peores estados."
+        },
+        {
+          "type": "p",
+          "html": "Con el tiempo, el solo hecho de tener que justificarle la operación a un coach que no te consiente ya filtra la mitad de tus impulsos. Esa fricción es la disciplina."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Checklist pre-operación imprimible",
+          "desc": "Semáforo verde/ámbar/rojo",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Psicología",
+          "desc": "Ecuanimidad estable y disciplina",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt del semáforo pre-trade",
+          "desc": "Pégalo antes de cada entrada",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Para qué sirve incluir \"cómo me siento\" en el prompt pre-operación?",
+          "options": [
+            "Para que Claude te anime.",
+            "Para conectar tu estado emocional con la calidad de la operación y detectar trades nacidos del impulso (ecuanimidad estable).",
+            "Es irrelevante para el trading.",
+            "Para que Claude prediga el mercado mejor."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cava habla de la ecuanimidad estable: tus peores operaciones suelen nacer de tus peores estados emocionales.",
+            "bad": "El objetivo es vincular emoción y calidad de la operación, no recibir ánimos."
+          }
+        },
+        {
+          "q": "¿Cómo se contrarresta la tendencia de Claude a darte la razón?",
+          "options": [
+            "Confiando en que siempre acierta.",
+            "Pidiéndole explícitamente que sea estricto, que no te consienta y que te diga qué falla.",
+            "No se puede contrarrestar.",
+            "Pidiéndole que sea más amable."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Instrucciones como 'sé estricto' y 'no me consientas' invierten el sesgo de complacencia.",
+            "bad": "La clave es instruirlo para que sea crítico y estricto, no complaciente."
+          }
+        }
+      ]
+    },
+    "12.5": {
+      "videoTime": "00:00 / 22:40",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava manda llevar registro de todo: operaciones ganadoras y perdedoras consecutivas, pérdida máxima, qué reglas se incumplieron. La bitácora es el laboratorio donde el sistema mejora. Claude convierte ese registro de \"obligación aburrida\" en <strong>un analista personal que encuentra patrones que tú no ves</strong>."
+        },
+        {
+          "type": "h2",
+          "text": "Registra cada operación con la misma estructura"
+        },
+        {
+          "type": "p",
+          "html": "La clave es la consistencia: si cada entrada de la bitácora tiene los mismos campos, Claude puede analizarla. Usa esta plantilla por operación:"
+        },
+        {
+          "type": "prompt",
+          "label": "Plantilla · Entrada de bitácora",
+          "text": "Fecha | Activo | Dirección (largo/corto) | Setup (qué regla disparó la entrada) | Entrada | Stop | Salida | Resultado (€/% o R) | ¿Seguí mi sistema? (sí/no) | Estado emocional | Nota de 1 línea"
+        },
+        {
+          "type": "h2",
+          "text": "El análisis semanal"
+        },
+        {
+          "type": "p",
+          "html": "Cada fin de semana, pégale tus operaciones de la semana y pídele el informe. Aquí es donde aparece el oro:"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Informe semanal de bitácora",
+          "text": "Te pego mis operaciones de la semana (misma estructura cada fila):\n[pega aquí tu tabla]\n\nAnaliza como un coach de trading orientado a datos y dime:\n1) % de aciertos y resultado neto en R.\n2) Mi mejor setup y mi peor setup (por resultado).\n3) ¿Hay relación entre 'seguí mi sistema = no' y las pérdidas?\n4) ¿Hay relación entre mi estado emocional y los malos trades?\n5) ¿A qué hora / en qué activo lo hago mejor y peor?\n6) UNA sola cosa concreta para mejorar la semana que viene.\nSé honesto y específico, con números."
+        },
+        {
+          "type": "callout",
+          "title": "El dato que más duele y más enseña",
+          "html": "La pregunta 3 — <strong>¿pierdo más cuando NO sigo mi sistema?</strong> — suele tener una respuesta demoledora: la mayoría de las grandes pérdidas vienen de operaciones que rompieron las reglas. Ver ese número en frío, semana tras semana, es lo que de verdad construye la disciplina que Cava predica."
+        },
+        {
+          "type": "h2",
+          "text": "De los datos a la mejora del sistema"
+        },
+        {
+          "type": "p",
+          "html": "Si el informe revela que tu peor setup pierde sistemáticamente, tienes evidencia para <strong>retirarlo del sistema</strong> — no por intuición, sino por datos. Así el sistema evoluciona como manda Cava: midiendo, no improvisando."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Plantilla de bitácora (hoja de cálculo)",
+          "desc": "Campos listos para analizar con Claude",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Registro",
+          "desc": "Qué medir en tu operativa",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt de informe semanal",
+          "desc": "Tu analista personal de bitácora",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué es clave que cada entrada de la bitácora tenga la MISMA estructura de campos?",
+          "options": [
+            "Por estética.",
+            "Porque la consistencia permite que Claude detecte patrones y los analice de forma fiable.",
+            "Porque Cava lo prohíbe de otra forma.",
+            "No es importante."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Datos consistentes = análisis fiable. Sin estructura común, no hay patrones que extraer.",
+            "bad": "La estructura constante es lo que hace posible el análisis de patrones."
+          }
+        },
+        {
+          "q": "El análisis suele revelar que la mayoría de las grandes pérdidas vienen de:",
+          "options": [
+            "Seguir el sistema demasiado al pie de la letra.",
+            "Operaciones en las que se incumplieron las reglas del sistema.",
+            "Operar con stops demasiado ajustados.",
+            "Usar medias móviles."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Ver en frío que romper las reglas = pérdidas grandes es lo que construye la disciplina real.",
+            "bad": "El patrón habitual: las grandes pérdidas nacen de saltarse el sistema, no de cumplirlo."
+          }
+        }
+      ]
+    },
+    "12.6": {
+      "videoTime": "00:00 / 28:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cierras el curso con dos cosas: una <strong>biblioteca de prompts</strong> lista para usar con las técnicas de Cava, y tu <strong>proyecto final</strong>."
+        },
+        {
+          "type": "h2",
+          "text": "Biblioteca de prompts por técnica"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Tendencia (Dow + medias)",
+          "text": "Con el gráfico que te subo, clasifica la tendencia según Dow (máximos/mínimos crecientes o decrecientes) y según la posición y pendiente de las medias de 10 y 55. ¿Es figura de continuación o de agotamiento? Solo con lo que se ve."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Momento (MACD/RSI/estocástico)",
+          "text": "Interpreta el momento de este activo: ¿hay divergencias entre precio e indicador? ¿el MACD está sobre/bajo cero? ¿qué sugiere sobre la fuerza del movimiento actual? No me des señal de compra/venta, solo la lectura del momento."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Macro (ciclo presidencial + M2)",
+          "text": "Explícame en qué año del ciclo presidencial estadounidense estamos [año actual] y qué sesgo estacional implica según Cava. Recuérdame qué vigilar en la política monetaria (M2, FED/BCE/BoJ) para el clima de mercado. No predigas; dame el marco."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Gestión de riesgo",
+          "text": "Mi capital es [X] y arriesgo [1%] por operación. Para esta operación con entrada [E] y stop [S], calcula el tamaño de posición correcto y el riesgo en €. Avísame si el stop implica arriesgar más de mi límite."
+        },
+        {
+          "type": "callout",
+          "title": "Cómo se usa la biblioteca",
+          "html": "Empieza SIEMPRE pegando tu <strong>perfil de trader</strong> (lección 12.2) y luego el prompt de la técnica que necesites. El contexto es lo que convierte una respuesta genérica en una respuesta útil para TU operativa."
+        },
+        {
+          "type": "h2",
+          "text": "Proyecto final"
+        },
+        {
+          "type": "p",
+          "html": "Entrega un documento — construido con ayuda de Claude — que contenga:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Tu sistema completo:</strong> reglas de entrada, salida y stop, sin ambigüedad, y en qué mercado falla.",
+            "<strong>Un backtesting conceptual</strong> con su % de acierto estimado y racha máxima de pérdidas.",
+            "<strong>Tu plan de gestión de riesgo:</strong> riesgo por operación, riesgo diario y reglas de parada.",
+            "<strong>Tu checklist pre-operación</strong> (el semáforo) y tu plantilla de bitácora.",
+            "<strong>Una reflexión</strong> de cómo usarás a Claude como copiloto en tu rutina."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Criterio de aprobación",
+          "html": "El proyecto se aprueba si tu sistema es <strong>verificable</strong> (otra persona podría operarlo igual que tú leyendo tus reglas) y si tu gestión de riesgo está definida con números. Al aprobarlo, recibes el <strong>certificado verificable</strong> del curso."
+        },
+        {
+          "type": "p",
+          "html": "Has recorrido el método completo de Cava — del sistema y la psicología a Elliott, Wyckoff, los ciclos y el riesgo — y le has sumado algo que ningún libro tenía: un copiloto que te ayuda a aplicarlo con disciplina. Ahora el trabajo es el de siempre: aplicar tu sistema, una y otra vez, con paciencia. Buena especulación."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Biblioteca de prompts (completa)",
+          "desc": "Todas las técnicas de Cava + IA",
+          "icon": "list"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla del proyecto final",
+          "desc": "Estructura de entrega",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "Comunidad del curso",
+          "desc": "Comparte tu sistema y recibe feedback",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Con qué debe empezar SIEMPRE el uso de un prompt de la biblioteca?",
+          "options": [
+            "Con una predicción de precio.",
+            "Pegando tu 'perfil de trader' para dar contexto antes de la petición concreta.",
+            "Con una pregunta sobre criptomonedas.",
+            "Con nada en particular."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. El contexto (tu perfil) es lo que convierte una respuesta genérica en una útil para tu operativa.",
+            "bad": "Recuerda: el perfil de trader primero. Sin contexto, la respuesta es genérica."
+          }
+        },
+        {
+          "q": "¿Qué hace que el proyecto final se considere aprobado?",
+          "options": [
+            "Que el sistema garantice ganancias.",
+            "Que el sistema sea verificable (otro podría operarlo igual leyendo tus reglas) y que la gestión de riesgo esté definida con números.",
+            "Que tenga muchos indicadores.",
+            "Que prediga el mercado."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Un buen sistema es reproducible y con riesgo definido; ningún sistema garantiza ganancias.",
+            "bad": "La clave es que sea verificable y con riesgo cuantificado, no que prometa ganancias."
           }
         }
       ]
@@ -8343,7 +9123,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — BasicEnglish.org",
           "desc": "Fuente original del método Basic English de Charles K. Ogden y su adaptación al español.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         },
         {
           "kind": "doc",
@@ -8483,7 +9264,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — capítulo de pronunciación",
           "desc": "Referencia del método sobre los sonidos del inglés en BasicEnglish.org.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         }
       ],
       "quiz": [
@@ -8610,7 +9392,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — BasicEnglish.org",
           "desc": "Material de referencia del método para el alfabeto y la ortografía.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         }
       ],
       "quiz": [
@@ -22355,6 +23138,233 @@ window.NA_CONTENT = {
 };
 
 </script>
+<script>
+// Network Academy — Progreso del alumno, persistido en localStorage.
+// Vive fuera de data.js a propósito: data.js describe el CURSO (estático),
+// esto describe lo que ha hecho el ALUMNO (mutable). Antes el progreso estaba
+// hardcodeado en data.js (done/current) y por eso nunca cambiaba.
+//
+// Estructura guardada bajo "na.progress.v1":
+//   lessons[cid][lid] = timestamp de completado
+//   quizzes[cid][lid] = { chosen: [..], correct, total, passed, at }
+//   seconds[cid]      = segundos acumulados de estudio
+//   days              = ["YYYY-MM-DD", ...] días con actividad (para la racha)
+(function () {
+  const KEY = "na.progress.v1";
+  const PASS_RATIO = 0.7;
+
+  const listeners = new Set();
+
+  const blank = () => ({ lessons: {}, quizzes: {}, seconds: {}, days: [] });
+
+  function read() {
+    try {
+      const raw = window.localStorage.getItem(KEY);
+      if (!raw) return blank();
+      const parsed = JSON.parse(raw);
+      return Object.assign(blank(), parsed || {});
+    } catch (e) {
+      // Modo privado, cuota llena o JSON corrupto: seguimos en memoria.
+      return blank();
+    }
+  }
+
+  let state = read();
+
+  function persist() {
+    try {
+      window.localStorage.setItem(KEY, JSON.stringify(state));
+    } catch (e) {
+      /* sin persistencia disponible; la sesión sigue funcionando en memoria */
+    }
+  }
+
+  function notify() {
+    persist();
+    listeners.forEach((fn) => {
+      try { fn(); } catch (e) { /* un suscriptor roto no debe tumbar el resto */ }
+    });
+  }
+
+  const dayKey = (d) => {
+    const x = d || new Date();
+    const p = (n) => String(n).padStart(2, "0");
+    return `${x.getFullYear()}-${p(x.getMonth() + 1)}-${p(x.getDate())}`;
+  };
+
+  function touchDay() {
+    const k = dayKey();
+    if (!state.days.includes(k)) {
+      state.days.push(k);
+      state.days.sort();
+    }
+  }
+
+  const bucket = (map, cid) => (map[cid] = map[cid] || {});
+
+  function modulesFor(cid) {
+    const D = window.NA_DATA || {};
+    return (D.COURSE_MODULES && D.COURSE_MODULES[cid]) || [];
+  }
+
+  function flatLessons(cid) {
+    const out = [];
+    modulesFor(cid).forEach((m) => m.lessons.forEach((l) => out.push({ lesson: l, module: m })));
+    return out;
+  }
+
+  // Días consecutivos con actividad terminando hoy o ayer.
+  function streak() {
+    if (!state.days.length) return 0;
+    const set = new Set(state.days);
+    const cursor = new Date();
+    if (!set.has(dayKey(cursor))) {
+      cursor.setDate(cursor.getDate() - 1);
+      if (!set.has(dayKey(cursor))) return 0;
+    }
+    let n = 0;
+    while (set.has(dayKey(cursor))) {
+      n++;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+    return n;
+  }
+
+  const API = {
+    PASS_RATIO,
+    passThreshold: (total) => Math.ceil(total * PASS_RATIO),
+
+    /** Suscribe un callback a cualquier cambio de progreso. Devuelve el unsubscribe. */
+    subscribe(fn) {
+      listeners.add(fn);
+      return () => listeners.delete(fn);
+    },
+
+    isDone(cid, lid) {
+      return !!(state.lessons[cid] && state.lessons[cid][lid]);
+    },
+
+    markDone(cid, lid, done) {
+      const on = done === undefined ? true : !!done;
+      const b = bucket(state.lessons, cid);
+      if (on) {
+        if (!b[lid]) { b[lid] = Date.now(); touchDay(); }
+      } else if (b[lid]) {
+        delete b[lid];
+      }
+      notify();
+    },
+
+    toggleDone(cid, lid) {
+      API.markDone(cid, lid, !API.isDone(cid, lid));
+    },
+
+    quizResult(cid, lid) {
+      return (state.quizzes[cid] && state.quizzes[cid][lid]) || null;
+    },
+
+    /** Guarda el resultado de un quiz. chosen = índices elegidos por pregunta. */
+    setQuizResult(cid, lid, chosen, quiz) {
+      const total = quiz.length;
+      let correct = 0;
+      quiz.forEach((q, i) => { if (chosen[i] === q.correct) correct++; });
+      const passed = correct >= API.passThreshold(total);
+      bucket(state.quizzes, cid)[lid] = { chosen: chosen.slice(), correct, total, passed, at: Date.now() };
+      if (passed) {
+        const b = bucket(state.lessons, cid);
+        if (!b[lid]) b[lid] = Date.now();
+      }
+      touchDay();
+      notify();
+      return { correct, total, passed };
+    },
+
+    clearQuizResult(cid, lid) {
+      if (state.quizzes[cid]) delete state.quizzes[cid][lid];
+      notify();
+    },
+
+    /** Segundos de estudio acumulados (lo llama la vista de lección). */
+    addSeconds(cid, s) {
+      if (!s || s <= 0) return;
+      state.seconds[cid] = (state.seconds[cid] || 0) + s;
+      touchDay();
+      notify();
+    },
+
+    courseStats(cid) {
+      const flat = flatLessons(cid);
+      const done = flat.filter((x) => API.isDone(cid, x.lesson.id)).length;
+      const total = flat.length;
+      const quizzes = state.quizzes[cid] || {};
+      const quizzesPassed = Object.values(quizzes).filter((q) => q.passed).length;
+      const seconds = state.seconds[cid] || 0;
+      return {
+        done,
+        total,
+        remaining: total - done,
+        pct: total ? Math.round((done / total) * 100) : 0,
+        quizzesPassed,
+        quizzesTaken: Object.keys(quizzes).length,
+        seconds,
+        minutes: Math.round(seconds / 60),
+        streak: streak(),
+        started: done > 0
+      };
+    },
+
+    /** Primera lección sin completar: el destino natural de "Continuar". */
+    nextLessonId(cid) {
+      const flat = flatLessons(cid);
+      if (!flat.length) return null;
+      const pending = flat.find((x) => !API.isDone(cid, x.lesson.id));
+      return (pending || flat[flat.length - 1]).lesson.id;
+    },
+
+    isCourseFinished(cid) {
+      const flat = flatLessons(cid);
+      return flat.length > 0 && flat.every((x) => API.isDone(cid, x.lesson.id));
+    },
+
+    resetCourse(cid) {
+      delete state.lessons[cid];
+      delete state.quizzes[cid];
+      delete state.seconds[cid];
+      notify();
+    },
+
+    resetAll() {
+      state = blank();
+      notify();
+    },
+
+    /** Crudo, para depurar desde la consola. */
+    snapshot() {
+      return JSON.parse(JSON.stringify(state));
+    }
+  };
+
+  window.NA_PROGRESS = API;
+
+  /**
+   * Hook de React: devuelve las estadísticas de un curso y re-renderiza
+   * cuando cambia el progreso (desde cualquier componente).
+   */
+  window.useNAProgress = function useNAProgress(cid) {
+    const [, bump] = React.useState(0);
+    React.useEffect(() => API.subscribe(() => bump((n) => n + 1)), []);
+    return API.courseStats(cid);
+  };
+
+  /** Hook de React: ¿está completada esta lección concreta? */
+  window.useNADone = function useNADone(cid, lid) {
+    const [, bump] = React.useState(0);
+    React.useEffect(() => API.subscribe(() => bump((n) => n + 1)), []);
+    return API.isDone(cid, lid);
+  };
+})();
+
+</script>
 </head>
 <body>
 <div id="root"></div>
@@ -22967,6 +23977,7 @@ const Icon = ({ name, size = 18, stroke = 1.6 }) => {
       return (<svg {...props}><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>);
     case "list":
       return (<svg {...props}><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg>);
+    case "file-text":
     case "doc":
       return (<svg {...props}><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" /><path d="M14 3v6h6M8 13h8M8 17h5" /></svg>);
     case "audio":
@@ -22983,6 +23994,39 @@ const Icon = ({ name, size = 18, stroke = 1.6 }) => {
       return (<svg {...props}><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></svg>);
     case "shield":
       return (<svg {...props}><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" /></svg>);
+    // Iconos usados por los recursos de las lecciones. Faltaban todos: 'Icon'
+    // devuelve null cuando no reconoce el nombre, así que los recursos del curso
+    // de inglés salían con el hueco del icono vacío.
+    case "table":
+      return (<svg {...props}><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18M3 15h18M9 3v18M15 3v18" /></svg>);
+    case "zap":
+    case "bolt":
+      return (<svg {...props}><path d="M13 3 4 14h7l-1 7 9-11h-7z" /></svg>);
+    case "headphones":
+      return (<svg {...props}><path d="M4 14v-2a8 8 0 0 1 16 0v2" /><rect x="2" y="13" width="5" height="8" rx="1.5" /><rect x="17" y="13" width="5" height="8" rx="1.5" /></svg>);
+    case "mic":
+      return (<svg {...props}><rect x="9" y="2" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" /></svg>);
+    case "cloud":
+      return (<svg {...props}><path d="M17.5 19a4.5 4.5 0 0 0 .5-9 6 6 0 0 0-11.6 1.6A4 4 0 0 0 6.5 19z" /></svg>);
+    case "pencil":
+    case "edit":
+      return (<svg {...props}><path d="M12 20h9" /><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z" /></svg>);
+    case "image":
+      return (<svg {...props}><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-4.5-4.5L7 20" /></svg>);
+    case "calendar":
+      return (<svg {...props}><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M8 3v4M16 3v4M3 11h18" /></svg>);
+    case "layers":
+      return (<svg {...props}><path d="m12 3 9 5-9 5-9-5z" /><path d="m3 13 9 5 9-5" /></svg>);
+    case "sun":
+      return (<svg {...props}><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>);
+    case "scale":
+      return (<svg {...props}><path d="M12 3v18M7 21h10M4 7h16" /><path d="m4 7-2.5 6h5zM20 7l-2.5 6h5z" /></svg>);
+    case "ban":
+      return (<svg {...props}><circle cx="12" cy="12" r="9" /><path d="m5.6 5.6 12.8 12.8" /></svg>);
+    case "copy":
+      return (<svg {...props}><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></svg>);
+    case "x":
+      return (<svg {...props}><path d="M18 6 6 18M6 6l12 12" /></svg>);
     case "logo-n":
       return (<svg viewBox="0 0 24 24" width={s} height={s} fill="none"><path d="M6 5v14M6 5l12 14M18 5v14" stroke="white" strokeWidth="2.5" strokeLinecap="round" /></svg>);
     default:
@@ -23003,25 +24047,210 @@ const Logo = ({ onClick }) => (
   </div>
 );
 
-// ---------------- Header ----------------
-const Header = ({ navigate, current }) => (
-  <header className="na-header">
-    <div className="na-header-inner">
-      <Logo onClick={() => navigate("home")} />
-      <nav className="na-nav">
-        <a onClick={() => navigate("home")} style={{ color: current === "home" ? "var(--na-primary)" : undefined, fontWeight: current === "home" ? 700 : 500 }}>Cursos</a>
-        <a>Rutas</a>
-        <a>Empresas</a>
-        <a>Para ti</a>
-        <div className="na-search">
-          <Icon name="search" size={16} />
-          <input placeholder="Busca un libro, autor o tema…" />
-        </div>
-        <button className="na-btn na-btn-sm na-btn-ghost">Ingresar</button>
-        <button className="na-btn na-btn-sm na-btn-primary">Probar gratis</button>
-      </nav>
+// ---------------- Avisos ("próximamente") ----------------
+// Varias piezas de la interfaz prometían funciones que no existen (login, rutas,
+// certificados…). En vez de un enlace mudo, avisamos de forma explícita.
+const naNotify = (msg) => window.dispatchEvent(new CustomEvent("na:notify", { detail: msg }));
+window.naNotify = naNotify;
+
+const Toast = () => {
+  const [msg, setMsg] = React.useState(null);
+  React.useEffect(() => {
+    let timer = null;
+    const onNotify = (e) => {
+      setMsg(e.detail);
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(() => setMsg(null), 2800);
+    };
+    window.addEventListener("na:notify", onNotify);
+    return () => { window.removeEventListener("na:notify", onNotify); if (timer) clearTimeout(timer); };
+  }, []);
+  if (!msg) return null;
+  return (
+    <div className="na-toast" role="status" aria-live="polite">
+      <span className="ic"><Icon name="spark" size={15} /></span>
+      <span>{msg}</span>
     </div>
-  </header>
+  );
+};
+
+// ---------------- Búsqueda ----------------
+// Índice plano de cursos y lecciones, construido una sola vez y bajo demanda.
+// Incluye el texto de las lecciones: buscar "MACD" o "Elliott" encuentra las
+// lecciones que hablan del tema, no solo las que lo llevan en el título.
+let _searchIndex = null;
+
+const norm = (s) => (s == null ? "" : String(s)).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const stripTags = (s) => (s == null ? "" : String(s)).replace(/<[^>]*>/g, " ");
+
+function searchIndex() {
+  if (_searchIndex) return _searchIndex;
+  const D = window.NA_DATA || {};
+  const CONTENT = window.NA_CONTENT || {};
+  const items = [];
+
+  (D.COURSES || []).forEach((c) => items.push({
+    kind: "Curso", courseId: c.id, title: c.title,
+    sub: `${c.category} · ${c.modules} módulos · ${c.lessons} lecciones`,
+    title_n: norm(c.title), sub_n: norm(`${c.subtitle} ${c.category}`), body_n: ""
+  }));
+
+  Object.keys(D.COURSE_MODULES || {}).forEach((cid) => {
+    const course = (D.COURSES || []).find((c) => c.id === cid);
+    (D.COURSE_MODULES[cid] || []).forEach((m) => m.lessons.forEach((l) => {
+      const c = (CONTENT[cid] || {})[l.id] || {};
+      const bodyText = (c.body || [])
+        .map((b) => [b.text, b.html, (b.items || []).join(" ")].filter(Boolean).join(" "))
+        .join(" ");
+      items.push({
+        kind: "Lección", courseId: cid, lessonId: l.id, title: l.title,
+        sub: `${course ? course.title : cid} · Módulo ${m.n} · ${l.duration}`,
+        title_n: norm(l.title), sub_n: norm(l.desc), body_n: norm(stripTags(bodyText))
+      });
+    }));
+  });
+
+  _searchIndex = items;
+  return items;
+}
+
+function searchContent(query) {
+  const q = norm(query).trim();
+  if (q.length < 2) return [];
+  const words = q.split(/\s+/).filter(Boolean);
+  const scored = [];
+  searchIndex().forEach((it) => {
+    let score = 0;
+    for (const w of words) {
+      let s = 0;
+      if (it.title_n.includes(w)) s += 6 + (it.title_n.startsWith(w) ? 4 : 0);
+      if (it.sub_n.includes(w)) s += 3;
+      if (it.body_n && it.body_n.includes(w)) s += 1;
+      if (!s) return; // todas las palabras deben aparecer en algún campo
+      score += s;
+    }
+    scored.push({ it, score });
+  });
+  scored.sort((a, b) => b.score - a.score || a.it.title.localeCompare(b.it.title));
+  return scored.slice(0, 8).map((x) => x.it);
+}
+
+const SearchBox = ({ navigate }) => {
+  const [q, setQ] = React.useState("");
+  const [open, setOpen] = React.useState(false);
+  const [cursor, setCursor] = React.useState(0);
+  const wrap = React.useRef(null);
+
+  const results = React.useMemo(() => searchContent(q), [q]);
+
+  React.useEffect(() => {
+    const onDown = (e) => { if (wrap.current && !wrap.current.contains(e.target)) setOpen(false); };
+    document.addEventListener("mousedown", onDown);
+    return () => document.removeEventListener("mousedown", onDown);
+  }, []);
+
+  const go = (r) => {
+    if (!r) return;
+    if (r.kind === "Curso") navigate("course", r.courseId);
+    else navigate("lesson", r.courseId, r.lessonId);
+    setQ(""); setOpen(false); setCursor(0);
+  };
+
+  const onKey = (e) => {
+    if (e.key === "Escape") { setQ(""); setOpen(false); return; }
+    if (e.key === "ArrowDown") { e.preventDefault(); setOpen(true); setCursor((c) => Math.min(c + 1, results.length - 1)); return; }
+    if (e.key === "ArrowUp") { e.preventDefault(); setCursor((c) => Math.max(c - 1, 0)); return; }
+    if (e.key === "Enter") { e.preventDefault(); go(results[cursor]); }
+  };
+
+  return (
+    <div className="na-search" ref={wrap}>
+      <Icon name="search" size={16} />
+      <input
+        placeholder="Busca un tema, un módulo o una lección…"
+        value={q}
+        onChange={(e) => { setQ(e.target.value); setOpen(true); setCursor(0); }}
+        onFocus={() => setOpen(true)}
+        onKeyDown={onKey}
+        aria-label="Buscar en el catálogo"
+        role="combobox"
+        aria-expanded={open && results.length > 0}
+        aria-controls="na-search-results"
+      />
+      {q.length > 0 && (
+        <button className="na-search-clear" onClick={() => { setQ(""); setOpen(false); }} aria-label="Limpiar búsqueda">
+          <Icon name="x" size={13} stroke={2.2} />
+        </button>
+      )}
+      {open && q.trim().length >= 2 && (
+        <div className="na-search-results" id="na-search-results" role="listbox">
+          {results.length === 0 ? (
+            <div className="na-search-empty">Sin resultados para «{q}»</div>
+          ) : results.map((r, i) => (
+            <button
+              key={r.kind + (r.lessonId || r.courseId)}
+              role="option"
+              aria-selected={i === cursor}
+              className={"na-search-item" + (i === cursor ? " active" : "")}
+              onMouseEnter={() => setCursor(i)}
+              onClick={() => go(r)}
+            >
+              <span className="ic"><Icon name={r.kind === "Curso" ? "book" : "doc"} size={15} /></span>
+              <span className="txt">
+                <span className="ttl">{r.title}</span>
+                <span className="sub">{r.sub}</span>
+              </span>
+              <span className="tag">{r.kind}</span>
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
+// ---------------- Header ----------------
+// "Cursos" navega de verdad. Rutas, Empresas, Para ti, Ingresar y "Probar gratis"
+// no existen todavía: antes eran enlaces mudos; ahora lo dicen.
+const SOON = [
+  { label: "Rutas", what: "Las rutas de aprendizaje" },
+  { label: "Empresas", what: "El plan para empresas" },
+  { label: "Para ti", what: "Las recomendaciones personalizadas" }
+];
+
+const Header = ({ navigate, current }) => (
+  <>
+    {/* Aviso permanente de que esto es un prototipo: marca como marcadores de
+        posición los datos que no son reales (instructor, NIT, certificados,
+        comunidad, precios) para que nadie los tome por buenos. */}
+    <div className="na-demo-bar">
+      <span className="tag">Demo</span>
+      <span>
+        Prototipo interno. El nombre del instructor, el NIT, los certificados, la comunidad y los precios
+        son <strong>marcadores de posición</strong>: no hay cuentas ni cobros reales.
+      </span>
+    </div>
+    <header className="na-header">
+      <div className="na-header-inner">
+        <Logo onClick={() => navigate("home")} />
+        <nav className="na-nav">
+          <a onClick={() => navigate("home")} style={{ color: current === "home" ? "var(--na-primary)" : undefined, fontWeight: current === "home" ? 700 : 500 }}>Cursos</a>
+          {SOON.map((s) => (
+            <a key={s.label} className="na-soon" role="button" tabIndex={0} title="Próximamente"
+              onClick={() => naNotify(`${s.what} todavía no está disponible en esta demo.`)}
+              onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); naNotify(`${s.what} todavía no está disponible en esta demo.`); } }}>
+              {s.label}
+            </a>
+          ))}
+          <SearchBox navigate={navigate} />
+          <button className="na-btn na-btn-sm na-btn-ghost" title="Próximamente"
+            onClick={() => naNotify("El acceso con cuenta todavía no está disponible en esta demo.")}>Ingresar</button>
+          <button className="na-btn na-btn-sm na-btn-primary" title="Próximamente"
+            onClick={() => naNotify("El registro todavía no está disponible en esta demo.")}>Probar gratis</button>
+        </nav>
+      </div>
+    </header>
+  </>
 );
 
 // ---------------- Footer ----------------
@@ -23116,18 +24345,33 @@ const PageTag = ({ current, navigate }) => (
   </div>
 );
 
-Object.assign(window, { Icon, Logo, Header, Footer, BookCover, Progress, PageTag });
+Object.assign(window, { Icon, Logo, Header, Footer, BookCover, Progress, PageTag, Toast, SearchBox });
 
 </script>
 <script type="text/babel" data-presets="react">
 // Network Academy — Home / Landing
 const HomePage = ({ navigate }) => {
-  const { COURSES } = window.NA_DATA;
+  const { COURSES, COURSE_MODULES, DEFAULT_LESSON } = window.NA_DATA;
   const [filter, setFilter] = React.useState("Todos");
 
   const featured = COURSES[0];
   const cats = ["Todos", ...Array.from(new Set(COURSES.map(c => c.category)))];
   const visible = filter === "Todos" ? COURSES : COURSES.filter(c => c.category === filter);
+
+  // Cifras reales, calculadas del contenido en vez de escritas a mano.
+  const contentLessons = Object.values(window.NA_CONTENT || {})
+    .reduce((acc, mod) => acc + Object.keys(mod).length, 0);
+  const totalModules = COURSES.reduce((acc, c) => acc + c.modules, 0);
+  const totalBooks = COURSES.reduce((acc, c) => acc + c.books.length, 0);
+  const aiModules = COURSES.length; // cada curso cierra con un módulo de práctica con IA
+
+  const facts = [
+    { n: String(COURSES.length), l: "Cursos completos" },
+    { n: String(totalModules), l: "Módulos" },
+    { n: String(contentLessons), l: "Lecciones escritas" },
+    { n: String(totalBooks), l: "Libros de referencia" },
+    { n: String(aiModules), l: "Módulos de práctica con IA" }
+  ];
 
   return (
     <div data-screen-label="01 Home">
@@ -23135,7 +24379,7 @@ const HomePage = ({ navigate }) => {
       <section className="na-hero">
         <div className="na-hero-inner">
           <div>
-            <span className="na-eyebrow"><span className="dot"></span>Network Academy · Cohorte 2026</span>
+            <span className="na-eyebrow"><span className="dot"></span>Network Academy · Demo</span>
             <h1>
               El conocimiento de los <em>mejores libros</em>,
               <br />con un <span className="ul">copiloto de IA</span>.
@@ -23146,7 +24390,10 @@ const HomePage = ({ navigate }) => {
                 Ver el curso destacado
                 <Icon name="arrow-right" size={16} />
               </button>
-              <button className="na-btn na-btn-lg na-btn-ghost" onClick={() => navigate("lesson")}>Ver una lección</button>
+              <button className="na-btn na-btn-lg na-btn-ghost"
+                onClick={() => navigate("lesson", featured.id, DEFAULT_LESSON[featured.id])}>
+                Ver una lección
+              </button>
             </div>
             <div className="na-hero-meta">
               <div className="na-hero-meta-item">
@@ -23154,7 +24401,7 @@ const HomePage = ({ navigate }) => {
                 <span className="lbl">Cursos</span>
               </div>
               <div className="na-hero-meta-item">
-                <span className="num">{COURSES.reduce((a, c) => a + c.lessons, 0)}</span>
+                <span className="num">{contentLessons}</span>
                 <span className="lbl">Lecciones</span>
               </div>
               <div className="na-hero-meta-item">
@@ -23191,13 +24438,20 @@ const HomePage = ({ navigate }) => {
         </div>
       </section>
 
-      {/* Logos / trust strip */}
-      <section style={{ background: "white", borderTop: "1px solid var(--na-line)", borderBottom: "1px solid var(--na-line)" }}>
-        <div style={{ maxWidth: 1240, margin: "0 auto", padding: "26px 32px", display: "flex", alignItems: "center", gap: "40px" }}>
-          <span style={{ fontSize: 12, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--na-muted)", fontWeight: 600, whiteSpace: "nowrap" }}>Equipos que aprenden con nosotros</span>
-          <div style={{ display: "flex", gap: "44px", flex: 1, justifyContent: "space-around", alignItems: "center", flexWrap: "wrap" }}>
-            {["BANCOLOMBIA", "RAPPI", "GRUPO ARGOS", "ECOPETROL", "NEQUI", "BAVARIA"].map(n => (
-              <span key={n} style={{ fontWeight: 800, letterSpacing: "0.06em", color: "var(--na-muted)", fontSize: 15, opacity: 0.75 }}>{n}</span>
+      {/* Cifras del catálogo */}
+      {/* Antes aquí había una franja con BANCOLOMBIA, RAPPI, GRUPO ARGOS,
+          ECOPETROL, NEQUI y BAVARIA dando a entender que esas empresas son
+          clientes. Era falso y un uso indebido de marca, así que se sustituyó
+          por cifras que salen de los propios datos del catálogo. */}
+      <section className="na-factstrip-wrap">
+        <div className="na-factstrip">
+          <span className="lbl">El catálogo, en números</span>
+          <div className="items">
+            {facts.map(f => (
+              <div key={f.l} className="na-fact">
+                <span className="n">{f.n}</span>
+                <span className="l">{f.l}</span>
+              </div>
             ))}
           </div>
         </div>
@@ -23249,13 +24503,14 @@ const HomePage = ({ navigate }) => {
               <div className="num">02</div>
               <div className="icon"><Icon name="modules" size={18} /></div>
               <h3>Aprende por módulos</h3>
-              <p>Lecciones cortas en video y texto, fragmentos del libro original, ejercicios contextualizados y quizzes para fijar las ideas que importan.</p>
+              <p>Lecciones cortas en video y texto, fragmentos del libro original, ejercicios contextualizados y quizzes para fijar las ideas que importan. Tu avance se guarda solo.</p>
             </div>
             <div className="na-step">
               <div className="num">03</div>
               <div className="icon"><Icon name="certificate" size={18} /></div>
-              <h3>Obtén tu certificado</h3>
-              <p>Al terminar, recibes un certificado verificable de Network Academy. Compártelo en LinkedIn o súbelo al sistema de talento de tu empresa.</p>
+              <h3>Termina el curso</h3>
+              <p>Al completar las 12 lecciones de cada módulo, tu progreso queda registrado y puedes descargar cualquier lección en Markdown.</p>
+              <span className="na-step-soon">Certificado verificable · próximamente</span>
             </div>
           </div>
         </div>
@@ -23301,6 +24556,9 @@ const HomePage = ({ navigate }) => {
 const CourseCard = ({ course, onClick }) => {
   const lvl = course.level.toLowerCase().split(" ")[0];
   const c = course.book.cover;
+  // Progreso real del alumno en este curso (localStorage), no un número fijo.
+  const stats = window.useNAProgress(course.id);
+
   return (
     <button className="na-course-card" onClick={onClick}>
       <div className="cover" style={{ background: c.bg }}>
@@ -23332,6 +24590,12 @@ const CourseCard = ({ course, onClick }) => {
           <span className="sep">·</span>
           <span>{course.modules} módulos</span>
         </div>
+        {stats.started && (
+          <div className="na-card-progress">
+            <Progress value={stats.pct} accent={true} />
+            <span>{stats.pct}% · {stats.done} de {stats.total} lecciones</span>
+          </div>
+        )}
       </div>
     </button>
   );
@@ -23341,23 +24605,81 @@ window.HomePage = HomePage;
 
 </script>
 <script type="text/babel" data-presets="react">
-// Network Academy — Course Detail (Especulación Financiera)
+// Network Academy — Course Detail
+
+// Minutos -> "1 h 12 min" / "48 min"
+const fmtMinutes = (min) => {
+  if (!min) return "0 min";
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  return h ? `${h} h ${m} min` : `${m} min`;
+};
+
+// Reproductor del tráiler en una capa modal. Antes "Ver tráiler" no hacía nada.
+const VideoModal = ({ url, title, onClose }) => {
+  React.useEffect(() => {
+    const onKey = (e) => { if (e.key === "Escape") onClose(); };
+    document.addEventListener("keydown", onKey);
+    document.body.classList.add("na-modal-open");
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.classList.remove("na-modal-open");
+    };
+  }, [onClose]);
+
+  return (
+    <div className="na-modal" role="dialog" aria-modal="true" aria-label={`Tráiler: ${title}`} onClick={onClose}>
+      <div className="na-modal-box" onClick={(e) => e.stopPropagation()}>
+        <div className="na-modal-hd">
+          <div>
+            <div className="eyebrow">Tráiler del curso</div>
+            <strong>{title}</strong>
+          </div>
+          <button className="na-modal-close" onClick={onClose} aria-label="Cerrar tráiler">
+            <Icon name="x" size={16} stroke={2.2} />
+          </button>
+        </div>
+        <video src={url} controls autoPlay playsInline style={{ width: "100%", display: "block", background: "#000" }} />
+        <div className="na-modal-note">
+          Bienvenida del curso, presentada por <strong>Tatiana</strong>, un avatar generado con IA.
+          El video se engancha declarando <code>introVideo</code> en el curso, dentro de <code>data.js</code>.
+        </div>
+      </div>
+    </div>
+  );
+};
+
 const CoursePage = ({ navigate, courseId }) => {
   const { COURSES, COURSE_MODULES } = window.NA_DATA;
   const course = COURSES.find(c => c.id === courseId) || COURSES[0];
-  const modules = COURSE_MODULES[course.id] || [];
+  const cid = course.id;
+  const modules = COURSE_MODULES[cid] || [];
   const isClaudeModule = (m) => m.n === course.modules; // el último módulo es el de Claude
   const [open, setOpen] = React.useState({ 1: true });
   const [tab, setTab] = React.useState("temario");
+  const [trailer, setTrailer] = React.useState(null);
 
-  const completed = modules.reduce((acc, m) => acc + m.lessons.filter(l => l.done).length, 0);
-  const total = modules.reduce((acc, m) => acc + m.lessons.length, 0);
-  const pct = Math.round((completed / total) * 100);
+  const stats = window.useNAProgress(cid);
 
-  // Lección "en curso" (para el botón Continuar)
-  let curMod = null, curLesson = null;
-  modules.forEach(m => m.lessons.forEach(l => { if (l.current) { curMod = m; curLesson = l; } }));
-  if (!curMod) { curMod = modules[0]; curLesson = modules[0].lessons[0]; }
+  // Lección "en curso" real: la primera sin completar (antes era un `current: true`
+  // fijo en data.js, así que el botón siempre apuntaba al mismo sitio).
+  const continueId = window.NA_PROGRESS.nextLessonId(cid);
+  let curMod = modules[0];
+  let curLesson = modules[0] && modules[0].lessons[0];
+  modules.forEach(m => m.lessons.forEach(l => {
+    if (l.id === continueId) { curMod = m; curLesson = l; }
+  }));
+
+  const courseContent = (window.NA_CONTENT && window.NA_CONTENT[cid]) || {};
+  const totalQuizzes = Object.values(courseContent).filter(c => (c.quiz || []).length > 0).length;
+  // El tráiler es la BIENVENIDA DEL CURSO, declarada con `introVideo` en data.js.
+  // Antes caía al primer video de lección que hubiera, y eso hacía pasar un video
+  // de lección por tráiler del curso. Si no existe, el botón lo dice.
+  const trailerUrl = course.introVideo || null;
+
+  const completed = stats.done;
+  const total = stats.total;
+  const pct = stats.pct;
 
   return (
     <div data-screen-label="02 Course detail">
@@ -23366,7 +24688,7 @@ const CoursePage = ({ navigate, courseId }) => {
           <div className="na-breadcrumb">
             <a onClick={() => navigate("home")}>Cursos</a>
             <span className="sep">/</span>
-            <a>{course.category}</a>
+            <a onClick={() => navigate("home")}>{course.category}</a>
             <span className="sep">/</span>
             <span className="current">{course.title}</span>
           </div>
@@ -23400,11 +24722,15 @@ const CoursePage = ({ navigate, courseId }) => {
               </div>
 
               <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-                <button className="na-btn na-btn-lg na-btn-accent" onClick={() => navigate("lesson", curLesson.id)}>
-                  {completed > 0 ? `Continuar · módulo ${curMod.n}` : "Empezar el curso"}
+                <button className="na-btn na-btn-lg na-btn-accent" onClick={() => navigate("lesson", cid, curLesson.id)}>
+                  {stats.done === 0 ? "Empezar el curso"
+                    : (stats.done >= total ? "Repasar el curso" : `Continuar · módulo ${curMod.n}`)}
                   <Icon name="arrow-right" size={16} />
                 </button>
-                <button className="na-btn na-btn-lg na-btn-ghost" style={{ background: "rgba(255,255,255,0.08)", color: "white", borderColor: "rgba(255,255,255,0.2)" }}>
+                <button className="na-btn na-btn-lg na-btn-ghost" style={{ background: "rgba(255,255,255,0.08)", color: "white", borderColor: "rgba(255,255,255,0.2)" }}
+                  onClick={() => trailerUrl
+                    ? setTrailer(trailerUrl)
+                    : naNotify("La bienvenida de este curso todavía no está producida. Hay 39 videos planificados y 38 por grabar: mira `.content/guiones-video/`.")}>
                   <Icon name="play" size={14} /> Ver tráiler
                 </button>
               </div>
@@ -23459,7 +24785,7 @@ const CoursePage = ({ navigate, courseId }) => {
               <div className="na-accordion">
                 {modules.map(m => {
                   const isOpen = open[m.n];
-                  const done = m.lessons.filter(l => l.done).length;
+                  const done = m.lessons.filter(l => window.NA_PROGRESS.isDone(cid, l.id)).length;
                   const isClaude = isClaudeModule(m);
                   return (
                     <div key={m.n} className={"na-mod" + (isOpen ? " open" : "") + (isClaude ? " na-mod-claude" : "")}>
@@ -23475,22 +24801,26 @@ const CoursePage = ({ navigate, courseId }) => {
                       <div className="na-mod-body">
                         <div>
                           <ul>
-                            {m.lessons.map(l => (
-                              <li key={l.id} className={l.done ? "done" : (l.current ? "current" : "")}
-                                onClick={() => navigate("lesson", l.id)} style={{ cursor: "pointer" }}>
-                                <span className="ln-ic">
-                                  {l.done ? <Icon name="check" size={12} stroke={2.5} /> : (l.current ? <Icon name="play" size={10} /> : <span style={{ fontSize: 11, fontWeight: 600 }}>{l.id}</span>)}
-                                </span>
-                                <span className="ln-main">
-                                  <span className="ln-title">{l.title}</span>
-                                  {l.desc && <span className="ln-desc">{l.desc}</span>}
-                                </span>
-                                <span className="ln-meta">
-                                  {l.duration}
-                                  {l.current && <span className="badge"> · EN CURSO</span>}
-                                </span>
-                              </li>
-                            ))}
+                            {m.lessons.map(l => {
+                              const isDone = window.NA_PROGRESS.isDone(cid, l.id);
+                              const isCurrent = l.id === continueId && stats.done < total;
+                              return (
+                                <li key={l.id} className={isDone ? "done" : (isCurrent ? "current" : "")}
+                                  onClick={() => navigate("lesson", cid, l.id)} style={{ cursor: "pointer" }}>
+                                  <span className="ln-ic">
+                                    {isDone ? <Icon name="check" size={12} stroke={2.5} /> : (isCurrent ? <Icon name="play" size={10} /> : <span style={{ fontSize: 11, fontWeight: 600 }}>{l.id}</span>)}
+                                  </span>
+                                  <span className="ln-main">
+                                    <span className="ln-title">{l.title}</span>
+                                    {l.desc && <span className="ln-desc">{l.desc}</span>}
+                                  </span>
+                                  <span className="ln-meta">
+                                    {l.duration}
+                                    {isCurrent && <span className="badge"> · EN CURSO</span>}
+                                  </span>
+                                </li>
+                              );
+                            })}
                           </ul>
                         </div>
                       </div>
@@ -23514,15 +24844,29 @@ const CoursePage = ({ navigate, courseId }) => {
 
                 <h3 style={{ fontFamily: "var(--font-display)", fontWeight: 400, fontSize: 26, marginTop: 32 }}>Fuentes del curso</h3>
                 <div className="na-resources" style={{ marginTop: 14 }}>
-                  {course.sources.map((s, i) => (
-                    <div key={i} className="na-resource">
-                      <span className={"ic " + (s.kind === "book" ? "" : "blue")}><Icon name={s.kind === "book" ? "book" : "link"} size={20} /></span>
-                      <div>
-                        <div className="nm">{s.title}</div>
-                        <div className="ds">{s.desc}</div>
-                      </div>
-                    </div>
-                  ))}
+                  {course.sources.map((s, i) => {
+                    const contenido = (
+                      <React.Fragment>
+                        <span className={"ic " + (s.kind === "book" ? "" : "blue")}>
+                          <Icon name={s.kind === "book" ? "book" : (s.kind === "spark" ? "spark" : "link")} size={20} />
+                        </span>
+                        <div>
+                          <div className="nm">{s.title}</div>
+                          <div className="ds">{s.desc}</div>
+                        </div>
+                      </React.Fragment>
+                    );
+                    // Las fuentes con url verificada se abren en otra pestaña; el
+                    // resto son libros de referencia (no hay enlace que dar).
+                    return s.url ? (
+                      <a key={i} className="na-resource static" href={s.url} target="_blank" rel="noopener noreferrer">
+                        {contenido}
+                        <span className="dl"><Icon name="arrow-right" size={14} /></span>
+                      </a>
+                    ) : (
+                      <div key={i} className="na-resource static">{contenido}</div>
+                    );
+                  })}
                 </div>
               </div>
             </>
@@ -23545,18 +24889,17 @@ const CoursePage = ({ navigate, courseId }) => {
 
           {tab === "reviews" && (
             <>
-              <h2>Reseñas · 4.9 / 5</h2>
-              <p className="sub">Lo que dicen los primeros estudiantes del curso.</p>
-              {course.reviews.map(rv => (
-                <div key={rv.n} style={{ padding: "22px 0", borderTop: "1px solid var(--na-line)" }}>
-                  <div style={{ display: "flex", gap: 10, alignItems: "center", marginBottom: 8 }}>
-                    <strong>{rv.n}</strong>
-                    <span style={{ color: "var(--na-muted)", fontSize: 12 }}>· {rv.role}</span>
-                    <span style={{ marginLeft: "auto", color: "var(--na-accent)" }}>★★★★★</span>
-                  </div>
-                  <p style={{ margin: 0, color: "var(--na-ink-soft)", lineHeight: 1.6 }}>{rv.r}</p>
+              <h2>Reseñas</h2>
+              {/* Antes esta pestaña mostraba "4.9 / 5" y tres testimonios inventados
+                  con nombres y ciudades ficticios. Se retiraron por ser publicidad
+                  engañosa; aquí queda el estado vacío hasta tener reseñas reales. */}
+              <div className="na-empty">
+                <span className="ic"><Icon name="users" size={22} /></span>
+                <div>
+                  <strong>Todavía no hay reseñas verificadas</strong>
+                  <span>Este curso aún no tiene estudiantes que hayan terminado y dejado su opinión. Las reseñas se publicarán solo de cuentas reales, sin editar y con la nota media calculada a partir de ellas — no con una cifra fija.</span>
                 </div>
-              ))}
+              </div>
             </>
           )}
         </div>
@@ -23564,7 +24907,9 @@ const CoursePage = ({ navigate, courseId }) => {
         {/* RIGHT RAIL */}
         <div>
           <div className="na-rail-card">
-            <span style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--na-accent)", fontWeight: 700 }}>Estás inscrito</span>
+            <span style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--na-accent)", fontWeight: 700 }}>
+              {stats.done === 0 ? "Sin empezar" : (stats.done >= total ? "Curso terminado" : "En curso")}
+            </span>
             <h3 style={{ marginTop: 6 }}>Tu progreso</h3>
             <div className="pgrow">
               <span>{completed} de {total} lecciones</span>
@@ -23573,21 +24918,35 @@ const CoursePage = ({ navigate, courseId }) => {
             <Progress value={pct} accent={true} />
 
             <div className="breakdown">
-              <div className="row"><span className="ic"><Icon name="clock" size={16} /></span>Tiempo dedicado <span className="val">28 min</span></div>
-              <div className="row"><span className="ic"><Icon name="trophy" size={16} /></span>Quizzes aprobados <span className="val">0 / 12</span></div>
-              <div className="row"><span className="ic"><Icon name="spark" size={16} /></span>Racha actual <span className="val">1 día</span></div>
+              <div className="row"><span className="ic"><Icon name="clock" size={16} /></span>Tiempo dedicado <span className="val">{fmtMinutes(stats.minutes)}</span></div>
+              <div className="row"><span className="ic"><Icon name="trophy" size={16} /></span>Quizzes aprobados <span className="val">{stats.quizzesPassed} / {totalQuizzes}</span></div>
+              <div className="row"><span className="ic"><Icon name="spark" size={16} /></span>Racha actual <span className="val">{stats.streak === 1 ? "1 día" : `${stats.streak} días`}</span></div>
             </div>
 
-            <button className="na-btn na-btn-primary" style={{ width: "100%" }} onClick={() => navigate("lesson", curLesson.id)}>
-              Continuar — Módulo {curMod.n} · Lección {curLesson.id}
+            <button className="na-btn na-btn-primary" style={{ width: "100%" }} onClick={() => navigate("lesson", cid, curLesson.id)}>
+              {stats.done === 0 ? "Empezar" : (stats.done >= total ? "Repasar" : "Continuar")} — Módulo {curMod.n} · Lección {curLesson.id}
               <Icon name="arrow-right" size={14} />
             </button>
+
+            {(stats.done > 0 || stats.seconds > 0) && (
+              <button className="na-btn na-btn-sm na-btn-ghost na-reset"
+                onClick={() => {
+                  window.NA_PROGRESS.resetCourse(cid);
+                  naNotify("Progreso de este curso borrado. Empiezas de cero.");
+                }}>
+                Reiniciar mi progreso
+              </button>
+            )}
 
             <div className="includes" style={{ marginTop: 24 }}>
               <h4>Este curso incluye</h4>
               <div className="breakdown">
                 {course.includes.map((it, i) => (
-                  <div key={i} className="row"><span className="ic"><Icon name={it.icon} size={14} /></span>{it.text}</div>
+                  <div key={i} className="row">
+                    <span className="ic"><Icon name={it.icon} size={14} /></span>
+                    {it.text}
+                    {it.soon && <span className="na-soon-tag" title="Todavía no existe">próximamente</span>}
+                  </div>
                 ))}
               </div>
             </div>
@@ -23595,6 +24954,7 @@ const CoursePage = ({ navigate, courseId }) => {
         </div>
       </section>
 
+      {trailer && <VideoModal url={trailer} title={course.title} onClose={() => setTrailer(null)} />}
       <Footer />
     </div>
   );
@@ -23618,7 +24978,7 @@ const LessonVideo = ({ videoUrl, poster, lesson, videoTime }) => {
         <div className="play"><Icon name="play" size={28} /></div>
         <div className="video-meta">
           <span className="live-dot"></span>
-          <span>{lesson.done ? "Reanudar desde donde lo dejaste" : "Comenzar lección"}</span>
+          <span>Resumen en video · próximamente</span>
           <span className="time">{videoTime || lesson.duration}</span>
         </div>
       </div>
@@ -23639,19 +24999,78 @@ const LessonVideo = ({ videoUrl, poster, lesson, videoTime }) => {
         poster={poster || undefined}
         controls={playing}
         playsInline
+        preload="metadata"
         onClick={() => !playing && start()}
         style={{ width: "100%", height: "100%", objectFit: "cover", display: "block", background: "#000" }}
       />
+      {/* Aviso de transparencia: Tatiana es un avatar de IA, y decirlo no es
+          opcional (YouTube exige declarar el contenido sintético). */}
+      <span className="na-ai-badge" title="Tatiana es un avatar generado con IA. La app lo indica de forma explícita.">
+        <Icon name="spark" size={11} /> Avatar de IA
+      </span>
       {!playing && (
-        <button className="na-video-cover" onClick={start} aria-label="Reproducir resumen de la lección">
+        <button className="na-video-cover" onClick={start} aria-label="Reproducir el video de la lección">
           <span className="play"><Icon name="play" size={28} /></span>
           <span className="na-video-cover-meta">
             <span className="live-dot"></span>
-            <span>Resumen de la lección · con Tatiana</span>
+            <span>Video de la lección · con Tatiana</span>
             <span className="time">{videoTime || lesson.duration}</span>
           </span>
         </button>
       )}
+    </div>
+  );
+};
+
+// Bloque de prompt con botón "Copiar" que de verdad copia.
+// Antes era un <span> sin handler: no hacía absolutamente nada.
+const PromptBlock = ({ label, text, html }) => {
+  const [copied, setCopied] = React.useState(false);
+  const plain = text || stripTags(html || "");
+
+  const copy = () => {
+    const done = () => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    };
+    const legacy = () => {
+      // Fallback para orígenes sin permiso de portapapeles (p. ej. file://).
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = plain;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand("copy");
+        ta.remove();
+        if (ok) done();
+        else naNotify("Copia el prompt a mano: el navegador bloqueó el portapapeles.");
+      } catch (e) {
+        naNotify("Copia el prompt a mano: el navegador bloqueó el portapapeles.");
+      }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(plain).then(done).catch(legacy);
+    } else {
+      legacy();
+    }
+  };
+
+  return (
+    <div className="na-prompt">
+      <div className="na-prompt-hd">
+        <Icon name="spark" size={13} />
+        <span>{label || "Prompt para Claude"}</span>
+        <button className={"na-prompt-copy" + (copied ? " copied" : "")} onClick={copy}
+          aria-label="Copiar el prompt al portapapeles">
+          {copied ? "¡Copiado!" : "Copiar"}
+        </button>
+      </div>
+      {text
+        ? <pre>{text}</pre>
+        : <pre dangerouslySetInnerHTML={{ __html: html || "" }} />}
     </div>
   );
 };
@@ -23666,10 +25085,15 @@ const LessonBody = ({ blocks }) => {
           return b.html
             ? <p key={i} dangerouslySetInnerHTML={{ __html: b.html }} />
             : <p key={i}>{b.text}</p>;
+        // Las citas y los prompts traen el contenido en `text` en unos módulos y
+        // en `html` en otros. Leer solo `text` dejaba 31 citas y 2 prompts en
+        // blanco (curso de inglés). Ahora aceptamos las dos formas.
         if (b.type === "blockquote")
           return (
             <blockquote key={i}>
-              {b.text}
+              {b.html
+                ? <span dangerouslySetInnerHTML={{ __html: b.html }} />
+                : b.text}
               {b.cite && <cite>{b.cite}</cite>}
             </blockquote>
           );
@@ -23680,16 +25104,7 @@ const LessonBody = ({ blocks }) => {
             </ul>
           );
         if (b.type === "prompt")
-          return (
-            <div key={i} className="na-prompt">
-              <div className="na-prompt-hd">
-                <Icon name="spark" size={13} />
-                <span>{b.label || "Prompt para Claude"}</span>
-                <span className="na-prompt-copy">Copiar</span>
-              </div>
-              <pre>{b.text}</pre>
-            </div>
-          );
+          return <PromptBlock key={i} label={b.label} text={b.text} html={b.html} />;
         if (b.type === "callout")
           return (
             <div key={i} className="na-callout">
@@ -23722,27 +25137,137 @@ const resolveLesson = (modules, defaultId, lessonId) => {
   };
 };
 
+// ---------------- Descarga de la lección ----------------
+// Los recursos de las lecciones son marcadores de posición (no existen los PDF),
+// así que en vez de un ZIP vacío generamos de verdad un Markdown con todo el
+// contenido: texto, recursos listados y el quiz con su respuesta correcta.
+const toMarkdown = (course, mod, lesson, c) => {
+  const L = [];
+  L.push(`# ${lesson.title}`);
+  L.push("");
+  L.push(`**${course.title}** · Módulo ${mod.n} — ${mod.title} · Lección ${lesson.id} · ${lesson.duration}`);
+  L.push("");
+
+  (c.body || []).forEach((b) => {
+    if (b.type === "h2") { L.push("", `## ${b.text}`); }
+    else if (b.type === "p") { L.push("", stripTags(b.html || b.text || "").replace(/\s+/g, " ").trim()); }
+    else if (b.type === "blockquote") {
+      L.push("", `> ${stripTags(b.html || b.text || "").replace(/\s+/g, " ").trim()}`);
+      if (b.cite) L.push(`> — ${b.cite}`);
+    }
+    else if (b.type === "ul") { L.push(""); (b.items || []).forEach((it) => L.push(`- ${stripTags(it).trim()}`)); }
+    else if (b.type === "callout") {
+      L.push("", `> **${b.title || "Nota"}**`, `> ${stripTags(b.html || b.text || "").replace(/\s+/g, " ").trim()}`);
+    }
+    else if (b.type === "prompt") {
+      L.push("", `### ${b.label || "Prompt para Claude"}`, "", "```", (b.text || stripTags(b.html || "")).trim(), "```");
+    }
+  });
+
+  if ((c.resources || []).length) {
+    L.push("", "## Recursos de la lección");
+    c.resources.forEach((r) => L.push(`- **${r.title}** — ${r.desc}`));
+  }
+
+  if ((c.quiz || []).length) {
+    L.push("", "## Comprueba lo que aprendiste");
+    c.quiz.forEach((q, i) => {
+      L.push("", `${i + 1}. ${q.q}`);
+      q.options.forEach((o, j) => L.push(`   ${String.fromCharCode(65 + j)}) ${o}`));
+      L.push(`   _Respuesta correcta: ${String.fromCharCode(65 + q.correct)}_`);
+    });
+  }
+
+  L.push("", "---", `Descargado de Network Academy · ${new Date().toLocaleDateString("es-CO")}`);
+  return L.join("\n");
+};
+
+const downloadLesson = (course, mod, lesson, c) => {
+  try {
+    const md = toMarkdown(course, mod, lesson, c);
+    const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `NA ${lesson.id} - ${lesson.title}.md`.replace(/[\\/:*?"<>|]/g, "-");
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+    naNotify("Lección descargada en Markdown (texto, recursos y quiz).");
+  } catch (e) {
+    naNotify("No pude generar la descarga en este navegador.");
+  }
+};
+
+// ---------------- Fila de recurso ----------------
+// Un recurso con `url` es un enlace real y se abre en otra pestaña. Los que no la
+// tienen son marcadores de posición de la demo (no existe el PDF ni la plantilla),
+// así que lo dicen con una etiqueta en vez de fingir que se pueden descargar.
+const ResourceRow = ({ r }) => {
+  const contenido = (
+    <React.Fragment>
+      <span className={"ic " + (r.kind === "pdf" || r.kind === "doc" ? "" : "blue")}>
+        <Icon name={r.icon} size={20} />
+      </span>
+      <div>
+        <div className="nm">{r.title}</div>
+        <div className="ds">{r.desc}</div>
+      </div>
+    </React.Fragment>
+  );
+
+  if (r.url) {
+    return (
+      <a className="na-resource" href={r.url} target="_blank" rel="noopener noreferrer"
+        title={`Abrir en una pestaña nueva: ${r.url}`}>
+        {contenido}
+        <span className="dl"><Icon name="arrow-right" size={14} /></span>
+      </a>
+    );
+  }
+
+  return (
+    <button className="na-resource"
+      onClick={() => naNotify("Este recurso es un marcador de posición de la demo: todavía no existe el archivo. Usa «Descargar la lección en Markdown» para llevarte el contenido.")}>
+      {contenido}
+      <span className="na-soon-tag">próximamente</span>
+    </button>
+  );
+};
+
 const LessonPage = ({ navigate, courseId, lessonId }) => {
   const { COURSES, COURSE_MODULES, DEFAULT_LESSON } = window.NA_DATA;
   const cid = courseId || "especulacion-cava";
   const course = COURSES.find(c => c.id === cid) || COURSES[0];
   const modules = COURSE_MODULES[cid] || [];
   const { lesson, module, prev, next } = resolveLesson(modules, DEFAULT_LESSON[cid], lessonId);
-  // El contenido puede venir inline en la lección o desde el mapa NA_CONTENT[curso][id] (content.js)
+  // El contenido viene del mapa NA_CONTENT[curso][id] que genera .content/build.py
   const courseContent = (window.NA_CONTENT && window.NA_CONTENT[cid]) || {};
-  const c = lesson.content || courseContent[lesson.id] || {};
+  const c = courseContent[lesson.id] || lesson.content || {};
   const isLastModule = module.n === (modules[modules.length - 1] && modules[modules.length - 1].n);
   const hasContent = !!c.body;
   const resources = c.resources || [];
   const quiz = c.quiz || [];
 
+  const done = window.useNADone(cid, lesson.id);
+  const finished = window.NA_PROGRESS.isCourseFinished(cid);
+
+  // Tiempo de estudio: cuenta solo mientras la pestaña está visible.
+  React.useEffect(() => {
+    const iv = setInterval(() => {
+      if (!document.hidden) window.NA_PROGRESS.addSeconds(cid, 15);
+    }, 15000);
+    return () => clearInterval(iv);
+  }, [cid, lesson.id]);
+
   return (
     <div data-screen-label="03 Lesson">
       <div className="na-lesson">
-        <LessonSidebar navigate={navigate} course={course} modules={modules} currentId={lesson.id} />
+        <LessonSidebar navigate={navigate} course={course} modules={modules} currentId={lesson.id} courseId={cid} />
         <main className="na-lesson-main">
           <div className="na-lesson-crumb">
-            <a onClick={() => navigate("course")} style={{ cursor: "pointer" }}>{course.title}</a>
+            <a onClick={() => navigate("course", cid)} style={{ cursor: "pointer" }}>{course.title}</a>
             <Icon name="chevron-right" size={12} />
             <span>Módulo {module.n} · {module.title}</span>
             <Icon name="chevron-right" size={12} />
@@ -23753,6 +25278,7 @@ const LessonPage = ({ navigate, courseId, lessonId }) => {
           <div className="na-lesson-meta">
             <span className="item"><Icon name="clock" size={14} /> {lesson.duration}</span>
             <span className="item"><Icon name="play" size={12} /> Video + lectura</span>
+            {done && <span className="item done"><Icon name="check" size={14} stroke={3} /> Completada</span>}
             {isLastModule && <span className="item" style={{ color: "var(--na-accent)", fontWeight: 600 }}><Icon name="spark" size={14} /> Con Claude</span>}
           </div>
 
@@ -23770,8 +25296,8 @@ const LessonPage = ({ navigate, courseId, lessonId }) => {
               <div className="na-callout">
                 <span className="na-callout-ic"><Icon name="lightning" size={16} /></span>
                 <div>
-                  <strong>Lección en preparación</strong>
-                  <span>El contenido a fondo de esta lección se publicará próximamente. El módulo 1 y el módulo 12 (Tradear con Claude) ya están desarrollados — empieza por ahí.</span>
+                  <strong>Esta lección todavía no tiene contenido</strong>
+                  <span>El temario la declara, pero falta su texto en <code>.content/</code>. El validador del build (<code>python .content/build.py --strict</code>) lo reporta como error.</span>
                 </div>
               </div>
             </article>
@@ -23780,30 +25306,24 @@ const LessonPage = ({ navigate, courseId, lessonId }) => {
           {/* Resources */}
           {resources.length > 0 && (
             <div style={{ marginTop: 40 }}>
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 18 }}>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 18, gap: 16, flexWrap: "wrap" }}>
                 <div>
                   <span style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--na-muted)", fontWeight: 600 }}>Recursos de la lección</span>
                   <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 400, fontSize: 30, margin: "6px 0 0" }}>Llévalos contigo</h2>
                 </div>
-                <a style={{ fontSize: 13, color: "var(--na-primary)", fontWeight: 600, cursor: "pointer" }}>Descargar todo (ZIP) ↓</a>
+                <button className="na-btn na-btn-sm na-btn-ghost" onClick={() => downloadLesson(course, module, lesson, c)}>
+                  Descargar la lección en Markdown <Icon name="download" size={14} />
+                </button>
               </div>
               <div className="na-resources">
-                {resources.map((r, i) => (
-                  <div key={i} className="na-resource">
-                    <span className={"ic " + (r.kind === "pdf" || r.kind === "doc" ? "" : "blue")}><Icon name={r.icon} size={20} /></span>
-                    <div>
-                      <div className="nm">{r.title}</div>
-                      <div className="ds">{r.desc}</div>
-                    </div>
-                    <span className="dl"><Icon name="download" size={14} /></span>
-                  </div>
-                ))}
+                {resources.map((r, i) => <ResourceRow key={i} r={r} />)}
               </div>
             </div>
           )}
 
           {/* QUIZ + navegación */}
-          <Quiz quiz={quiz} prev={prev} next={next} navigate={navigate} />
+          <Quiz quiz={quiz} prev={prev} next={next} navigate={navigate} courseId={cid} lessonId={lesson.id}
+            finished={finished} />
         </main>
       </div>
     </div>
@@ -23811,18 +25331,15 @@ const LessonPage = ({ navigate, courseId, lessonId }) => {
 };
 
 // ---------------- Sidebar ----------------
-const LessonSidebar = ({ navigate, course, modules, currentId }) => {
-  const done = modules.reduce((a, m) => a + m.lessons.filter(l => l.done).length, 0);
-  const total = modules.reduce((a, m) => a + m.lessons.length, 0);
-  const pct = Math.round((done / total) * 100);
-  const remaining = total - done;
+const LessonSidebar = ({ navigate, course, modules, currentId, courseId }) => {
+  const stats = window.useNAProgress(courseId);
   return (
     <aside className="na-lesson-sidebar">
       <div className="crs-hd">
-        <span className="back" onClick={() => navigate("course")}><Icon name="arrow-left" size={12} stroke={2.5} /> Volver al curso</span>
+        <span className="back" onClick={() => navigate("course", courseId)}><Icon name="arrow-left" size={12} stroke={2.5} /> Volver al curso</span>
         <div className="ttl">{course.title}</div>
-        <div className="meta-row"><strong>{pct}%</strong>&nbsp;completado · {remaining} lecciones restantes</div>
-        <Progress value={pct} accent={true} />
+        <div className="meta-row"><strong>{stats.pct}%</strong>&nbsp;completado · {stats.remaining} lecciones restantes</div>
+        <Progress value={stats.pct} accent={true} />
       </div>
       <div className="modlist">
         {modules.map(m => {
@@ -23836,17 +25353,20 @@ const LessonSidebar = ({ navigate, course, modules, currentId }) => {
               </div>
               <div className="mt">{m.title}</div>
               <ul>
-                {m.lessons.map(l => (
-                  <li key={l.id} className={l.id === currentId ? "current" : (l.done ? "done" : "")}
-                    onClick={() => navigate("lesson", l.id)} style={{ cursor: "pointer" }}>
-                    <span className="ic">
-                      {l.done ? <Icon name="check" size={11} stroke={3} /> :
-                       (l.id === currentId ? <Icon name="play" size={9} /> : null)}
-                    </span>
-                    <span className="lt">{l.title}</span>
-                    <span style={{ fontSize: 11, color: "var(--na-muted)", flex: "none" }}>{l.duration}</span>
-                  </li>
-                ))}
+                {m.lessons.map(l => {
+                  const isDone = window.NA_PROGRESS.isDone(courseId, l.id);
+                  return (
+                    <li key={l.id} className={l.id === currentId ? "current" : (isDone ? "done" : "")}
+                      onClick={() => navigate("lesson", courseId, l.id)} style={{ cursor: "pointer" }}>
+                      <span className="ic">
+                        {isDone ? <Icon name="check" size={11} stroke={3} /> :
+                         (l.id === currentId ? <Icon name="play" size={9} /> : null)}
+                      </span>
+                      <span className="lt">{l.title}</span>
+                      <span style={{ fontSize: 11, color: "var(--na-muted)", flex: "none" }}>{l.duration}</span>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           );
@@ -23856,34 +25376,76 @@ const LessonSidebar = ({ navigate, course, modules, currentId }) => {
   );
 };
 
+// ---------------- Barra de navegación entre lecciones ----------------
+const NextBar = ({ prev, next, navigate, courseId, gate, gateMsg }) => (
+  <div className="na-next-bar">
+    <div className="prev" onClick={() => prev ? navigate("lesson", courseId, prev.id) : navigate("course", courseId)}>
+      <div className="lbl">Anterior</div>
+      <div className="ttl">{prev ? prev.title : "Volver al curso"}</div>
+    </div>
+    <button className="na-btn na-btn-lg na-btn-accent" disabled={!next || gate} style={{ opacity: (!next || gate) ? 0.55 : 1 }}
+      title={gate ? gateMsg : undefined}
+      onClick={() => !gate && next && navigate("lesson", courseId, next.id)}>
+      {next ? "Siguiente lección" : "Última lección del curso"} <Icon name="arrow-right" size={14} />
+    </button>
+    <div className="next" onClick={() => next && navigate("lesson", courseId, next.id)} style={{ visibility: next ? "visible" : "hidden" }}>
+      <div className="lbl">Siguiente · {next ? next.id : ""}</div>
+      <div className="ttl">{next ? next.title : ""}</div>
+    </div>
+  </div>
+);
+
 // ---------------- Quiz ----------------
-const Quiz = ({ quiz, prev, next, navigate }) => {
-  const [answers, setAnswers] = React.useState({}); // index -> chosen
+const Quiz = ({ quiz, prev, next, navigate, courseId, lessonId, finished }) => {
   const total = quiz.length;
+  const stored = window.NA_PROGRESS.quizResult(courseId, lessonId);
+
+  // Si ya contestó el quiz, se recupera tal cual: antes se perdía al recargar.
+  const [answers, setAnswers] = React.useState(() => {
+    if (!stored || !stored.chosen) return {};
+    const o = {};
+    stored.chosen.forEach((v, i) => { if (v !== null && v !== undefined) o[i] = v; });
+    return o;
+  });
+
   const answered = Object.keys(answers).length;
-  const correct = Object.entries(answers).filter(([i, c]) => quiz[+i].correct === c).length;
+  const correct = Object.entries(answers).filter(([i, c]) => quiz[+i] && quiz[+i].correct === c).length;
   const allAnswered = total > 0 && answered === total;
+  const passed = allAnswered && correct >= window.NA_PROGRESS.passThreshold(total);
+  const done = window.useNADone(courseId, lessonId);
 
   const pick = (qi, oi) => {
-    if (answers[qi] !== undefined) return; // locked
-    setAnswers({ ...answers, [qi]: oi });
+    if (answers[qi] !== undefined) return; // bloqueado una vez respondida
+    const nextAnswers = { ...answers, [qi]: oi };
+    setAnswers(nextAnswers);
+    if (Object.keys(nextAnswers).length === total) {
+      const chosen = quiz.map((_, i) => (nextAnswers[i] === undefined ? null : nextAnswers[i]));
+      const res = window.NA_PROGRESS.setQuizResult(courseId, lessonId, chosen, quiz);
+      if (res.passed) naNotify(`¡Aprobaste! ${res.correct}/${res.total} correctas. Lección ${lessonId} marcada como completada.`);
+    }
+  };
+
+  const reset = () => {
+    setAnswers({});
+    window.NA_PROGRESS.clearQuizResult(courseId, lessonId);
+    window.NA_PROGRESS.markDone(courseId, lessonId, false);
   };
 
   if (total === 0) {
     return (
-      <div className="na-next-bar" style={{ marginTop: 40 }}>
-        <div className="prev" onClick={() => prev && navigate("lesson", prev.id)} style={{ visibility: prev ? "visible" : "hidden" }}>
-          <div className="lbl">Anterior</div>
-          <div className="ttl">{prev ? prev.title : ""}</div>
+      <div style={{ marginTop: 40 }}>
+        <div className="na-lesson-complete">
+          <div>
+            <strong>{done ? "Lección completada" : "¿Terminaste esta lección?"}</strong>
+            <span>Esta lección no tiene quiz. Marca el avance a mano para que quede en tu progreso.</span>
+          </div>
+          <button className={"na-btn na-btn-sm " + (done ? "na-btn-ghost" : "na-btn-primary")}
+            onClick={() => window.NA_PROGRESS.toggleDone(courseId, lessonId)}>
+            {done ? "Marcar como pendiente" : "Marcar como completada"}
+            {!done && <Icon name="check" size={14} stroke={2.5} />}
+          </button>
         </div>
-        <button className="na-btn na-btn-lg na-btn-accent" disabled={!next} style={{ opacity: next ? 1 : 0.55 }}
-          onClick={() => next && navigate("lesson", next.id)}>
-          Siguiente lección <Icon name="arrow-right" size={14} />
-        </button>
-        <div className="next" onClick={() => next && navigate("lesson", next.id)} style={{ visibility: next ? "visible" : "hidden" }}>
-          <div className="lbl">Siguiente · {next ? next.id : ""}</div>
-          <div className="ttl">{next ? next.title : ""}</div>
-        </div>
+        <NextBar prev={prev} next={next} navigate={navigate} courseId={courseId} />
       </div>
     );
   }
@@ -23897,11 +25459,11 @@ const Quiz = ({ quiz, prev, next, navigate }) => {
           <h2>Comprueba lo que aprendiste</h2>
         </div>
       </div>
-      <p className="sub">Responde en orden. Necesitas {Math.ceil(total * 0.7)} de {total} para marcar la lección como completada.</p>
+      <p className="sub">Responde en orden. Necesitas {window.NA_PROGRESS.passThreshold(total)} de {total} para marcar la lección como completada.</p>
 
       {quiz.map((q, qi) => {
         const chosen = answers[qi];
-        const answered = chosen !== undefined;
+        const isAnswered = chosen !== undefined;
         return (
           <div key={qi} className="na-question">
             <div className="qn">Pregunta {qi + 1} de {total}</div>
@@ -23909,22 +25471,22 @@ const Quiz = ({ quiz, prev, next, navigate }) => {
             <div className="na-options">
               {q.options.map((opt, oi) => {
                 let cls = "na-option";
-                if (answered) {
+                if (isAnswered) {
                   cls += " locked";
                   if (oi === q.correct) cls += " correct";
                   else if (oi === chosen) cls += " wrong";
-                } else if (chosen === oi) cls += " selected";
+                }
                 return (
-                  <button key={oi} className={cls} onClick={() => pick(qi, oi)}>
+                  <button key={oi} className={cls} onClick={() => pick(qi, oi)} disabled={isAnswered}>
                     <span className="marker">{String.fromCharCode(65 + oi)}</span>
                     <span className="ot">{opt}</span>
-                    {answered && oi === q.correct && <span className="badge-right">Correcta</span>}
-                    {answered && oi === chosen && oi !== q.correct && <span className="badge-right">Tu respuesta</span>}
+                    {isAnswered && oi === q.correct && <span className="badge-right">Correcta</span>}
+                    {isAnswered && oi === chosen && oi !== q.correct && <span className="badge-right">Tu respuesta</span>}
                   </button>
                 );
               })}
             </div>
-            {answered && (
+            {isAnswered && q.feedback && (
               <div className={"na-feedback " + (chosen === q.correct ? "good" : "bad")}>
                 {chosen === q.correct ? q.feedback.good : q.feedback.bad}
               </div>
@@ -23936,33 +25498,28 @@ const Quiz = ({ quiz, prev, next, navigate }) => {
       <div className="na-quiz-footer">
         <div className="score">
           {allAnswered ? (
-            <span><em>{correct}/{total}</em> respuestas correctas · {correct >= Math.ceil(total * 0.7) ? "¡Aprobaste!" : "Casi · revisa los recursos"}</span>
+            <span><em>{correct}/{total}</em> respuestas correctas · {passed ? "¡Aprobaste!" : "Casi · revisa los recursos"}</span>
           ) : (
             <span style={{ color: "var(--na-muted)", fontWeight: 500 }}>{answered}/{total} preguntas respondidas</span>
           )}
         </div>
-        {allAnswered && (
-          <button className="na-btn na-btn-primary" onClick={() => setAnswers({})}>
-            Reiniciar quiz
-          </button>
+        {answered > 0 && (
+          <button className="na-btn na-btn-ghost na-btn-sm" onClick={reset}>Reiniciar quiz</button>
         )}
       </div>
 
-      {/* Next bar */}
-      <div className="na-next-bar">
-        <div className="prev" onClick={() => prev ? navigate("lesson", prev.id) : navigate("course")}>
-          <div className="lbl">Anterior</div>
-          <div className="ttl">{prev ? prev.title : "Volver al curso"}</div>
+      {passed && finished && (
+        <div className="na-callout" style={{ marginTop: 22 }}>
+          <span className="na-callout-ic"><Icon name="trophy" size={16} /></span>
+          <div>
+            <strong>Terminaste el curso completo</strong>
+            <span>Los 12 módulos quedaron en tu progreso. El certificado verificable todavía no existe en esta demo.</span>
+          </div>
         </div>
-        <button className="na-btn na-btn-lg na-btn-accent" disabled={!allAnswered || !next} style={{ opacity: allAnswered && next ? 1 : 0.55 }}
-          onClick={() => allAnswered && next && navigate("lesson", next.id)}>
-          Siguiente lección <Icon name="arrow-right" size={14} />
-        </button>
-        <div className="next" onClick={() => next && navigate("lesson", next.id)} style={{ visibility: next ? "visible" : "hidden" }}>
-          <div className="lbl">Siguiente · {next ? next.id : ""}</div>
-          <div className="ttl">{next ? next.title : ""}</div>
-        </div>
-      </div>
+      )}
+
+      <NextBar prev={prev} next={next} navigate={navigate} courseId={courseId}
+        gate={!allAnswered} gateMsg="Responde el quiz para desbloquear la siguiente lección" />
     </div>
   );
 };
@@ -23986,10 +25543,53 @@ const FONT_CHOICES = {
   "Manrope (sans, bold)": { family: "'Manrope', sans-serif", weight: 700 }
 };
 
+// ---------------- Rutas ----------------
+// Antes el hash guardaba solo la página (#home / #course / #lesson), así que no
+// se podía compartir un enlace a una lección concreta y el botón "atrás" del
+// navegador no hacía nada. Ahora la URL lleva curso y lección:
+//   #/                                      -> home
+//   #/curso/<courseId>                      -> curso
+//   #/curso/<courseId>/leccion/<lessonId>   -> lección
+const routeToHash = (page, courseId, lessonId) => {
+  if (page === "course") return `#/curso/${encodeURIComponent(courseId)}`;
+  if (page === "lesson") return `#/curso/${encodeURIComponent(courseId)}/leccion/${encodeURIComponent(lessonId)}`;
+  return "#/";
+};
+
+const parseHash = (raw, fallbackCourseId) => {
+  const h = decodeURIComponent((raw || "").replace(/^#/, "")).trim();
+  // Enlaces antiguos: se siguen aceptando para no romper nada guardado.
+  if (h === "" || h === "/" || h === "home") return { page: "home", courseId: null, lessonId: null };
+  if (h === "course") return { page: "course", courseId: fallbackCourseId, lessonId: null };
+  if (h === "lesson") return { page: "lesson", courseId: fallbackCourseId, lessonId: null };
+
+  const partes = h.split("/").filter(Boolean);
+  if (partes[0] === "curso" && partes[1]) {
+    if (partes[2] === "leccion" && partes[3]) {
+      return { page: "lesson", courseId: partes[1], lessonId: partes[3] };
+    }
+    return { page: "course", courseId: partes[1], lessonId: null };
+  }
+  return { page: "home", courseId: null, lessonId: null };
+};
+
 const App = () => {
-  const [page, setPage] = React.useState("home");
-  const [courseId, setCourseId] = React.useState("especulacion-cava");
-  const [lessonId, setLessonId] = React.useState(null);
+  const { COURSES, DEFAULT_LESSON } = window.NA_DATA;
+  const isCourse = (id) => !!id && COURSES.some(c => c.id === id);
+
+  // Estado inicial derivado de la URL, para que un enlace directo funcione.
+  const initial = React.useMemo(() => {
+    const r = parseHash(window.location.hash, COURSES[0].id);
+    return {
+      page: r.page,
+      courseId: isCourse(r.courseId) ? r.courseId : COURSES[0].id,
+      lessonId: r.lessonId
+    };
+  }, []);
+
+  const [page, setPage] = React.useState(initial.page);
+  const [courseId, setCourseId] = React.useState(initial.courseId);
+  const [lessonId, setLessonId] = React.useState(initial.lessonId);
   const [t, setTweak] = window.useTweaks ? window.useTweaks(TWEAK_DEFAULTS) : [TWEAK_DEFAULTS, () => {}];
 
   // Apply tweaks live
@@ -24007,21 +25607,40 @@ const App = () => {
     else document.body.classList.remove("dense");
   }, [t]);
 
-  const navigate = (p, id) => {
-    if (p === "course" && id) { setCourseId(id); setLessonId(null); }
-    if (p === "lesson" && id) setLessonId(id);
+  const navigate = (p, id, sub) => {
+    let cid = courseId;
+    let lid = lessonId;
+    if (p === "course" && id) { cid = isCourse(id) ? id : cid; lid = null; }
+    if (p === "lesson") {
+      if (sub !== undefined) { cid = isCourse(id) ? id : cid; lid = sub; }
+      else if (id) lid = id;
+    }
+    setCourseId(cid);
+    setLessonId(lid);
     setPage(p);
+    // pushState (no location.hash) para que "atrás" vuelva a la vista anterior
+    // sin disparar un hashchange que reescriba el estado a mitad de camino.
+    const target = routeToHash(p, cid, p === "lesson" ? (lid || DEFAULT_LESSON[cid]) : null);
+    if (window.location.hash !== target) window.history.pushState(null, "", target);
     window.scrollTo({ top: 0, behavior: "instant" });
   };
 
-  // Sync to hash for direct linking
+  // Botón atrás/adelante y edición manual de la URL.
   React.useEffect(() => {
-    const h = window.location.hash.replace("#", "");
-    if (["home", "course", "lesson"].includes(h)) setPage(h);
-  }, []);
-  React.useEffect(() => {
-    window.location.hash = page;
-  }, [page]);
+    const onPop = () => {
+      const r = parseHash(window.location.hash, courseId);
+      setPage(r.page);
+      if (isCourse(r.courseId)) setCourseId(r.courseId);
+      setLessonId(r.lessonId);
+      window.scrollTo({ top: 0, behavior: "instant" });
+    };
+    window.addEventListener("popstate", onPop);
+    window.addEventListener("hashchange", onPop);
+    return () => {
+      window.removeEventListener("popstate", onPop);
+      window.removeEventListener("hashchange", onPop);
+    };
+  }, [courseId]);
 
   const hideHeaderShadow = page === "course" || page === "lesson";
 
@@ -24032,6 +25651,7 @@ const App = () => {
         : page === "lesson" ? <LessonPage navigate={navigate} courseId={courseId} lessonId={lessonId} />
         : <HomePage navigate={navigate} />}
       {t.showPageTag && <PageTag current={page} navigate={navigate} />}
+      <Toast />
 
       {/* Tweaks Panel */}
       {window.TweaksPanel && (

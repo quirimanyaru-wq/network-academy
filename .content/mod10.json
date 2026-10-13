@@ -92,7 +92,8 @@
       "resources": [
         { "kind": "pdf", "title": "El Arte de Especular — Comprar opciones", "desc": "Calls y puts en tendencias fuertes, con riesgo limitado a la prima", "icon": "doc" },
         { "kind": "doc", "title": "Glosario: prima, strike, vencimiento y theta", "desc": "El vocabulario básico de las opciones", "icon": "list" },
-        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv" }
       ],
       "quiz": [
         {
@@ -231,7 +232,8 @@
       "resources": [
         { "kind": "pdf", "title": "El Arte de Especular — Fuerza relativa y sectores", "desc": "Cómo usar ETFs para ir al sector más fuerte según Cava", "icon": "doc" },
         { "kind": "doc", "title": "Ficha: tipos de ETF y fuerza relativa", "desc": "Índices, sectores, países y temáticas", "icon": "list" },
-        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" }
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" }
       ],
       "quiz": [
         {

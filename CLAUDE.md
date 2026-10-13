@@ -1,68 +1,187 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
-Idioma: el proyecto y su contenido están en español. Responde y escribe comentarios/contenido en español.
+Guía para trabajar en este repositorio. Idioma: el proyecto y su contenido están en
+español. Responde y escribe comentarios/contenido en español.
 
 ## Qué es
 
-Network Academy es una plataforma de cursos: una app React **standalone** que compila JSX en el navegador con Babel. **No usa Node ni npm** — no hay bundler, `package.json` ni dependencias instaladas. React, ReactDOM y Babel se cargan desde CDN (unpkg) en `index.html`.
+Network Academy es una plataforma de cursos: una app React **standalone** que compila
+JSX en el navegador con Babel. **No usa Node ni npm** — no hay bundler, `package.json`
+ni dependencias instaladas. React, ReactDOM y Babel se cargan desde CDN (unpkg).
 
-Hay tres cursos publicados, todos completos (ver `curso-cava` en la memoria para el detalle editorial):
-1. `especulacion-cava` — "Especulación en Bolsa · El Método Cava"
-2. `ingles-basico` — "Inglés Básico · 850 palabras"
-3. `inversion-poco-capital` — "Invertir en Bolsa con Poco Capital"
+Tres cursos, todos completos y validados (169 lecciones, 1.799 bloques, 493 preguntas,
+519 recursos):
 
-La firma de la academia: cada curso termina con un módulo 12 de práctica con Claude (badge "Con IA").
+1. `especulacion-cava` — "Especulación en Bolsa — El Método Cava" (55 lecciones)
+2. `ingles-basico` — "Inglés Básico — 850 palabras" (50 lecciones)
+3. `inversion-poco-capital` — "Invertir en Bolsa con Poco Capital" (64 lecciones)
+
+La firma de la academia: cada curso termina con un módulo 12 de práctica con IA
+(badge "Con IA").
+
+**Esto es un prototipo interno.** Hay una barra de demo en la cabecera porque el
+instructor, el NIT, los certificados, la comunidad y los precios son marcadores de
+posición. Ver "Pendientes antes de publicar" al final.
 
 ## Cómo ejecutar / previsualizar
 
-**No abras `Network Academy.html` con doble clic** — Babel carga los `.jsx` por XHR y `file://` lo bloquea por CORS. Dos formas que sí funcionan:
+**No abras `index.html` con doble clic** — Babel carga los `.jsx` por XHR y `file://`
+lo bloquea por CORS. Dos formas que sí funcionan:
 
-- **Servidor local:** doble clic en `Previsualizar.bat` (arranca `python -m http.server 8000` y abre `Network Academy.html`). Refleja ediciones a los fuentes al refrescar. Nota: `index.html` es el mismo árbol de scripts que `Network Academy.html`.
-- **Archivo único:** `Network Academy - App.html` es auto-contenido (todo embebido) y abre con doble clic sin servidor. Se **regenera** con `python .content/bundle.py` tras cualquier cambio en los fuentes.
+- **Servidor local:** doble clic en `Previsualizar.bat` (`python -m http.server 8000`
+  y abre el navegador). Refleja las ediciones al refrescar.
+- **Archivo único:** `Network Academy - App.html` es autocontenido y abre con doble
+  clic. Se **regenera** con `python .content/bundle.py` tras cualquier cambio.
+  Usa React de producción; `index.html` usa React de desarrollo a propósito para ver
+  los avisos en consola mientras se itera.
 
-Para verificación con Preview MCP: `.claude/launch.json` define un server "static" (`python -m http.server 8731`). El server sirve la raíz y `Network Academy.html` no es index — navega a `/Network%20Academy.html` o copia temporalmente a `index.html`. Los `<script src>` llevan `?v=N`; incrementa N para romper caché del preview.
+`index.html` es la **única entrada**. `Network Academy.html` es solo una redirección
+para no romper enlaces antiguos: antes era un segundo árbol de scripts duplicado que
+ya se había desincronizado.
+
+Los `<script src>` llevan `?v=N`; incrementa N para romper la caché.
 
 ## Pipeline de contenido (importante)
 
-El contenido de las lecciones **no se edita a mano en `content.js`**. Flujo:
+El contenido **no se edita a mano en `content.js`** (es generado). Hay **una sola
+fuente de verdad**:
 
 ```
 .content/<curso>/mod*.json   ->  python .content/build.py  ->  content.js  (window.NA_CONTENT)
 ```
 
-- JSON fuente por módulo, por curso:
-  - Cava → `.content/mod*.json`
-  - Inglés → `.content/eng/mod*.json`
-  - Inversión → `.content/inv/mod*.json`
-- `build.py` ensambla `content.js` como `window.NA_CONTENT[cursoId][leccionId]`, namespaced por curso (los ids de lección como `1.2` colisionan entre cursos).
-- **Para editar contenido:** edita el JSON del módulo y reejecuta `python .content/build.py`. Luego, si vas a usar el archivo único, `python .content/bundle.py`.
+- JSON fuente por módulo y curso: Cava → `.content/mod*.json`;
+  Inglés → `.content/eng/mod*.json`; Inversión → `.content/inv/mod*.json`.
+- `build.py` **valida antes de escribir**: si hay errores no regenera `content.js`.
+  Los avisos solo son fatales con `--strict` (modo CI).
+- Antes de nada, `python .content/validate.py` da un informe de cobertura por curso.
 
-`bundle.py` inlinea `styles.css` + `data.js` + `content.js` + los `.jsx` en `Network Academy - App.html` (React/Babel siguen desde CDN).
+**No vuelvas a poner contenido inline en `data.js`.** Hubo 7 lecciones de Cava (1.2 y
+todo el módulo 12) así durante un tiempo, y el resultado fue que una comprobación de
+cobertura "mentía": esas lecciones parecían no tener contenido. Se migraron a
+`.content/mod1.json` y `.content/mod12.json` verificando que el contenido resuelto
+fuera idéntico. `validate.py` falla si alguien reintroduce `content: {` en `data.js`.
+
+### Qué valida `validate.py` (y por qué)
+
+Nace de dos bugs que estuvieron meses invisibles porque no había ningún error, solo
+contenido que no aparecía en pantalla:
+
+1. **31 citas y 2 prompts del curso de inglés** guardaban su texto en `html`, pero el
+   renderizador leía solo `text` → se pintaban **en blanco**.
+2. **63 recursos** usaban iconos que no existen en `Icon` (que devuelve `null` en
+   silencio) → salían sin icono.
+
+Reglas: cada tipo de bloque debe traer la clave que `LessonBody` lee de verdad; el
+quiz necesita `q`, `options` (≥2), `correct` dentro de rango y `feedback.good`/`bad`;
+los recursos necesitan `title`, `desc` e `icon` existente; `videoUrl` debe apuntar a un
+archivo que exista; `url` debe ser http(s) válida; y toda lección del temario debe
+tener contenido (y viceversa).
 
 ## Arquitectura del frontend
 
-Orden de carga en `index.html`: `styles.css` → `data.js` → `content.js` → `tweaks-panel.jsx` → `components.jsx` → `home.jsx` → `course.jsx` → `lesson.jsx` → `app.jsx`. No hay módulos ES ni imports; todo se comunica por **globals en `window`** (`window.NA_DATA`, `window.NA_CONTENT`, `window.TweaksPanel`, `window.useTweaks`, componentes como `Header`/`PageTag`).
+Orden de carga (`index.html`): `styles.css` → `data.js` → `content.js` → `progress.js`
+→ `tweaks-panel.jsx` → `components.jsx` → `home.jsx` → `course.jsx` → `lesson.jsx` →
+`app.jsx`. No hay módulos ES ni imports: todo se comunica por **globals en `window`**.
 
-**Routing** (`app.jsx`): estado `page` (`home` | `course` | `lesson`), `courseId` y `lessonId`. `navigate(page, id)` cambia estado y sincroniza `window.location.hash` para deep-linking. No hay router externo.
+**Routing** (`app.jsx`): las rutas viven en el hash para que se pueda compartir un
+enlace y funcione el botón atrás:
 
-**Datos** (`data.js`, todo bajo `window.NA_DATA`):
-- `COURSES` — array de metadatos de curso (id, slug, título, libros, instructor, módulos, etc.).
-- `CAVA_MODULES` / `INGLES_MODULES` / `INVERSION_MODULES` — temario (módulos → lecciones) por curso.
-- `COURSE_MODULES[courseId]` y `DEFAULT_LESSON[courseId]` — registro multi-curso que consumen las páginas.
-- Se mantiene el alias `ESPECULACION_MODULES = CAVA_MODULES` por compatibilidad.
+```
+#/                                      -> home
+#/curso/<courseId>                      -> curso
+#/curso/<courseId>/leccion/<lessonId>   -> lección
+```
 
-**Modelo de lección:** una lección puede llevar `content: { videoTime, videoUrl, videoPoster, body, resources, quiz }`. `body` es un array de bloques (`h2`, `p` {text|html}, `blockquote`, `ul`, `callout`, `prompt`) que renderiza `LessonBody`. En `lesson.jsx`, `resolveLesson()` calcula módulo y prev/next por id; el contenido se resuelve como `lesson.content || NA_CONTENT[cursoId][id]` (inline primero, luego el mapa generado). Si la lección trae `videoUrl`, `LessonVideo` renderiza un `<video>` real (ver `assets/video/`); si no, muestra placeholder.
+`navigate(pagina, id, subId)` navega y hace `pushState`; un listener de `popstate` /
+`hashchange` reconstruye el estado. Los formatos antiguos (`#home`, `#course`,
+`#lesson`) siguen aceptándose.
 
-**Tweaks** (`app.jsx` + `tweaks-panel.jsx`): panel en vivo de marca/tipografía/densidad. Los valores por defecto están en `TWEAK_DEFAULTS`, delimitado por marcadores `/*EDITMODE-BEGIN*/ … /*EDITMODE-END*/` (no romper esos marcadores). Aplica CSS custom properties (`--na-accent`, `--na-primary`, `--font-display`) sobre `document.documentElement`.
+**Progreso** (`progress.js` → `window.NA_PROGRESS`): el progreso del alumno es
+**mutable** y vive en `localStorage` (`na.progress.v1`), no en `data.js`. Guarda
+lecciones completadas, resultado de cada quiz (con las respuestas elegidas), segundos
+de estudio y días con actividad (para la racha). Expone `NA_PROGRESS.courseStats(cid)`,
+`nextLessonId(cid)` y los hooks de React `useNAProgress(cid)` / `useNADone(cid, lid)`.
+
+`data.js` describe el **curso** (estático); `progress.js` describe **lo que hizo el
+alumno**. No mezclar: antes había `done`/`current`/`progress` fijos en `data.js` y por
+eso el progreso nunca cambiaba.
+
+**Datos** (`data.js`, bajo `window.NA_DATA`): `COURSES`, `CAVA_MODULES` /
+`INGLES_MODULES` / `INVERSION_MODULES` (temario), `COURSE_MODULES` y `DEFAULT_LESSON`.
+
+**Modelo de lección:** `content: { videoTime, videoUrl, videoPoster, body, resources,
+quiz }`. `body` es un array de bloques que renderiza `LessonBody`: `h2`, `p`
+({text|html}), `blockquote` ({text|html} + cite), `ul` ({items}), `callout`
+({title?, text|html}) y `prompt` ({label?, text|html}). Las claves aceptan `text` o
+`html` **a propósito** porque los módulos históricos usan una u otra.
+
+**Tweaks** (`app.jsx` + `tweaks-panel.jsx`): panel en vivo de marca/tipografía/densidad.
+Los valores por defecto están en `TWEAK_DEFAULTS`, entre marcadores
+`/*EDITMODE-BEGIN*/ … /*EDITMODE-END*/` (no romper esos marcadores).
 
 ## Añadir un cuarto curso
 
-Replica el patrón en todos estos puntos: entrada en `COURSES` (`data.js`); un `<NOMBRE>_MODULES` con el temario; registrarlo en `COURSE_MODULES` y `DEFAULT_LESSON`; carpeta `.content/<slug>/mod*.json` + una rama en `build.py`; reejecutar `build.py` (y `bundle.py`).
+1. Una fila en `COURSES` y `<NOMBRE>_MODULES` en `data.js`; registrarlo en
+   `COURSE_MODULES` y `DEFAULT_LESSON`.
+2. Carpeta `.content/<slug>/mod*.json` y **una fila en el registro `COURSES` de
+   `.content/build.py`** (id, constante del temario, subcarpeta) — así lo valida y lo
+   empaqueta solo.
+3. `python .content/build.py` y, si usas el archivo único, `python .content/bundle.py`.
 
-## Notas
+## Videos y avatar
 
-- `Network Academy - Standalone.html` está **desactualizado** (bundle viejo, sin `content.js`); no es fuente de verdad. Solo `Network Academy.html` / `index.html` y el regenerado `Network Academy - App.html` reflejan todo.
-- Los `instructor` de los cursos son placeholder ("Mesa Network Academy") — renombrar al publicar. Recursos/PDF de lecciones son enlaces de pega, no archivos reales.
-- Guiones de videos-resumen del avatar en `.content/guiones-video/`.
+El curso se presenta con **Tatiana**, un avatar de IA. El formato acordado son **39
+videos**: 1 bienvenida por curso + 1 intro por módulo (75–90 s). **No hay video por
+lección** —serían 169 y multiplicaría por cinco el coste sin aportar nada—; la excepción
+son las lecciones de gráficos de Cava, que piden captura de pantalla y no busto parlante.
+
+- Guiones y pipeline: **`.content/guiones-video/README.md`**.
+- Un guion por curso (`cava.md`, `ingles.md`, `inversion.md`); los 39 están escritos.
+- Verificar los guiones (duración en palabras y promesas prohibidas):
+  `python .content/check_guiones.py`.
+- Estado real de la producción (qué falta por grabar): `python .content/validate.py --videos`.
+- Convención de archivos: `assets/video/<curso>-<leccion>.mp4` + su `.jpg` de póster.
+- La bienvenida del curso se declara con `introVideo` en `data.js` (es lo que reproduce
+  el botón "Ver tráiler"). Antes ese botón caía al primer video de lección que hubiera,
+  y eso hacía pasar un video de lección por tráiler del curso.
+
+Dos reglas que no son de estilo:
+
+1. **Consentimiento.** La imagen y la voz son derecho a la propia imagen (Art. 15 CP) y la
+   voz tratada biométricamente es dato sensible (Ley 1581). Hay un borrador de
+   autorización para firmar en `docs/autorizacion-uso-imagen-y-voz.md`, y las plataformas
+   exigen además un video de consentimiento grabado por la persona.
+2. **Transparencia.** Todo video con avatar debe declarar que lo es. La app muestra una
+   etiqueta "Avatar de IA" sobre el reproductor. Es coherente con haber retirado los
+   testimonios y clientes inventados: no se presenta como real lo que no lo es.
+
+## Pendientes antes de publicar
+
+Lo que sigue siendo marcador de posición y **hay que resolver antes de vender esto**:
+
+- **Instructor**: `"Mesa Network Academy"` es un relleno en los tres cursos.
+- **Datos legales**: `© 2026 Network Solutions S.A.S. · NIT 900.xxx.xxx-x` en el footer.
+- **Certificado y comunidad**: se anuncian como "próximamente" (marcados con `soon:
+  true` en `includes`). No existen.
+- **Recursos**: de 519, solo **40 tienen URL real** (los canales de YouTube de Cava y
+  Alex Ruiz, y BasicEnglish.org — verificados con HTTP 200 en su momento). Los demás
+  son marcadores de posición y la interfaz lo dice con una etiqueta. No hay ningún PDF.
+- **Video**: **ninguna lección tiene video todavía**. Los guiones de los 39 videos están
+  escritos; queda producirlos. `assets/video/tata-intro.mp4` es solo un bumper de 10 s y
+  ya no está referenciado desde el contenido. Los `videoTime` del contenido son
+  ficticios: hay que ajustarlos al video real cuando se produzca.
+- **Sin cuentas ni backend**: el progreso vive en el `localStorage` del navegador. No
+  se sincroniza entre dispositivos y se pierde al borrar datos del sitio.
+- **Reseñas**: se retiraron los testimonios inventados (nombres, ciudades y resultados
+  ficticios) y la franja de logos de empresas (Bancolombia, Rappi, etc.) porque afirmar
+  clientes que no existen es publicidad engañosa. La pestaña de reseñas muestra un
+  estado vacío honesto. Si se recuperan, tienen que ser reseñas reales.
+
+## Estado del repositorio
+
+- `git log`: pendiente de commit — los cambios de esta revisión están sin confirmar.
+- `Network Academy - Standalone.html` (1,6 MB) está **desactualizado** y no es fuente
+  de verdad. Candidato a borrar.
+- `.gitattributes` fija `eol=lf` para todo el repo (los `.bat` van en CRLF). Antes había
+  CRLF y LF mezclados según qué herramienta hubiera escrito cada archivo.

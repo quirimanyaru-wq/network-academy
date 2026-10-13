@@ -13,10 +13,53 @@ const FONT_CHOICES = {
   "Manrope (sans, bold)": { family: "'Manrope', sans-serif", weight: 700 }
 };
 
+// ---------------- Rutas ----------------
+// Antes el hash guardaba solo la página (#home / #course / #lesson), así que no
+// se podía compartir un enlace a una lección concreta y el botón "atrás" del
+// navegador no hacía nada. Ahora la URL lleva curso y lección:
+//   #/                                      -> home
+//   #/curso/<courseId>                      -> curso
+//   #/curso/<courseId>/leccion/<lessonId>   -> lección
+const routeToHash = (page, courseId, lessonId) => {
+  if (page === "course") return `#/curso/${encodeURIComponent(courseId)}`;
+  if (page === "lesson") return `#/curso/${encodeURIComponent(courseId)}/leccion/${encodeURIComponent(lessonId)}`;
+  return "#/";
+};
+
+const parseHash = (raw, fallbackCourseId) => {
+  const h = decodeURIComponent((raw || "").replace(/^#/, "")).trim();
+  // Enlaces antiguos: se siguen aceptando para no romper nada guardado.
+  if (h === "" || h === "/" || h === "home") return { page: "home", courseId: null, lessonId: null };
+  if (h === "course") return { page: "course", courseId: fallbackCourseId, lessonId: null };
+  if (h === "lesson") return { page: "lesson", courseId: fallbackCourseId, lessonId: null };
+
+  const partes = h.split("/").filter(Boolean);
+  if (partes[0] === "curso" && partes[1]) {
+    if (partes[2] === "leccion" && partes[3]) {
+      return { page: "lesson", courseId: partes[1], lessonId: partes[3] };
+    }
+    return { page: "course", courseId: partes[1], lessonId: null };
+  }
+  return { page: "home", courseId: null, lessonId: null };
+};
+
 const App = () => {
-  const [page, setPage] = React.useState("home");
-  const [courseId, setCourseId] = React.useState("especulacion-cava");
-  const [lessonId, setLessonId] = React.useState(null);
+  const { COURSES, DEFAULT_LESSON } = window.NA_DATA;
+  const isCourse = (id) => !!id && COURSES.some(c => c.id === id);
+
+  // Estado inicial derivado de la URL, para que un enlace directo funcione.
+  const initial = React.useMemo(() => {
+    const r = parseHash(window.location.hash, COURSES[0].id);
+    return {
+      page: r.page,
+      courseId: isCourse(r.courseId) ? r.courseId : COURSES[0].id,
+      lessonId: r.lessonId
+    };
+  }, []);
+
+  const [page, setPage] = React.useState(initial.page);
+  const [courseId, setCourseId] = React.useState(initial.courseId);
+  const [lessonId, setLessonId] = React.useState(initial.lessonId);
   const [t, setTweak] = window.useTweaks ? window.useTweaks(TWEAK_DEFAULTS) : [TWEAK_DEFAULTS, () => {}];
 
   // Apply tweaks live
@@ -34,21 +77,40 @@ const App = () => {
     else document.body.classList.remove("dense");
   }, [t]);
 
-  const navigate = (p, id) => {
-    if (p === "course" && id) { setCourseId(id); setLessonId(null); }
-    if (p === "lesson" && id) setLessonId(id);
+  const navigate = (p, id, sub) => {
+    let cid = courseId;
+    let lid = lessonId;
+    if (p === "course" && id) { cid = isCourse(id) ? id : cid; lid = null; }
+    if (p === "lesson") {
+      if (sub !== undefined) { cid = isCourse(id) ? id : cid; lid = sub; }
+      else if (id) lid = id;
+    }
+    setCourseId(cid);
+    setLessonId(lid);
     setPage(p);
+    // pushState (no location.hash) para que "atrás" vuelva a la vista anterior
+    // sin disparar un hashchange que reescriba el estado a mitad de camino.
+    const target = routeToHash(p, cid, p === "lesson" ? (lid || DEFAULT_LESSON[cid]) : null);
+    if (window.location.hash !== target) window.history.pushState(null, "", target);
     window.scrollTo({ top: 0, behavior: "instant" });
   };
 
-  // Sync to hash for direct linking
+  // Botón atrás/adelante y edición manual de la URL.
   React.useEffect(() => {
-    const h = window.location.hash.replace("#", "");
-    if (["home", "course", "lesson"].includes(h)) setPage(h);
-  }, []);
-  React.useEffect(() => {
-    window.location.hash = page;
-  }, [page]);
+    const onPop = () => {
+      const r = parseHash(window.location.hash, courseId);
+      setPage(r.page);
+      if (isCourse(r.courseId)) setCourseId(r.courseId);
+      setLessonId(r.lessonId);
+      window.scrollTo({ top: 0, behavior: "instant" });
+    };
+    window.addEventListener("popstate", onPop);
+    window.addEventListener("hashchange", onPop);
+    return () => {
+      window.removeEventListener("popstate", onPop);
+      window.removeEventListener("hashchange", onPop);
+    };
+  }, [courseId]);
 
   const hideHeaderShadow = page === "course" || page === "lesson";
 
@@ -59,6 +121,7 @@ const App = () => {
         : page === "lesson" ? <LessonPage navigate={navigate} courseId={courseId} lessonId={lessonId} />
         : <HomePage navigate={navigate} />}
       {t.showPageTag && <PageTag current={page} navigate={navigate} />}
+      <Toast />
 
       {/* Tweaks Panel */}
       {window.TweaksPanel && (

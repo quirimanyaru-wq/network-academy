@@ -21,7 +21,8 @@
       "resources": [
         { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (cap. Ondas de Elliott)", "desc": "El marco psicológico de las pautas según Cava", "icon": "doc" },
         { "kind": "pdf", "title": "Confusión de Confusiones (1688) — José de la Vega", "desc": "Primer tratado bursátil de la historia, Ámsterdam", "icon": "doc" },
-        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv" }
       ],
       "quiz": [
         {
@@ -158,7 +159,8 @@
       "resources": [
         { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (Fibonacci y ondas)", "desc": "Relaciones de Fibonacci y onda extendida", "icon": "doc" },
         { "kind": "list", "title": "Tabla de ratios de Fibonacci", "desc": "Retrocesos 0,382 / 0,5 / 0,618 · extensiones 1,618 / 2,618", "icon": "list" },
-        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" },
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" },
         { "kind": "spark", "title": "Ejercicio: proyecta la onda 3", "desc": "Practica la proyección de objetivos con Fibonacci", "icon": "spark" }
       ],
       "quiz": [
@@ -229,7 +231,8 @@
       "resources": [
         { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (La quinta onda)", "desc": "Quinta extendida, fallo de quinta y pauta terminal", "icon": "doc" },
         { "kind": "list", "title": "Mapa de finales de tendencia", "desc": "Extendida · fallo · cuña diagonal, comparados", "icon": "list" },
-        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv" }
       ],
       "quiz": [
         {
@@ -371,7 +374,8 @@
       "resources": [
         { "kind": "doc", "title": "Sistemas de Especulación en Bolsa — Cava (Estrategia con pautas)", "desc": "Entrada, stop y línea 2-4 en la operativa", "icon": "doc" },
         { "kind": "list", "title": "Checklist operativo de pautas", "desc": "Entrada · stop · línea 2-4 · confirmación 55/MACD/volumen", "icon": "list" },
-        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" },
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" },
         { "kind": "spark", "title": "Ejercicio: traza tu línea 2-4", "desc": "Practica el cierre de la pauta sobre gráficos", "icon": "spark" }
       ],
       "quiz": [

@@ -50,13 +50,15 @@
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -88,8 +90,139 @@
             "bad": "Recuerda: al principio se opera pequeño. Aprender tiene un coste y conviene que sea barato."
           }
         }
+      ]
+    },
+    {
+      "id": "1.2",
+      "videoTime": "06:42 / 18:20",
+      "body": [
+        {
+          "type": "h2",
+          "text": "Pronosticar no es especular"
+        },
+        {
+          "type": "p",
+          "html": "Cava lo dice sin rodeos: <strong>el objetivo no es hacer análisis fabulosos, sino obtener beneficios fabulosos</strong>. Cualquiera puede pronosticar hacia dónde irá el mercado — es gratis y no compromete a nada. Especular es otra cosa: exige un sistema, conocer el mercado para detectar las oportunidades, y una disciplina mental que te permita actuar de inmediato cuando se cumplen tus reglas."
+        },
+        {
+          "type": "blockquote",
+          "text": "No hay nada nuevo en Wall Street ni en la especulación en bolsa. Lo que ha sucedido en el pasado volverá a suceder, porque la naturaleza humana no cambia.",
+          "cite": "— Jesse Livermore, citado por Cava"
+        },
+        {
+          "type": "h2",
+          "text": "Un sistema es, simplemente, un conjunto de reglas"
+        },
+        {
+          "type": "p",
+          "html": "Un sistema de especulación es el conjunto de normas que vas a seguir para operar: <strong>qué tiene que ocurrir para abrir una posición, qué tiene que ocurrir para cerrarla, y dónde va el stop</strong>. Nada más. El 90% de la industria del dinero usa algún tipo de sistema, porque sin reglas escritas operas con el estómago — y el estómago siempre vende abajo y compra arriba."
+        },
+        {
+          "type": "h2",
+          "text": "Las características de un buen sistema"
+        },
+        {
+          "type": "p",
+          "text": "Antes de confiarle dinero a un sistema, Cava lo mide por estos números. Conócelos de memoria:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Porcentaje de acierto.</strong> Una técnica útil gana en más del 60% de las ocasiones en que se aplica.",
+            "<strong>Pérdidas limitadas.</strong> Cuando falla, pierde poco — y esa pérdida máxima la define tu stop, no el azar.",
+            "<strong>Racha máxima de pérdidas consecutivas.</strong> Es el dato que determina cuánto capital circulante necesitas para no quebrar en una mala racha.",
+            "<strong>Operaciones ganadoras consecutivas.</strong> Útil para entender el comportamiento del sistema… y para no creerte un genio cuando vienen seguidas."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La regla de oro de Cava",
+          "html": "Cualquier regla que adoptes debe haberse probado sobre el papel durante <strong>cuatro a seis meses</strong> antes de operarla con dinero real. Y una vez en marcha, <strong>no se cambia sobre la marcha</strong> porque te invada el miedo. Especular es cumplir reglas establecidas de antemano, no improvisar con la emoción del momento."
+        },
+        {
+          "type": "h2",
+          "text": "Por qué la disciplina lo es todo"
+        },
+        {
+          "type": "p",
+          "html": "Imagina que al final del día has hecho cinco operaciones: tres con ganancia y dos con pérdida. <strong>¡Da igual!</strong> Si seguiste tu sistema a rajatabla, hiciste tu trabajo bien. Los beneficios llegan de aplicar el sistema de forma mecánica, una y otra vez, cada vez que el mercado te da una señal — no de acertar cada operación. El especulador de éxito no es el que más acierta: es el que comete menos errores, entendiendo por error incumplir sus propias reglas."
+        },
+        {
+          "type": "p",
+          "html": "En la próxima lección veremos los dos grandes tipos de sistema — <em>tendenciales</em> y <em>no-tendenciales</em>, <em>automáticos</em> y <em>manuales</em> — y cuándo conviene cada uno."
+        }
       ],
-      "videoUrl": "assets/video/tata-intro.mp4"
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Cap. I",
+          "desc": "Extracto · Qué es un sistema de especulación",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla: reglas de mi sistema",
+          "desc": "Documento · entrada, salida y stop en 1 página",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava",
+          "desc": "YouTube · @JoseLuisCavatv",
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
+        },
+        {
+          "kind": "link",
+          "title": "Prompt para Claude (módulo 12)",
+          "desc": "Convierte estas reglas en un sistema verificable",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Según Cava, ¿cuál es la diferencia esencial entre pronosticar y especular?",
+          "options": [
+            "Pronosticar requiere indicadores y especular no.",
+            "Pronosticar es opinar sobre el futuro; especular es aplicar un sistema de reglas con disciplina para obtener beneficios.",
+            "Especular solo se hace en intradía y pronosticar a largo plazo.",
+            "No hay diferencia real, son sinónimos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cualquiera puede pronosticar; especular exige un sistema, detectar oportunidades y disciplina para ejecutar. El objetivo son beneficios, no análisis bonitos.",
+            "bad": "Recuerda: el pronóstico es una opinión gratuita sobre el futuro. La especulación es aplicar reglas con disciplina para ganar dinero."
+          }
+        },
+        {
+          "q": "Una técnica de especulación se considera razonablemente buena, según Cava, cuando:",
+          "options": [
+            "Acierta el 100% de las veces.",
+            "Nunca genera pérdidas.",
+            "Gana en más del 60% de las ocasiones y, cuando pierde, las pérdidas son limitadas.",
+            "Genera muchas señales al día."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. No existe el sistema perfecto: lo que buscamos es un sesgo favorable (>60%) con pérdidas controladas por el stop.",
+            "bad": "Ningún sistema acierta siempre. La clave es ganar más del 60% de las veces con pérdidas limitadas cuando falla."
+          }
+        },
+        {
+          "q": "Terminas el día con 3 operaciones ganadoras y 2 perdedoras, habiendo seguido tu sistema al pie de la letra. ¿Cómo deberías sentirte según el enfoque de Cava?",
+          "options": [
+            "Mal, porque dos operaciones salieron perdedoras.",
+            "Bien, porque cumpliste tu sistema: hiciste tu trabajo correctamente.",
+            "Deberías cambiar el sistema de inmediato.",
+            "Deberías aumentar el tamaño para recuperar las dos pérdidas."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. El éxito se mide por cumplir el sistema, no por acertar cada operación. Las pérdidas controladas son parte del negocio.",
+            "bad": "Cuidado: medir el día por el resultado de cada operación lleva a romper reglas. Si seguiste el sistema, hiciste tu trabajo bien."
+          }
+        }
+      ]
     },
     {
       "id": "1.3",

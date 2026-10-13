@@ -63,7 +63,8 @@
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — BasicEnglish.org",
           "desc": "Fuente original del método Basic English de Charles K. Ogden y su adaptación al español.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         },
         {
           "kind": "doc",
@@ -194,7 +195,8 @@
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — capítulo de pronunciación",
           "desc": "Referencia del método sobre los sonidos del inglés en BasicEnglish.org.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         }
       ],
       "quiz": [
@@ -317,7 +319,8 @@
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — BasicEnglish.org",
           "desc": "Material de referencia del método para el alfabeto y la ortografía.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         }
       ],
       "quiz": [

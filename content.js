@@ -1,10 +1,10 @@
 // Network Academy - Contenido de lecciones (generado desde .content/).
-// Mapa NA_CONTENT[cursoId][leccionId]. lesson.jsx lo usa como fallback del contenido inline.
+// NO editar a mano: se sobrescribe. Edita .content/**/mod*.json y ejecuta
+// `python .content/build.py`. Mapa NA_CONTENT[cursoId][leccionId].
 window.NA_CONTENT = {
   "especulacion-cava": {
     "1.1": {
       "videoTime": "00:00 / 14:05",
-      "videoUrl": "assets/video/tata-intro.mp4",
       "body": [
         {
           "type": "p",
@@ -52,13 +52,15 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -88,6 +90,137 @@ window.NA_CONTENT = {
           "feedback": {
             "good": "Correcto. Es una maratón: tamaño pequeño mientras aprendes, para que los errores iniciales no te hagan daño.",
             "bad": "Recuerda: al principio se opera pequeño. Aprender tiene un coste y conviene que sea barato."
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "videoTime": "06:42 / 18:20",
+      "body": [
+        {
+          "type": "h2",
+          "text": "Pronosticar no es especular"
+        },
+        {
+          "type": "p",
+          "html": "Cava lo dice sin rodeos: <strong>el objetivo no es hacer análisis fabulosos, sino obtener beneficios fabulosos</strong>. Cualquiera puede pronosticar hacia dónde irá el mercado — es gratis y no compromete a nada. Especular es otra cosa: exige un sistema, conocer el mercado para detectar las oportunidades, y una disciplina mental que te permita actuar de inmediato cuando se cumplen tus reglas."
+        },
+        {
+          "type": "blockquote",
+          "text": "No hay nada nuevo en Wall Street ni en la especulación en bolsa. Lo que ha sucedido en el pasado volverá a suceder, porque la naturaleza humana no cambia.",
+          "cite": "— Jesse Livermore, citado por Cava"
+        },
+        {
+          "type": "h2",
+          "text": "Un sistema es, simplemente, un conjunto de reglas"
+        },
+        {
+          "type": "p",
+          "html": "Un sistema de especulación es el conjunto de normas que vas a seguir para operar: <strong>qué tiene que ocurrir para abrir una posición, qué tiene que ocurrir para cerrarla, y dónde va el stop</strong>. Nada más. El 90% de la industria del dinero usa algún tipo de sistema, porque sin reglas escritas operas con el estómago — y el estómago siempre vende abajo y compra arriba."
+        },
+        {
+          "type": "h2",
+          "text": "Las características de un buen sistema"
+        },
+        {
+          "type": "p",
+          "text": "Antes de confiarle dinero a un sistema, Cava lo mide por estos números. Conócelos de memoria:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Porcentaje de acierto.</strong> Una técnica útil gana en más del 60% de las ocasiones en que se aplica.",
+            "<strong>Pérdidas limitadas.</strong> Cuando falla, pierde poco — y esa pérdida máxima la define tu stop, no el azar.",
+            "<strong>Racha máxima de pérdidas consecutivas.</strong> Es el dato que determina cuánto capital circulante necesitas para no quebrar en una mala racha.",
+            "<strong>Operaciones ganadoras consecutivas.</strong> Útil para entender el comportamiento del sistema… y para no creerte un genio cuando vienen seguidas."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La regla de oro de Cava",
+          "html": "Cualquier regla que adoptes debe haberse probado sobre el papel durante <strong>cuatro a seis meses</strong> antes de operarla con dinero real. Y una vez en marcha, <strong>no se cambia sobre la marcha</strong> porque te invada el miedo. Especular es cumplir reglas establecidas de antemano, no improvisar con la emoción del momento."
+        },
+        {
+          "type": "h2",
+          "text": "Por qué la disciplina lo es todo"
+        },
+        {
+          "type": "p",
+          "html": "Imagina que al final del día has hecho cinco operaciones: tres con ganancia y dos con pérdida. <strong>¡Da igual!</strong> Si seguiste tu sistema a rajatabla, hiciste tu trabajo bien. Los beneficios llegan de aplicar el sistema de forma mecánica, una y otra vez, cada vez que el mercado te da una señal — no de acertar cada operación. El especulador de éxito no es el que más acierta: es el que comete menos errores, entendiendo por error incumplir sus propias reglas."
+        },
+        {
+          "type": "p",
+          "html": "En la próxima lección veremos los dos grandes tipos de sistema — <em>tendenciales</em> y <em>no-tendenciales</em>, <em>automáticos</em> y <em>manuales</em> — y cuándo conviene cada uno."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Cap. I",
+          "desc": "Extracto · Qué es un sistema de especulación",
+          "icon": "doc"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla: reglas de mi sistema",
+          "desc": "Documento · entrada, salida y stop en 1 página",
+          "icon": "list"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava",
+          "desc": "YouTube · @JoseLuisCavatv",
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
+        },
+        {
+          "kind": "link",
+          "title": "Prompt para Claude (módulo 12)",
+          "desc": "Convierte estas reglas en un sistema verificable",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Según Cava, ¿cuál es la diferencia esencial entre pronosticar y especular?",
+          "options": [
+            "Pronosticar requiere indicadores y especular no.",
+            "Pronosticar es opinar sobre el futuro; especular es aplicar un sistema de reglas con disciplina para obtener beneficios.",
+            "Especular solo se hace en intradía y pronosticar a largo plazo.",
+            "No hay diferencia real, son sinónimos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cualquiera puede pronosticar; especular exige un sistema, detectar oportunidades y disciplina para ejecutar. El objetivo son beneficios, no análisis bonitos.",
+            "bad": "Recuerda: el pronóstico es una opinión gratuita sobre el futuro. La especulación es aplicar reglas con disciplina para ganar dinero."
+          }
+        },
+        {
+          "q": "Una técnica de especulación se considera razonablemente buena, según Cava, cuando:",
+          "options": [
+            "Acierta el 100% de las veces.",
+            "Nunca genera pérdidas.",
+            "Gana en más del 60% de las ocasiones y, cuando pierde, las pérdidas son limitadas.",
+            "Genera muchas señales al día."
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. No existe el sistema perfecto: lo que buscamos es un sesgo favorable (>60%) con pérdidas controladas por el stop.",
+            "bad": "Ningún sistema acierta siempre. La clave es ganar más del 60% de las veces con pérdidas limitadas cuando falla."
+          }
+        },
+        {
+          "q": "Terminas el día con 3 operaciones ganadoras y 2 perdedoras, habiendo seguido tu sistema al pie de la letra. ¿Cómo deberías sentirte según el enfoque de Cava?",
+          "options": [
+            "Mal, porque dos operaciones salieron perdedoras.",
+            "Bien, porque cumpliste tu sistema: hiciste tu trabajo correctamente.",
+            "Deberías cambiar el sistema de inmediato.",
+            "Deberías aumentar el tamaño para recuperar las dos pérdidas."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. El éxito se mide por cumplir el sistema, no por acertar cada operación. Las pérdidas controladas son parte del negocio.",
+            "bad": "Cuidado: medir el día por el resultado de cada operación lleva a romper reglas. Si seguiste el sistema, hiciste tu trabajo bien."
           }
         }
       ]
@@ -430,7 +563,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de YouTube de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde aplica Dow y Elliott a índices y valores en tiempo real.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -548,7 +682,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Vídeo de Alex Ruiz (@AlexRuiiz) sobre pendiente de medias",
           "desc": "Explicación divulgativa de por qué la inclinación de la media confirma la tendencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -660,7 +795,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv): análisis semanal",
           "desc": "Repasos de mercado donde combina MACD mensual y semanal sobre índices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -778,7 +914,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Vídeo de Alex Ruiz (@AlexRuiiz): comprar el retroceso",
           "desc": "Explicación práctica de por qué incorporarse en el agotamiento del retroceso.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -890,7 +1027,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv): ciclo presidencial",
           "desc": "Explicación del patrón del tercer año del ciclo presidencial y sus matices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -1012,7 +1150,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde explica cómo las emociones se imprimen en el precio.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -1130,7 +1269,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Explicaciones divulgativas sobre volatilidad y sentimiento de mercado.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -1257,7 +1397,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos sobre sentirse cómodo cumpliendo el sistema frente al consenso.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -1459,7 +1600,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -1689,7 +1831,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -1920,7 +2063,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -2157,7 +2301,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Análisis didácticos donde se observa el volumen en zonas críticas del precio.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -2284,7 +2429,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Explicaciones divulgativas sobre amplitud y divergencias en los índices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -2415,7 +2561,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Ejemplos prácticos de lectura de gaps en distintos contextos de mercado.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -2532,7 +2679,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -2759,7 +2907,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -2884,7 +3033,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -3128,7 +3278,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -3245,7 +3396,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde se comenta la acción del precio y el volumen en mercados reales.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -3358,7 +3510,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Ejemplos divulgativos de rangos de acumulación y distribución en distintos activos.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -3480,7 +3633,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Comentarios sobre disciplina, reglas mecánicas y seguimiento de tendencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -4065,7 +4219,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde explica con ejemplos el dimensionado de posiciones.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -4177,7 +4332,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Ejemplos prácticos de stops (@JoseLuisCavatv)",
           "desc": "Vídeos con casos reales de colocación de stops bajo soporte y sobre resistencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -4289,7 +4445,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Gestión de la operación ganadora (@AlexRuiiz)",
           "desc": "Vídeos sobre cómo dejar correr ganancias sin romper las reglas del sistema.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -4401,7 +4558,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Cuentas fondeadas paso a paso (@AlexRuiiz)",
           "desc": "Vídeos sobre cómo superar un challenge y gestionar varias cuentas con el mismo sistema.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -4519,7 +4677,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Rutina y disciplina diaria (@AlexRuiiz)",
           "desc": "Vídeos sobre reglas de parada y cómo sostener el plan en el día a día.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -4752,7 +4911,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de José Luis Cava",
           "desc": "YouTube · @JoseLuisCavatv",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -4985,7 +5145,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz",
           "desc": "YouTube · @AlexRuiiz",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -5086,7 +5247,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Operativa intradía real con sistemas simples como referencia práctica.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "pdf",
@@ -5201,7 +5363,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Alex Ruiz en vivo (@AlexRuiiz)",
           "desc": "Observa cómo estructura preparación y franja horaria un daily trader.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "pdf",
@@ -5304,7 +5467,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Referencia práctica de Alex Ruiz (@AlexRuiiz)",
           "desc": "Cómo un daily trader define mercados, horario y gestión de riesgo.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "list",
@@ -5411,7 +5575,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "El mensaje de vivir del trading siendo una persona normal, con cuentas fondeadas.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "doc",
@@ -5473,6 +5638,609 @@ window.NA_CONTENT = {
           "feedback": {
             "good": "Correcto: permiten crecer en tamaño protegiendo tu colchón personal, bajo reglas de la firma.",
             "bad": "No son dinero gratis ni garantizan nada: sirven para escalar sin arriesgar tus ahorros."
+          }
+        }
+      ]
+    },
+    "12.1": {
+      "videoTime": "00:00 / 16:10",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava escribió sus libros cuando la herramienta más avanzada del especulador era una hoja de cálculo. Hoy tienes algo que ningún operador de su generación tuvo: un copiloto que razona, que nunca se cansa y que no tiene miedo ni codicia. Pero — y esto es lo más importante del módulo — <strong>Claude no es un oráculo que adivina el mercado. Es un copiloto que te ayuda a aplicar tu método con disciplina.</strong>"
+        },
+        {
+          "type": "h2",
+          "text": "Lo que Claude SÍ hace excepcionalmente bien"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Formalizar tu sistema:</strong> convertir ideas difusas (\"compro cuando rompe la media\") en reglas exactas, sin ambigüedad.",
+            "<strong>Leer un gráfico que le subes</strong> y describir tendencia, estructura, momento y pautas — aplicando el vocabulario de Cava.",
+            "<strong>Hacerte de filtro:</strong> revisar si una operación cumple TODAS tus reglas antes de que la ejecutes.",
+            "<strong>Analizar tu bitácora</strong> y encontrar patrones que tú no ves: a qué hora pierdes, qué setup te funciona, dónde se te fuga el dinero."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Lo que Claude NO hace (y nunca debes pedirle)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>No tiene precios en tiempo real</strong> ni ejecuta órdenes. Tú operas; él piensa contigo.",
+            "<strong>No predice el futuro.</strong> Si le pides \"¿subirá el oro mañana?\", cualquier respuesta es una opinión sin valor. No lo hagas.",
+            "<strong>No sustituye tu gestión de riesgo.</strong> El stop y el tamaño los decides y los respetas tú.",
+            "<strong>No debe ser complaciente:</strong> por defecto querrá darte la razón. En este módulo aprenderás a pedirle explícitamente que sea estricto y te lleve la contraria."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "La regla mental del módulo",
+          "html": "Usa a Claude para <strong>aplicar mejor tu método</strong>, no para reemplazarlo. Si una recomendación de Claude contradice tu sistema probado durante meses, gana tu sistema. La IA reduce tus errores de ejecución; no te regala una ventaja que no tienes."
+        },
+        {
+          "type": "h2",
+          "text": "Cómo darle contexto (esto lo cambia todo)"
+        },
+        {
+          "type": "p",
+          "html": "Claude es tan bueno como el contexto que le das. Antes de pedirle nada, dale tres cosas: <strong>quién eres como trader, cuál es tu sistema, y qué quieres exactamente</strong>. En la siguiente lección construiremos ese \"perfil de trader\" como un prompt reutilizable."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "link",
+          "title": "Canal de José Luis Cava",
+          "desc": "YouTube · @JoseLuisCavatv",
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
+        },
+        {
+          "kind": "link",
+          "title": "Canal de Alex Ruiz",
+          "desc": "YouTube · @AlexRuiiz",
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
+        },
+        {
+          "kind": "doc",
+          "title": "Checklist: qué pedir y qué NO a la IA",
+          "desc": "Una página de referencia",
+          "icon": "list"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Cuál es el rol correcto de Claude para un especulador, según este módulo?",
+          "options": [
+            "Un oráculo que predice si el activo subirá o bajará mañana.",
+            "Un copiloto que ayuda a aplicar tu método con disciplina y a reducir errores de ejecución.",
+            "Un sistema que ejecuta las órdenes por ti automáticamente.",
+            "Un sustituto de tu plan de gestión de riesgo."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Claude potencia la ejecución de TU método; no adivina el futuro ni reemplaza tu disciplina.",
+            "bad": "Recuerda: Claude no predice ni ejecuta. Es un copiloto para aplicar tu sistema con más rigor."
+          }
+        },
+        {
+          "q": "¿Cuál de estas peticiones a Claude es una MALA práctica?",
+          "options": [
+            "\"Revisa si esta operación cumple mis 5 reglas de entrada.\"",
+            "\"Convierte estas ideas en reglas de sistema sin ambigüedad.\"",
+            "\"¿Subirá el EUR/USD mañana? Dime sí o no.\"",
+            "\"Analiza mi bitácora y dime a qué hora pierdo más.\""
+          ],
+          "correct": 2,
+          "feedback": {
+            "good": "Correcto. Pedir una predicción direccional es pedir una opinión sin valor; Claude no tiene bola de cristal ni datos en vivo.",
+            "bad": "La mala práctica es pedirle que prediga el futuro. Las otras tres son usos legítimos y potentes."
+          }
+        }
+      ]
+    },
+    "12.2": {
+      "videoTime": "00:00 / 22:30",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava insiste: un sistema es un <strong>conjunto de reglas sin ambigüedad</strong>. El problema es que en tu cabeza las reglas suenan claras (\"compro cuando hay fuerza\") pero a la hora de operar son borrosas. Claude es brillante para forzarte a precisar: si una regla no se puede verificar mirando el gráfico, no es una regla."
+        },
+        {
+          "type": "h2",
+          "text": "Paso 1 — Crea tu \"perfil de trader\""
+        },
+        {
+          "type": "p",
+          "html": "Empieza cada conversación con un bloque de contexto reutilizable. Pégalo siempre antes de tus preguntas:"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Perfil de trader",
+          "text": "Actúa como un mentor de trading riguroso formado en el método de José Luis Cava.\nMi perfil:\n- Opero: [índices / oro / acciones] en gráfico de [diario / 1h / 5min].\n- Capital y riesgo: arriesgo máx. [1%] por operación.\n- Estilo: seguidor de tendencia con medias de 10 y 55 + MACD.\n- Mi nivel: [principiante / intermedio].\nReglas para ti: sé estricto, no me adules, y si algo no cumple mi sistema dímelo claramente. No predigas precios futuros."
+        },
+        {
+          "type": "h2",
+          "text": "Paso 2 — Formaliza tus reglas"
+        },
+        {
+          "type": "p",
+          "html": "Ahora pídele que convierta tu idea en reglas verificables, con condiciones de entrada, de salida y stop — exactamente la estructura que Cava exige."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Formalizar el sistema",
+          "text": "Quiero formalizar este sistema: \"Compro cuando el precio está por encima de la media de 55 y el MACD cruza al alza por encima de cero.\"\nConviértelo en reglas SIN ambigüedad, con:\n1) Condición(es) exactas de entrada (qué debe verse en el gráfico).\n2) Condición de salida / toma de beneficio.\n3) Dónde va el stop y por qué.\n4) En qué tipo de mercado este sistema FALLARÁ.\nHazme las preguntas que falten antes de darme la versión final."
+        },
+        {
+          "type": "callout",
+          "title": "El paso que casi todos saltan",
+          "html": "Pídele siempre <strong>\"¿en qué mercado fallará este sistema?\"</strong>. Cava lo enseña: los sistemas tendenciales se destrozan en mercados laterales. Conocer la debilidad de tu sistema de antemano es la mitad de la gestión de riesgo."
+        },
+        {
+          "type": "h2",
+          "text": "Paso 3 — Backtesting conceptual"
+        },
+        {
+          "type": "p",
+          "html": "Claude no tiene datos de mercado en vivo, pero sí puede hacer <strong>backtesting conceptual</strong>: le describes (o le pegas) una secuencia de precios o le subes un gráfico histórico y le pides que aplique tus reglas paso a paso, marcando dónde habría entrado, salido y por qué. Es la versión moderna del \"probar sobre el papel durante 4–6 meses\" que pide Cava."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Backtesting conceptual",
+          "text": "Te voy a describir/subir el movimiento de un activo. Aplica mis reglas de sistema PASO A PASO, como si las operaras en tiempo real, sin mirar adelante:\n- Marca cada señal de entrada y de salida con el motivo.\n- Indica el resultado aproximado de cada operación.\n- Al final dime: nº de operaciones, % de aciertos estimado y la racha máxima de pérdidas.\nSé honesto si el sistema lo habría hecho mal."
+        },
+        {
+          "type": "p",
+          "html": "Con eso obtienes justo los números que Cava te pide memorizar: porcentaje de acierto y racha máxima de pérdidas — antes de arriesgar un solo euro."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Plantilla: perfil de trader + reglas",
+          "desc": "Bloque de contexto reutilizable",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Cap. I",
+          "desc": "Características de un sistema",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Los 3 prompts de esta lección",
+          "desc": "Perfil · Formalizar · Backtesting",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué conviene pedirle a Claude \"en qué mercado fallará este sistema\"?",
+          "options": [
+            "Para que el sistema deje de fallar.",
+            "Porque conocer la debilidad del sistema de antemano es parte esencial de la gestión de riesgo (los tendenciales fallan en laterales).",
+            "Porque Claude puede eliminar todas las pérdidas.",
+            "No tiene utilidad real."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Eso es. Saber cuándo tu sistema sufre — como un tendencial en mercado lateral — te permite no operarlo en esas condiciones.",
+            "bad": "La clave es que ningún sistema gana siempre; conocer su talón de Aquiles es gestión de riesgo pura."
+          }
+        },
+        {
+          "q": "El \"backtesting conceptual\" con Claude equivale, en el lenguaje de Cava, a:",
+          "options": [
+            "Predecir el precio de mañana.",
+            "Probar el sistema sobre el papel antes de operarlo con dinero real.",
+            "Ejecutar órdenes automáticas.",
+            "Copiar las operaciones de otro trader."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Es la versión moderna del 'probar sobre el papel 4–6 meses' que exige Cava antes de confiar en una regla.",
+            "bad": "Recuerda: es probar el sistema sobre datos pasados, no predecir ni ejecutar."
+          }
+        }
+      ]
+    },
+    "12.3": {
+      "videoTime": "00:00 / 22:05",
+      "body": [
+        {
+          "type": "p",
+          "html": "Puedes subirle a Claude una captura de un gráfico y pedirle una lectura técnica estructurada. No para que te diga \"compra\", sino para que <strong>aplique tu checklist de análisis con la disciplina de un examinador</strong> y tú decidas."
+        },
+        {
+          "type": "h2",
+          "text": "Una lectura, en el orden de Cava"
+        },
+        {
+          "type": "p",
+          "html": "Cava siempre va del marco grande al pequeño y de la tendencia al detalle. Pídele a Claude que siga ese mismo orden:"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Lectura de gráfico",
+          "text": "Te subo el gráfico de [activo] en temporalidad [diaria/1h/5min].\nAnalízalo en este orden y SOLO con lo que se ve en la imagen (no inventes niveles):\n1) Tendencia dominante (alcista/bajista/lateral) y por qué.\n2) Posición respecto a las medias de 10 y 55 y su pendiente.\n3) Momento: qué sugiere la estructura (impulso/agotamiento).\n4) Soportes y resistencias visibles.\n5) ¿Hay alguna pauta de Elliott o señal tipo Wyckoff reconocible?\n6) Si NO hay nada claro, dilo: 'no hay setup'.\nNo me digas si comprar o vender; dame la lectura para que yo decida."
+        },
+        {
+          "type": "callout",
+          "title": "Obliga a Claude a no inventar",
+          "html": "Los modelos a veces \"alucinan\" niveles concretos que no están en la imagen. La frase <strong>\"solo con lo que se ve en la imagen, no inventes niveles\"</strong> y <strong>\"si no hay nada claro, di 'no hay setup'\"</strong> son tus dos seguros. Un buen análisis a veces es \"aquí no hay nada que operar\" — justo lo que Cava llama saber esperar."
+        },
+        {
+          "type": "h2",
+          "text": "Segunda opinión sobre TU lectura"
+        },
+        {
+          "type": "p",
+          "html": "Aún más potente que pedir un análisis en frío: haz tú la lectura primero y usa a Claude como <strong>revisor crítico</strong>. Así entrenas tu ojo en vez de delegarlo."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Revisor de tu análisis",
+          "text": "Esta es MI lectura del gráfico que te subo: [tu análisis].\nActúa como revisor crítico:\n- ¿Qué he interpretado bien?\n- ¿Qué se me ha escapado o he forzado?\n- ¿Mi conclusión es coherente con mi propio sistema (medias 10/55 + MACD)?\nSé directo aunque me lleves la contraria."
+        },
+        {
+          "type": "p",
+          "html": "Repite esto cada día con un par de gráficos y en unas semanas tu lectura y la de Claude convergerán: señal de que tu ojo técnico está madurando."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Checklist de lectura de gráfico",
+          "desc": "Los 6 pasos en orden Cava",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "Sistemas de Especulación — Elliott/Wyckoff",
+          "desc": "Pautas y señales de referencia",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompts de análisis",
+          "desc": "Lectura · Revisor crítico",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué se incluye en el prompt \"si no hay nada claro, di 'no hay setup'\"?",
+          "options": [
+            "Para que Claude siempre encuentre una operación.",
+            "Porque reconocer que no hay oportunidad es parte del método: saber esperar y no operar por operar.",
+            "Para acelerar la respuesta.",
+            "Porque Claude no sabe analizar gráficos."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cava enseña que no operar también es una decisión; forzar un setup inexistente es de los errores más caros.",
+            "bad": "La idea es evitar inventar oportunidades: 'no hay setup' es una respuesta valiosa."
+          }
+        },
+        {
+          "q": "¿Cuál es la forma MÁS formativa de usar a Claude para analizar gráficos?",
+          "options": [
+            "Dejar que él analice todo y copiar su conclusión.",
+            "Hacer tú la lectura primero y usar a Claude como revisor crítico de tu análisis.",
+            "Pedirle el precio objetivo exacto.",
+            "Pedirle que opere por ti."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Usarlo como revisor entrena tu ojo técnico en lugar de atrofiarlo delegando.",
+            "bad": "Lo más formativo es analizar tú primero y que Claude critique; así aprendes en vez de delegar."
+          }
+        }
+      ]
+    },
+    "12.4": {
+      "videoTime": "00:00 / 20:15",
+      "body": [
+        {
+          "type": "p",
+          "html": "Aquí está el mayor valor del módulo. Cava repite que <strong>el enemigo es uno mismo</strong>: la operación que rompe el sistema casi siempre nace de una emoción — miedo a quedarse fuera, ganas de recuperar una pérdida, exceso de confianza tras ganar. Claude puede ser el guardián que se interpone entre tu impulso y el botón de comprar."
+        },
+        {
+          "type": "h2",
+          "text": "El semáforo pre-operación"
+        },
+        {
+          "type": "p",
+          "html": "Antes de CADA entrada, pásale la operación a este prompt. La regla es simple: si no es verde, no operas."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Semáforo pre-trade",
+          "text": "Soy yo otra vez. Quiero entrar en esta operación:\n- Activo / dirección: [largo en oro]\n- Motivo (mi señal): [precio sobre media 55 + MACD cruzó al alza]\n- Stop: [nivel]  ·  Riesgo: [% del capital]\n- Cómo me siento: [ansioso por recuperar la pérdida anterior]\n\nActúa como mi coach de disciplina, ESTRICTO. Revisa mi checklist:\n1) ¿Cumple TODAS mis reglas de entrada? (sí/no, una por una)\n2) ¿El stop y el riesgo están definidos y dentro de mi límite?\n3) ¿Detectas que estoy operando por emoción y no por señal?\nVeredicto: VERDE (cumple todo), ÁMBAR (falta algo) o ROJO (no operar). Si es rojo o ámbar, dime exactamente qué falla. No me consientas."
+        },
+        {
+          "type": "callout",
+          "title": "Combate la complacencia de la IA",
+          "html": "Por defecto, Claude tiende a darte la razón. Las palabras <strong>\"estricto\", \"no me consientas\" y \"dime qué falla\"</strong> invierten ese sesgo. Si quieres ir más lejos, pídele: <em>\"asume que estoy a punto de cometer un error y demuéstrame lo contrario\"</em>."
+        },
+        {
+          "type": "h2",
+          "text": "El diario del estado emocional"
+        },
+        {
+          "type": "p",
+          "html": "Incluir <em>\"cómo me siento\"</em> no es decorativo. Cava habla de la <strong>ecuanimidad estable</strong>: operar desde un ánimo sereno, ni eufórico ni hundido. Cuando escribes tu estado emocional y Claude lo conecta con la calidad de la operación, empiezas a ver el patrón: tus peores trades nacen de tus peores estados."
+        },
+        {
+          "type": "p",
+          "html": "Con el tiempo, el solo hecho de tener que justificarle la operación a un coach que no te consiente ya filtra la mitad de tus impulsos. Esa fricción es la disciplina."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Checklist pre-operación imprimible",
+          "desc": "Semáforo verde/ámbar/rojo",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Psicología",
+          "desc": "Ecuanimidad estable y disciplina",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt del semáforo pre-trade",
+          "desc": "Pégalo antes de cada entrada",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Para qué sirve incluir \"cómo me siento\" en el prompt pre-operación?",
+          "options": [
+            "Para que Claude te anime.",
+            "Para conectar tu estado emocional con la calidad de la operación y detectar trades nacidos del impulso (ecuanimidad estable).",
+            "Es irrelevante para el trading.",
+            "Para que Claude prediga el mercado mejor."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Cava habla de la ecuanimidad estable: tus peores operaciones suelen nacer de tus peores estados emocionales.",
+            "bad": "El objetivo es vincular emoción y calidad de la operación, no recibir ánimos."
+          }
+        },
+        {
+          "q": "¿Cómo se contrarresta la tendencia de Claude a darte la razón?",
+          "options": [
+            "Confiando en que siempre acierta.",
+            "Pidiéndole explícitamente que sea estricto, que no te consienta y que te diga qué falla.",
+            "No se puede contrarrestar.",
+            "Pidiéndole que sea más amable."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Instrucciones como 'sé estricto' y 'no me consientas' invierten el sesgo de complacencia.",
+            "bad": "La clave es instruirlo para que sea crítico y estricto, no complaciente."
+          }
+        }
+      ]
+    },
+    "12.5": {
+      "videoTime": "00:00 / 22:40",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cava manda llevar registro de todo: operaciones ganadoras y perdedoras consecutivas, pérdida máxima, qué reglas se incumplieron. La bitácora es el laboratorio donde el sistema mejora. Claude convierte ese registro de \"obligación aburrida\" en <strong>un analista personal que encuentra patrones que tú no ves</strong>."
+        },
+        {
+          "type": "h2",
+          "text": "Registra cada operación con la misma estructura"
+        },
+        {
+          "type": "p",
+          "html": "La clave es la consistencia: si cada entrada de la bitácora tiene los mismos campos, Claude puede analizarla. Usa esta plantilla por operación:"
+        },
+        {
+          "type": "prompt",
+          "label": "Plantilla · Entrada de bitácora",
+          "text": "Fecha | Activo | Dirección (largo/corto) | Setup (qué regla disparó la entrada) | Entrada | Stop | Salida | Resultado (€/% o R) | ¿Seguí mi sistema? (sí/no) | Estado emocional | Nota de 1 línea"
+        },
+        {
+          "type": "h2",
+          "text": "El análisis semanal"
+        },
+        {
+          "type": "p",
+          "html": "Cada fin de semana, pégale tus operaciones de la semana y pídele el informe. Aquí es donde aparece el oro:"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Informe semanal de bitácora",
+          "text": "Te pego mis operaciones de la semana (misma estructura cada fila):\n[pega aquí tu tabla]\n\nAnaliza como un coach de trading orientado a datos y dime:\n1) % de aciertos y resultado neto en R.\n2) Mi mejor setup y mi peor setup (por resultado).\n3) ¿Hay relación entre 'seguí mi sistema = no' y las pérdidas?\n4) ¿Hay relación entre mi estado emocional y los malos trades?\n5) ¿A qué hora / en qué activo lo hago mejor y peor?\n6) UNA sola cosa concreta para mejorar la semana que viene.\nSé honesto y específico, con números."
+        },
+        {
+          "type": "callout",
+          "title": "El dato que más duele y más enseña",
+          "html": "La pregunta 3 — <strong>¿pierdo más cuando NO sigo mi sistema?</strong> — suele tener una respuesta demoledora: la mayoría de las grandes pérdidas vienen de operaciones que rompieron las reglas. Ver ese número en frío, semana tras semana, es lo que de verdad construye la disciplina que Cava predica."
+        },
+        {
+          "type": "h2",
+          "text": "De los datos a la mejora del sistema"
+        },
+        {
+          "type": "p",
+          "html": "Si el informe revela que tu peor setup pierde sistemáticamente, tienes evidencia para <strong>retirarlo del sistema</strong> — no por intuición, sino por datos. Así el sistema evoluciona como manda Cava: midiendo, no improvisando."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Plantilla de bitácora (hoja de cálculo)",
+          "desc": "Campos listos para analizar con Claude",
+          "icon": "list"
+        },
+        {
+          "kind": "pdf",
+          "title": "El Arte de Especular — Registro",
+          "desc": "Qué medir en tu operativa",
+          "icon": "doc"
+        },
+        {
+          "kind": "spark",
+          "title": "Prompt de informe semanal",
+          "desc": "Tu analista personal de bitácora",
+          "icon": "spark"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Por qué es clave que cada entrada de la bitácora tenga la MISMA estructura de campos?",
+          "options": [
+            "Por estética.",
+            "Porque la consistencia permite que Claude detecte patrones y los analice de forma fiable.",
+            "Porque Cava lo prohíbe de otra forma.",
+            "No es importante."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. Datos consistentes = análisis fiable. Sin estructura común, no hay patrones que extraer.",
+            "bad": "La estructura constante es lo que hace posible el análisis de patrones."
+          }
+        },
+        {
+          "q": "El análisis suele revelar que la mayoría de las grandes pérdidas vienen de:",
+          "options": [
+            "Seguir el sistema demasiado al pie de la letra.",
+            "Operaciones en las que se incumplieron las reglas del sistema.",
+            "Operar con stops demasiado ajustados.",
+            "Usar medias móviles."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Ver en frío que romper las reglas = pérdidas grandes es lo que construye la disciplina real.",
+            "bad": "El patrón habitual: las grandes pérdidas nacen de saltarse el sistema, no de cumplirlo."
+          }
+        }
+      ]
+    },
+    "12.6": {
+      "videoTime": "00:00 / 28:00",
+      "body": [
+        {
+          "type": "p",
+          "html": "Cierras el curso con dos cosas: una <strong>biblioteca de prompts</strong> lista para usar con las técnicas de Cava, y tu <strong>proyecto final</strong>."
+        },
+        {
+          "type": "h2",
+          "text": "Biblioteca de prompts por técnica"
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Tendencia (Dow + medias)",
+          "text": "Con el gráfico que te subo, clasifica la tendencia según Dow (máximos/mínimos crecientes o decrecientes) y según la posición y pendiente de las medias de 10 y 55. ¿Es figura de continuación o de agotamiento? Solo con lo que se ve."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Momento (MACD/RSI/estocástico)",
+          "text": "Interpreta el momento de este activo: ¿hay divergencias entre precio e indicador? ¿el MACD está sobre/bajo cero? ¿qué sugiere sobre la fuerza del movimiento actual? No me des señal de compra/venta, solo la lectura del momento."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Macro (ciclo presidencial + M2)",
+          "text": "Explícame en qué año del ciclo presidencial estadounidense estamos [año actual] y qué sesgo estacional implica según Cava. Recuérdame qué vigilar en la política monetaria (M2, FED/BCE/BoJ) para el clima de mercado. No predigas; dame el marco."
+        },
+        {
+          "type": "prompt",
+          "label": "Prompt · Gestión de riesgo",
+          "text": "Mi capital es [X] y arriesgo [1%] por operación. Para esta operación con entrada [E] y stop [S], calcula el tamaño de posición correcto y el riesgo en €. Avísame si el stop implica arriesgar más de mi límite."
+        },
+        {
+          "type": "callout",
+          "title": "Cómo se usa la biblioteca",
+          "html": "Empieza SIEMPRE pegando tu <strong>perfil de trader</strong> (lección 12.2) y luego el prompt de la técnica que necesites. El contexto es lo que convierte una respuesta genérica en una respuesta útil para TU operativa."
+        },
+        {
+          "type": "h2",
+          "text": "Proyecto final"
+        },
+        {
+          "type": "p",
+          "html": "Entrega un documento — construido con ayuda de Claude — que contenga:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Tu sistema completo:</strong> reglas de entrada, salida y stop, sin ambigüedad, y en qué mercado falla.",
+            "<strong>Un backtesting conceptual</strong> con su % de acierto estimado y racha máxima de pérdidas.",
+            "<strong>Tu plan de gestión de riesgo:</strong> riesgo por operación, riesgo diario y reglas de parada.",
+            "<strong>Tu checklist pre-operación</strong> (el semáforo) y tu plantilla de bitácora.",
+            "<strong>Una reflexión</strong> de cómo usarás a Claude como copiloto en tu rutina."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Criterio de aprobación",
+          "html": "El proyecto se aprueba si tu sistema es <strong>verificable</strong> (otra persona podría operarlo igual que tú leyendo tus reglas) y si tu gestión de riesgo está definida con números. Al aprobarlo, recibes el <strong>certificado verificable</strong> del curso."
+        },
+        {
+          "type": "p",
+          "html": "Has recorrido el método completo de Cava — del sistema y la psicología a Elliott, Wyckoff, los ciclos y el riesgo — y le has sumado algo que ningún libro tenía: un copiloto que te ayuda a aplicarlo con disciplina. Ahora el trabajo es el de siempre: aplicar tu sistema, una y otra vez, con paciencia. Buena especulación."
+        }
+      ],
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "Biblioteca de prompts (completa)",
+          "desc": "Todas las técnicas de Cava + IA",
+          "icon": "list"
+        },
+        {
+          "kind": "doc",
+          "title": "Plantilla del proyecto final",
+          "desc": "Estructura de entrega",
+          "icon": "doc"
+        },
+        {
+          "kind": "link",
+          "title": "Comunidad del curso",
+          "desc": "Comparte tu sistema y recibe feedback",
+          "icon": "link"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "¿Con qué debe empezar SIEMPRE el uso de un prompt de la biblioteca?",
+          "options": [
+            "Con una predicción de precio.",
+            "Pegando tu 'perfil de trader' para dar contexto antes de la petición concreta.",
+            "Con una pregunta sobre criptomonedas.",
+            "Con nada en particular."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Exacto. El contexto (tu perfil) es lo que convierte una respuesta genérica en una útil para tu operativa.",
+            "bad": "Recuerda: el perfil de trader primero. Sin contexto, la respuesta es genérica."
+          }
+        },
+        {
+          "q": "¿Qué hace que el proyecto final se considere aprobado?",
+          "options": [
+            "Que el sistema garantice ganancias.",
+            "Que el sistema sea verificable (otro podría operarlo igual leyendo tus reglas) y que la gestión de riesgo esté definida con números.",
+            "Que tenga muchos indicadores.",
+            "Que prediga el mercado."
+          ],
+          "correct": 1,
+          "feedback": {
+            "good": "Correcto. Un buen sistema es reproducible y con riesgo definido; ningún sistema garantiza ganancias.",
+            "bad": "La clave es que sea verificable y con riesgo cuantificado, no que prometa ganancias."
           }
         }
       ]
@@ -5541,7 +6309,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — BasicEnglish.org",
           "desc": "Fuente original del método Basic English de Charles K. Ogden y su adaptación al español.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         },
         {
           "kind": "doc",
@@ -5681,7 +6450,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — capítulo de pronunciación",
           "desc": "Referencia del método sobre los sonidos del inglés en BasicEnglish.org.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         }
       ],
       "quiz": [
@@ -5808,7 +6578,8 @@ window.NA_CONTENT = {
           "kind": "link",
           "title": "Inglés Básico (Ogden/Ghio) — BasicEnglish.org",
           "desc": "Material de referencia del método para el alfabeto y la ortografía.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.basicenglish.org"
         }
       ],
       "quiz": [

@@ -25,7 +25,8 @@
       "resources": [
         {"kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Capítulos sobre el papel del volumen como combustible y confirmador del movimiento.", "icon": "doc"},
         {"kind": "doc", "title": "Checklist: ¿la ruptura tiene volumen?", "desc": "Lista de comprobación rápida para validar rupturas de soporte y resistencia con volumen.", "icon": "list"},
-        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Análisis didácticos donde se observa el volumen en zonas críticas del precio.", "icon": "link"},
+        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Análisis didácticos donde se observa el volumen en zonas críticas del precio.", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv"},
         {"kind": "spark", "title": "Ejercicio: detectar clímax de volumen", "desc": "Localiza en gráficos históricos barras de volumen extremo y observa qué ocurrió después.", "icon": "spark"}
       ],
       "quiz": [
@@ -59,7 +60,8 @@
       "resources": [
         {"kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Apartados sobre amplitud, divergencias y la lectura de la salud interna del mercado.", "icon": "doc"},
         {"kind": "doc", "title": "Guía de indicadores de amplitud", "desc": "Línea A/D, nuevos máximos/mínimos y cómo interpretarlos paso a paso.", "icon": "list"},
-        {"kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Explicaciones divulgativas sobre amplitud y divergencias en los índices.", "icon": "link"},
+        {"kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Explicaciones divulgativas sobre amplitud y divergencias en los índices.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz"},
         {"kind": "spark", "title": "Ejercicio: caza la divergencia", "desc": "Busca en gráficos históricos un nuevo máximo del índice no acompañado por la amplitud.", "icon": "spark"}
       ],
       "quiz": [
@@ -94,7 +96,8 @@
       "resources": [
         {"kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Sección sobre huecos: tipos, lectura y su relación con el volumen y la disciplina.", "icon": "doc"},
         {"kind": "doc", "title": "Tabla de tipos de hueco", "desc": "Resumen comparativo: común, ruptura, continuación y agotamiento, con sus pistas de identificación.", "icon": "list"},
-        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Ejemplos prácticos de lectura de gaps en distintos contextos de mercado.", "icon": "link"},
+        {"kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Ejemplos prácticos de lectura de gaps en distintos contextos de mercado.", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv"},
         {"kind": "spark", "title": "Ejercicio: identifica cuatro gaps", "desc": "Localiza en gráficos históricos un ejemplo de cada uno de los cuatro tipos de hueco.", "icon": "spark"}
       ],
       "quiz": [

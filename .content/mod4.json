@@ -20,7 +20,8 @@
       "resources": [
         { "kind": "pdf", "title": "El Arte de Especular — Indicadores de momento", "desc": "Velocidad y aceleración del precio según Cava", "icon": "doc" },
         { "kind": "doc", "title": "Mapa: las tres lecturas del momento", "desc": "Divergencia · cruce de cero · agotamiento", "icon": "list" },
-        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv" }
       ],
       "quiz": [
         {
@@ -158,7 +159,8 @@
       "resources": [
         { "kind": "pdf", "title": "El Arte de Especular — Osciladores en rango", "desc": "El estocástico y los mercados laterales", "icon": "doc" },
         { "kind": "doc", "title": "Ficha: 80/20 y cruces de %K y %D", "desc": "Cómo leer sobrecompra y sobreventa", "icon": "list" },
-        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link" }
+        { "kind": "link", "title": "Canal de Alex Ruiz", "desc": "YouTube · @AlexRuiiz", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" }
       ],
       "quiz": [
         {
@@ -296,7 +298,8 @@
       "resources": [
         { "kind": "pdf", "title": "El Arte de Especular — Osciladores de desviación", "desc": "El CCI y la distancia del precio a su media", "icon": "doc" },
         { "kind": "doc", "title": "Ficha: ±100 en rango vs en tendencia", "desc": "Extremo que vuelve o arranque que continúa", "icon": "list" },
-        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link" }
+        { "kind": "link", "title": "Canal de José Luis Cava", "desc": "YouTube · @JoseLuisCavatv", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv" }
       ],
       "quiz": [
         {

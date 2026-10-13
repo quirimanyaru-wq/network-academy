@@ -23,7 +23,8 @@
       "resources": [
         { "kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Capítulos sobre psicología de la masa y reacción exagerada del precio.", "icon": "doc" },
         { "kind": "doc", "title": "Reflexividad de Soros — resumen", "desc": "Síntesis del concepto de The Alchemy of Finance aplicado a las burbujas.", "icon": "doc" },
-        { "kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos donde explica cómo las emociones se imprimen en el precio.", "icon": "link" }
+        { "kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos donde explica cómo las emociones se imprimen en el precio.", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv" }
       ],
       "quiz": [
         {
@@ -95,7 +96,8 @@
       "resources": [
         { "kind": "doc", "title": "Guía rápida del VIX", "desc": "Cómo leer el índice del miedo y sus rangos típicos de pánico y complacencia.", "icon": "doc" },
         { "kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Secciones sobre indicadores de sentimiento y extremos de mercado.", "icon": "doc" },
-        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Explicaciones divulgativas sobre volatilidad y sentimiento de mercado.", "icon": "link" },
+        { "kind": "link", "title": "Canal de Alex Ruiz (@AlexRuiiz)", "desc": "Explicaciones divulgativas sobre volatilidad y sentimiento de mercado.", "icon": "link",
+ "url": "https://www.youtube.com/@AlexRuiiz" },
         { "kind": "spark", "title": "Checklist de extremos de VIX", "desc": "Recordatorio de qué observar cuando el VIX toca pánico o complacencia.", "icon": "spark" }
       ],
       "quiz": [
@@ -167,7 +169,8 @@
       "resources": [
         { "kind": "pdf", "title": "El Arte de Especular — José Luis Cava", "desc": "Pasajes sobre operar contra la mayoría con criterio y respetar la tendencia.", "icon": "doc" },
         { "kind": "list", "title": "Contrarian con criterio vs. temeridad", "desc": "Tabla comparativa para no confundir disciplina con kamikaze operativo.", "icon": "list" },
-        { "kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos sobre sentirse cómodo cumpliendo el sistema frente al consenso.", "icon": "link" }
+        { "kind": "link", "title": "Canal de José Luis Cava (@JoseLuisCavatv)", "desc": "Vídeos sobre sentirse cómodo cumpliendo el sistema frente al consenso.", "icon": "link",
+ "url": "https://www.youtube.com/@JoseLuisCavatv" }
       ],
       "quiz": [
         {

@@ -1,0 +1,18 @@
+# Normaliza los finales de línea a LF en todo el repo.
+# Motivo: el repo tenía CRLF y LF mezclados según qué herramienta hubiera escrito
+# cada archivo (git con core.autocrlf, Python en Windows, editores). Eso hacía que
+# git avisara en cada diff y que los parches se rompieran por un \r invisible.
+* text=auto eol=lf
+
+# Los .bat necesitan CRLF para que cmd.exe los ejecute bien.
+*.bat text eol=crlf
+
+# Binarios: que git no los toque.
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.gif binary
+*.pdf binary
+*.woff binary
+*.woff2 binary

@@ -10,3 +10,9 @@ Desktop.ini
 node_modules/
 dist/
 build/
+
+# Caché de Python: .content/build.py importa .content/validate.py y Python deja
+# aquí los .pyc. No es código del proyecto.
+__pycache__/
+*.pyc
+

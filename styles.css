@@ -1570,3 +1570,404 @@ body.dense .na-howit-inner { padding: 64px 32px; }
   .na-grid-courses { grid-template-columns: repeat(2, 1fr); }
   .na-footer-inner { grid-template-columns: 1fr 1fr; }
 }
+
+/* ============================================================
+   Interfaz añadida en la revisión de producto:
+   buscador real, avisos de "próximamente", modal de tráiler,
+   barra de demo, progreso real y estados vacíos honestos.
+   ============================================================ */
+
+/* ---------- Barra de aviso de demo ---------- */
+/* Marca de forma explícita qué datos son marcadores de posición, para que
+   nadie confunda la demo con un producto en producción. */
+.na-demo-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 7px 20px;
+  background: var(--na-ink);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.4;
+}
+.na-demo-bar .tag {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--na-accent);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.na-demo-bar strong { font-weight: 700; }
+
+/* ---------- Elementos que avisan de "próximamente" ---------- */
+.na-soon { opacity: 0.55; cursor: help; }
+.na-soon:hover { opacity: 0.8; }
+
+.na-soon-tag {
+  margin-left: auto;
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--na-bg-alt);
+  border: 1px solid var(--na-line);
+  color: var(--na-muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.na-step-soon {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+/* ---------- Aviso flotante (toast) ---------- */
+.na-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translateX(-50%);
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(560px, calc(100vw - 40px));
+  padding: 13px 20px;
+  border-radius: 999px;
+  background: var(--na-ink);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  box-shadow: var(--sh-lg, 0 12px 30px rgba(10, 20, 55, 0.25));
+  animation: na-toast-in 0.18s ease-out;
+}
+.na-toast .ic {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--na-accent);
+  color: #fff;
+}
+@keyframes na-toast-in {
+  from { opacity: 0; transform: translate(-50%, 10px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* ---------- Buscador del header ---------- */
+.na-nav .na-search { position: relative; }
+
+.na-search-clear {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  flex: none;
+  border: none;
+  border-radius: 999px;
+  background: var(--na-bg-alt);
+  color: var(--na-muted);
+  cursor: pointer;
+}
+.na-search-clear:hover { background: var(--na-line); color: var(--na-ink); }
+
+.na-search-results {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 420px;
+  max-width: calc(100vw - 40px);
+  padding: 8px;
+  background: white;
+  border: 1px solid var(--na-line);
+  border-radius: var(--r-lg);
+  box-shadow: 0 18px 40px -12px rgba(10, 20, 55, 0.25);
+  z-index: 300;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+.na-search-empty {
+  padding: 16px 14px;
+  color: var(--na-muted);
+  font-size: 13px;
+  text-align: center;
+}
+.na-search-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: var(--r-md);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.na-search-item.active { background: var(--na-bg-alt); }
+.na-search-item .ic {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: var(--r-sm);
+  background: var(--na-primary-50);
+  color: var(--na-primary);
+}
+.na-search-item .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.na-search-item .ttl {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--na-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.na-search-item .sub {
+  font-size: 11.5px;
+  color: var(--na-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.na-search-item .tag {
+  flex: none;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--na-muted-soft);
+}
+
+/* ---------- Franja de cifras del catálogo ---------- */
+.na-factstrip-wrap {
+  background: white;
+  border-top: 1px solid var(--na-line);
+  border-bottom: 1px solid var(--na-line);
+}
+.na-factstrip {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  flex-wrap: wrap;
+}
+.na-factstrip > .lbl {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--na-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.na-factstrip .items {
+  display: flex;
+  gap: 40px;
+  flex: 1;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.na-fact { display: flex; align-items: baseline; gap: 8px; }
+.na-fact .n {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--na-primary);
+  line-height: 1;
+}
+.na-fact .l { font-size: 12.5px; color: var(--na-muted); font-weight: 600; }
+
+/* ---------- Progreso en las tarjetas de curso ---------- */
+.na-card-progress { margin-top: 14px; display: flex; flex-direction: column; gap: 7px; }
+.na-card-progress span { font-size: 11.5px; color: var(--na-muted); font-weight: 600; }
+
+/* ---------- Estado vacío honesto (reseñas) ---------- */
+.na-empty {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 26px;
+  border: 1px dashed var(--na-line);
+  border-radius: var(--r-lg);
+  background: var(--na-bg);
+}
+.na-empty .ic {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: var(--r-md);
+  background: white;
+  border: 1px solid var(--na-line);
+  color: var(--na-muted);
+}
+.na-empty strong { display: block; margin-bottom: 6px; color: var(--na-ink); font-size: 15px; }
+.na-empty span { color: var(--na-muted); font-size: 13.5px; line-height: 1.65; }
+
+/* ---------- Botón de reiniciar progreso ---------- */
+.na-reset { width: 100%; margin-top: 10px; color: var(--na-muted); }
+
+/* ---------- Marca de lección completada ---------- */
+.na-lesson-meta .item.done { color: var(--level-basico); font-weight: 600; }
+
+.na-lesson-complete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 18px 22px;
+  margin-bottom: 24px;
+  border: 1px solid var(--na-line);
+  border-radius: var(--r-lg);
+  background: white;
+}
+.na-lesson-complete strong { display: block; margin-bottom: 4px; color: var(--na-ink); }
+.na-lesson-complete span { color: var(--na-muted); font-size: 13px; }
+
+/* ---------- Botón "Copiar" del prompt ---------- */
+/* Era un <span> decorativo sin handler; ahora es un botón real. */
+button.na-prompt-copy {
+  margin-left: auto;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+button.na-prompt-copy:hover { background: rgba(255, 255, 255, 0.24); }
+button.na-prompt-copy.copied {
+  background: var(--level-basico);
+  border-color: var(--level-basico);
+}
+
+/* ---------- Recursos clicables ---------- */
+/* Los recursos pueden ser tres cosas, y cada una necesita su reset:
+   - <a> con url real  -> enlace externo, con feedback al pasar el ratón
+   - <button> sin url  -> marcador de posición, avisa al pulsar
+   - <div> (fuentes)   -> informativo, sin cursor de acción */
+a.na-resource {
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+button.na-resource {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+div.na-resource.static { cursor: default; }
+div.na-resource.static:hover { border-color: var(--na-line); box-shadow: none; transform: none; }
+
+/* ---------- Aviso de que el presentador es un avatar de IA ---------- */
+.na-ai-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(10, 20, 55, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  backdrop-filter: blur(4px);
+}
+
+/* ---------- Modal del tráiler ---------- */
+body.na-modal-open { overflow: hidden; }
+
+.na-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(6, 12, 34, 0.72);
+  backdrop-filter: blur(3px);
+}
+.na-modal-box {
+  width: min(880px, 100%);
+  background: white;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.6);
+}
+.na-modal-hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+}
+.na-modal-hd .eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--na-muted);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.na-modal-hd strong { font-size: 16px; color: var(--na-ink); }
+.na-modal-close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border: 1px solid var(--na-line);
+  border-radius: 999px;
+  background: white;
+  color: var(--na-ink);
+  cursor: pointer;
+}
+.na-modal-close:hover { background: var(--na-bg-alt); }
+.na-modal-note {
+  padding: 14px 22px 18px;
+  color: var(--na-muted);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+/* ---------- Sidebar de lección: botones accesibles ---------- */
+.na-lesson-sidebar .modlist li { width: 100%; }
+
+@media (max-width: 760px) {
+  .na-search-results { width: calc(100vw - 40px); right: auto; left: 0; }
+  .na-factstrip { gap: 20px; }
+  .na-factstrip .items { gap: 24px; justify-content: flex-start; }
+  .na-demo-bar { font-size: 11.5px; }
+}

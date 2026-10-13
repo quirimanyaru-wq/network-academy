@@ -1,11 +1,26 @@
 // Network Academy — Home / Landing
 const HomePage = ({ navigate }) => {
-  const { COURSES } = window.NA_DATA;
+  const { COURSES, COURSE_MODULES, DEFAULT_LESSON } = window.NA_DATA;
   const [filter, setFilter] = React.useState("Todos");
 
   const featured = COURSES[0];
   const cats = ["Todos", ...Array.from(new Set(COURSES.map(c => c.category)))];
   const visible = filter === "Todos" ? COURSES : COURSES.filter(c => c.category === filter);
+
+  // Cifras reales, calculadas del contenido en vez de escritas a mano.
+  const contentLessons = Object.values(window.NA_CONTENT || {})
+    .reduce((acc, mod) => acc + Object.keys(mod).length, 0);
+  const totalModules = COURSES.reduce((acc, c) => acc + c.modules, 0);
+  const totalBooks = COURSES.reduce((acc, c) => acc + c.books.length, 0);
+  const aiModules = COURSES.length; // cada curso cierra con un módulo de práctica con IA
+
+  const facts = [
+    { n: String(COURSES.length), l: "Cursos completos" },
+    { n: String(totalModules), l: "Módulos" },
+    { n: String(contentLessons), l: "Lecciones escritas" },
+    { n: String(totalBooks), l: "Libros de referencia" },
+    { n: String(aiModules), l: "Módulos de práctica con IA" }
+  ];
 
   return (
     <div data-screen-label="01 Home">
@@ -13,7 +28,7 @@ const HomePage = ({ navigate }) => {
       <section className="na-hero">
         <div className="na-hero-inner">
           <div>
-            <span className="na-eyebrow"><span className="dot"></span>Network Academy · Cohorte 2026</span>
+            <span className="na-eyebrow"><span className="dot"></span>Network Academy · Demo</span>
             <h1>
               El conocimiento de los <em>mejores libros</em>,
               <br />con un <span className="ul">copiloto de IA</span>.
@@ -24,7 +39,10 @@ const HomePage = ({ navigate }) => {
                 Ver el curso destacado
                 <Icon name="arrow-right" size={16} />
               </button>
-              <button className="na-btn na-btn-lg na-btn-ghost" onClick={() => navigate("lesson")}>Ver una lección</button>
+              <button className="na-btn na-btn-lg na-btn-ghost"
+                onClick={() => navigate("lesson", featured.id, DEFAULT_LESSON[featured.id])}>
+                Ver una lección
+              </button>
             </div>
             <div className="na-hero-meta">
               <div className="na-hero-meta-item">
@@ -32,7 +50,7 @@ const HomePage = ({ navigate }) => {
                 <span className="lbl">Cursos</span>
               </div>
               <div className="na-hero-meta-item">
-                <span className="num">{COURSES.reduce((a, c) => a + c.lessons, 0)}</span>
+                <span className="num">{contentLessons}</span>
                 <span className="lbl">Lecciones</span>
               </div>
               <div className="na-hero-meta-item">
@@ -69,13 +87,20 @@ const HomePage = ({ navigate }) => {
         </div>
       </section>
 
-      {/* Logos / trust strip */}
-      <section style={{ background: "white", borderTop: "1px solid var(--na-line)", borderBottom: "1px solid var(--na-line)" }}>
-        <div style={{ maxWidth: 1240, margin: "0 auto", padding: "26px 32px", display: "flex", alignItems: "center", gap: "40px" }}>
-          <span style={{ fontSize: 12, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--na-muted)", fontWeight: 600, whiteSpace: "nowrap" }}>Equipos que aprenden con nosotros</span>
-          <div style={{ display: "flex", gap: "44px", flex: 1, justifyContent: "space-around", alignItems: "center", flexWrap: "wrap" }}>
-            {["BANCOLOMBIA", "RAPPI", "GRUPO ARGOS", "ECOPETROL", "NEQUI", "BAVARIA"].map(n => (
-              <span key={n} style={{ fontWeight: 800, letterSpacing: "0.06em", color: "var(--na-muted)", fontSize: 15, opacity: 0.75 }}>{n}</span>
+      {/* Cifras del catálogo */}
+      {/* Antes aquí había una franja con BANCOLOMBIA, RAPPI, GRUPO ARGOS,
+          ECOPETROL, NEQUI y BAVARIA dando a entender que esas empresas son
+          clientes. Era falso y un uso indebido de marca, así que se sustituyó
+          por cifras que salen de los propios datos del catálogo. */}
+      <section className="na-factstrip-wrap">
+        <div className="na-factstrip">
+          <span className="lbl">El catálogo, en números</span>
+          <div className="items">
+            {facts.map(f => (
+              <div key={f.l} className="na-fact">
+                <span className="n">{f.n}</span>
+                <span className="l">{f.l}</span>
+              </div>
             ))}
           </div>
         </div>
@@ -127,13 +152,14 @@ const HomePage = ({ navigate }) => {
               <div className="num">02</div>
               <div className="icon"><Icon name="modules" size={18} /></div>
               <h3>Aprende por módulos</h3>
-              <p>Lecciones cortas en video y texto, fragmentos del libro original, ejercicios contextualizados y quizzes para fijar las ideas que importan.</p>
+              <p>Lecciones cortas en video y texto, fragmentos del libro original, ejercicios contextualizados y quizzes para fijar las ideas que importan. Tu avance se guarda solo.</p>
             </div>
             <div className="na-step">
               <div className="num">03</div>
               <div className="icon"><Icon name="certificate" size={18} /></div>
-              <h3>Obtén tu certificado</h3>
-              <p>Al terminar, recibes un certificado verificable de Network Academy. Compártelo en LinkedIn o súbelo al sistema de talento de tu empresa.</p>
+              <h3>Termina el curso</h3>
+              <p>Al completar las 12 lecciones de cada módulo, tu progreso queda registrado y puedes descargar cualquier lección en Markdown.</p>
+              <span className="na-step-soon">Certificado verificable · próximamente</span>
             </div>
           </div>
         </div>
@@ -179,6 +205,9 @@ const HomePage = ({ navigate }) => {
 const CourseCard = ({ course, onClick }) => {
   const lvl = course.level.toLowerCase().split(" ")[0];
   const c = course.book.cover;
+  // Progreso real del alumno en este curso (localStorage), no un número fijo.
+  const stats = window.useNAProgress(course.id);
+
   return (
     <button className="na-course-card" onClick={onClick}>
       <div className="cover" style={{ background: c.bg }}>
@@ -210,6 +239,12 @@ const CourseCard = ({ course, onClick }) => {
           <span className="sep">·</span>
           <span>{course.modules} módulos</span>
         </div>
+        {stats.started && (
+          <div className="na-card-progress">
+            <Progress value={stats.pct} accent={true} />
+            <span>{stats.pct}% · {stats.done} de {stats.total} lecciones</span>
+          </div>
+        )}
       </div>
     </button>
   );

@@ -64,7 +64,8 @@
           "kind": "link",
           "title": "Canal de YouTube de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde aplica Dow y Elliott a índices y valores en tiempo real.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -183,7 +184,8 @@
           "kind": "link",
           "title": "Vídeo de Alex Ruiz (@AlexRuiiz) sobre pendiente de medias",
           "desc": "Explicación divulgativa de por qué la inclinación de la media confirma la tendencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -296,7 +298,8 @@
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv): análisis semanal",
           "desc": "Repasos de mercado donde combina MACD mensual y semanal sobre índices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",
@@ -415,7 +418,8 @@
           "kind": "link",
           "title": "Vídeo de Alex Ruiz (@AlexRuiiz): comprar el retroceso",
           "desc": "Explicación práctica de por qué incorporarse en el agotamiento del retroceso.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         }
       ],
       "quiz": [
@@ -528,7 +532,8 @@
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv): ciclo presidencial",
           "desc": "Explicación del patrón del tercer año del ciclo presidencial y sus matices.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         },
         {
           "kind": "spark",

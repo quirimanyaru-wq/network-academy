@@ -65,7 +65,8 @@
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Vídeos donde se comenta la acción del precio y el volumen en mercados reales.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
@@ -180,7 +181,8 @@
           "kind": "link",
           "title": "Canal de Alex Ruiz (@AlexRuiiz)",
           "desc": "Ejemplos divulgativos de rangos de acumulación y distribución en distintos activos.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@AlexRuiiz"
         },
         {
           "kind": "spark",
@@ -304,7 +306,8 @@
           "kind": "link",
           "title": "Canal de José Luis Cava (@JoseLuisCavatv)",
           "desc": "Comentarios sobre disciplina, reglas mecánicas y seguimiento de tendencia.",
-          "icon": "link"
+          "icon": "link",
+          "url": "https://www.youtube.com/@JoseLuisCavatv"
         }
       ],
       "quiz": [
