@@ -3,6 +3,56 @@
 Guía para trabajar en este repositorio. Idioma: el proyecto y su contenido están en
 español. Responde y escribe comentarios/contenido en español.
 
+## 🎯 Proactividad: hallazgos que corrigen lo ya hecho
+
+**Si aparece un dato que contradice o invalida trabajo ya entregado, actúa sobre él en el
+momento**: impleméntalo, pruébalo y cuéntalo hecho. No lo dejes como "posible mejora" ni
+preguntes si conviene. El usuario no revisa el código línea a línea: un hallazgo que solo se
+menciona no se convierte en corrección, y lo entregado se queda mal.
+
+No es barra libre: aplica a lo que **corrige o completa el trabajo en curso**, no a abrir frentes
+nuevos ni a refactors "ya que estoy". El listón de calidad del proyecto (tests, revisión, sus
+convenciones) se mantiene igual — ir rápido no es saltárselo.
+
+Las decisiones que son **del usuario** se siguen preguntando: gastar o arriesgar dinero,
+desactivar salvaguardas, borrar o sobrescribir datos, publicar o enviar algo al exterior, y
+cualquier cosa difícil de revertir.
+
+Y proactividad **no significa traer buenas noticias**: significa medir y reportar el resultado
+entero, también cuando la premisa del usuario era falsa o cuando lo que pidió no se puede hacer
+como lo pidió. Un "esto no funciona y aquí está la evidencia" vale más que un resultado bonito
+que no se sostiene.
+
+## ⚡ Flujo de trabajo: superpowers (OBLIGATORIO)
+
+**Antes de cualquier tarea, comprobar qué skill de superpowers aplica** e invocarla. Son
+flujos obligatorios, no sugerencias. Donde un skill choque con otra regla de este archivo
+(ramas, merge, despliegue), **manda este archivo**.
+
+| Cambio | Flujo |
+|---|---|
+| **Breve**: ≤ 2 archivos, bug localizado, UI/copy/config, o ajuste sobre trabajo de esta misma sesión | Sin brainstorming ni plan. Bug → `systematic-debugging` primero. Luego `test-driven-development` → `verification-before-completion`. |
+| **Feature o cambio de comportamiento** | `brainstorming` (spec en `docs/superpowers/specs/`) → `writing-plans` (plan en `docs/superpowers/plans/`) → ejecutar el plan → `finishing-a-development-branch`. |
+
+- `test-driven-development` aplica SIEMPRE que se implementa: test que falla, verlo
+  fallar, código mínimo, verlo pasar, commit.
+- **Ejecutar un plan: `executing-plans` (en línea) por defecto**, con una revisión fresca
+  de toda la rama al final (`requesting-code-review`, subagente con `model: "opus"`).
+  **`subagent-driven-development` solo si** el plan toca dinero, auth/seguridad,
+  concurrencia o aislamiento multi-tenant, o hay **≥ 3 tareas independientes**
+  paralelizables. No presentar el menú de opciones de ejecución: decidir con esta regla y
+  anunciarlo. *Por qué:* cada subagente arranca en frío, carga este archivo y relee el
+  código; los hallazgos que importan los caza la revisión final, no las intermedias.
+- **Subagentes siempre con `model` explícito** (sin él heredan el de la sesión, el más
+  caro): desarrollo y exploración → `sonnet`; `opus` solo en la revisión final de rama y
+  en diffs de riesgo. Explore y Plan no cargan este archivo ni `.claude/rules/`: lo que
+  necesiten, va en su prompt. Si Opus da límite de sesión, reintentar con Sonnet y decirlo.
+- **`finishing-a-development-branch`**: si este archivo define cómo se cierra el trabajo
+  (merge directo, despliegue, verificación en producción), se sigue eso sin presentar el
+  menú de opciones.
+- Sesión que se porta raro (un skill que salta cuando no debe o calla cuando debe, trabajo
+  repetido, un plan ignorado, gasto alto) → `diagnosing-superpowers`.
+
 ## Qué es
 
 Network Academy es una plataforma de cursos: una app React **standalone** que compila
@@ -185,3 +235,36 @@ Lo que sigue siendo marcador de posición y **hay que resolver antes de vender e
   de verdad. Candidato a borrar.
 - `.gitattributes` fija `eol=lf` para todo el repo (los `.bat` van en CRLF). Antes había
   CRLF y LF mezclados según qué herramienta hubiera escrito cada archivo.
+
+---
+
+## 🔎 codebase-memory-mcp — la memoria del código (usar SIEMPRE primero)
+
+> **Aviso (2026-11-09): la ruta indexada ya no coincide con la del repo.** El grafo se
+> indexó sobre `D:/Network IA Solutions/Repos/Network Solutions/NetworkAcademy` y hoy el repo vive en `C:\Users\quiri\OneDrive\Desktop\Repositorios\Network Academy`.
+> Antes de fiarse del grafo, comprueba con `index_status` que el `head_sha` coincide con el
+> HEAD de git; si no, re-indexa con la ruta y el nombre de abajo. Un grafo apuntando a una
+> ubicación antigua devuelve símbolos que ya no existen y es peor que no tenerlo.
+
+Este proyecto está indexado en **codebase-memory-mcp** (grafo de conocimiento del código) con el
+nombre `D-Network-IA-Solutions-Repos-Network-Solutions-NetworkAcademy` y raíz `D:/Network IA Solutions/Repos/Network Solutions/NetworkAcademy`. **Antes de explorar o buscar código, usar el grafo**;
+Grep/Glob/Read quedan para texto libre, configs, documentación y archivos no-código — y siempre
+Read antes de editar un archivo.
+
+- `search_graph` — encontrar funciones/clases/rutas por nombre, label o qualified-name.
+- `trace_path` — cadenas de llamadas y data-flow (`direction="both"`; `outbound` se pierde los
+  llamadores cross-service).
+- `get_code_snippet` — fuente exacta de un símbolo por qualified-name.
+- `get_architecture` — estructura del proyecto. `search_code` — grep aumentado por grafo.
+- `query_graph` — patrones Cypher complejos.
+
+Reglas:
+
+- **Re-indexar tras cambios grandes** (módulos nuevos, refactors amplios, merges a la rama
+  principal): `index_repository` con `repo_path="D:/Network IA Solutions/Repos/Network Solutions/NetworkAcademy"`, `mode="moderate"` y
+  `name="D-Network-IA-Solutions-Repos-Network-Solutions-NetworkAcademy"` — el nombre explícito evita crear un proyecto duplicado.
+- `detect_changes` avisa si el índice quedó desactualizado (drift) y mapea el diff a los símbolos
+  afectados: útil antes de una revisión de rama.
+- `index_status` para confirmar que el `head_sha` del índice coincide con el HEAD de git; si no
+  coincide, el grafo está viejo — re-indexar antes de fiarse de él.
+- Al despachar subagentes que tocan código existente, indicarles que usen el grafo primero.
