@@ -230,7 +230,10 @@ Lo que sigue siendo marcador de posición y **hay que resolver antes de vender e
 
 ## Estado del repositorio
 
-- `git log`: pendiente de commit — los cambios de esta revisión están sin confirmar.
+- **Publicado:** https://quirimanyaru-wq.github.io/network-academy/ (GitHub Pages, sirve
+  `main` desde la raíz). Repo: https://github.com/quirimanyaru-wq/network-academy.
+  El remoto original `Jdrg4/NetworkAcademy` ya no existe (404); queda como `old-origin`.
+- Árbol limpio: los cambios de la revisión están commiteados y sincronizados con `origin/main`.
 - `Network Academy - Standalone.html` (1,6 MB) está **desactualizado** y no es fuente
   de verdad. Candidato a borrar.
 - `.gitattributes` fija `eol=lf` para todo el repo (los `.bat` van en CRLF). Antes había
