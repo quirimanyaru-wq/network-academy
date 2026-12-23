@@ -37,17 +37,17 @@ const LessonVideo = ({ videoUrl, poster, lesson, videoTime }) => {
         onClick={() => !playing && start()}
         style={{ width: "100%", height: "100%", objectFit: "cover", display: "block", background: "#000" }}
       />
-      {/* Aviso de transparencia: Tatiana es un avatar de IA, y decirlo no es
-          opcional (YouTube exige declarar el contenido sintético). */}
-      <span className="na-ai-badge" title="Tatiana es un avatar generado con IA. La app lo indica de forma explícita.">
-        <Icon name="spark" size={11} /> Avatar de IA
+      {/* Aviso de transparencia: la narración es voz sintética (edge-tts). Este
+          video son diapositivas, no un avatar; el texto tiene que ser exacto. */}
+      <span className="na-ai-badge" title="La narración de este video se generó con inteligencia artificial (voz sintética).">
+        <Icon name="spark" size={11} /> Voz IA
       </span>
       {!playing && (
         <button className="na-video-cover" onClick={start} aria-label="Reproducir el video de la lección">
           <span className="play"><Icon name="play" size={28} /></span>
           <span className="na-video-cover-meta">
             <span className="live-dot"></span>
-            <span>Video de la lección · con Tatiana</span>
+            <span>Video de la lección</span>
             <span className="time">{videoTime || lesson.duration}</span>
           </span>
         </button>

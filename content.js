@@ -4,7 +4,9 @@
 window.NA_CONTENT = {
   "especulacion-cava": {
     "1.1": {
-      "videoTime": "00:00 / 14:05",
+      "videoTime": "01:27 / 01:27",
+      "videoUrl": "assets/video/cava-1-1.mp4",
+      "videoPoster": "assets/video/cava-1-1.jpg",
       "body": [
         {
           "type": "p",

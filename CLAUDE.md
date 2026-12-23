@@ -181,30 +181,38 @@ Los valores por defecto están en `TWEAK_DEFAULTS`, entre marcadores
 
 ## Videos y avatar
 
-El curso se presenta con **Tatiana**, un avatar de IA. El formato acordado son **39
-videos**: 1 bienvenida por curso + 1 intro por módulo (75–90 s). **No hay video por
-lección** —serían 169 y multiplicaría por cinco el coste sin aportar nada—; la excepción
-son las lecciones de gráficos de Cava, que piden captura de pantalla y no busto parlante.
+Hay dos caminos, y **el elegido para empezar es el ligero**:
 
-- Guiones y pipeline: **`.content/guiones-video/README.md`**.
-- Un guion por curso (`cava.md`, `ingles.md`, `inversion.md`); los 39 están escritos.
-- Verificar los guiones (duración en palabras y promesas prohibidas):
-  `python .content/check_guiones.py`.
-- Estado real de la producción (qué falta por grabar): `python .content/validate.py --videos`.
-- Convención de archivos: `assets/video/<curso>-<leccion>.mp4` + su `.jpg` de póster.
+- **Videos de diapositivas narrados** (`.content/video_slides.py`): tarjetas con el
+  guion + voz sintética (edge-tts), 1920×1080, ~87 s. No necesita avatar ni grabación.
+  Es el formato del piloto ya hecho: `assets/video/cava-1-1.mp4`.
+  Documentado en `docs/videos-diapositivas.md`.
+- **Avatar con IA** (MiniMax H3 / HeyGen / Synthesia): más calidad visual, pero no es
+  necesario. Ver `docs/videos-minimax.md`.
+
+El plan son **39 videos**: 1 bienvenida por curso + 1 intro por módulo (75–90 s).
+**No hay video por lección** —serían 169—; la excepción son las lecciones de gráficos
+de Cava, que piden captura de pantalla y no busto parlante.
+
+- Guiones: **`.content/guiones-video/README.md`** (los 39 escritos).
+- Generar diapositivas: `python .content/video_slides.py cava 1` (o `--all`).
+- Verificar guiones (duración y promesas prohibidas): `python .content/check_guiones.py`.
+- Estado real: `python .content/validate.py --videos`.
+- Convención: `assets/video/<curso>-<leccion>.mp4` + su `.jpg` de póster.
 - La bienvenida del curso se declara con `introVideo` en `data.js` (es lo que reproduce
-  el botón "Ver tráiler"). Antes ese botón caía al primer video de lección que hubiera,
-  y eso hacía pasar un video de lección por tráiler del curso.
+  el botón "Ver tráiler").
+- El badge del reproductor dice **"Voz IA"** (el video de diapositivas no tiene avatar).
 
 Dos reglas que no son de estilo:
 
 1. **Consentimiento.** La imagen y la voz son derecho a la propia imagen (Art. 15 CP) y la
    voz tratada biométricamente es dato sensible (Ley 1581). Hay un borrador de
    autorización para firmar en `docs/autorizacion-uso-imagen-y-voz.md`, y las plataformas
-   exigen además un video de consentimiento grabado por la persona.
-2. **Transparencia.** Todo video con avatar debe declarar que lo es. La app muestra una
-   etiqueta "Avatar de IA" sobre el reproductor. Es coherente con haber retirado los
-   testimonios y clientes inventados: no se presenta como real lo que no lo es.
+   exigen además un video de consentimiento grabado por la persona. (Para las diapositivas
+   con voz sintética estándar no hay persona que consentir.)
+2. **Transparencia.** Lo generado con IA se declara. La app muestra la etiqueta
+   "Voz IA" sobre el reproductor. Es coherente con haber retirado los testimonios y
+   clientes inventados: no se presenta como real lo que no lo es.
 
 ## Pendientes antes de publicar
 
