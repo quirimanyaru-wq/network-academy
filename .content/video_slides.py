@@ -173,8 +173,8 @@ def tarjeta_final(titulo, subtitulo, ruta):
     img.save(ruta)
 
 
-async def narra(texto, ruta_mp3, voz, rate):
-    c = edge_tts.Communicate(texto, voz, rate=rate)
+async def narra(texto, ruta_mp3, voz, rate, pitch="+0Hz"):
+    c = edge_tts.Communicate(texto, voz, rate=rate, pitch=pitch)
     await c.save(str(ruta_mp3))
 
 
@@ -211,7 +211,7 @@ def lee_seccion(nombre, numero):
     raise SystemExit(f"No encontré el módulo {numero} en {nombre}")
 
 
-def genera(curso, numero, voz, rate, tmpbase):
+def genera(curso, numero, voz, rate, tmpbase, pitch="+0Hz"):
     nombre = f"{curso}.md"
     titulo_mod, cuerpo = lee_seccion(nombre, numero)
 
@@ -253,7 +253,7 @@ def genera(curso, numero, voz, rate, tmpbase):
     for i, (png, texto) in enumerate(trozos):
         if texto:
             audio = tmp / f"audio_{i:02d}.mp3"
-            asyncio.run(narra(texto, audio, voz, rate))
+            asyncio.run(narra(texto, audio, voz, rate, pitch))
             dur = duracion(audio) + 0.45
         else:
             # tarjeta final muda: 2,5 s de silencio (WAV: AAC dentro de .mp3 es inválido)
@@ -300,6 +300,7 @@ def main():
     ap.add_argument("--bienvenida", action="store_true")
     ap.add_argument("--voice", default="es-CO-SalomeNeural")
     ap.add_argument("--rate", default="-4%")
+    ap.add_argument("--pitch", default="+0Hz")
     args = ap.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)
@@ -308,15 +309,15 @@ def main():
     hechos = []
     if args.all:
         for n in range(1, 13):
-            p,_,d = genera(args.curso, n, args.voice, args.rate, tmpbase / f"{args.curso}-{n}")
+            p,_,d = genera(args.curso, n, args.voice, args.rate, tmpbase / f"{args.curso}-{n}", args.pitch)
             hechos.append((p.name, round(d,1)))
-        p,_,d = genera(args.curso, None, args.voice, args.rate, tmpbase / f"{args.curso}-welcome")
+        p,_,d = genera(args.curso, None, args.voice, args.rate, tmpbase / f"{args.curso}-welcome", args.pitch)
         hechos.append((p.name, round(d,1)))
     elif args.bienvenida:
-        p,_,d = genera(args.curso, None, args.voice, args.rate, tmpbase / f"{args.curso}-welcome")
+        p,_,d = genera(args.curso, None, args.voice, args.rate, tmpbase / f"{args.curso}-welcome", args.pitch)
         hechos.append((p.name, round(d,1)))
     elif args.modulo:
-        p,_,d = genera(args.curso, args.modulo, args.voice, args.rate, tmpbase / f"{args.curso}-{args.modulo}")
+        p,_,d = genera(args.curso, args.modulo, args.voice, args.rate, tmpbase / f"{args.curso}-{args.modulo}", args.pitch)
         hechos.append((p.name, round(d,1)))
     else:
         ap.error("indica un módulo, --all o --bienvenida")

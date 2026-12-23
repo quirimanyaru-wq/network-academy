@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network Academy — pruebas de voz</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 20px; color: #0A1437; }
+  h1 { font-size: 26px; }
+  .nota { background: #F6F7FB; border: 1px solid #E5E8F0; border-radius: 12px; padding: 14px 18px; font-size: 14px; line-height: 1.6; }
+  .item { border-top: 1px solid #E5E8F0; padding: 16px 0; }
+  .item strong { display: block; font-size: 16px; }
+  .item small { color: #5A6680; }
+  audio { width: 100%; margin-top: 8px; }
+  code { background: #EEF1F8; padding: 2px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Network Academy — pruebas de voz</h1>
+
+<p class="nota">
+  Mismo texto (los dos primeros párrafos de la intro del Módulo 1 de Cava), cinco voces.
+  La referencia medida de José Luis Cava en un video suyo: <strong>f0 ≈ 211 Hz</strong> y
+  <strong>≈ 156 palabras/min</strong>. Ninguna voz masculina de edge-tts se acerca en tono
+  por defecto (van de 100 a 132 Hz); estas están ajustadas con <code>pitch</code> y
+  <code>rate</code> de edge-tts.
+  <br><strong>No es la voz de José Luis Cava</strong> ni está clonada de él: es una voz sintética
+  con un perfil parecido.
+</p>
+
+<div class="item">
+  <strong>A · es-ES-AlvaroNeural (España) — rate -10% · pitch +110 Hz</strong>
+  <small>f0 193 Hz · 155 ppm · el más cercano al tono de Cava (211 Hz / 156 ppm)</small>
+  <audio controls src="../assets/video/pruebas-voz/a-alvaro-es.mp3"></audio>
+</div>
+
+<div class="item">
+  <strong>B · es-CU-ManuelNeural (Cuba) — rate 0% · pitch +160 Hz</strong>
+  <small>f0 184 Hz · 154 ppm</small>
+  <audio controls src="../assets/video/pruebas-voz/b-manuel-cu.mp3"></audio>
+</div>
+
+<div class="item">
+  <strong>C · es-AR-TomasNeural (Argentina) — rate -13% · pitch +110 Hz</strong>
+  <small>f0 184 Hz · 155 ppm</small>
+  <audio controls src="../assets/video/pruebas-voz/c-tomas-ar.mp3"></audio>
+</div>
+
+<div class="item">
+  <strong>D · es-CO-GonzaloNeural (Colombia, sin tocar el tono) — rate -15%</strong>
+  <small>f0 100 Hz · ~160 ppm · la voz natural colombiana, como base</small>
+  <audio controls src="../assets/video/pruebas-voz/d-gonzalo-co.mp3"></audio>
+</div>
+
+<div class="item">
+  <strong>E · es-PR-VictorNeural (Puerto Rico) — rate 0% · pitch +130 Hz</strong>
+  <small>f0 178 Hz · 157 ppm</small>
+  <audio controls src="../assets/video/pruebas-voz/e-victor-pr.mp3"></audio>
+</div>
+
+<p class="nota">
+  ¿Cuál te suena mejor? Dime la letra y regenero el video del Módulo 1 con esa voz.
+  Si ninguna convence: se puede probar un <em>voice design</em> con descripción
+  (ElevenLabs / MiniMax, requiere cuenta) o pedir permiso a Cava para licenciar su voz.
+</p>
+
+</body>
+</html>
